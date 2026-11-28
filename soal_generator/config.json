@@ -1,0 +1,2599 @@
+{
+  "benda_umum": [
+    "apel",
+    "kelereng",
+    "pensil",
+    "kupu-kupu",
+    "mangga",
+    "bebek",
+    "jeruk"
+  ],
+  "benda_panjang": [
+    "pensil",
+    "penggaris",
+    "tongkat",
+    "crayon",
+    "sedotan",
+    "pita",
+    "kapur"
+  ],
+  "benda_berat": [
+    "kelereng",
+    "batu",
+    "koin",
+    "penghapus",
+    "buku",
+    "apel"
+  ],
+  "benda_pecahan": [
+    "pizza",
+    "kue",
+    "coklat",
+    "roti",
+    "apel",
+    "semangka"
+  ],
+  "benda_cerita": [
+    "apel",
+    "mangga",
+    "jeruk",
+    "pensil",
+    "kelereng",
+    "buku",
+    "permen",
+    "kue"
+  ],
+  "tokoh": [
+    "Budi",
+    "Ani",
+    "Siti",
+    "Raka",
+    "Dini",
+    "Bagas",
+    "Lina",
+    "Nana"
+  ],
+  "bangun_datar": [
+    "segitiga",
+    "persegi",
+    "persegi panjang",
+    "lingkaran"
+  ],
+  "bangun_ruang": [
+    "kubus",
+    "balok",
+    "kerucut",
+    "bola"
+  ],
+  "satuan_panjang": [
+    "klip kertas",
+    "kubus kecil",
+    "koin",
+    "jari"
+  ],
+  "satuan_berat_nonbaku": [
+    "kelereng",
+    "batu kecil",
+    "koin"
+  ],
+  "pola_dadu": {
+    "1": "tengah",
+    "2": "atas-bawah",
+    "3": "diagonal",
+    "4": "4-sudut",
+    "5": "5-dadu"
+  },
+  "atribut_warna": [
+    "merah",
+    "biru",
+    "kuning",
+    "hijau"
+  ],
+  "atribut_bentuk": [
+    "bulat",
+    "kotak",
+    "segitiga",
+    "bintang"
+  ],
+  "atribut_ukuran": [
+    "besar",
+    "kecil"
+  ],
+  "indicators": {
+    "IDR-MTK-A-K1-B.1-KM01-I01": {
+      "soal_type": "kumpulan_benda",
+      "penilaian": "Orang tua",
+      "kategori": "II",
+      "benda_pool": "benda_umum",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 2,
+          "n_max": 10
+        },
+        "PGT": {
+          "n_min": 2,
+          "n_max": 9
+        },
+        "PYN": {
+          "n_min": 11,
+          "n_max": 16
+        },
+        "CU": {
+          "n_min": 14,
+          "n_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.1-KM02-I01": {
+      "soal_type": "subitasi",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_umum",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 1,
+          "n_max": 3
+        },
+        "PGT": {
+          "n_min": 1,
+          "n_max": 5
+        },
+        "PYN": {
+          "n_min": 3,
+          "n_max": 5
+        },
+        "CU": {
+          "n_min": 1,
+          "n_max": 5
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.1-KM03-I01": {
+      "soal_type": "perbandingan",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_umum",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 1,
+          "n_max": 10,
+          "selisih_min": 3
+        },
+        "PGT": {
+          "n_min": 1,
+          "n_max": 10,
+          "selisih_min": 1,
+          "selisih_max": 4
+        },
+        "PYN": {
+          "n_min": 1,
+          "n_max": 10,
+          "selisih_max": 1
+        },
+        "CU": {
+          "n_min": 1,
+          "n_max": 10
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.2-KM01-I01": {
+      "soal_type": "angka_tunggal",
+      "penilaian": "Otomatis",
+      "kategori": "I",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 0,
+          "n_max": 10
+        },
+        "PGT": {
+          "n_min": 0,
+          "n_max": 15
+        },
+        "PYN": {
+          "n_min": 10,
+          "n_max": 20
+        },
+        "CU": {
+          "n_min": 0,
+          "n_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.2-KM02-I01": {
+      "soal_type": "nama_bilangan",
+      "penilaian": "Orang tua",
+      "kategori": "I",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 1,
+          "n_max": 10
+        },
+        "PGT": {
+          "n_min": 1,
+          "n_max": 15
+        },
+        "PYN": {
+          "n_min": 11,
+          "n_max": 20
+        },
+        "CU": {
+          "n_min": 1,
+          "n_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.2-KM03-I01": {
+      "soal_type": "kumpulan_kartu",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_umum",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 1,
+          "n_max": 10
+        },
+        "PGT": {
+          "n_min": 1,
+          "n_max": 15
+        },
+        "PYN": {
+          "n_min": 11,
+          "n_max": 20
+        },
+        "CU": {
+          "n_min": 1,
+          "n_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.3-KM01-I01": {
+      "soal_type": "kartu_angka_tersebar",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 1,
+          "n_max": 10,
+          "jumlah_kartu": 4
+        },
+        "PGT": {
+          "n_min": 1,
+          "n_max": 15,
+          "jumlah_kartu": 5
+        },
+        "PYN": {
+          "n_min": 10,
+          "n_max": 20,
+          "jumlah_kartu": 5
+        },
+        "CU": {
+          "n_min": 1,
+          "n_max": 20,
+          "jumlah_kartu": 5
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.3-KM02-I01": {
+      "soal_type": "nilai_tempat_blok",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 11,
+          "n_max": 20,
+          "tipe_only": [
+            "nilai"
+          ],
+          "bagian": "puluhan_satuan"
+        },
+        "PGT": {
+          "n_min": 11,
+          "n_max": 20,
+          "tipe_only": [
+            "nilai"
+          ],
+          "bagian": "dua_bagian"
+        },
+        "PYN": {
+          "n_min": 11,
+          "n_max": 20,
+          "tipe_only": [
+            "nilai"
+          ],
+          "bagian": "tiga_bagian"
+        },
+        "CU": {
+          "n_min": 11,
+          "n_max": 20,
+          "tipe_only": [
+            "nilai"
+          ],
+          "bagian": "mixed"
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.3-KM03-I01": {
+      "soal_type": "number_bond",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "total_min": 2,
+          "total_max": 10
+        },
+        "PGT": {
+          "total_min": 5,
+          "total_max": 15
+        },
+        "PYN": {
+          "total_min": 11,
+          "total_max": 20
+        },
+        "CU": {
+          "total_min": 2,
+          "total_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.3-KM04-I01": {
+      "soal_type": "tabel_nilai_tempat",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 10,
+          "n_max": 15
+        },
+        "PGT": {
+          "n_min": 10,
+          "n_max": 17
+        },
+        "PYN": {
+          "n_min": 16,
+          "n_max": 20
+        },
+        "CU": {
+          "n_min": 10,
+          "n_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.4-KM01-I01": {
+      "soal_type": "dua_kumpulan_operasi",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_umum",
+      "operasi": "penj",
+      "jenis_params": {
+        "DIA": {
+          "a_max": 5,
+          "b_max": 5,
+          "hasil_max": 10
+        },
+        "PGT": {
+          "a_max": 9,
+          "b_max": 9,
+          "hasil_max": 15
+        },
+        "PYN": {
+          "a_max": 15,
+          "b_max": 9,
+          "hasil_max": 20,
+          "hasil_min": 11
+        },
+        "CU": {
+          "a_max": 15,
+          "b_max": 15,
+          "hasil_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.4-KM02-I01": {
+      "soal_type": "kalimat_operasi",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "operasi": "penj",
+      "strategi": "menghitung_lanjut",
+      "jenis_params": {
+        "DIA": {
+          "a_min": 1,
+          "a_max": 5,
+          "b_min": 1,
+          "b_max": 5,
+          "hasil_max": 10
+        },
+        "PGT": {
+          "a_min": 1,
+          "a_max": 9,
+          "b_min": 1,
+          "b_max": 9,
+          "hasil_max": 15
+        },
+        "PYN": {
+          "a_min": 5,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 9,
+          "hasil_max": 20,
+          "hasil_min": 11
+        },
+        "CU": {
+          "a_min": 1,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 15,
+          "hasil_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.4-KM03-I01": {
+      "soal_type": "kalimat_nb_operasi",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "operasi": "penj",
+      "jenis_params": {
+        "DIA": {
+          "a_min": 1,
+          "a_max": 5,
+          "b_min": 1,
+          "b_max": 5,
+          "hasil_max": 10
+        },
+        "PGT": {
+          "a_min": 1,
+          "a_max": 9,
+          "b_min": 1,
+          "b_max": 9,
+          "hasil_max": 15
+        },
+        "PYN": {
+          "a_min": 5,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 9,
+          "hasil_max": 20,
+          "hasil_min": 11
+        },
+        "CU": {
+          "a_min": 1,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 15,
+          "hasil_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.5-KM01-I01": {
+      "soal_type": "kumpulan_coret",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_umum",
+      "jenis_params": {
+        "DIA": {
+          "a_min": 2,
+          "a_max": 10,
+          "b_min": 1,
+          "b_max": 5
+        },
+        "PGT": {
+          "a_min": 5,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 9
+        },
+        "PYN": {
+          "a_min": 10,
+          "a_max": 20,
+          "b_min": 1,
+          "b_max": 15,
+          "sisa_max": 5
+        },
+        "CU": {
+          "a_min": 2,
+          "a_max": 20,
+          "b_min": 1,
+          "b_max": 19
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.5-KM02-I01": {
+      "soal_type": "kalimat_operasi",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "operasi": "kur",
+      "strategi": "menghitung_mundur",
+      "jenis_params": {
+        "DIA": {
+          "a_min": 2,
+          "a_max": 10,
+          "b_min": 1,
+          "b_max": 5
+        },
+        "PGT": {
+          "a_min": 5,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 9
+        },
+        "PYN": {
+          "a_min": 10,
+          "a_max": 20,
+          "b_min": 1,
+          "b_max": 15,
+          "sisa_max": 5
+        },
+        "CU": {
+          "a_min": 2,
+          "a_max": 20,
+          "b_min": 1,
+          "b_max": 19
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.5-KM03-I01": {
+      "soal_type": "kalimat_nb_operasi",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "operasi": "kur",
+      "jenis_params": {
+        "DIA": {
+          "a_min": 2,
+          "a_max": 10,
+          "b_min": 1,
+          "b_max": 5
+        },
+        "PGT": {
+          "a_min": 5,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 9
+        },
+        "PYN": {
+          "a_min": 10,
+          "a_max": 20,
+          "b_min": 1,
+          "b_max": 15,
+          "sisa_max": 5
+        },
+        "CU": {
+          "a_min": 2,
+          "a_max": 20,
+          "b_min": 1,
+          "b_max": 19
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.6-KM01-I01": {
+      "soal_type": "teks_cerita",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_cerita",
+      "tokoh_pool": "tokoh",
+      "operasi": "penj",
+      "jenis_params": {
+        "DIA": {
+          "a_min": 1,
+          "a_max": 5,
+          "b_min": 1,
+          "b_max": 5,
+          "hasil_max": 10
+        },
+        "PGT": {
+          "a_min": 1,
+          "a_max": 9,
+          "b_min": 1,
+          "b_max": 9,
+          "hasil_max": 15
+        },
+        "PYN": {
+          "a_min": 5,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 9,
+          "hasil_max": 20,
+          "hasil_min": 11
+        },
+        "CU": {
+          "a_min": 1,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 15,
+          "hasil_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.6-KM02-I01": {
+      "soal_type": "teks_cerita",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_cerita",
+      "tokoh_pool": "tokoh",
+      "operasi": "kur",
+      "jenis_params": {
+        "DIA": {
+          "a_min": 2,
+          "a_max": 10,
+          "b_min": 1,
+          "b_max": 5
+        },
+        "PGT": {
+          "a_min": 5,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 9
+        },
+        "PYN": {
+          "a_min": 10,
+          "a_max": 20,
+          "b_min": 1,
+          "b_max": 15,
+          "sisa_max": 5
+        },
+        "CU": {
+          "a_min": 2,
+          "a_max": 20,
+          "b_min": 1,
+          "b_max": 19
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.7-KM01-I01": {
+      "soal_type": "teks_cerita_tulis",
+      "penilaian": "Orang tua",
+      "kategori": "II",
+      "benda_pool": "benda_cerita",
+      "tokoh_pool": "tokoh",
+      "operasi": "penj",
+      "jenis_params": {
+        "DIA": {
+          "a_min": 1,
+          "a_max": 5,
+          "b_min": 1,
+          "b_max": 5,
+          "hasil_max": 10
+        },
+        "PGT": {
+          "a_min": 1,
+          "a_max": 9,
+          "b_min": 1,
+          "b_max": 9,
+          "hasil_max": 15
+        },
+        "PYN": {
+          "a_min": 5,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 9,
+          "hasil_max": 20
+        },
+        "CU": {
+          "a_min": 1,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 15,
+          "hasil_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.7-KM02-I01": {
+      "soal_type": "kalimat_kotak",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "operasi": "penj",
+      "jenis_params": {
+        "DIA": {
+          "c_min": 2,
+          "c_max": 10,
+          "diketahui_max": 5
+        },
+        "PGT": {
+          "c_min": 5,
+          "c_max": 15,
+          "diketahui_max": 9
+        },
+        "PYN": {
+          "c_min": 11,
+          "c_max": 20
+        },
+        "CU": {
+          "c_min": 2,
+          "c_max": 20
+        }
+      },
+      "jenis_stimulus": "Teks cerita"
+    },
+    "IDR-MTK-A-K1-B.7-KM03-I01": {
+      "soal_type": "teks_cerita_tulis",
+      "penilaian": "Orang tua",
+      "kategori": "II",
+      "benda_pool": "benda_cerita",
+      "tokoh_pool": "tokoh",
+      "operasi": "kur",
+      "jenis_params": {
+        "DIA": {
+          "a_min": 2,
+          "a_max": 10,
+          "b_min": 1,
+          "b_max": 5
+        },
+        "PGT": {
+          "a_min": 5,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 9
+        },
+        "PYN": {
+          "a_min": 10,
+          "a_max": 20,
+          "b_min": 1,
+          "b_max": 15
+        },
+        "CU": {
+          "a_min": 2,
+          "a_max": 20,
+          "b_min": 1,
+          "b_max": 19
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.7-KM04-I01": {
+      "soal_type": "kalimat_kotak",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "operasi": "kur",
+      "jenis_params": {
+        "DIA": {
+          "a_min": 2,
+          "a_max": 10,
+          "diketahui_max": 5
+        },
+        "PGT": {
+          "a_min": 5,
+          "a_max": 15,
+          "diketahui_max": 9
+        },
+        "PYN": {
+          "a_min": 11,
+          "a_max": 20
+        },
+        "CU": {
+          "a_min": 2,
+          "a_max": 20
+        }
+      },
+      "jenis_stimulus": "Teks cerita"
+    },
+    "IDR-MTK-A-K1-B.8-KM01-I01": {
+      "soal_type": "pecahan_benda",
+      "penilaian": "Otomatis",
+      "kategori": "I",
+      "benda_pool": "benda_pecahan",
+      "pembagi": 2,
+      "jenis_params": {
+        "DIA": {
+          "bentuk": [
+            "bulat",
+            "persegi panjang"
+          ]
+        },
+        "PGT": {
+          "bentuk": [
+            "bulat",
+            "persegi",
+            "persegi panjang"
+          ]
+        },
+        "PYN": {
+          "bentuk": [
+            "bulat",
+            "persegi",
+            "persegi panjang"
+          ]
+        },
+        "CU": {
+          "bentuk": [
+            "bulat",
+            "persegi",
+            "persegi panjang"
+          ]
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.8-KM02-I01": {
+      "soal_type": "pecahan_kumpulan",
+      "penilaian": "Otomatis",
+      "kategori": "I",
+      "benda_pool": "benda_umum",
+      "pembagi": 2,
+      "jenis_params": {
+        "DIA": {
+          "n_values": [
+            2,
+            4,
+            6
+          ]
+        },
+        "PGT": {
+          "n_values": [
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        "PYN": {
+          "n_values": [
+            4,
+            6,
+            8,
+            10
+          ]
+        },
+        "CU": {
+          "n_values": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ]
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.8-KM03-I01": {
+      "soal_type": "pecahan_benda",
+      "penilaian": "Otomatis",
+      "kategori": "I",
+      "benda_pool": "benda_pecahan",
+      "pembagi": 4,
+      "jenis_params": {
+        "DIA": {
+          "bentuk": [
+            "persegi",
+            "bulat"
+          ]
+        },
+        "PGT": {
+          "bentuk": [
+            "persegi",
+            "bulat",
+            "persegi panjang"
+          ]
+        },
+        "PYN": {
+          "bentuk": [
+            "persegi",
+            "bulat",
+            "persegi panjang"
+          ]
+        },
+        "CU": {
+          "bentuk": [
+            "persegi",
+            "bulat",
+            "persegi panjang"
+          ]
+        }
+      }
+    },
+    "IDR-MTK-A-K1-B.8-KM04-I01": {
+      "soal_type": "pecahan_kumpulan",
+      "penilaian": "Otomatis",
+      "kategori": "I",
+      "benda_pool": "benda_umum",
+      "pembagi": 4,
+      "jenis_params": {
+        "DIA": {
+          "n_values": [
+            4,
+            8
+          ]
+        },
+        "PGT": {
+          "n_values": [
+            4,
+            8,
+            12
+          ]
+        },
+        "PYN": {
+          "n_values": [
+            4,
+            8,
+            12,
+            16
+          ]
+        },
+        "CU": {
+          "n_values": [
+            4,
+            8,
+            12,
+            16
+          ]
+        }
+      }
+    },
+    "IDR-MTK-A-K1-A.3-KM01-I01": {
+      "soal_type": "pola_visual",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "tipe_pola": "AB",
+          "panjang": 6
+        },
+        "PGT": {
+          "tipe_pola": "ABC",
+          "panjang": 6
+        },
+        "PYN": {
+          "tipe_pola": "AABB",
+          "panjang": 8
+        },
+        "CU": {
+          "tipe_pola": "mixed",
+          "panjang": 8
+        }
+      }
+    },
+    "IDR-MTK-A-K1-A.3-KM02-I01": {
+      "soal_type": "sortir_atribut",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "atribut": "warna",
+          "jumlah_kategori": 2
+        },
+        "PGT": {
+          "atribut": "bentuk",
+          "jumlah_kategori": 3
+        },
+        "PYN": {
+          "atribut": "ukuran",
+          "jumlah_kategori": 2
+        },
+        "CU": {
+          "atribut": "mixed",
+          "jumlah_kategori": 3
+        }
+      }
+    },
+    "IDR-MTK-A-K1-A.3-KM03-I01": {
+      "soal_type": "pola_lengkap",
+      "penilaian": "Orang tua",
+      "kategori": "III",
+      "jenis_params": {
+        "DIA": {
+          "tipe_pola": "AB",
+          "panjang": 6
+        },
+        "PGT": {
+          "tipe_pola": "ABC",
+          "panjang": 6
+        },
+        "PYN": {
+          "tipe_pola": "AABB",
+          "panjang": 8
+        },
+        "CU": {
+          "tipe_pola": "mixed",
+          "panjang": 8
+        }
+      }
+    },
+    "IDR-MTK-A-K1-A.1-KM01-I01": {
+      "soal_type": "neraca_seimbang",
+      "penilaian": "Orang tua",
+      "kategori": "III",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 1,
+          "n_max": 10
+        },
+        "PGT": {
+          "n_min": 1,
+          "n_max": 15
+        },
+        "PYN": {
+          "n_min": 10,
+          "n_max": 20
+        },
+        "CU": {
+          "n_min": 1,
+          "n_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K1-A.1-KM02-I01": {
+      "soal_type": "neraca_operasi",
+      "penilaian": "Orang tua",
+      "kategori": "III",
+      "operasi": "penj",
+      "jenis_params": {
+        "DIA": {
+          "a_max": 5,
+          "b_max": 5,
+          "hasil_max": 10
+        },
+        "PGT": {
+          "a_max": 9,
+          "b_max": 9,
+          "hasil_max": 15
+        },
+        "PYN": {
+          "a_max": 15,
+          "b_max": 9,
+          "hasil_max": 20
+        },
+        "CU": {
+          "a_max": 15,
+          "b_max": 15,
+          "hasil_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K1-A.1-KM03-I01": {
+      "soal_type": "neraca_operasi",
+      "penilaian": "Orang tua",
+      "kategori": "III",
+      "operasi": "kur",
+      "jenis_params": {
+        "DIA": {
+          "a_max": 10,
+          "b_max": 5
+        },
+        "PGT": {
+          "a_max": 15,
+          "b_max": 9
+        },
+        "PYN": {
+          "a_max": 20,
+          "b_max": 15,
+          "sisa_max": 5
+        },
+        "CU": {
+          "a_max": 20,
+          "b_max": 19
+        }
+      }
+    },
+    "IDR-MTK-A-K1-G.1-KM01-I01": {
+      "soal_type": "bangun_datar_grid",
+      "penilaian": "Otomatis",
+      "kategori": "I",
+      "jenis_params": {
+        "DIA": {
+          "jumlah_bangun": 4,
+          "susunan": "2x2"
+        },
+        "PGT": {
+          "jumlah_bangun": 4,
+          "susunan": "deret"
+        },
+        "PYN": {
+          "jumlah_bangun": 4,
+          "susunan": "acak"
+        },
+        "CU": {
+          "jumlah_bangun": 4,
+          "susunan": "mixed"
+        }
+      }
+    },
+    "IDR-MTK-A-K1-G.1-KM02-I01": {
+      "soal_type": "benda_bangun_datar",
+      "penilaian": "Otomatis",
+      "kategori": "I",
+      "jenis_params": {
+        "DIA": {
+          "bangun": "persegi"
+        },
+        "PGT": {
+          "bangun": "persegi panjang"
+        },
+        "PYN": {
+          "bangun": "lingkaran"
+        },
+        "CU": {
+          "bangun": "segitiga"
+        }
+      }
+    },
+    "IDR-MTK-A-K1-G.1-KM03-I01": {
+      "soal_type": "bangun_berlabel",
+      "penilaian": "Orang tua",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "bangun": "persegi",
+          "ciri_set": "k1"
+        },
+        "PGT": {
+          "bangun": "persegi panjang",
+          "ciri_set": "k1"
+        },
+        "PYN": {
+          "bangun": "segitiga",
+          "ciri_set": "k1"
+        },
+        "CU": {
+          "bangun": "mixed",
+          "ciri_set": "k1"
+        }
+      }
+    },
+    "IDR-MTK-A-K1-P.1-KM01-I01": {
+      "soal_type": "perbandingan_panjang",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_panjang",
+      "jenis_params": {
+        "DIA": {
+          "selisih": "jelas"
+        },
+        "PGT": {
+          "selisih": "sedang"
+        },
+        "PYN": {
+          "selisih": "kecil"
+        },
+        "CU": {
+          "selisih": "mixed"
+        }
+      }
+    },
+    "IDR-MTK-A-K1-P.1-KM02-I01": {
+      "soal_type": "pengukuran_acuan",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_panjang",
+      "satuan_pool": "satuan_panjang",
+      "jenis_params": {
+        "DIA": {
+          "n_satuan": [
+            2,
+            3,
+            4
+          ]
+        },
+        "PGT": {
+          "n_satuan": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "PYN": {
+          "n_satuan": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "CU": {
+          "n_satuan": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      }
+    },
+    "IDR-MTK-A-K1-P.2-KM01-I01": {
+      "soal_type": "pengukuran_cara",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_panjang",
+      "satuan_pool": "satuan_panjang",
+      "jenis_params": {
+        "DIA": {
+          "n_satuan": [
+            3,
+            4,
+            5
+          ]
+        },
+        "PGT": {
+          "n_satuan": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "PYN": {
+          "n_satuan": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "CU": {
+          "n_satuan": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      }
+    },
+    "IDR-MTK-A-K1-P.2-KM02-I01": {
+      "soal_type": "pengukuran_hitung",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_panjang",
+      "satuan_pool": "satuan_panjang",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 2,
+          "n_max": 5
+        },
+        "PGT": {
+          "n_min": 3,
+          "n_max": 7
+        },
+        "PYN": {
+          "n_min": 6,
+          "n_max": 10
+        },
+        "CU": {
+          "n_min": 2,
+          "n_max": 10
+        }
+      }
+    },
+    "IDR-MTK-A-K1-P.3-KM01-I01": {
+      "soal_type": "neraca_miring",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_berat",
+      "jenis_params": {
+        "DIA": {
+          "selisih": "jelas"
+        },
+        "PGT": {
+          "selisih": "sedang"
+        },
+        "PYN": {
+          "selisih": "kecil"
+        },
+        "CU": {
+          "selisih": "mixed"
+        }
+      }
+    },
+    "IDR-MTK-A-K1-P.3-KM02-I01": {
+      "soal_type": "dua_neraca",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_berat",
+      "jenis_params": {
+        "DIA": {
+          "relasi": "A>B"
+        },
+        "PGT": {
+          "relasi": "A<B"
+        },
+        "PYN": {
+          "relasi": "mixed_transitif"
+        },
+        "CU": {
+          "relasi": "mixed"
+        }
+      },
+      "jenis_stimulus": "Kombinasi"
+    },
+    "IDR-MTK-A-K2-B.2-KM01-I01": {
+      "soal_type": "angka_tunggal",
+      "penilaian": "Otomatis",
+      "kategori": "I",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 10,
+          "n_max": 50
+        },
+        "PGT": {
+          "n_min": 10,
+          "n_max": 75
+        },
+        "PYN": {
+          "n_min": 50,
+          "n_max": 100
+        },
+        "CU": {
+          "n_min": 0,
+          "n_max": 100
+        }
+      }
+    },
+    "IDR-MTK-A-K2-B.2-KM02-I01": {
+      "soal_type": "nama_bilangan",
+      "penilaian": "Orang tua",
+      "kategori": "I",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 10,
+          "n_max": 30
+        },
+        "PGT": {
+          "n_min": 20,
+          "n_max": 60
+        },
+        "PYN": {
+          "n_min": 50,
+          "n_max": 100
+        },
+        "CU": {
+          "n_min": 10,
+          "n_max": 100
+        }
+      }
+    },
+    "IDR-MTK-A-K2-B.2-KM02-I02": {
+      "soal_type": "nama_bilangan",
+      "penilaian": "Orang tua",
+      "kategori": "I",
+      "variasi": "lambang_ke_nama",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 10,
+          "n_max": 30
+        },
+        "PGT": {
+          "n_min": 20,
+          "n_max": 60
+        },
+        "PYN": {
+          "n_min": 50,
+          "n_max": 100
+        },
+        "CU": {
+          "n_min": 10,
+          "n_max": 100
+        }
+      }
+    },
+    "IDR-MTK-A-K2-B.3-KM01-I01": {
+      "soal_type": "nilai_tempat_blok",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 10,
+          "n_max": 39,
+          "tipe_only": [
+            "nilai"
+          ]
+        },
+        "PGT": {
+          "n_min": 20,
+          "n_max": 69,
+          "tipe_only": [
+            "nilai"
+          ]
+        },
+        "PYN": {
+          "n_min": 50,
+          "n_max": 99,
+          "tipe_only": [
+            "nilai"
+          ]
+        },
+        "CU": {
+          "n_min": 10,
+          "n_max": 99,
+          "tipe_only": [
+            "nilai"
+          ]
+        }
+      },
+      "jenis_stimulus": "Kombinasi"
+    },
+    "IDR-MTK-A-K2-B.3-KM02-I01": {
+      "soal_type": "number_bond",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "total_min": 10,
+          "total_max": 30
+        },
+        "PGT": {
+          "total_min": 20,
+          "total_max": 60
+        },
+        "PYN": {
+          "total_min": 50,
+          "total_max": 100
+        },
+        "CU": {
+          "total_min": 10,
+          "total_max": 100
+        }
+      },
+      "jenis_stimulus": "Kombinasi"
+    },
+    "IDR-MTK-A-K2-B.3-KM03-I01": {
+      "soal_type": "tabel_nilai_tempat",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 10,
+          "n_max": 39
+        },
+        "PGT": {
+          "n_min": 20,
+          "n_max": 69
+        },
+        "PYN": {
+          "n_min": 50,
+          "n_max": 99
+        },
+        "CU": {
+          "n_min": 10,
+          "n_max": 99
+        }
+      },
+      "jenis_stimulus": "Kombinasi"
+    },
+    "IDR-MTK-A-K2-B.10-KM01-I01": {
+      "soal_type": "perbandingan_angka",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 10,
+          "n_max": 50,
+          "selisih_min": 10
+        },
+        "PGT": {
+          "n_min": 10,
+          "n_max": 90,
+          "selisih_min": 5
+        },
+        "PYN": {
+          "n_min": 10,
+          "n_max": 100,
+          "selisih_min": 1
+        },
+        "CU": {
+          "n_min": 0,
+          "n_max": 100
+        }
+      }
+    },
+    "IDR-MTK-A-K2-B.10-KM02-I01": {
+      "soal_type": "urutan_angka",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 10,
+          "n_max": 50,
+          "jumlah": 4
+        },
+        "PGT": {
+          "n_min": 10,
+          "n_max": 80,
+          "jumlah": 5
+        },
+        "PYN": {
+          "n_min": 20,
+          "n_max": 100,
+          "jumlah": 5
+        },
+        "CU": {
+          "n_min": 0,
+          "n_max": 100,
+          "jumlah": 5
+        }
+      }
+    },
+    "IDR-MTK-A-K2-B.4-KM01-I01": {
+      "soal_type": "kalimat_operasi",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "operasi": "penj",
+      "orientasi": "campuran",
+      "jenis_params": {
+        "DIA": {
+          "a_min": 1,
+          "a_max": 9,
+          "b_min": 1,
+          "b_max": 9,
+          "hasil_max": 15
+        },
+        "PGT": {
+          "a_min": 5,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 9,
+          "hasil_max": 20
+        },
+        "PYN": {
+          "a_min": 1,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 15,
+          "hasil_max": 20,
+          "hasil_min": 11
+        },
+        "CU": {
+          "a_min": 1,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 15,
+          "hasil_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K2-B.4-KM02-I01": {
+      "soal_type": "kalimat_kotak",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "operasi": "penj",
+      "jenis_params": {
+        "DIA": {
+          "c_min": 2,
+          "c_max": 15,
+          "diketahui_max": 9
+        },
+        "PGT": {
+          "c_min": 5,
+          "c_max": 20
+        },
+        "PYN": {
+          "c_min": 11,
+          "c_max": 20
+        },
+        "CU": {
+          "c_min": 2,
+          "c_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K2-B.5-KM01-I01": {
+      "soal_type": "kalimat_operasi",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "operasi": "kur",
+      "orientasi": "campuran",
+      "jenis_params": {
+        "DIA": {
+          "a_min": 2,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 9
+        },
+        "PGT": {
+          "a_min": 5,
+          "a_max": 20,
+          "b_min": 1,
+          "b_max": 15
+        },
+        "PYN": {
+          "a_min": 10,
+          "a_max": 20,
+          "b_min": 1,
+          "b_max": 19,
+          "sisa_max": 5
+        },
+        "CU": {
+          "a_min": 2,
+          "a_max": 20,
+          "b_min": 1,
+          "b_max": 19
+        }
+      }
+    },
+    "IDR-MTK-A-K2-B.5-KM02-I01": {
+      "soal_type": "kalimat_kotak",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "operasi": "kur",
+      "jenis_params": {
+        "DIA": {
+          "a_min": 2,
+          "a_max": 15,
+          "diketahui_max": 9
+        },
+        "PGT": {
+          "a_min": 5,
+          "a_max": 20
+        },
+        "PYN": {
+          "a_min": 11,
+          "a_max": 20
+        },
+        "CU": {
+          "a_min": 2,
+          "a_max": 20
+        }
+      }
+    },
+    "IDR-MTK-A-K2-B.5-KM03-I01": {
+      "soal_type": "kalimat_bersesuaian",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "a_max": 10,
+          "b_max": 9,
+          "hasil_max": 15
+        },
+        "PGT": {
+          "a_max": 15,
+          "b_max": 9,
+          "hasil_max": 20
+        },
+        "PYN": {
+          "a_max": 20,
+          "b_max": 19
+        },
+        "CU": {
+          "a_max": 20,
+          "b_max": 19
+        }
+      }
+    },
+    "IDR-MTK-A-K2-B.6-KM01-I01": {
+      "soal_type": "teks_cerita",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_cerita",
+      "tokoh_pool": "tokoh",
+      "operasi": "campuran",
+      "jenis_params": {
+        "DIA": {
+          "a_min": 1,
+          "a_max": 9,
+          "b_min": 1,
+          "b_max": 9,
+          "hasil_max": 15
+        },
+        "PGT": {
+          "a_min": 5,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 9,
+          "hasil_max": 20
+        },
+        "PYN": {
+          "a_min": 5,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 15,
+          "hasil_max": 20
+        },
+        "CU": {
+          "a_min": 1,
+          "a_max": 15,
+          "b_min": 1,
+          "b_max": 15,
+          "hasil_max": 20
+        }
+      },
+      "jenis_stimulus": "Kombinasi"
+    },
+    "IDR-MTK-A-K2-B.6-KM02-I01": {
+      "soal_type": "teks_cerita_nonrutin",
+      "penilaian": "Orang tua",
+      "kategori": "III",
+      "benda_pool": "benda_cerita",
+      "tokoh_pool": "tokoh",
+      "operasi": "campuran",
+      "jenis_params": {
+        "DIA": {
+          "a_max": 10,
+          "b_max": 5
+        },
+        "PGT": {
+          "a_max": 15,
+          "b_max": 9
+        },
+        "PYN": {
+          "a_max": 20,
+          "b_max": 15
+        },
+        "CU": {
+          "a_max": 20,
+          "b_max": 19
+        }
+      },
+      "jenis_stimulus": "Kombinasi"
+    },
+    "IDR-MTK-A-K2-B.9-KM01-I01": {
+      "soal_type": "pecahan_benda",
+      "penilaian": "Otomatis",
+      "kategori": "I",
+      "mode": "identifikasi",
+      "benda_pool": "benda_pecahan",
+      "pembagi": "campuran_24",
+      "jenis_params": {
+        "DIA": {
+          "bentuk": [
+            "bulat",
+            "persegi panjang"
+          ],
+          "pembagi": 2
+        },
+        "PGT": {
+          "bentuk": [
+            "bulat",
+            "persegi",
+            "persegi panjang"
+          ],
+          "pembagi": 2
+        },
+        "PYN": {
+          "bentuk": [
+            "bulat",
+            "persegi"
+          ],
+          "pembagi": 4
+        },
+        "CU": {
+          "bentuk": [
+            "bulat",
+            "persegi",
+            "persegi panjang"
+          ],
+          "pembagi": "campuran_24"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-B.9-KM01-I02": {
+      "soal_type": "pecahan_kumpulan",
+      "penilaian": "Otomatis",
+      "kategori": "I",
+      "mode": "identifikasi",
+      "benda_pool": "benda_umum",
+      "pembagi": "campuran_24",
+      "jenis_params": {
+        "DIA": {
+          "n_values": [
+            2,
+            4,
+            6
+          ],
+          "pembagi": 2
+        },
+        "PGT": {
+          "n_values": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "pembagi": 2
+        },
+        "PYN": {
+          "n_values": [
+            4,
+            8,
+            12,
+            16
+          ],
+          "pembagi": 4
+        },
+        "CU": {
+          "n_values": [
+            2,
+            4,
+            6,
+            8,
+            12,
+            16
+          ],
+          "pembagi": "campuran_24"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-B.9-KM02-I01": {
+      "soal_type": "pecahan_gambar_tulis",
+      "penilaian": "Orang tua",
+      "kategori": "I",
+      "benda_pool": "benda_pecahan",
+      "jenis_params": {
+        "DIA": {
+          "pembagi": 2,
+          "bentuk": [
+            "bulat",
+            "persegi panjang"
+          ]
+        },
+        "PGT": {
+          "pembagi": 2,
+          "bentuk": [
+            "bulat",
+            "persegi",
+            "persegi panjang"
+          ]
+        },
+        "PYN": {
+          "pembagi": 4,
+          "bentuk": [
+            "persegi",
+            "bulat"
+          ]
+        },
+        "CU": {
+          "pembagi": "campuran_24",
+          "bentuk": [
+            "bulat",
+            "persegi",
+            "persegi panjang"
+          ]
+        }
+      }
+    },
+    "IDR-MTK-A-K2-B.8-KM01-I01": {
+      "soal_type": "teks_pecahan",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_pecahan",
+      "tokoh_pool": "tokoh",
+      "pembagi": 2,
+      "jenis_params": {
+        "DIA": {
+          "n_total": [
+            2,
+            4,
+            6
+          ]
+        },
+        "PGT": {
+          "n_total": [
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        "PYN": {
+          "n_total": [
+            4,
+            6,
+            8,
+            10
+          ]
+        },
+        "CU": {
+          "n_total": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ]
+        }
+      },
+      "jenis_stimulus": "Kombinasi"
+    },
+    "IDR-MTK-A-K2-B.8-KM02-I01": {
+      "soal_type": "teks_pecahan",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_pecahan",
+      "tokoh_pool": "tokoh",
+      "pembagi": 4,
+      "jenis_params": {
+        "DIA": {
+          "n_total": [
+            4,
+            8
+          ]
+        },
+        "PGT": {
+          "n_total": [
+            4,
+            8,
+            12
+          ]
+        },
+        "PYN": {
+          "n_total": [
+            8,
+            12,
+            16
+          ]
+        },
+        "CU": {
+          "n_total": [
+            4,
+            8,
+            12,
+            16
+          ]
+        }
+      },
+      "jenis_stimulus": "Kombinasi"
+    },
+    "IDR-MTK-A-K2-A.3-KM01-I01": {
+      "soal_type": "pola_salin",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "tipe_pola": "AB",
+          "panjang": 6,
+          "unsur_jenis": [
+            "gambar",
+            "warna"
+          ],
+          "ragam": "berulang"
+        },
+        "PGT": {
+          "tipe_pola": "ABC",
+          "panjang": 6,
+          "unsur_jenis": [
+            "gambar",
+            "warna"
+          ],
+          "ragam": "berulang"
+        },
+        "PYN": {
+          "tipe_pola": "AABB",
+          "panjang": 8,
+          "unsur_jenis": [
+            "gambar",
+            "warna"
+          ],
+          "ragam": "bertumbuh"
+        },
+        "CU": {
+          "tipe_pola": "mixed",
+          "panjang": 8,
+          "unsur_jenis": [
+            "gambar",
+            "warna"
+          ],
+          "ragam": "bertumbuh"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-A.3-KM02-I01": {
+      "soal_type": "pola_lanjut",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "tipe_pola": "AB",
+          "panjang": 6,
+          "unsur_jenis": [
+            "gambar",
+            "warna"
+          ],
+          "ragam": "berulang"
+        },
+        "PGT": {
+          "tipe_pola": "ABC",
+          "panjang": 6,
+          "unsur_jenis": [
+            "gambar",
+            "warna"
+          ],
+          "ragam": "berulang"
+        },
+        "PYN": {
+          "tipe_pola": "AABB",
+          "panjang": 8,
+          "unsur_jenis": [
+            "gambar",
+            "warna"
+          ],
+          "ragam": "bertumbuh"
+        },
+        "CU": {
+          "tipe_pola": "mixed",
+          "panjang": 8,
+          "unsur_jenis": [
+            "gambar",
+            "warna"
+          ],
+          "ragam": "bertumbuh"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-A.3-KM03-I01": {
+      "soal_type": "pola_buat",
+      "penilaian": "Orang tua",
+      "kategori": "III",
+      "jenis_params": {
+        "DIA": {
+          "tipe_pola": "AB",
+          "unsur_jenis": [
+            "gambar",
+            "warna"
+          ],
+          "ragam": "berulang"
+        },
+        "PGT": {
+          "tipe_pola": "ABC",
+          "unsur_jenis": [
+            "gambar",
+            "warna"
+          ],
+          "ragam": "berulang"
+        },
+        "PYN": {
+          "tipe_pola": "AABB",
+          "unsur_jenis": [
+            "gambar",
+            "warna"
+          ],
+          "ragam": "bertumbuh"
+        },
+        "CU": {
+          "tipe_pola": "mixed",
+          "unsur_jenis": [
+            "gambar",
+            "warna"
+          ],
+          "ragam": "bertumbuh"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-A.4-KM01-I01": {
+      "soal_type": "atribut_pola",
+      "penilaian": "Orang tua",
+      "kategori": "III",
+      "jenis_params": {
+        "DIA": {
+          "atribut": "warna",
+          "panjang": 6,
+          "ragam": "berulang"
+        },
+        "PGT": {
+          "atribut": "bentuk",
+          "panjang": 6,
+          "ragam": "berulang"
+        },
+        "PYN": {
+          "atribut": "ukuran",
+          "panjang": 8,
+          "ragam": "bertumbuh"
+        },
+        "CU": {
+          "atribut": "mixed",
+          "panjang": 8,
+          "ragam": "bertumbuh"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-A.4-KM02-I01": {
+      "soal_type": "atribut_lanjut",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "atribut": "warna",
+          "panjang": 6,
+          "ragam": "berulang"
+        },
+        "PGT": {
+          "atribut": "bentuk",
+          "panjang": 6,
+          "ragam": "berulang"
+        },
+        "PYN": {
+          "atribut": "ukuran",
+          "panjang": 8,
+          "ragam": "bertumbuh"
+        },
+        "CU": {
+          "atribut": "mixed",
+          "panjang": 8,
+          "ragam": "bertumbuh"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-G.2-KM01-I01": {
+      "soal_type": "bangun_datar_grid",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "jumlah_bangun": 4,
+          "susunan": "2x2"
+        },
+        "PGT": {
+          "jumlah_bangun": 4,
+          "susunan": "deret"
+        },
+        "PYN": {
+          "jumlah_bangun": 5,
+          "susunan": "acak"
+        },
+        "CU": {
+          "jumlah_bangun": 5,
+          "susunan": "mixed"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-G.2-KM02-I01": {
+      "soal_type": "bangun_berlabel",
+      "penilaian": "Orang tua",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "bangun": "dasar_k2",
+          "ciri_set": "k2"
+        },
+        "PGT": {
+          "bangun": "segiempat",
+          "ciri_set": "k2"
+        },
+        "PYN": {
+          "bangun": "segi_banyak",
+          "ciri_set": "k2"
+        },
+        "CU": {
+          "bangun": "mixed_k2",
+          "ciri_set": "k2"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-G.2-KM03-I01": {
+      "soal_type": "bangun_koleksi",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "jumlah": 8,
+          "kategori": 2
+        },
+        "PGT": {
+          "jumlah": 10,
+          "kategori": 3
+        },
+        "PYN": {
+          "jumlah": 12,
+          "kategori": 4
+        },
+        "CU": {
+          "jumlah": 12,
+          "kategori": 4
+        }
+      }
+    },
+    "IDR-MTK-A-K2-G.3-KM01-I01": {
+      "soal_type": "bangun_susun",
+      "penilaian": "Otomatis",
+      "kategori": "III",
+      "jenis_params": {
+        "DIA": {
+          "bangun_target": "persegi panjang",
+          "komponen": 2
+        },
+        "PGT": {
+          "bangun_target": "persegi panjang",
+          "komponen": 3
+        },
+        "PYN": {
+          "bangun_target": "persegi",
+          "komponen": 4
+        },
+        "CU": {
+          "bangun_target": "mixed",
+          "komponen": "mixed"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-G.3-KM02-I01": {
+      "soal_type": "bangun_bagi",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "bangun": "persegi panjang",
+          "pembagian": 2
+        },
+        "PGT": {
+          "bangun": "persegi",
+          "pembagian": 4
+        },
+        "PYN": {
+          "bangun": "persegi panjang",
+          "pembagian": 3
+        },
+        "CU": {
+          "bangun": "mixed",
+          "pembagian": "mixed"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-G.4-KM01-I01": {
+      "soal_type": "bangun_ruang_grid",
+      "penilaian": "Otomatis",
+      "kategori": "I",
+      "jenis_params": {
+        "DIA": {
+          "jumlah": 4,
+          "susunan": "2x2"
+        },
+        "PGT": {
+          "jumlah": 4,
+          "susunan": "deret"
+        },
+        "PYN": {
+          "jumlah": 4,
+          "susunan": "acak"
+        },
+        "CU": {
+          "jumlah": 4,
+          "susunan": "mixed"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-G.4-KM02-I01": {
+      "soal_type": "bangun_ruang_benda",
+      "penilaian": "Otomatis",
+      "kategori": "I",
+      "jenis_params": {
+        "DIA": {
+          "bangun": "kubus"
+        },
+        "PGT": {
+          "bangun": "balok"
+        },
+        "PYN": {
+          "bangun": "kerucut"
+        },
+        "CU": {
+          "bangun": "mixed"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-G.4-KM03-I01": {
+      "soal_type": "bangun_ruang_berlabel",
+      "penilaian": "Orang tua",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "bangun": "kubus"
+        },
+        "PGT": {
+          "bangun": "balok"
+        },
+        "PYN": {
+          "bangun": "kerucut"
+        },
+        "CU": {
+          "bangun": "mixed"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-G.5-KM01-I01": {
+      "soal_type": "bangun_ruang_ciri",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "bangun": "kubus"
+        },
+        "PGT": {
+          "bangun": "balok"
+        },
+        "PYN": {
+          "bangun": "kerucut"
+        },
+        "CU": {
+          "bangun": "mixed"
+        }
+      },
+      "jenis_stimulus": "Kombinasi"
+    },
+    "IDR-MTK-A-K2-G.5-KM02-I01": {
+      "soal_type": "bangun_ruang_detail",
+      "penilaian": "Orang tua",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "bangun": "kubus"
+        },
+        "PGT": {
+          "bangun": "balok"
+        },
+        "PYN": {
+          "bangun": "kerucut"
+        },
+        "CU": {
+          "bangun": "bola"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-G.5-KM03-I01": {
+      "soal_type": "bangun_ruang_koleksi",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "jumlah": 6,
+          "kategori": 2
+        },
+        "PGT": {
+          "jumlah": 8,
+          "kategori": 3
+        },
+        "PYN": {
+          "jumlah": 8,
+          "kategori": 4
+        },
+        "CU": {
+          "jumlah": 8,
+          "kategori": 4
+        }
+      }
+    },
+    "IDR-MTK-A-K2-G.6-KM01-I01": {
+      "soal_type": "posisi_relatif",
+      "penilaian": "Orang tua",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "relasi": [
+            "di atas",
+            "di bawah"
+          ],
+          "jumlah_benda": 3
+        },
+        "PGT": {
+          "relasi": [
+            "di kiri",
+            "di kanan"
+          ],
+          "jumlah_benda": 4
+        },
+        "PYN": {
+          "relasi": [
+            "di depan",
+            "di belakang"
+          ],
+          "jumlah_benda": 4
+        },
+        "CU": {
+          "relasi": "semua",
+          "jumlah_benda": 5
+        }
+      },
+      "jenis_stimulus": "Kombinasi"
+    },
+    "IDR-MTK-A-K2-P.4-KM01-I01": {
+      "soal_type": "durasi_aktivitas",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "aktivitas_a": "mandi",
+          "aktivitas_b": "makan",
+          "selisih": "jelas"
+        },
+        "PGT": {
+          "aktivitas_a": "belajar",
+          "aktivitas_b": "bermain",
+          "selisih": "sedang"
+        },
+        "PYN": {
+          "aktivitas_a": "tidur",
+          "aktivitas_b": "jalan kaki",
+          "selisih": "kecil"
+        },
+        "CU": {
+          "aktivitas_a": "mixed",
+          "aktivitas_b": "mixed",
+          "selisih": "mixed"
+        }
+      },
+      "jenis_stimulus": "Kombinasi"
+    },
+    "IDR-MTK-A-K2-P.5-KM01-I01": {
+      "soal_type": "neraca_satuan",
+      "penilaian": "Otomatis",
+      "kategori": "I",
+      "benda_pool": "benda_berat",
+      "satuan_pool": "satuan_berat_nonbaku",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 2,
+          "n_max": 5
+        },
+        "PGT": {
+          "n_min": 3,
+          "n_max": 7
+        },
+        "PYN": {
+          "n_min": 6,
+          "n_max": 10
+        },
+        "CU": {
+          "n_min": 2,
+          "n_max": 10
+        }
+      }
+    },
+    "IDR-MTK-A-K2-P.5-KM02-I01": {
+      "soal_type": "perkiraan_panjang",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_panjang",
+      "satuan_pool": "satuan_panjang",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 2,
+          "n_max": 5
+        },
+        "PGT": {
+          "n_min": 3,
+          "n_max": 7
+        },
+        "PYN": {
+          "n_min": 5,
+          "n_max": 10
+        },
+        "CU": {
+          "n_min": 2,
+          "n_max": 10
+        }
+      }
+    },
+    "IDR-MTK-A-K2-P.5-KM03-I01": {
+      "soal_type": "perkiraan_berat",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "benda_pool": "benda_berat",
+      "satuan_pool": "satuan_berat_nonbaku",
+      "jenis_params": {
+        "DIA": {
+          "n_min": 2,
+          "n_max": 5
+        },
+        "PGT": {
+          "n_min": 3,
+          "n_max": 7
+        },
+        "PYN": {
+          "n_min": 5,
+          "n_max": 10
+        },
+        "CU": {
+          "n_min": 2,
+          "n_max": 10
+        }
+      }
+    },
+    "IDR-MTK-A-K2-G.7-KM01-I01": {
+      "soal_type": "denah_grid",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "ukuran": "4x4",
+          "langkah": 2
+        },
+        "PGT": {
+          "ukuran": "4x4",
+          "langkah": 3
+        },
+        "PYN": {
+          "ukuran": "5x5",
+          "langkah": 4
+        },
+        "CU": {
+          "ukuran": "5x5",
+          "langkah": "mixed"
+        }
+      }
+    },
+    "IDR-MTK-A-K2-D.1-KM01-I01": {
+      "soal_type": "turus_piktogram",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "kategori": 2,
+          "maks_per_kategori": 5
+        },
+        "PGT": {
+          "kategori": 3,
+          "maks_per_kategori": 7
+        },
+        "PYN": {
+          "kategori": 4,
+          "maks_per_kategori": 10
+        },
+        "CU": {
+          "kategori": 4,
+          "maks_per_kategori": 10
+        }
+      },
+      "jenis_stimulus": "Kombinasi"
+    },
+    "IDR-MTK-A-K2-D.2-KM01-I01": {
+      "soal_type": "sortir_kategori",
+      "penilaian": "Otomatis",
+      "kategori": "II",
+      "jenis_params": {
+        "DIA": {
+          "kategori": 2,
+          "benda_per_kategori": 3
+        },
+        "PGT": {
+          "kategori": 3,
+          "benda_per_kategori": 3
+        },
+        "PYN": {
+          "kategori": 4,
+          "benda_per_kategori": 4
+        },
+        "CU": {
+          "kategori": 4,
+          "benda_per_kategori": 4
+        }
+      }
+    },
+    "IDR-MTK-A-K2-D.3-KM01-I01": {
+      "soal_type": "data_turus",
+      "penilaian": "Orang tua",
+      "kategori": "III",
+      "jenis_params": {
+        "DIA": {
+          "kategori": 3,
+          "maks": 5
+        },
+        "PGT": {
+          "kategori": 4,
+          "maks": 7
+        },
+        "PYN": {
+          "kategori": 4,
+          "maks": 10
+        },
+        "CU": {
+          "kategori": 4,
+          "maks": 10
+        }
+      },
+      "jenis_stimulus": "Data"
+    },
+    "IDR-MTK-A-K2-D.3-KM02-I01": {
+      "soal_type": "data_piktogram",
+      "penilaian": "Orang tua",
+      "kategori": "III",
+      "jenis_params": {
+        "DIA": {
+          "kategori": 3,
+          "maks": 5
+        },
+        "PGT": {
+          "kategori": 4,
+          "maks": 7
+        },
+        "PYN": {
+          "kategori": 4,
+          "maks": 10
+        },
+        "CU": {
+          "kategori": 4,
+          "maks": 10
+        }
+      },
+      "jenis_stimulus": "Data"
+    }
+  }
+}
