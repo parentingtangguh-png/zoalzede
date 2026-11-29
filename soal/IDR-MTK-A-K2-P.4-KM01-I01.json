@@ -1,7 +1,6 @@
 {
   "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
-  "kategori_kecakapan": "II",
-  "metode_penilaian": "Otomatis",
+  "metode_penilaian": "Bervariasi",
   "total_soal": 40,
   "soal": [
     {
@@ -13,16 +12,40 @@
       "aktivitas_b": "makan",
       "durasi_b": 23,
       "selisih": "jelas",
-      "pertanyaan": "Mandi berlangsung 16 menit dan makan berlangsung 23 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Makan lebih lama",
         "b": "Sama lama",
         "c": "Mandi lebih lama"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 16 menit dan makan dengan bilah waktu 23 menit. Mandi berlangsung 16 menit dan makan berlangsung 23 menit. Mana yang lebih lama? Jawaban: Makan lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 16 menit dan makan dengan bilah waktu 23 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 16 menit dan makan dengan bilah waktu 23 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 16 menit dan makan dengan bilah waktu 23 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "mandi",
+          "durasi_a": 16,
+          "aktivitas_b": "makan",
+          "durasi_b": 23
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 16 menit dan makan dengan bilah waktu 23 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "342962f6b15905e824db2ac4c2a6a40289595d6e55fe6bd9dcbbb44ffd0dfa02"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-02",
@@ -33,16 +56,40 @@
       "aktivitas_b": "makan",
       "durasi_b": 16,
       "selisih": "jelas",
-      "pertanyaan": "Mandi berlangsung 16 menit dan makan berlangsung 16 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Makan lebih lama",
         "b": "Sama lama",
         "c": "Mandi lebih lama"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 16 menit dan makan dengan bilah waktu 16 menit. Mandi berlangsung 16 menit dan makan berlangsung 16 menit. Mana yang lebih lama? Jawaban: Sama lama.",
+      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 16 menit dan makan dengan bilah waktu 16 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 16 menit dan makan dengan bilah waktu 16 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 16 menit dan makan dengan bilah waktu 16 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "mandi",
+          "durasi_a": 16,
+          "aktivitas_b": "makan",
+          "durasi_b": 16
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 16 menit dan makan dengan bilah waktu 16 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "127733c7736d06d7a648ac758c56a07123dfb0d7595d8c91e37bd4e28213994d"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-03",
@@ -53,16 +100,40 @@
       "aktivitas_b": "makan",
       "durasi_b": 19,
       "selisih": "jelas",
-      "pertanyaan": "Mandi berlangsung 19 menit dan makan berlangsung 19 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Mandi lebih lama",
         "b": "Makan lebih lama",
         "c": "Sama lama"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 19 menit dan makan dengan bilah waktu 19 menit. Mandi berlangsung 19 menit dan makan berlangsung 19 menit. Mana yang lebih lama? Jawaban: Sama lama.",
+      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 19 menit dan makan dengan bilah waktu 19 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 19 menit dan makan dengan bilah waktu 19 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 19 menit dan makan dengan bilah waktu 19 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "mandi",
+          "durasi_a": 19,
+          "aktivitas_b": "makan",
+          "durasi_b": 19
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 19 menit dan makan dengan bilah waktu 19 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fa84b8aed44d36f755318fce4c617c699d52dc141fc629366af645fc86383bcf"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-04",
@@ -73,16 +144,40 @@
       "aktivitas_b": "makan",
       "durasi_b": 20,
       "selisih": "jelas",
-      "pertanyaan": "Mandi berlangsung 16 menit dan makan berlangsung 20 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Mandi lebih lama",
         "b": "Sama lama",
         "c": "Makan lebih lama"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 16 menit dan makan dengan bilah waktu 20 menit. Mandi berlangsung 16 menit dan makan berlangsung 20 menit. Mana yang lebih lama? Jawaban: Makan lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 16 menit dan makan dengan bilah waktu 20 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 16 menit dan makan dengan bilah waktu 20 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 16 menit dan makan dengan bilah waktu 20 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "mandi",
+          "durasi_a": 16,
+          "aktivitas_b": "makan",
+          "durasi_b": 20
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 16 menit dan makan dengan bilah waktu 20 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "34eebdc90f6a145a8cd2295f8bd1f389026c2966e9047de56c10f153c3a66877"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-05",
@@ -93,16 +188,40 @@
       "aktivitas_b": "makan",
       "durasi_b": 26,
       "selisih": "jelas",
-      "pertanyaan": "Mandi berlangsung 10 menit dan makan berlangsung 26 menit. Mana yang lebih lama?",
-      "pilihan": {
-        "a": "Mandi lebih lama",
-        "b": "Sama lama",
-        "c": "Makan lebih lama"
-      },
-      "jawaban": "c",
-      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 10 menit dan makan dengan bilah waktu 26 menit. Mandi berlangsung 10 menit dan makan berlangsung 26 menit. Mana yang lebih lama? Jawaban: Makan lebih lama.",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Makan lebih lama",
+      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 10 menit dan makan dengan bilah waktu 26 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 10 menit dan makan dengan bilah waktu 26 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 10 menit dan makan dengan bilah waktu 26 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Makan lebih lama.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "mandi",
+          "durasi_a": 10,
+          "aktivitas_b": "makan",
+          "durasi_b": 26
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 10 menit dan makan dengan bilah waktu 26 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c287b99b4b238b2127d28989136d5b29037213c4daaf8eb9d4c26156666eb44d"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-06",
@@ -113,16 +232,40 @@
       "aktivitas_b": "makan",
       "durasi_b": 23,
       "selisih": "jelas",
-      "pertanyaan": "Mandi berlangsung 10 menit dan makan berlangsung 23 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Mandi lebih lama",
         "b": "Sama lama",
         "c": "Makan lebih lama"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 10 menit dan makan dengan bilah waktu 23 menit. Mandi berlangsung 10 menit dan makan berlangsung 23 menit. Mana yang lebih lama? Jawaban: Makan lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 10 menit dan makan dengan bilah waktu 23 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 10 menit dan makan dengan bilah waktu 23 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 10 menit dan makan dengan bilah waktu 23 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "mandi",
+          "durasi_a": 10,
+          "aktivitas_b": "makan",
+          "durasi_b": 23
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 10 menit dan makan dengan bilah waktu 23 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "36987110a6fe170791388615e2488c776e591ed3681c662e2b990e41d76f2b93"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-07",
@@ -133,16 +276,40 @@
       "aktivitas_b": "makan",
       "durasi_b": 23,
       "selisih": "jelas",
-      "pertanyaan": "Mandi berlangsung 19 menit dan makan berlangsung 23 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Makan lebih lama",
         "b": "Sama lama",
         "c": "Mandi lebih lama"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 19 menit dan makan dengan bilah waktu 23 menit. Mandi berlangsung 19 menit dan makan berlangsung 23 menit. Mana yang lebih lama? Jawaban: Makan lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 19 menit dan makan dengan bilah waktu 23 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 19 menit dan makan dengan bilah waktu 23 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 19 menit dan makan dengan bilah waktu 23 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "mandi",
+          "durasi_a": 19,
+          "aktivitas_b": "makan",
+          "durasi_b": 23
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 19 menit dan makan dengan bilah waktu 23 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f6a8130e892c36abad597ff5457962fb66a6394e0738a34d0b623abc4d7f34bc"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-08",
@@ -153,16 +320,40 @@
       "aktivitas_b": "makan",
       "durasi_b": 20,
       "selisih": "jelas",
-      "pertanyaan": "Mandi berlangsung 13 menit dan makan berlangsung 20 menit. Mana yang lebih lama?",
-      "pilihan": {
-        "a": "Makan lebih lama",
-        "b": "Mandi lebih lama",
-        "c": "Sama lama"
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 13 menit dan makan dengan bilah waktu 20 menit. Mandi berlangsung 13 menit dan makan berlangsung 20 menit. Mana yang lebih lama? Jawaban: Makan lebih lama.",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Makan lebih lama",
+      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 13 menit dan makan dengan bilah waktu 20 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 13 menit dan makan dengan bilah waktu 20 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 13 menit dan makan dengan bilah waktu 20 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Makan lebih lama.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "mandi",
+          "durasi_a": 13,
+          "aktivitas_b": "makan",
+          "durasi_b": 20
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 13 menit dan makan dengan bilah waktu 20 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "304a4ee335ad2de7bc43fc5f8fa042d464c70036cdb9f83d4fbf4d4f245e7a18"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-09",
@@ -173,16 +364,40 @@
       "aktivitas_b": "makan",
       "durasi_b": 23,
       "selisih": "jelas",
-      "pertanyaan": "Mandi berlangsung 13 menit dan makan berlangsung 23 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Makan lebih lama",
         "b": "Sama lama",
         "c": "Mandi lebih lama"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 13 menit dan makan dengan bilah waktu 23 menit. Mandi berlangsung 13 menit dan makan berlangsung 23 menit. Mana yang lebih lama? Jawaban: Makan lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 13 menit dan makan dengan bilah waktu 23 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 13 menit dan makan dengan bilah waktu 23 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 13 menit dan makan dengan bilah waktu 23 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "mandi",
+          "durasi_a": 13,
+          "aktivitas_b": "makan",
+          "durasi_b": 23
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 13 menit dan makan dengan bilah waktu 23 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "80eeee13ad6ec7d2e115efd5c2e88dcad5b6e2a25053a4ec4745dffca127ecba"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-10",
@@ -193,16 +408,40 @@
       "aktivitas_b": "makan",
       "durasi_b": 20,
       "selisih": "jelas",
-      "pertanyaan": "Mandi berlangsung 19 menit dan makan berlangsung 20 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Makan lebih lama",
         "b": "Mandi lebih lama",
         "c": "Sama lama"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 19 menit dan makan dengan bilah waktu 20 menit. Mandi berlangsung 19 menit dan makan berlangsung 20 menit. Mana yang lebih lama? Jawaban: Makan lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 19 menit dan makan dengan bilah waktu 20 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 19 menit dan makan dengan bilah waktu 20 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 19 menit dan makan dengan bilah waktu 20 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "mandi",
+          "durasi_a": 19,
+          "aktivitas_b": "makan",
+          "durasi_b": 20
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 19 menit dan makan dengan bilah waktu 20 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d92760e65afd817bc5ce872cf96e5b48a70e2e972d600342d80d4e72a1af1fb1"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-01",
@@ -213,17 +452,41 @@
       "aktivitas_b": "bermain",
       "durasi_b": 64,
       "selisih": "sedang",
-      "pertanyaan": "Belajar berlangsung 47 menit dan bermain berlangsung 64 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Bermain lebih lama",
         "b": "Belajar lebih lama",
         "c": "Sama lama"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 47 menit dan bermain dengan bilah waktu 64 menit. Belajar berlangsung 47 menit dan bermain berlangsung 64 menit. Mana yang lebih lama? Jawaban: Bermain lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 47 menit dan bermain dengan bilah waktu 64 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Lama suatu kegiatan diukur dengan satuan waktu seperti menit. Semakin besar angka menitnya, semakin lama kegiatan itu berlangsung. Bandingkan kedua angkanya untuk menentukan mana yang lebih lama.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 47 menit dan bermain dengan bilah waktu 64 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 47 menit dan bermain dengan bilah waktu 64 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "belajar",
+          "durasi_a": 47,
+          "aktivitas_b": "bermain",
+          "durasi_b": 64
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 47 menit dan bermain dengan bilah waktu 64 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1fdb9890f2d677d526fdb3d77971f92c1a36410ad123d0b720da38ec89f87e18"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-02",
@@ -234,17 +497,41 @@
       "aktivitas_b": "bermain",
       "durasi_b": 45,
       "selisih": "sedang",
-      "pertanyaan": "Belajar berlangsung 45 menit dan bermain berlangsung 45 menit. Mana yang lebih lama?",
-      "pilihan": {
-        "a": "Sama lama",
-        "b": "Bermain lebih lama",
-        "c": "Belajar lebih lama"
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 45 menit dan bermain dengan bilah waktu 45 menit. Belajar berlangsung 45 menit dan bermain berlangsung 45 menit. Mana yang lebih lama? Jawaban: Sama lama.",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Sama lama",
+      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 45 menit dan bermain dengan bilah waktu 45 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Lama suatu kegiatan diukur dengan satuan waktu seperti menit. Semakin besar angka menitnya, semakin lama kegiatan itu berlangsung. Bandingkan kedua angkanya untuk menentukan mana yang lebih lama.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 45 menit dan bermain dengan bilah waktu 45 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 45 menit dan bermain dengan bilah waktu 45 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Sama lama.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "belajar",
+          "durasi_a": 45,
+          "aktivitas_b": "bermain",
+          "durasi_b": 45
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 45 menit dan bermain dengan bilah waktu 45 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c5351e3a646b3d1de3e3ce38d7363ab55543afbd8a8f81793bee9380cf1a8349"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-03",
@@ -255,17 +542,41 @@
       "aktivitas_b": "bermain",
       "durasi_b": 60,
       "selisih": "sedang",
-      "pertanyaan": "Belajar berlangsung 51 menit dan bermain berlangsung 60 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Belajar lebih lama",
         "b": "Sama lama",
         "c": "Bermain lebih lama"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 51 menit dan bermain dengan bilah waktu 60 menit. Belajar berlangsung 51 menit dan bermain berlangsung 60 menit. Mana yang lebih lama? Jawaban: Bermain lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 51 menit dan bermain dengan bilah waktu 60 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Lama suatu kegiatan diukur dengan satuan waktu seperti menit. Semakin besar angka menitnya, semakin lama kegiatan itu berlangsung. Bandingkan kedua angkanya untuk menentukan mana yang lebih lama.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 51 menit dan bermain dengan bilah waktu 60 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 51 menit dan bermain dengan bilah waktu 60 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "belajar",
+          "durasi_a": 51,
+          "aktivitas_b": "bermain",
+          "durasi_b": 60
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 51 menit dan bermain dengan bilah waktu 60 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f22874a6cdf65ae52490b241ceed45467c1ffc5ec3bacdaf5b7b1fafa9e46cef"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-04",
@@ -276,17 +587,41 @@
       "aktivitas_b": "bermain",
       "durasi_b": 64,
       "selisih": "sedang",
-      "pertanyaan": "Belajar berlangsung 45 menit dan bermain berlangsung 64 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Belajar lebih lama",
         "b": "Bermain lebih lama",
         "c": "Sama lama"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 45 menit dan bermain dengan bilah waktu 64 menit. Belajar berlangsung 45 menit dan bermain berlangsung 64 menit. Mana yang lebih lama? Jawaban: Bermain lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 45 menit dan bermain dengan bilah waktu 64 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Lama suatu kegiatan diukur dengan satuan waktu seperti menit. Semakin besar angka menitnya, semakin lama kegiatan itu berlangsung. Bandingkan kedua angkanya untuk menentukan mana yang lebih lama.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 45 menit dan bermain dengan bilah waktu 64 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 45 menit dan bermain dengan bilah waktu 64 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "belajar",
+          "durasi_a": 45,
+          "aktivitas_b": "bermain",
+          "durasi_b": 64
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 45 menit dan bermain dengan bilah waktu 64 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "349971c2de4a3d4789dcc3ff06dc95fd694b023ca683ff1b407bae922a0663a0"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-05",
@@ -297,17 +632,41 @@
       "aktivitas_b": "bermain",
       "durasi_b": 64,
       "selisih": "sedang",
-      "pertanyaan": "Belajar berlangsung 49 menit dan bermain berlangsung 64 menit. Mana yang lebih lama?",
-      "pilihan": {
-        "a": "Bermain lebih lama",
-        "b": "Belajar lebih lama",
-        "c": "Sama lama"
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 49 menit dan bermain dengan bilah waktu 64 menit. Belajar berlangsung 49 menit dan bermain berlangsung 64 menit. Mana yang lebih lama? Jawaban: Bermain lebih lama.",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Bermain lebih lama",
+      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 49 menit dan bermain dengan bilah waktu 64 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Lama suatu kegiatan diukur dengan satuan waktu seperti menit. Semakin besar angka menitnya, semakin lama kegiatan itu berlangsung. Bandingkan kedua angkanya untuk menentukan mana yang lebih lama.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 49 menit dan bermain dengan bilah waktu 64 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 49 menit dan bermain dengan bilah waktu 64 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Bermain lebih lama.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "belajar",
+          "durasi_a": 49,
+          "aktivitas_b": "bermain",
+          "durasi_b": 64
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 49 menit dan bermain dengan bilah waktu 64 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e77704d550b85b4b8f4e306ab1f0bd5f9ccc4d0b493f165c1aa600dc6f402416"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-06",
@@ -318,17 +677,41 @@
       "aktivitas_b": "bermain",
       "durasi_b": 62,
       "selisih": "sedang",
-      "pertanyaan": "Belajar berlangsung 51 menit dan bermain berlangsung 62 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Bermain lebih lama",
         "b": "Sama lama",
         "c": "Belajar lebih lama"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 51 menit dan bermain dengan bilah waktu 62 menit. Belajar berlangsung 51 menit dan bermain berlangsung 62 menit. Mana yang lebih lama? Jawaban: Bermain lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 51 menit dan bermain dengan bilah waktu 62 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Lama suatu kegiatan diukur dengan satuan waktu seperti menit. Semakin besar angka menitnya, semakin lama kegiatan itu berlangsung. Bandingkan kedua angkanya untuk menentukan mana yang lebih lama.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 51 menit dan bermain dengan bilah waktu 62 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 51 menit dan bermain dengan bilah waktu 62 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "belajar",
+          "durasi_a": 51,
+          "aktivitas_b": "bermain",
+          "durasi_b": 62
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 51 menit dan bermain dengan bilah waktu 62 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c014d34fa5b153e33479fad9f404d14327187ac6b3ee7b7ec14d2fdb5480a890"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-07",
@@ -339,17 +722,41 @@
       "aktivitas_b": "bermain",
       "durasi_b": 60,
       "selisih": "sedang",
-      "pertanyaan": "Belajar berlangsung 47 menit dan bermain berlangsung 60 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Sama lama",
         "b": "Bermain lebih lama",
         "c": "Belajar lebih lama"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 47 menit dan bermain dengan bilah waktu 60 menit. Belajar berlangsung 47 menit dan bermain berlangsung 60 menit. Mana yang lebih lama? Jawaban: Bermain lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 47 menit dan bermain dengan bilah waktu 60 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Lama suatu kegiatan diukur dengan satuan waktu seperti menit. Semakin besar angka menitnya, semakin lama kegiatan itu berlangsung. Bandingkan kedua angkanya untuk menentukan mana yang lebih lama.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 47 menit dan bermain dengan bilah waktu 60 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 47 menit dan bermain dengan bilah waktu 60 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "belajar",
+          "durasi_a": 47,
+          "aktivitas_b": "bermain",
+          "durasi_b": 60
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 47 menit dan bermain dengan bilah waktu 60 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "027e2dad6925d99f056f5dfd2bb7889f62cdf4849ee599a2999abadff0d52aac"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-08",
@@ -360,17 +767,41 @@
       "aktivitas_b": "bermain",
       "durasi_b": 51,
       "selisih": "sedang",
-      "pertanyaan": "Belajar berlangsung 51 menit dan bermain berlangsung 51 menit. Mana yang lebih lama?",
-      "pilihan": {
-        "a": "Sama lama",
-        "b": "Belajar lebih lama",
-        "c": "Bermain lebih lama"
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 51 menit dan bermain dengan bilah waktu 51 menit. Belajar berlangsung 51 menit dan bermain berlangsung 51 menit. Mana yang lebih lama? Jawaban: Sama lama.",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Sama lama",
+      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 51 menit dan bermain dengan bilah waktu 51 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Lama suatu kegiatan diukur dengan satuan waktu seperti menit. Semakin besar angka menitnya, semakin lama kegiatan itu berlangsung. Bandingkan kedua angkanya untuk menentukan mana yang lebih lama.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 51 menit dan bermain dengan bilah waktu 51 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 51 menit dan bermain dengan bilah waktu 51 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Sama lama.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "belajar",
+          "durasi_a": 51,
+          "aktivitas_b": "bermain",
+          "durasi_b": 51
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 51 menit dan bermain dengan bilah waktu 51 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1c34e56f5ecb87917e58a11b0fb59aebdeb70dd1fb03df9d9951fcdac32b7959"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-09",
@@ -381,17 +812,41 @@
       "aktivitas_b": "bermain",
       "durasi_b": 62,
       "selisih": "sedang",
-      "pertanyaan": "Belajar berlangsung 49 menit dan bermain berlangsung 62 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Bermain lebih lama",
         "b": "Belajar lebih lama",
         "c": "Sama lama"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 49 menit dan bermain dengan bilah waktu 62 menit. Belajar berlangsung 49 menit dan bermain berlangsung 62 menit. Mana yang lebih lama? Jawaban: Bermain lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 49 menit dan bermain dengan bilah waktu 62 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Lama suatu kegiatan diukur dengan satuan waktu seperti menit. Semakin besar angka menitnya, semakin lama kegiatan itu berlangsung. Bandingkan kedua angkanya untuk menentukan mana yang lebih lama.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 49 menit dan bermain dengan bilah waktu 62 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 49 menit dan bermain dengan bilah waktu 62 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "belajar",
+          "durasi_a": 49,
+          "aktivitas_b": "bermain",
+          "durasi_b": 62
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 49 menit dan bermain dengan bilah waktu 62 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e6f70df3c983954d6506049908a46f68c78f411ec51fb44ee5aec59b4d382f55"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-10",
@@ -402,17 +857,41 @@
       "aktivitas_b": "bermain",
       "durasi_b": 60,
       "selisih": "sedang",
-      "pertanyaan": "Belajar berlangsung 49 menit dan bermain berlangsung 60 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Sama lama",
         "b": "Bermain lebih lama",
         "c": "Belajar lebih lama"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 49 menit dan bermain dengan bilah waktu 60 menit. Belajar berlangsung 49 menit dan bermain berlangsung 60 menit. Mana yang lebih lama? Jawaban: Bermain lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 49 menit dan bermain dengan bilah waktu 60 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Lama suatu kegiatan diukur dengan satuan waktu seperti menit. Semakin besar angka menitnya, semakin lama kegiatan itu berlangsung. Bandingkan kedua angkanya untuk menentukan mana yang lebih lama.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 49 menit dan bermain dengan bilah waktu 60 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 49 menit dan bermain dengan bilah waktu 60 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "belajar",
+          "durasi_a": 49,
+          "aktivitas_b": "bermain",
+          "durasi_b": 60
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 49 menit dan bermain dengan bilah waktu 60 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ec277ae4b2d21a90ca9a6a7300a815860fee39ae37d0b6fe121d55e1b0e8ceab"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-01",
@@ -423,17 +902,41 @@
       "aktivitas_b": "jalan kaki",
       "durasi_b": 15,
       "selisih": "kecil",
-      "pertanyaan": "Tidur berlangsung 483 menit dan jalan kaki berlangsung 15 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Jalan kaki lebih lama",
         "b": "Tidur lebih lama",
         "c": "Sama lama"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 483 menit dan jalan kaki dengan bilah waktu 15 menit. Tidur berlangsung 483 menit dan jalan kaki berlangsung 15 menit. Mana yang lebih lama? Jawaban: Tidur lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 483 menit dan jalan kaki dengan bilah waktu 15 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Membandingkan lama kegiatan menolongmu mengatur hari: mana yang dikerjakan dulu, cukupkah waktu sebelum berangkat sekolah. Inilah awal dari keterampilan mengatur waktu yang dipakai sepanjang hidup.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 483 menit dan jalan kaki dengan bilah waktu 15 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 483 menit dan jalan kaki dengan bilah waktu 15 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "tidur",
+          "durasi_a": 483,
+          "aktivitas_b": "jalan kaki",
+          "durasi_b": 15
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 483 menit dan jalan kaki dengan bilah waktu 15 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8393150b0cb3d80b5e0d7c878b6419c16749301fb1f2bcae72ed92295d9b73b4"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-02",
@@ -444,17 +947,41 @@
       "aktivitas_b": "jalan kaki",
       "durasi_b": 17,
       "selisih": "kecil",
-      "pertanyaan": "Tidur berlangsung 481 menit dan jalan kaki berlangsung 17 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Jalan kaki lebih lama",
         "b": "Tidur lebih lama",
         "c": "Sama lama"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 481 menit dan jalan kaki dengan bilah waktu 17 menit. Tidur berlangsung 481 menit dan jalan kaki berlangsung 17 menit. Mana yang lebih lama? Jawaban: Tidur lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 481 menit dan jalan kaki dengan bilah waktu 17 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Membandingkan lama kegiatan menolongmu mengatur hari: mana yang dikerjakan dulu, cukupkah waktu sebelum berangkat sekolah. Inilah awal dari keterampilan mengatur waktu yang dipakai sepanjang hidup.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 481 menit dan jalan kaki dengan bilah waktu 17 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 481 menit dan jalan kaki dengan bilah waktu 17 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "tidur",
+          "durasi_a": 481,
+          "aktivitas_b": "jalan kaki",
+          "durasi_b": 17
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 481 menit dan jalan kaki dengan bilah waktu 17 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b429aaa817300c9fed7b205bfce70ec0afa069ab92d9dd617a73d25292da00ed"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-03",
@@ -465,17 +992,41 @@
       "aktivitas_b": "jalan kaki",
       "durasi_b": 17,
       "selisih": "kecil",
-      "pertanyaan": "Tidur berlangsung 480 menit dan jalan kaki berlangsung 17 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Tidur lebih lama",
         "b": "Jalan kaki lebih lama",
         "c": "Sama lama"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 480 menit dan jalan kaki dengan bilah waktu 17 menit. Tidur berlangsung 480 menit dan jalan kaki berlangsung 17 menit. Mana yang lebih lama? Jawaban: Tidur lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 480 menit dan jalan kaki dengan bilah waktu 17 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Membandingkan lama kegiatan menolongmu mengatur hari: mana yang dikerjakan dulu, cukupkah waktu sebelum berangkat sekolah. Inilah awal dari keterampilan mengatur waktu yang dipakai sepanjang hidup.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 480 menit dan jalan kaki dengan bilah waktu 17 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 480 menit dan jalan kaki dengan bilah waktu 17 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "tidur",
+          "durasi_a": 480,
+          "aktivitas_b": "jalan kaki",
+          "durasi_b": 17
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 480 menit dan jalan kaki dengan bilah waktu 17 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b4a1ad9f59d2c0ec03b9bea9754685dea30c463b199cc3c95bac5a9857976d44"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-04",
@@ -486,17 +1037,41 @@
       "aktivitas_b": "jalan kaki",
       "durasi_b": 15,
       "selisih": "kecil",
-      "pertanyaan": "Tidur berlangsung 480 menit dan jalan kaki berlangsung 15 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Jalan kaki lebih lama",
         "b": "Sama lama",
         "c": "Tidur lebih lama"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 480 menit dan jalan kaki dengan bilah waktu 15 menit. Tidur berlangsung 480 menit dan jalan kaki berlangsung 15 menit. Mana yang lebih lama? Jawaban: Tidur lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 480 menit dan jalan kaki dengan bilah waktu 15 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Membandingkan lama kegiatan menolongmu mengatur hari: mana yang dikerjakan dulu, cukupkah waktu sebelum berangkat sekolah. Inilah awal dari keterampilan mengatur waktu yang dipakai sepanjang hidup.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 480 menit dan jalan kaki dengan bilah waktu 15 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 480 menit dan jalan kaki dengan bilah waktu 15 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "tidur",
+          "durasi_a": 480,
+          "aktivitas_b": "jalan kaki",
+          "durasi_b": 15
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 480 menit dan jalan kaki dengan bilah waktu 15 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "45c9ae3bb1fe3771bc1ad1ec459dff435d64ca1e0a3b1af012a6ec55b0afaad8"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-05",
@@ -507,17 +1082,41 @@
       "aktivitas_b": "jalan kaki",
       "durasi_b": 17,
       "selisih": "kecil",
-      "pertanyaan": "Tidur berlangsung 483 menit dan jalan kaki berlangsung 17 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Jalan kaki lebih lama",
         "b": "Tidur lebih lama",
         "c": "Sama lama"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 483 menit dan jalan kaki dengan bilah waktu 17 menit. Tidur berlangsung 483 menit dan jalan kaki berlangsung 17 menit. Mana yang lebih lama? Jawaban: Tidur lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 483 menit dan jalan kaki dengan bilah waktu 17 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Membandingkan lama kegiatan menolongmu mengatur hari: mana yang dikerjakan dulu, cukupkah waktu sebelum berangkat sekolah. Inilah awal dari keterampilan mengatur waktu yang dipakai sepanjang hidup.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 483 menit dan jalan kaki dengan bilah waktu 17 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 483 menit dan jalan kaki dengan bilah waktu 17 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "tidur",
+          "durasi_a": 483,
+          "aktivitas_b": "jalan kaki",
+          "durasi_b": 17
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 483 menit dan jalan kaki dengan bilah waktu 17 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "51d5bc5bb883d5708026f59bb7e5016753bb918a1e32ead0a0ce9e5f195e4ef5"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-06",
@@ -528,17 +1127,41 @@
       "aktivitas_b": "jalan kaki",
       "durasi_b": 16,
       "selisih": "kecil",
-      "pertanyaan": "Tidur berlangsung 483 menit dan jalan kaki berlangsung 16 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Sama lama",
         "b": "Tidur lebih lama",
         "c": "Jalan kaki lebih lama"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 483 menit dan jalan kaki dengan bilah waktu 16 menit. Tidur berlangsung 483 menit dan jalan kaki berlangsung 16 menit. Mana yang lebih lama? Jawaban: Tidur lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 483 menit dan jalan kaki dengan bilah waktu 16 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Membandingkan lama kegiatan menolongmu mengatur hari: mana yang dikerjakan dulu, cukupkah waktu sebelum berangkat sekolah. Inilah awal dari keterampilan mengatur waktu yang dipakai sepanjang hidup.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 483 menit dan jalan kaki dengan bilah waktu 16 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 483 menit dan jalan kaki dengan bilah waktu 16 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "tidur",
+          "durasi_a": 483,
+          "aktivitas_b": "jalan kaki",
+          "durasi_b": 16
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 483 menit dan jalan kaki dengan bilah waktu 16 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6b0c84778c79c78cd0ebfae5bc1d3a11429c5331dbec7a12335fc700f73f27d7"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-07",
@@ -549,17 +1172,41 @@
       "aktivitas_b": "jalan kaki",
       "durasi_b": 481,
       "selisih": "kecil",
-      "pertanyaan": "Tidur berlangsung 481 menit dan jalan kaki berlangsung 481 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Jalan kaki lebih lama",
         "b": "Sama lama",
         "c": "Tidur lebih lama"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 481 menit dan jalan kaki dengan bilah waktu 481 menit. Tidur berlangsung 481 menit dan jalan kaki berlangsung 481 menit. Mana yang lebih lama? Jawaban: Sama lama.",
+      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 481 menit dan jalan kaki dengan bilah waktu 481 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Membandingkan lama kegiatan menolongmu mengatur hari: mana yang dikerjakan dulu, cukupkah waktu sebelum berangkat sekolah. Inilah awal dari keterampilan mengatur waktu yang dipakai sepanjang hidup.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 481 menit dan jalan kaki dengan bilah waktu 481 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 481 menit dan jalan kaki dengan bilah waktu 481 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "tidur",
+          "durasi_a": 481,
+          "aktivitas_b": "jalan kaki",
+          "durasi_b": 481
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 481 menit dan jalan kaki dengan bilah waktu 481 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "43f3d702121c1672c15543abf8bceaf53f064a21a06b5a5d8f69405a9c1d0bbf"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-08",
@@ -570,17 +1217,41 @@
       "aktivitas_b": "jalan kaki",
       "durasi_b": 17,
       "selisih": "kecil",
-      "pertanyaan": "Tidur berlangsung 482 menit dan jalan kaki berlangsung 17 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Sama lama",
         "b": "Tidur lebih lama",
         "c": "Jalan kaki lebih lama"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 482 menit dan jalan kaki dengan bilah waktu 17 menit. Tidur berlangsung 482 menit dan jalan kaki berlangsung 17 menit. Mana yang lebih lama? Jawaban: Tidur lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 482 menit dan jalan kaki dengan bilah waktu 17 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Membandingkan lama kegiatan menolongmu mengatur hari: mana yang dikerjakan dulu, cukupkah waktu sebelum berangkat sekolah. Inilah awal dari keterampilan mengatur waktu yang dipakai sepanjang hidup.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 482 menit dan jalan kaki dengan bilah waktu 17 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 482 menit dan jalan kaki dengan bilah waktu 17 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "tidur",
+          "durasi_a": 482,
+          "aktivitas_b": "jalan kaki",
+          "durasi_b": 17
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 482 menit dan jalan kaki dengan bilah waktu 17 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f3c795d18be675bd3c77e12b744fd1d36b1b8099d550cc8ad952e8ce946139d6"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-09",
@@ -591,17 +1262,41 @@
       "aktivitas_b": "jalan kaki",
       "durasi_b": 480,
       "selisih": "kecil",
-      "pertanyaan": "Tidur berlangsung 480 menit dan jalan kaki berlangsung 480 menit. Mana yang lebih lama?",
-      "pilihan": {
-        "a": "Sama lama",
-        "b": "Tidur lebih lama",
-        "c": "Jalan kaki lebih lama"
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 480 menit dan jalan kaki dengan bilah waktu 480 menit. Tidur berlangsung 480 menit dan jalan kaki berlangsung 480 menit. Mana yang lebih lama? Jawaban: Sama lama.",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Sama lama",
+      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 480 menit dan jalan kaki dengan bilah waktu 480 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Membandingkan lama kegiatan menolongmu mengatur hari: mana yang dikerjakan dulu, cukupkah waktu sebelum berangkat sekolah. Inilah awal dari keterampilan mengatur waktu yang dipakai sepanjang hidup.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 480 menit dan jalan kaki dengan bilah waktu 480 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 480 menit dan jalan kaki dengan bilah waktu 480 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Sama lama.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "tidur",
+          "durasi_a": 480,
+          "aktivitas_b": "jalan kaki",
+          "durasi_b": 480
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 480 menit dan jalan kaki dengan bilah waktu 480 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ff9990dfd2b5686f3b54ffa2e301a4a699d07f081c337529d580a871bcbc7ec8"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-10",
@@ -612,17 +1307,41 @@
       "aktivitas_b": "jalan kaki",
       "durasi_b": 16,
       "selisih": "kecil",
-      "pertanyaan": "Tidur berlangsung 482 menit dan jalan kaki berlangsung 16 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Tidur lebih lama",
         "b": "Sama lama",
         "c": "Jalan kaki lebih lama"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 482 menit dan jalan kaki dengan bilah waktu 16 menit. Tidur berlangsung 482 menit dan jalan kaki berlangsung 16 menit. Mana yang lebih lama? Jawaban: Tidur lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: tidur dengan bilah waktu 482 menit dan jalan kaki dengan bilah waktu 16 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Membandingkan lama kegiatan menolongmu mengatur hari: mana yang dikerjakan dulu, cukupkah waktu sebelum berangkat sekolah. Inilah awal dari keterampilan mengatur waktu yang dipakai sepanjang hidup.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 482 menit dan jalan kaki dengan bilah waktu 16 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 482 menit dan jalan kaki dengan bilah waktu 16 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "tidur",
+          "durasi_a": 482,
+          "aktivitas_b": "jalan kaki",
+          "durasi_b": 16
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: tidur dengan bilah waktu 482 menit dan jalan kaki dengan bilah waktu 16 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6f9a83e9b91c0c5d2032617beaf02856e115ba7dcf8a0927a4102251b947083f"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-01",
@@ -633,16 +1352,40 @@
       "aktivitas_b": "tidur",
       "durasi_b": 484,
       "selisih": "sedang",
-      "pertanyaan": "Belajar berlangsung 45 menit dan tidur berlangsung 484 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Sama lama",
         "b": "Belajar lebih lama",
         "c": "Tidur lebih lama"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 45 menit dan tidur dengan bilah waktu 484 menit. Belajar berlangsung 45 menit dan tidur berlangsung 484 menit. Mana yang lebih lama? Jawaban: Tidur lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: belajar dengan bilah waktu 45 menit dan tidur dengan bilah waktu 484 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 45 menit dan tidur dengan bilah waktu 484 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 45 menit dan tidur dengan bilah waktu 484 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "belajar",
+          "durasi_a": 45,
+          "aktivitas_b": "tidur",
+          "durasi_b": 484
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: belajar dengan bilah waktu 45 menit dan tidur dengan bilah waktu 484 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "68b563cd4ae2cd618e435683d3f82b8f30d5db65fd3c9cf11d0d709fb3ae20b6"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-02",
@@ -653,16 +1396,40 @@
       "aktivitas_b": "menggosok gigi",
       "durasi_b": 7,
       "selisih": "sedang",
-      "pertanyaan": "Mandi berlangsung 12 menit dan menggosok gigi berlangsung 7 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Sama lama",
         "b": "Mandi lebih lama",
         "c": "Menggosok gigi lebih lama"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 12 menit dan menggosok gigi dengan bilah waktu 7 menit. Mandi berlangsung 12 menit dan menggosok gigi berlangsung 7 menit. Mana yang lebih lama? Jawaban: Mandi lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 12 menit dan menggosok gigi dengan bilah waktu 7 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 12 menit dan menggosok gigi dengan bilah waktu 7 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 12 menit dan menggosok gigi dengan bilah waktu 7 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "mandi",
+          "durasi_a": 12,
+          "aktivitas_b": "menggosok gigi",
+          "durasi_b": 7
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 12 menit dan menggosok gigi dengan bilah waktu 7 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "616f6c5eed6db2dcf4f3b1b58753533c5c95d2d6b2e001287e442a02230a2a36"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-03",
@@ -673,16 +1440,40 @@
       "aktivitas_b": "tidur",
       "durasi_b": 482,
       "selisih": "kecil",
-      "pertanyaan": "Mandi berlangsung 12 menit dan tidur berlangsung 482 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Tidur lebih lama",
         "b": "Sama lama",
         "c": "Mandi lebih lama"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 12 menit dan tidur dengan bilah waktu 482 menit. Mandi berlangsung 12 menit dan tidur berlangsung 482 menit. Mana yang lebih lama? Jawaban: Tidur lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 12 menit dan tidur dengan bilah waktu 482 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 12 menit dan tidur dengan bilah waktu 482 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 12 menit dan tidur dengan bilah waktu 482 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "mandi",
+          "durasi_a": 12,
+          "aktivitas_b": "tidur",
+          "durasi_b": 482
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 12 menit dan tidur dengan bilah waktu 482 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "39cb65695b30e077d02642b10157d0862bc7661302da128c327a9af008500c76"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-04",
@@ -693,16 +1484,40 @@
       "aktivitas_b": "tidur",
       "durasi_b": 486,
       "selisih": "jelas",
-      "pertanyaan": "Menggosok gigi berlangsung 6 menit dan tidur berlangsung 486 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Sama lama",
         "b": "Tidur lebih lama",
         "c": "Menggosok gigi lebih lama"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan dua panel berdampingan: menggosok gigi dengan bilah waktu 6 menit dan tidur dengan bilah waktu 486 menit. Menggosok gigi berlangsung 6 menit dan tidur berlangsung 486 menit. Mana yang lebih lama? Jawaban: Tidur lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: menggosok gigi dengan bilah waktu 6 menit dan tidur dengan bilah waktu 486 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: menggosok gigi dengan bilah waktu 6 menit dan tidur dengan bilah waktu 486 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: menggosok gigi dengan bilah waktu 6 menit dan tidur dengan bilah waktu 486 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "menggosok gigi",
+          "durasi_a": 6,
+          "aktivitas_b": "tidur",
+          "durasi_b": 486
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: menggosok gigi dengan bilah waktu 6 menit dan tidur dengan bilah waktu 486 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0855f0db2873f7d984b356216d062ed8205bf7bf7ffdbe0fad103dbc5c335832"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-05",
@@ -713,16 +1528,40 @@
       "aktivitas_b": "mandi",
       "durasi_b": 9,
       "selisih": "sedang",
-      "pertanyaan": "Menggosok gigi berlangsung 9 menit dan mandi berlangsung 9 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Mandi lebih lama",
         "b": "Menggosok gigi lebih lama",
         "c": "Sama lama"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan dua panel berdampingan: menggosok gigi dengan bilah waktu 9 menit dan mandi dengan bilah waktu 9 menit. Menggosok gigi berlangsung 9 menit dan mandi berlangsung 9 menit. Mana yang lebih lama? Jawaban: Sama lama.",
+      "panduan": "Tampilkan dua panel berdampingan: menggosok gigi dengan bilah waktu 9 menit dan mandi dengan bilah waktu 9 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: menggosok gigi dengan bilah waktu 9 menit dan mandi dengan bilah waktu 9 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: menggosok gigi dengan bilah waktu 9 menit dan mandi dengan bilah waktu 9 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "menggosok gigi",
+          "durasi_a": 9,
+          "aktivitas_b": "mandi",
+          "durasi_b": 9
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: menggosok gigi dengan bilah waktu 9 menit dan mandi dengan bilah waktu 9 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b716f45a2c62ec8872fc8c064314e8fb2ff1d835048b853d704c5d06853a5089"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-06",
@@ -733,16 +1572,40 @@
       "aktivitas_b": "mandi",
       "durasi_b": 12,
       "selisih": "sedang",
-      "pertanyaan": "Makan berlangsung 24 menit dan mandi berlangsung 12 menit. Mana yang lebih lama?",
-      "pilihan": {
-        "a": "Sama lama",
-        "b": "Makan lebih lama",
-        "c": "Mandi lebih lama"
-      },
-      "jawaban": "b",
-      "panduan": "Tampilkan dua panel berdampingan: makan dengan bilah waktu 24 menit dan mandi dengan bilah waktu 12 menit. Makan berlangsung 24 menit dan mandi berlangsung 12 menit. Mana yang lebih lama? Jawaban: Makan lebih lama.",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Makan lebih lama",
+      "panduan": "Tampilkan dua panel berdampingan: makan dengan bilah waktu 24 menit dan mandi dengan bilah waktu 12 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: makan dengan bilah waktu 24 menit dan mandi dengan bilah waktu 12 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: makan dengan bilah waktu 24 menit dan mandi dengan bilah waktu 12 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Makan lebih lama.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "makan",
+          "durasi_a": 24,
+          "aktivitas_b": "mandi",
+          "durasi_b": 12
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: makan dengan bilah waktu 24 menit dan mandi dengan bilah waktu 12 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5c63e691039cc8b02e6afb6a7881073dd05db2224265cdbb44ee1f60c7596280"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-07",
@@ -753,16 +1616,40 @@
       "aktivitas_b": "bermain",
       "durasi_b": 64,
       "selisih": "sedang",
-      "pertanyaan": "Menonton televisi berlangsung 34 menit dan bermain berlangsung 64 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Bermain lebih lama",
         "b": "Sama lama",
         "c": "Menonton televisi lebih lama"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: menonton televisi dengan bilah waktu 34 menit dan bermain dengan bilah waktu 64 menit. Menonton televisi berlangsung 34 menit dan bermain berlangsung 64 menit. Mana yang lebih lama? Jawaban: Bermain lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: menonton televisi dengan bilah waktu 34 menit dan bermain dengan bilah waktu 64 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: menonton televisi dengan bilah waktu 34 menit dan bermain dengan bilah waktu 64 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: menonton televisi dengan bilah waktu 34 menit dan bermain dengan bilah waktu 64 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "menonton televisi",
+          "durasi_a": 34,
+          "aktivitas_b": "bermain",
+          "durasi_b": 64
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: menonton televisi dengan bilah waktu 34 menit dan bermain dengan bilah waktu 64 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "53220faa67189fa4e1b48cc274684d423950229bff61f36134842e54b22c999f"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-08",
@@ -773,16 +1660,40 @@
       "aktivitas_b": "jalan kaki",
       "durasi_b": 15,
       "selisih": "sedang",
-      "pertanyaan": "Mandi berlangsung 16 menit dan jalan kaki berlangsung 15 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Sama lama",
         "b": "Mandi lebih lama",
         "c": "Jalan kaki lebih lama"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 16 menit dan jalan kaki dengan bilah waktu 15 menit. Mandi berlangsung 16 menit dan jalan kaki berlangsung 15 menit. Mana yang lebih lama? Jawaban: Mandi lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: mandi dengan bilah waktu 16 menit dan jalan kaki dengan bilah waktu 15 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 16 menit dan jalan kaki dengan bilah waktu 15 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 16 menit dan jalan kaki dengan bilah waktu 15 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "mandi",
+          "durasi_a": 16,
+          "aktivitas_b": "jalan kaki",
+          "durasi_b": 15
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: mandi dengan bilah waktu 16 menit dan jalan kaki dengan bilah waktu 15 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "70526ea9c8b0142f317132d2a2998da6414d3c089e5802dd6a6612b0f66faf1c"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-09",
@@ -793,16 +1704,40 @@
       "aktivitas_b": "belajar",
       "durasi_b": 49,
       "selisih": "sedang",
-      "pertanyaan": "Makan berlangsung 22 menit dan belajar berlangsung 49 menit. Mana yang lebih lama?",
-      "pilihan": {
-        "a": "Makan lebih lama",
-        "b": "Belajar lebih lama",
-        "c": "Sama lama"
-      },
-      "jawaban": "b",
-      "panduan": "Tampilkan dua panel berdampingan: makan dengan bilah waktu 22 menit dan belajar dengan bilah waktu 49 menit. Makan berlangsung 22 menit dan belajar berlangsung 49 menit. Mana yang lebih lama? Jawaban: Belajar lebih lama.",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Belajar lebih lama",
+      "panduan": "Tampilkan dua panel berdampingan: makan dengan bilah waktu 22 menit dan belajar dengan bilah waktu 49 menit. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: makan dengan bilah waktu 22 menit dan belajar dengan bilah waktu 49 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: makan dengan bilah waktu 22 menit dan belajar dengan bilah waktu 49 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Belajar lebih lama.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "makan",
+          "durasi_a": 22,
+          "aktivitas_b": "belajar",
+          "durasi_b": 49
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: makan dengan bilah waktu 22 menit dan belajar dengan bilah waktu 49 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ccfcaf3d0621bcc5f3dcc27efb85a00323401085437f494341b7e0f64988e187"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-10",
@@ -813,16 +1748,40 @@
       "aktivitas_b": "belajar",
       "durasi_b": 48,
       "selisih": "jelas",
-      "pertanyaan": "Makan berlangsung 20 menit dan belajar berlangsung 48 menit. Mana yang lebih lama?",
+      "pertanyaan": "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?",
       "pilihan": {
         "a": "Belajar lebih lama",
         "b": "Makan lebih lama",
         "c": "Sama lama"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan dua panel berdampingan: makan dengan bilah waktu 20 menit dan belajar dengan bilah waktu 48 menit. Makan berlangsung 20 menit dan belajar berlangsung 48 menit. Mana yang lebih lama? Jawaban: Belajar lebih lama.",
+      "panduan": "Tampilkan dua panel berdampingan: makan dengan bilah waktu 20 menit dan belajar dengan bilah waktu 48 menit. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Dua panel berdampingan: makan dengan bilah waktu 20 menit dan belajar dengan bilah waktu 48 menit; panjang bilah sebanding dengan durasinya."
+      "deskripsi_gambar": "Dua panel berdampingan: makan dengan bilah waktu 20 menit dan belajar dengan bilah waktu 48 menit; panjang bilah sebanding dengan durasinya.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-P.4-KM01-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K2-P.4-KM01-I01",
+        "template": "durasi_aktivitas",
+        "stimulus": "Kombinasi",
+        "data": {
+          "aktivitas_a": "makan",
+          "durasi_a": 20,
+          "aktivitas_b": "belajar",
+          "durasi_b": 48
+        },
+        "deskripsi_gambar": "Dua panel berdampingan: makan dengan bilah waktu 20 menit dan belajar dengan bilah waktu 48 menit; panjang bilah sebanding dengan durasinya.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9fe7d83e9532272f65ad60d17d76db427f9f1cd0d2dded1f10c0a5bdbef48d69"
+      }
     }
   ]
 }

@@ -3,8 +3,9 @@ Generator soal untuk Bank Soal Zoalzede
 Mencegah duplikasi dengan mengalokasikan kombinasi parameter sekali saja untuk
 seluruh bank soal: lihat alokasi_kombinasi() dan keluarga_isi().
 """
-import json, random, hashlib
+import json, random, hashlib, re
 from pathlib import Path
+from visual_spec import build_visual_spec
 
 BASE_DIR = Path(__file__).parent.parent
 SOAL_DIR = BASE_DIR / "soal"
@@ -169,14 +170,14 @@ def space_perbandingan(cfg, jenis_p, benda_pool):
 
 # Media tempat lambang bilangan dituliskan. Bagian 3.7 aturan 3 menyebut
 # "objek yang digunakan" sebagai variasi antarsoal yang sah, dan indikator
-# B.2-KM01 Kelas 1 hanya mencakup bilangan sampai 20 — dua puluh satu lambang
+# B.3-KM01 Kelas 1 hanya mencakup bilangan sampai 20 — dua puluh satu lambang
 # saja — sehingga tanpa sumbu kedua empat puluh soal yang berbeda tidak mungkin
 # dibentuk tanpa melanggar aturan anti-duplikasi.
 _MEDIA_LAMBANG = ['kartu angka', 'papan tulis', 'buku', 'stiker']
 
-# Cara nama bilangan disampaikan kepada anak. Rumusan B.2-KM02 Kelas 1 menyebut
+# Cara nama bilangan disampaikan kepada anak. Rumusan B.3-KM02 Kelas 1 menyebut
 # nama bilangan "yang diberikan melalui sistem", tanpa membatasi caranya.
-_SAJIAN_NAMA = ['dibacakan', 'tertulis', 'dalam kalimat']
+_SAJIAN_NAMA = ['balon kata', 'tertulis', 'dalam kalimat']
 
 def space_angka_tunggal(cfg, jenis_p):
     return [(n, m) for n in range(jenis_p['n_min'], jenis_p['n_max']+1)
@@ -196,7 +197,7 @@ def space_kartu_angka_tersebar(cfg, jenis_p):
     jumlah = jenis_p.get('jumlah_kartu', 5)
     # (angka_tengah, jumlah_kartu, nomor_pertanyaan)
     # Arah urutan dan posisi yang ditanyakan ikut masuk kombinasi, bukan diambil
-    # dari nomor soal, karena rumusan B.3-KM01 menutup kedua arah: "dari bilangan
+    # dari nomor soal, karena rumusan B.2-KM01 menutup kedua arah: "dari bilangan
     # terkecil ke terbesar atau dari bilangan terbesar ke terkecil". Satu susunan
     # kartu yang sama dengan arah berbeda adalah soal yang berbeda, dan catatan
     # anti-duplikasi hanya dapat bekerja bila arahnya tercatat di kombinasi.
@@ -206,7 +207,7 @@ def space_kartu_angka_tersebar(cfg, jenis_p):
 def _bagian_bilangan(n, tipe):
     """Cara memecah n menjadi bagian-bagian yang digabungkan kembali.
 
-    Dipakai indikator komposisi (B.3-KM02 Kelas 1), yang menanyakan bilangan
+    Dipakai indikator komposisi (B.2-KM02 Kelas 1), yang menanyakan bilangan
     hasil "penggabungan bagian-bagian bilangan". Bagian-bagian itu adalah
     informasi soal: 10 + 4 dan 7 + 7 menghasilkan bilangan yang sama tetapi
     merupakan dua soal yang berbeda, dengan tingkat kesulitan berbeda pula.
@@ -232,7 +233,7 @@ def space_nilai_tempat_blok(cfg, jenis_p):
 
     bagian_tipe = jenis_p.get('bagian')
     if bagian_tipe:
-        # Indikator komposisi: (n, tipe, sajian, bagian). Rumusan B.3-KM02
+        # Indikator komposisi: (n, tipe, sajian, bagian). Rumusan B.2-KM02
         # menyebut bagian-bagian itu "disajikan melalui gambar atau lambang
         # bilangan", jadi cara penyajiannya pun bagian dari soal.
         return [(n, 'nilai', sajian, bagian)
@@ -264,7 +265,7 @@ def space_number_bond(cfg, jenis_p):
 def space_tabel_nilai_tempat(cfg, jenis_p):
     """(n, tipe, sajian)
 
-    Rumusan B.3-KM04 Kelas 1 dan B.3-KM03 Kelas 2 memuat dua tugas berurutan:
+    Rumusan B.2-KM04 Kelas 1 dan B.3-KM03 Kelas 2 memuat dua tugas berurutan:
     "mengidentifikasi angka pada tempat puluhan dan satuan", lalu "menentukan
     nilai yang diwakili setiap angka berdasarkan posisi tempatnya". Keduanya
     pertanyaan yang berbeda — angka di tempat puluhan pada 14 adalah 1,
@@ -341,6 +342,23 @@ def space_teks_cerita(cfg, jenis_p, benda_pool, tokoh_pool, operasi):
 
 def space_teks_cerita_tulis(cfg, jenis_p, benda_pool, tokoh_pool, operasi):
     return space_teks_cerita(cfg, jenis_p, benda_pool, tokoh_pool, operasi)
+
+def space_teks_cerita_nonrutin(cfg, jenis_p, benda_pool, tokoh_pool):
+    """Masalah dua langkah: kuantitas bertambah, lalu sebagian diberikan."""
+    awal = range(jenis_p['awal_min'], jenis_p['awal_max'] + 1)
+    tambah = range(jenis_p['tambah_min'], jenis_p['tambah_max'] + 1)
+    diberikan = range(jenis_p['diberikan_min'], jenis_p['diberikan_max'] + 1)
+    batas = jenis_p.get('hasil_max', 20)
+    combos = []
+    for tokoh in tokoh_pool:
+        for benda in benda_pool:
+            for a in awal:
+                for b in tambah:
+                    for c in diberikan:
+                        hasil = a + b - c
+                        if 0 <= hasil <= batas:
+                            combos.append((tokoh, benda, a, b, c, hasil))
+    return combos
 
 def space_kalimat_kotak(cfg, jenis_p, operasi):
     # posisi kotak: 'pertama' (__ op b = c) atau 'kedua' (a op __ = c)
@@ -419,7 +437,7 @@ _ATRIBUT_POOL = {
 }
 
 # Jenis unsur penyusun pola — hanya dua, keduanya visual. Stimulus bank soal ini
-# terbatas pada teks/kalimat dan gambar (lihat keputusan_arsitektur.md bagian 7),
+# terbatas pada teks/kalimat dan gambar (lihat dokumen hierarki, Lampiran C bagian 7),
 # sehingga unsur bunyi maupun gerakan tidak disediakan; rumusan KM dan indikator
 # A.3 Kelas 2 kini berbunyi "gambar atau warna" tanpa frasa penutup terbuka.
 # Jenis unsur menjadi sumbu kombinasi untuk Kelas 2, dan tetap satu nilai untuk
@@ -1063,19 +1081,16 @@ def space_data_tabel(cfg, jenis_p):
 def build_kumpulan_benda(ind_id, jenis, no, combo):
     benda, n = combo
     kata_n = bilangan_ke_kata(n)
+    pertanyaan = f"Ada berapa {benda} pada gambar?"
     panduan_tpl = {
-        'DIA': (f"Tunjukkan gambar ini kepada anak. Minta anak menghitung {benda} satu "
-                f"per satu sambil menunjuk setiap benda. Tanya: 'Ada berapa {benda}?' "
-                f"Catat jawaban anak. ✅ Benar jika anak menyebut angka {n}."),
-        'PGT': (f"Tampilkan gambar ini. Minta anak menghitung {benda}. Perhatikan apakah "
-                f"anak menunjuk satu per satu tanpa ada yang terlewat atau dihitung dua kali. "
-                f"✅ Benar jika anak menyebut angka {n}."),
-        'PYN': (f"Tampilkan gambar ini. Minta anak menghitung {benda} dan sampaikan hasilnya. "
-                f"Amati apakah anak memulai dari bilangan tertentu (menghitung lanjut) atau "
-                f"selalu dari 1. ✅ Benar jika anak menyebut angka {n}."),
-        'CU':  (f"Tampilkan gambar ini. Minta anak menghitung {benda}. Jika anak kesulitan, "
-                f"arahkan untuk menunjuk setiap benda sambil menyebut bilangannya. "
-                f"✅ Benar jika anak menyebut angka {n}.")
+        'DIA': ("Tampilkan gambar kepada anak. Amati cara anak membilang dan menunjuk "
+                "benda, lalu catat responsnya untuk dinilai dengan rubrik."),
+        'PGT': ("Tampilkan gambar. Perhatikan apakah proses membilang dilakukan satu per satu "
+                "tanpa ada benda yang terlewat atau dihitung dua kali."),
+        'PYN': ("Tampilkan gambar. Amati strategi yang digunakan anak saat membilang, "
+                "termasuk apakah ia menghitung lanjut atau mulai dari satu."),
+        'CU':  ("Tampilkan gambar. Amati proses membilang; jika anak memerlukan bantuan, "
+                "arahkan perhatian pada setiap benda tanpa menyebutkan jumlahnya.")
     }
     rubrik = [
         f"Anak menyebut angka {n} ({kata_n}) dengan benar",
@@ -1087,6 +1102,7 @@ def build_kumpulan_benda(ind_id, jenis, no, combo):
         "no": no,
         "benda": benda,
         "n": n,
+        "pertanyaan": pertanyaan,
         "panduan": panduan_tpl[jenis],
         "rubrik": rubrik
     }
@@ -1137,7 +1153,9 @@ def build_perbandingan(ind_id, jenis, no, combo):
         jawaban = "b"
     else:
         jawaban = "c"
-    pertanyaan = f"Mana yang lebih banyak, {bl} atau {br}?"
+    # Sebut sisi kumpulan secara eksplisit. Jika jenis bendanya sama, redaksi
+    # "bebek atau bebek" tidak membedakan dua kumpulan yang dibandingkan.
+    pertanyaan = f"Mana yang lebih banyak, kumpulan kiri ({bl}) atau kumpulan kanan ({br})?"
     pilihan = {"a": f"Kiri ({bl}) lebih banyak",
                "b": f"Kanan ({br}) lebih banyak",
                "c": "Sama banyak"}
@@ -1192,28 +1210,30 @@ def build_nama_bilangan(ind_id, jenis, no, combo, variasi=None):
     kata = bilangan_ke_kata(n)
     if variasi == 'lambang_ke_nama':
         _cara = {
-            'dibacakan':     f"Tampilkan kartu bertuliskan angka '{n}' dan minta anak membacanya nyaring",
+            'balon kata':    f"Tampilkan balon kata bertuliskan angka '{n}'",
             'tertulis':      f"Tampilkan kartu bertuliskan angka '{n}'",
-            'dalam kalimat': f"Tampilkan kalimat 'Ada {n} benda di meja'",
+            'dalam kalimat': f"Tampilkan kalimat tertulis 'Ada {n} benda di meja'",
         }
         rubrik = [
             f"Anak membaca lambang bilangan {n} dan menyebut '{kata}' dengan benar",
             f"Anak menuliskan nama bilangan '{kata}' dengan ejaan yang benar"
         ]
-        panduan = (f"{_cara[sajian]}. Minta anak menyebut atau menuliskan "
-                   f"nama bilangannya. ✅ Benar jika anak menjawab '{kata}'.")
+        pertanyaan = "Sebutkan atau tuliskan nama bilangan yang ditampilkan."
+        panduan = (f"{_cara[sajian]}. Jika teks diperlukan untuk dibaca, bacakan teks yang "
+                   "tetap terlihat. Catat respons dan nilai sesuai rubrik.")
     else:
         _cara = {
-            'dibacakan':     f"Bacakan nama bilangan '{kata}' kepada anak tanpa menunjukkan tulisannya",
+            'balon kata':    f"Tampilkan balon kata bertuliskan nama bilangan '{kata}'",
             'tertulis':      f"Tampilkan kartu bertuliskan '{kata}'",
-            'dalam kalimat': f"Bacakan kalimat 'Ibu membeli {kata} buah jeruk'",
+            'dalam kalimat': f"Tampilkan kalimat tertulis 'Ibu membeli {kata} buah jeruk'",
         }
         rubrik = [
             f"Anak mengenali nama bilangan '{kata}' yang diberikan",
             f"Anak menulis lambang bilangan {n} dengan benar (tidak terbalik)"
         ]
-        panduan = (f"{_cara[sajian]}. Minta anak menuliskan "
-                   f"lambang bilangannya. ✅ Benar jika anak menulis angka {n}.")
+        pertanyaan = "Tuliskan lambang bilangan yang sesuai dengan nama bilangan yang ditampilkan."
+        panduan = (f"{_cara[sajian]}. Bila diperlukan, bacakan teks yang sama sambil "
+                   "tetap menampilkan tulisannya. Amati tulisan anak dan nilai sesuai rubrik.")
     return {
         "id": soal_id(ind_id, jenis, no),
         "jenis": jenis,
@@ -1222,6 +1242,7 @@ def build_nama_bilangan(ind_id, jenis, no, combo, variasi=None):
         "nama": kata,
         "sajian": sajian,
         "arah_baca": variasi or 'nama_ke_lambang',
+        "pertanyaan": pertanyaan,
         "panduan": panduan,
         "rubrik": rubrik
     }
@@ -1230,7 +1251,7 @@ def build_kumpulan_kartu(ind_id, jenis, no, combo):
     benda, n = combo
     pilihan, jawaban = make_pilihan_angka(
         n, f"{seed_base(ind_id)}:{jenis}:{n}:{benda}", n_min=1)
-    # KM B.2-KM03: memadankan lambang bilangan dengan banyak benda (korespondensi satu-satu)
+    # KM B.3-KM03: memadankan lambang bilangan dengan banyak benda (korespondensi satu-satu)
     pertanyaan = f"Lambang bilangan mana yang cocok dengan banyak {benda} dalam gambar ini?"
     return {
         "id": soal_id(ind_id, jenis, no),
@@ -1287,7 +1308,7 @@ def build_kartu_angka_tersebar(ind_id, jenis, no, combo):
     }
 
 def _build_komposisi_bilangan(ind_id, jenis, no, combo):
-    """Bilangan yang terbentuk dari penggabungan bagian-bagiannya (B.3-KM02 K1)."""
+    """Bilangan yang terbentuk dari penggabungan bagian-bagiannya (B.2-KM02 K1)."""
     n, _tipe, sajian, bagian = combo
     bagian = list(bagian)
     def _rangkai(bagian_teks):
@@ -1447,6 +1468,17 @@ def build_kalimat_operasi(ind_id, jenis, no, combo, operasi, strategi=None):
                 pertanyaan = f"Mulai dari {a}, hitung mundur {b} langkah. Berapa hasilnya?"
             else:
                 pertanyaan = f"Berapa hasil dari {teks}?"
+    # Nilai dan operasi sudah tampak pada stimulus; pertanyaan hanya memberi
+    # tugas untuk melengkapinya. Strategi hitung lanjut/mundur tetap disebut
+    # karena itulah kemampuan yang diuji pada indikator tertentu.
+    if strategi == 'menghitung_lanjut':
+        pertanyaan = ("Mulai dari bilangan pertama pada kalimat matematika. "
+                      "Hitung maju sesuai bilangan berikutnya. Berapa hasilnya?")
+    elif strategi == 'menghitung_mundur':
+        pertanyaan = ("Mulai dari bilangan pertama pada kalimat matematika. "
+                      "Hitung mundur sesuai bilangan pengurangnya. Berapa hasilnya?")
+    else:
+        pertanyaan = "Nilai berapa yang melengkapi kalimat matematika pada gambar?"
     pilihan, jawaban = make_pilihan_angka(h, f"{seed_base(ind_id)}:{jenis}:{a}:{b}:{orient}")
     return {
         "id": soal_id(ind_id, jenis, no),
@@ -1467,10 +1499,10 @@ def build_kalimat_operasi(ind_id, jenis, no, combo, operasi, strategi=None):
 def build_dua_kumpulan_operasi(ind_id, jenis, no, combo, operasi):
     bl, br, a, b, h = combo
     if operasi == 'penj':
-        pertanyaan = f"Ada {a} {bl} dan {b} {br}. Berapa jumlah semuanya?"
+        pertanyaan = "Berapa jumlah seluruh benda pada gambar?"
         teks = f"{a} + {b} = ___"
     else:
-        pertanyaan = f"Ada {a} {bl}, lalu {b} diambil. Berapa sisa {bl}?"
+        pertanyaan = "Berapa banyak benda yang tersisa pada gambar?"
         teks = f"{a} − {b} = ___"
     pilihan, jawaban = make_pilihan_angka(h, f"{seed_base(ind_id)}:{jenis}:{a}:{b}:{bl}")
     return {
@@ -1506,7 +1538,7 @@ def build_kalimat_nb_operasi(ind_id, jenis, no, combo, operasi):
 
 def build_kumpulan_coret(ind_id, jenis, no, combo):
     benda, a, k, sisa = combo
-    pertanyaan = f"Ada {a} {benda}, lalu {k} dicoret. Berapa {benda} yang tersisa?"
+    pertanyaan = "Berapa banyak benda yang tersisa pada gambar?"
     pilihan, jawaban = make_pilihan_angka(sisa, f"{seed_base(ind_id)}:{jenis}:{a}:{k}:{benda}")
     return {
         "id": soal_id(ind_id, jenis, no),
@@ -1535,6 +1567,22 @@ _TEMPLATE_KUR = [
     "Ibu punya {a} {benda}. {tokoh} memakan {b} {benda}. Berapa {benda} ibu yang tersisa?",
 ]
 
+# Stimulus cerita B.7-KM01/KM03 hanya menyajikan informasi konteks.
+# Pertanyaan terpisah meminta murid menuliskan model kalimat matematika,
+# tanpa menghitung hasilnya; penghitungan nilai yang hilang diuji di KM02/KM04.
+_TEMPLATE_PENJ_MODEL = [
+    "{tokoh} mempunyai {a} {benda}. Ibu memberi {tokoh} {b} {benda} lagi.",
+    "{tokoh} membawa {a} {benda} dari rumah. Di sekolah, guru memberi {b} {benda} lagi.",
+    "Di meja ada {a} {benda}. {tokoh} meletakkan {b} {benda} lagi.",
+    "{tokoh} punya {a} {benda}. Adik memberi {b} {benda}.",
+]
+_TEMPLATE_KUR_MODEL = [
+    "{tokoh} punya {a} {benda}. {b} {benda} diberikan kepada temannya.",
+    "Ada {a} {benda} di meja. {tokoh} mengambil {b} {benda}.",
+    "{tokoh} membawa {a} {benda}. {b} {benda} jatuh di jalan.",
+    "Ibu punya {a} {benda}. {tokoh} memakan {b} {benda}.",
+]
+
 def build_teks_cerita(ind_id, jenis, no, combo, operasi):
     if operasi == 'campuran':
         tokoh, benda, operasi_actual, a, b, h = combo
@@ -1544,12 +1592,13 @@ def build_teks_cerita(ind_id, jenis, no, combo, operasi):
     rng = random.Random(int(hashlib.md5(f"{seed_base(ind_id)}:{jenis}:{tokoh}:{benda}:{a}:{b}".encode()).hexdigest(), 16) % 2**32)
     operasi = operasi_actual
     if operasi == 'penj':
-        tpl = rng.choice(_TEMPLATE_PENJ)
+        tpl = rng.choice(_TEMPLATE_PENJ_MODEL)
     else:
-        tpl = rng.choice(_TEMPLATE_KUR)
+        tpl = rng.choice(_TEMPLATE_KUR_MODEL)
     teks = tpl.format(tokoh=tokoh, a=a, b=b, benda=benda)
     pilihan, jawaban = make_pilihan_angka(h, f"{seed_base(ind_id)}:{jenis}:{tokoh}:{a}:{b}")
-    pertanyaan = teks  # pertanyaan sudah ada di dalam teks cerita
+    pertanyaan = (f"Berapa jumlah {benda} sekarang?" if operasi == 'penj'
+                  else f"Berapa {benda} yang masih ada?")
     return {
         "id": soal_id(ind_id, jenis, no),
         "jenis": jenis,
@@ -1564,7 +1613,8 @@ def build_teks_cerita(ind_id, jenis, no, combo, operasi):
         "pertanyaan": pertanyaan,
         "pilihan": pilihan,
         "jawaban": jawaban,
-        "panduan": f"Bacakan cerita kepada anak: '{teks}' Jawaban: {h}."
+        "panduan": (f"Tampilkan stimulus cerita: '{teks}'. Sampaikan pertanyaan: "
+                    f"'{pertanyaan}' Jawaban: {h}.")
     }
 
 def build_teks_cerita_tulis(ind_id, jenis, no, combo, operasi):
@@ -1574,18 +1624,30 @@ def build_teks_cerita_tulis(ind_id, jenis, no, combo, operasi):
         tokoh, benda, a, b, h = combo
     rng = random.Random(int(hashlib.md5(f"{seed_base(ind_id)}:{jenis}:{tokoh}:{benda}:{a}:{b}".encode()).hexdigest(), 16) % 2**32)
     if operasi == 'penj':
-        tpl = rng.choice(_TEMPLATE_PENJ)
-        kalimat_benar = f"{a} + {b} = {h}"
+        tpl = rng.choice(_TEMPLATE_PENJ_MODEL)
+        kalimat_kosong = f"{a} + {b} = ___"
+        pertanyaan = ("Tuliskan kalimat matematika penjumlahan yang menggambarkan stimulus. "
+                      "Gunakan satu bilangan belum diketahui pada posisi hasil.")
+        rubrik = [
+            (f"Memuat dua bilangan yang diketahui ({a} dan {b}), tanda penjumlahan (+) dan "
+             f"sama dengan (=), serta satu bilangan belum diketahui pada posisi hasil "
+             f"(contoh: {kalimat_kosong}).")
+        ]
     else:
-        tpl = rng.choice(_TEMPLATE_KUR)
-        kalimat_benar = f"{a} − {b} = {h}"
+        tpl = rng.choice(_TEMPLATE_KUR_MODEL)
+        kalimat_kosong = f"{a} − {b} = ___"
+        pertanyaan = ("Tuliskan kalimat matematika pengurangan yang menggambarkan stimulus. "
+                      "Gunakan satu bilangan belum diketahui pada posisi hasil.")
+        rubrik = [
+            (f"Memuat bilangan awal ({a}) dan bilangan yang diambil ({b}), tanda pengurangan (−) "
+             f"dan sama dengan (=), serta satu bilangan belum diketahui pada posisi hasil "
+             f"(contoh: {kalimat_kosong}).")
+        ]
     teks = tpl.format(tokoh=tokoh, a=a, b=b, benda=benda)
-    rubrik = [
-        f"Anak menulis kalimat matematika yang sesuai (contoh: {kalimat_benar})",
-        f"Anak memperoleh hasil yang benar: {h}"
-    ]
-    panduan = (f"Bacakan cerita: '{teks}' Minta anak menuliskan kalimat matematikanya. "
-               f"✅ Kalimat matematika yang benar: {kalimat_benar}.")
+    panduan = (f"Sajikan stimulus cerita berikut kepada anak: '{teks}' "
+               f"Lalu sampaikan tugas: '{pertanyaan}' "
+               f"Contoh kalimat matematika yang sesuai: {kalimat_kosong}. "
+               "Nilai kalimat matematika sesuai kriteria rubrik; nilai hasil operasi tidak dinilai.")
     return {
         "id": soal_id(ind_id, jenis, no),
         "jenis": jenis,
@@ -1597,11 +1659,219 @@ def build_teks_cerita_tulis(ind_id, jenis, no, combo, operasi):
         "hasil": h,
         "operasi": operasi,
         "teks": teks,
+        "pertanyaan": pertanyaan,
         "panduan": panduan,
         "rubrik": rubrik
     }
 
-def build_kalimat_kotak(ind_id, jenis, no, combo, operasi):
+def build_teks_cerita_nonrutin(ind_id, jenis, no, combo, kategori):
+    """Bangun tuntutan tugas menurut kategori berpikir pada tiap butir.
+
+    Ketiga varian tetap berada dalam kompetensi pemecahan masalah cerita:
+    mengambil informasi, menyelesaikan masalah dua langkah, atau menyusun
+    strategi dan memberi alasan.
+    """
+    tokoh, benda, awal, tambah, diberikan, hasil = combo
+    teks = (f"{tokoh} memiliki {awal} {benda}. "
+            f"{tokoh} mendapatkan {tambah} {benda} lagi. "
+            f"Setelah itu, {tokoh} memberikan {diberikan} {benda} kepada temannya.")
+
+    if kategori == 'I':
+        varian = 'ambil_informasi'
+        pertanyaan = "Sebutkan bilangan-bilangan yang diketahui dalam cerita."
+        rubrik = [
+            f"Anak menyebut jumlah awal dengan benar: {awal}.",
+            f"Anak menyebut jumlah yang didapatkan dengan benar: {tambah}.",
+            f"Anak menyebut jumlah yang diberikan dengan benar: {diberikan}."
+        ]
+        jawaban_ringkas = f"Bilangan yang diketahui: {awal}, {tambah}, dan {diberikan}."
+    elif kategori == 'II':
+        varian = 'selesaikan_masalah'
+        pertanyaan = ("Selesaikan masalah pada cerita dengan operasi yang sesuai. "
+                      "Nyatakan banyak benda yang tersisa.")
+        rubrik = [
+            "Anak menggunakan penjumlahan untuk jumlah awal dan benda yang didapatkan, lalu pengurangan untuk benda yang diberikan.",
+            f"Anak menyatakan hasil akhir dengan benar: {hasil} {benda}."
+        ]
+        jawaban_ringkas = f"{awal} + {tambah} − {diberikan} = {hasil} {benda}."
+    elif kategori == 'III':
+        varian = 'susun_strategi_dan_alasan'
+        pertanyaan = ("Susun cara penyelesaianmu dengan kalimat matematika, lalu "
+                      "jelaskan mengapa urutan operasi itu sesuai dengan cerita.")
+        persamaan = f"{awal} + {tambah} − {diberikan} = {hasil}"
+        rubrik = [
+            f"Anak menyusun model yang sesuai, misalnya {persamaan}.",
+            "Anak menerapkan urutan operasi sesuai perubahan pada cerita dan memperoleh hasil akhir yang benar.",
+            "Anak memberi alasan bahwa jumlah awal bertambah dahulu, kemudian berkurang karena sebagian diberikan."
+        ]
+        jawaban_ringkas = f"Contoh strategi: {persamaan}; jumlah bertambah dahulu, lalu berkurang."
+    else:
+        raise ValueError(f"kategori berpikir tidak didukung: {kategori!r}")
+
+    panduan = (f"Tampilkan stimulus cerita: '{teks}'. "
+               f"Sampaikan tugas: '{pertanyaan}' "
+               f"Nilai respons sesuai seluruh kriteria rubrik.")
+    return {
+        "id": soal_id(ind_id, jenis, no),
+        "jenis": jenis,
+        "no": no,
+        "tokoh": tokoh,
+        "benda": benda,
+        "jumlah_awal": awal,
+        "jumlah_didapatkan": tambah,
+        "jumlah_diberikan": diberikan,
+        "hasil": hasil,
+        "teks": teks,
+        "pertanyaan": pertanyaan,
+        "varian_tugas": varian,
+        "kategori_kecakapan": kategori,
+        "jawaban": jawaban_ringkas,
+        "panduan": panduan,
+        "rubrik": rubrik
+    }
+
+
+def terapkan_kategori_dan_penilaian(soal, kategori, metode_dasar, soal_type=None):
+    """Pastikan tuntutan Kategori III berupa respons terbuka dan dinilai rubrik.
+
+    Soal kategori I/II mempertahankan format serta metode dasarnya. Kategori III
+    mengubah butir pilihan ganda menjadi jawaban yang disusun murid dan alasan
+    yang dapat diamati orang tua.
+    """
+    soal['kategori_kecakapan'] = kategori
+    soal['metode_penilaian'] = metode_dasar
+    soal = pisahkan_pertanyaan_dari_panduan(soal)
+
+    if kategori == 'III' and soal.get('varian_tugas') not in {
+            'ambil_informasi', 'selesaikan_masalah', 'susun_strategi_dan_alasan'}:
+        tugas_sudah_menghasilkan = soal_type in {
+            'teks_cerita_tulis', 'pecahan_gambar_tulis', 'pola_buat',
+            'pola_lengkap', 'atribut_pola', 'data_turus', 'data_piktogram'
+        }
+        if metode_dasar == 'Otomatis':
+            pilihan = soal.pop('pilihan', {})
+            kunci = soal.get('jawaban')
+            jawaban_acuan = pilihan.get(kunci) if isinstance(pilihan, dict) else None
+            if jawaban_acuan is None:
+                raise ValueError(
+                    f"Soal {soal.get('id')} kategori III tidak memiliki pilihan/kunci "
+                    "yang dapat diubah menjadi respons terbuka")
+            soal['jawaban'] = jawaban_acuan
+            soal['rubrik'] = [
+                f"Anak menghasilkan jawaban yang sesuai dengan kunci: {jawaban_acuan}.",
+                "Anak menyebutkan informasi yang relevan pada stimulus dan "
+                "menghubungkannya dengan jawaban yang diberikan."
+            ]
+            soal['metode_penilaian'] = 'Orang tua'
+
+        q = (soal.get('pertanyaan') or '').strip()
+        minta_alasan = metode_dasar == 'Otomatis' or not tugas_sudah_menghasilkan
+        if (minta_alasan and q and not any(k in q.lower()
+                for k in ('jelaskan', 'mengapa'))):
+            if q[-1] not in '.!?':
+                q += '.'
+            soal['pertanyaan'] = (
+                f"{q} Sampaikan jawabanmu dengan kata-katamu sendiri, lalu "
+                "sebutkan informasi pada stimulus yang menjadi dasar jawabanmu."
+            )
+        rubrik = soal.get('rubrik')
+        if not isinstance(rubrik, list):
+            rubrik = []
+            soal['rubrik'] = rubrik
+        if (minta_alasan and not any(
+                any(k in str(r).lower() for k in
+                    ('alasan', 'langkah', 'menjelaskan'))
+                for r in rubrik)):
+            rubrik.append(
+                "Anak menyebutkan informasi yang relevan pada stimulus dan "
+                "menghubungkannya dengan jawaban yang diberikan."
+            )
+        panduan = soal.get('panduan', '').strip()
+        if minta_alasan:
+            instruksi_respons = (
+                "Amati apakah anak menyebutkan informasi yang relevan pada stimulus "
+                "dan menghubungkannya dengan jawaban. "
+                "Nilai respons menggunakan seluruh kriteria rubrik."
+            )
+        else:
+            instruksi_respons = "Amati hasil jawaban atau representasi anak. " \
+                                "Nilai respons menggunakan seluruh kriteria rubrik."
+        sudah_mengarahkan = (('penjelasan' in panduan.lower() or 'alasan' in panduan.lower()
+                              or 'langkah' in panduan.lower()) if minta_alasan else
+                             ('hasil susunan' in panduan.lower() or 'rubrik' in panduan.lower()))
+        if instruksi_respons not in panduan and not sudah_mengarahkan:
+            soal['panduan'] = (panduan + ' ' + instruksi_respons).strip()
+        soal['metode_penilaian'] = 'Orang tua'
+        soal['varian_tugas'] = 'respons_terbuka_kategori_III'
+    elif kategori == 'III':
+        soal.setdefault('metode_penilaian', 'Orang tua')
+    else:
+        soal.setdefault('varian_tugas', f"kategori_{kategori}")
+    return soal
+
+
+def pisahkan_pertanyaan_dari_panduan(soal):
+    """Pindahkan teks tugas ke field pertanyaan, tanpa mengulanginya di panduan."""
+    q = (soal.get('pertanyaan') or '').strip()
+    panduan = soal.get('panduan')
+    if not q or not isinstance(panduan, str) or q not in panduan:
+        return soal
+
+    diganti = False
+    for awalan in ("Tanya: '", "Tanyakan: '", "Sampaikan pertanyaan: '",
+                   'Tanya: "', 'Tanyakan: "', 'Sampaikan pertanyaan: "'):
+        target = awalan + q + ("'" if awalan.endswith("'") else '"')
+        if target in panduan:
+            panduan = panduan.replace(target, "Bacakan pertanyaan yang tercantum pada soal.")
+            diganti = True
+    if not diganti:
+        panduan = panduan.replace(q, "pertanyaan yang tercantum pada soal")
+    soal['panduan'] = panduan
+    return soal
+
+
+def rapikan_panduan(soal):
+    """Jaga panduan tetap berupa tindakan orang tua, bukan salinan soal/kunci."""
+    panduan = str(soal.get('panduan') or '').strip()
+    panduan = panduan.replace(
+        "Amati penjelasan anak tentang cara memperoleh jawaban dari gambar atau informasi yang ditampilkan.",
+        "Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban.")
+    # Tugas dan kunci sudah tersedia pada field terpisah. Mengulang kunci di
+    # panduan berisiko membocorkannya ketika panduan tampil di dekat soal.
+    panduan = re.sub(
+        r'\s*(?:Jawaban(?:\s+benar)?(?:\s*\([^)]*\))?|✅)\s*:\s*[^.!?]*(?:[.!?]|$)',
+        ' ', panduan, flags=re.I)
+    panduan = re.sub(
+        r'\s*Contoh kalimat matematika yang sesuai\s*:\s*[^.!?]*(?:[.!?]|$)',
+        ' ', panduan, flags=re.I)
+    # Redaksi tugas tetap hanya berada pada field pertanyaan. Panduan memberi
+    # tahu orang tua untuk menyampaikan tugas itu, tanpa mengubahnya.
+    panduan = re.sub(
+        r"\s*(?:Tanya|Tanyakan|Sampaikan pertanyaan|Sampaikan tugas)\s*:\s*['\"].*?['\"]",
+        ' Sampaikan pertanyaan/tugas yang tercantum pada soal.', panduan, flags=re.I)
+    panduan = re.sub(
+        r'\s*pertanyaan yang tercantum pada soal\b',
+        ' ', panduan, flags=re.I)
+    panduan = re.sub(
+        r'\s*(?:Sampaikan|Bacakan)\s+pertanyaan(?:/tugas)?\s+yang tercantum pada soal\.?',
+        ' ', panduan, flags=re.I)
+    # Arahan prosedur menjawab (misalnya menghitung atau menempatkan objek)
+    # adalah tuntutan tugas; jangan tambahkan arahan lain lewat panduan.
+    panduan = re.sub(r'\s*\(?Minta anak\b[^.!?]*[.!?]?\)?', ' ', panduan, flags=re.I)
+    panduan = re.sub(r'\s*✅[^.!?]*[.!?]?', ' ', panduan)
+    panduan = re.sub(r'\s+', ' ', panduan).strip(' ;,.')
+    panduan = re.sub(r'\s+([,.;:!?])', r'\1', panduan)
+    panduan = re.sub(r'([.!?])\s*([A-Z])', r'\1 \2', panduan)
+
+    panduan = (panduan + '. ' if panduan else '') + \
+              'Sampaikan pertanyaan/tugas yang tercantum pada soal.'
+    if soal.get('metode_penilaian') == 'Orang tua' and not re.search(
+            r'\b(?:rubrik|ceklis)\b', panduan, re.I):
+        panduan += ' Amati respons dan nilai sesuai rubrik ceklis.'
+    soal['panduan'] = panduan.strip()
+    return soal
+
+def build_kalimat_kotak(ind_id, jenis, no, combo, operasi, konteks_cerita=False):
     posisi, a, b, c = combo
     if operasi == 'penj':
         if posisi == 'kedua':
@@ -1618,12 +1888,40 @@ def build_kalimat_kotak(ind_id, jenis, no, combo, operasi):
             teks = f"___ − {b} = {c}"
             jawaban_benar = a
     pilihan, jawaban = make_pilihan_angka(jawaban_benar, f"{seed_base(ind_id)}:{jenis}:{teks}")
-    pertanyaan = f"Isi kotak kosong pada kalimat matematika: {teks}"
+    cerita = None
+    if konteks_cerita:
+        tokoh, benda = 'Dina', 'apel'
+        if operasi == 'penj' and posisi == 'kedua':
+            cerita = (f"{tokoh} memiliki {a} {benda}. Ia menerima beberapa {benda} lagi sehingga jumlahnya "
+                      f"menjadi {c}.")
+            pertanyaan = (f"Berapa {benda} yang diterima {tokoh}? "
+                          "Tentukan nilai bilangan yang belum diketahui.")
+        elif operasi == 'penj':
+            cerita = (f"{tokoh} memiliki sejumlah {benda}. Ia menerima {b} {benda} lagi sehingga jumlahnya "
+                      f"menjadi {c}.")
+            pertanyaan = (f"Berapa {benda} yang dimiliki {tokoh} mula-mula? "
+                          "Tentukan nilai bilangan yang belum diketahui.")
+        elif posisi == 'b':
+            cerita = (f"{tokoh} memiliki {a} {benda}. Setelah memberikan beberapa {benda}, sisanya {c}.")
+            pertanyaan = (f"Berapa {benda} yang diberikan {tokoh}? "
+                          "Tentukan nilai bilangan yang belum diketahui.")
+        else:
+            cerita = (f"{tokoh} memiliki sejumlah {benda}. Setelah memberikan {b} {benda}, sisanya {c}.")
+            pertanyaan = (f"Berapa {benda} yang dimiliki {tokoh} mula-mula? "
+                          "Tentukan nilai bilangan yang belum diketahui.")
+        panduan = (f"Sajikan stimulus cerita: '{cerita}' dan kalimat matematika: '{teks}' "
+                   "sebagai dua bagian stimulus yang terpisah. Sampaikan pertanyaan kepada anak: "
+                   f"'{pertanyaan}' Jawaban: {jawaban_benar}.")
+    else:
+        pertanyaan = "Tentukan nilai bilangan yang belum diketahui."
+        panduan = (f"Tampilkan kalimat matematika sebagai stimulus: {teks}. "
+                   f"Sampaikan pertanyaan: '{pertanyaan}' Jawaban: {jawaban_benar}.")
     return {
         "id": soal_id(ind_id, jenis, no),
         "jenis": jenis,
         "no": no,
         "teks": teks,
+        **({"cerita": cerita} if cerita else {}),
         "posisi_kotak": posisi,
         "a": a,
         "b": b,
@@ -1632,7 +1930,7 @@ def build_kalimat_kotak(ind_id, jenis, no, combo, operasi):
         "pertanyaan": pertanyaan,
         "pilihan": pilihan,
         "jawaban": jawaban,
-        "panduan": f"Tampilkan: {teks}. Jawaban: {jawaban_benar}."
+        "panduan": panduan
     }
 
 def build_pecahan_benda(ind_id, jenis, no, combo, mode=None):
@@ -1699,7 +1997,7 @@ def build_pecahan_kumpulan(ind_id, jenis, no, combo, mode=None):
     if mode == 'identifikasi':
         # K2-B.9: selalu tunjukkan pembagian sama banyak, tanya berapa pecahannya
         nama_lain = "seperempat" if pb == 2 else "setengah"
-        pertanyaan = f"Ada {n} {benda} dibagi menjadi {pb} kelompok sama banyak. Berapa bagian yang diwakili oleh satu kelompok?"
+        pertanyaan = "Satu kelompok pada gambar mewakili berapa bagian dari seluruh kumpulan?"
         opts = [nama_pecahan, nama_lain, "seluruhnya"]
         pilihan, jawaban = make_pilihan_teks(0, opts, f"{seed_base(ind_id)}:{jenis}:{benda}:{n}:{pb}:identifikasi")
         panduan = (f"Tampilkan {n} {benda} dibagi ke {pb} kelompok sama banyak ({bagian} tiap kelompok). "
@@ -1718,13 +2016,13 @@ def build_pecahan_kumpulan(ind_id, jenis, no, combo, mode=None):
             "panduan": panduan
         }
     if sama_banyak:
-        pertanyaan = f"Ada {n} {benda} dibagi menjadi {pb} kelompok sama banyak. Apakah setiap kelompok menunjukkan {nama_pecahan} dari seluruh {benda}?"
+        pertanyaan = f"Apakah setiap kelompok pada gambar menunjukkan {nama_pecahan} dari seluruh kumpulan?"
         opts = [f"Ya, setiap kelompok sama banyak ({bagian} {benda})", f"Tidak, kelompoknya tidak sama banyak", "Tidak bisa ditentukan"]
         pilihan, jawaban = make_pilihan_teks(0, opts, f"{seed_base(ind_id)}:{jenis}:{benda}:{n}:{pb}:sama")
         panduan = (f"Tampilkan {n} {benda} dibagi ke {pb} kelompok SAMA BANYAK ({bagian} tiap kelompok). "
                    f"Tanya: 'Apakah setiap kelompok adalah {nama_pecahan}?' ✅ Anak menjawab ya karena kelompoknya sama banyak.")
     else:
-        pertanyaan = f"Ada {n} {benda} dibagi menjadi {pb} kelompok. Apakah pembagian ini menunjukkan {nama_pecahan} yang benar?"
+        pertanyaan = f"Apakah pembagian pada gambar menunjukkan {nama_pecahan} yang benar?"
         opts = [f"Tidak, kelompoknya tidak sama banyak", f"Ya, setiap kelompok sama banyak", "Tidak bisa ditentukan"]
         pilihan, jawaban = make_pilihan_teks(0, opts, f"{seed_base(ind_id)}:{jenis}:{benda}:{n}:{pb}:tidak")
         panduan = (f"Tampilkan {n} {benda} dibagi ke {pb} kelompok TIDAK SAMA BANYAK. "
@@ -1789,7 +2087,7 @@ def build_pola_visual(ind_id, jenis, no, combo):
 def build_pola_lengkap(ind_id, jenis, no, combo):
     unsur, panjang, ragam, jenis_unsur, tipe = combo
     deret = _deret_pola(unsur, panjang, tipe, ragam)
-    pola_str = _tulis_pola(deret, ragam) + (' | ...' if ragam == 'bertumbuh' else ',...')
+    pola_str = _tulis_pola(deret, ragam)
 
     if ragam == 'bertumbuh':
         k = len(deret)
@@ -1800,6 +2098,8 @@ def build_pola_lengkap(ind_id, jenis, no, combo):
             f"Anak menyatakan kelompok berikutnya berisi {k + 1} "
             f"{unsur[k % len(unsur)]}"
         ]
+        pertanyaan = ("Jelaskan aturan pertumbuhan pola ini, lalu tentukan banyaknya unsur "
+                      "pada kelompok berikutnya.")
     else:
         dasar = [unsur[0], unsur[0], unsur[1], unsur[1]] if tipe == 'AABB' else list(unsur)
         aturan = f"{'-'.join(dasar)} berulang"
@@ -1808,9 +2108,9 @@ def build_pola_lengkap(ind_id, jenis, no, combo):
             f"Anak dapat menentukan unsur berikutnya dengan benar: "
             f"{dasar[panjang % len(dasar)]}"
         ]
+        pertanyaan = "Jelaskan aturan pola yang terlihat, lalu tentukan unsur berikutnya."
     panduan = (f"Tampilkan pola {jenis_unsur}: {pola_str}. "
-               f"Minta anak menjelaskan aturan polanya secara lisan. "
-               f"✅ {rubrik[0]}.")
+               "Catat penjelasan dan jawaban anak, lalu nilai sesuai rubrik.")
     return {
         "id": soal_id(ind_id, jenis, no),
         "jenis": jenis,
@@ -1818,6 +2118,7 @@ def build_pola_lengkap(ind_id, jenis, no, combo):
         "pola": pola_str,
         "ragam": ragam,
         "jenis_unsur": jenis_unsur,
+        "pertanyaan": pertanyaan,
         "panduan": panduan,
         "rubrik": rubrik
     }
@@ -1968,14 +2269,15 @@ def build_pola_buat(ind_id, jenis, no, combo):
         "pola_diharapkan": benar,
         "ragam": ragam,
         "jenis_unsur": jenis_unsur,
+        "pertanyaan": (f"Buat pola pada {target} mengikuti aturan tertulis. Isi semua posisi "
+                       "menggunakan unsur yang tersedia."),
         # Bahan ditampilkan pada gambar, bukan disediakan orang tua sebagai
         # benda fisik: stimulus bank soal ini terbatas pada teks dan gambar
-        # (lihat hierarki bagian 1 dan keputusan_arsitektur.md bagian 7).
-        "panduan": (f"Tampilkan kotak bahan berisi {', '.join(tersedia)}, beserta "
-                    f"{target} yang masih kosong. Jangan tampilkan polanya. "
-                    f"Bacakan aturannya: {aturan}. Minta anak menunjuk atau "
-                    f"menuliskan sendiri unsur pada setiap posisi mengikuti aturan itu. "
-                    f"✅ Hasil yang diharapkan: {benar}."),
+        # (lihat hierarki bagian 1 dan Lampiran C bagian 7).
+        "panduan": (f"Tampilkan aturan tertulis: '{aturan}', kotak bahan berisi "
+                    f"{', '.join(tersedia)}, serta {target} yang masih kosong. "
+                    "Jangan tampilkan pola yang diharapkan. Bila diperlukan, bacakan aturan "
+                    "yang tetap terlihat tersebut. Amati hasil susunan anak dan nilai sesuai rubrik."),
         "rubrik": rubrik,
     }
 
@@ -1988,7 +2290,7 @@ def build_sortir_atribut(ind_id, jenis, no, combo):
     frasa  = _ATRIBUT_FRASA.get(atribut, 'berciri')
     target = kategori[0]
     opts   = [f"Kelompok {k}" for k in kategori[:3]]
-    pertanyaan = f"Sebuah {benda} {frasa} {target}. {benda.capitalize()} itu masuk kelompok mana?"
+    pertanyaan = "Benda yang ditandai masuk kelompok mana?"
     pilihan, jawaban = make_pilihan_teks(
         0, opts, f"{seed_base(ind_id)}:{jenis}:{'-'.join(kategori)}:{benda}")
     return {
@@ -2009,22 +2311,22 @@ def build_sortir_atribut(ind_id, jenis, no, combo):
 
 def build_neraca_seimbang(ind_id, jenis, no, combo):
     n_kiri, n_kanan, seimbang = combo
+    pertanyaan = ("Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? "
+                  "Jelaskan jawabanmu.")
     if seimbang:
         rubrik = [
             f"Anak menyatakan kedua sisi SAMA karena {n_kiri} = {n_kanan}",
             f"Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
         ]
         panduan = (f"Tampilkan diagram neraca dengan nilai {n_kiri} di kiri dan {n_kanan} di kanan. "
-                   f"Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis {n_kiri} = {n_kanan}?' "
-                   f"✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.")
+                   "Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik.")
     else:
         rubrik = [
             f"Anak menyatakan kedua sisi TIDAK SAMA karena {n_kiri} ≠ {n_kanan}",
             f"Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
         ]
         panduan = (f"Tampilkan diagram neraca dengan nilai {n_kiri} di kiri dan {n_kanan} di kanan (tidak seimbang). "
-                   f"Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis {n_kiri} = {n_kanan}?' "
-                   f"✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.")
+                   "Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik.")
     return {
         "id": soal_id(ind_id, jenis, no),
         "jenis": jenis,
@@ -2032,6 +2334,7 @@ def build_neraca_seimbang(ind_id, jenis, no, combo):
         "nilai_kiri": n_kiri,
         "nilai_kanan": n_kanan,
         "seimbang": seimbang,
+        "pertanyaan": pertanyaan,
         "panduan": panduan,
         "rubrik": rubrik
     }
@@ -2042,20 +2345,21 @@ def build_neraca_operasi(ind_id, jenis, no, combo, operasi):
         kiri = f"{a} + {b}"
     else:
         kiri = f"{a} − {b}"
+    pertanyaan = "Apakah persamaan pada gambar benar? Jelaskan alasanmu."
     if setara:
         rubrik = [
             f"Anak menyatakan bahwa {kiri} = {kanan} adalah BENAR karena {kiri} = {h}",
             f"Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
         ]
         panduan = (f"Tampilkan diagram neraca: sisi kiri = {kiri}, sisi kanan = {kanan}. "
-                   f"Tanya: 'Apakah {kiri} = {kanan} benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.")
+                   "Catat jawaban dan alasan anak, lalu nilai sesuai rubrik.")
     else:
         rubrik = [
             f"Anak menyatakan bahwa {kiri} = {kanan} adalah SALAH karena {kiri} = {h}, bukan {kanan}",
             f"Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
         ]
         panduan = (f"Tampilkan diagram neraca miring: sisi kiri = {kiri}, sisi kanan = {kanan} (tidak setara). "
-                   f"Tanya: 'Apakah {kiri} = {kanan} benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.")
+                   "Catat jawaban dan alasan anak, lalu nilai sesuai rubrik.")
     return {
         "id": soal_id(ind_id, jenis, no),
         "jenis": jenis,
@@ -2067,6 +2371,7 @@ def build_neraca_operasi(ind_id, jenis, no, combo, operasi):
         "hasil": h,
         "setara": setara,
         "operasi": operasi,
+        "pertanyaan": pertanyaan,
         "panduan": panduan,
         "rubrik": rubrik
     }
@@ -2126,45 +2431,45 @@ def build_bangun_berlabel(ind_id, jenis, no, combo):
     hub_sisi  = _SISI_BANGUN.get(bangun, (4, 'sisinya dapat diamati'))[1]
 
     if ciri == 'bentuk':
-        pinta  = "Minta anak menyebut nama bangun ini."
+        pertanyaan  = "Apa nama bangun ini?"
         rubrik = [f"Anak menyebut nama bangun dengan benar: {bangun}",
                   f"Anak tidak terkecoh oleh ukuran atau posisi gambar ({orientasi})"]
     elif ciri == 'sisi':
         jwb = "tidak memiliki sisi lurus" if lengkung else f"memiliki {jumlah_sisi} sisi"
-        pinta  = "Minta anak menyebut berapa sisi yang dimiliki bangun ini."
+        pertanyaan  = "Berapa sisi yang dimiliki bangun ini?"
         rubrik = [f"Anak menyatakan bahwa bangun ini {jwb}",
                   "Anak menunjuk tepi bangun sambil menghitung, tanpa mengulang"]
     elif ciri == 'sudut':
         jwb = "tidak memiliki sudut" if lengkung else f"memiliki {jumlah_sisi} sudut"
-        pinta  = "Minta anak menyebut berapa sudut yang dimiliki bangun ini."
+        pertanyaan  = "Berapa sudut yang dimiliki bangun ini?"
         rubrik = [f"Anak menyatakan bahwa bangun ini {jwb}",
                   "Anak menunjuk letak sudut pada gambar, bukan hanya menyebut angka"]
     elif ciri == 'titik sudut':
         jwb = ("tidak memiliki titik sudut" if lengkung
                else f"memiliki {jumlah_sisi} titik sudut")
-        pinta  = "Minta anak menghitung titik sudut bangun ini."
+        pertanyaan  = "Hitung titik sudut bangun ini. Berapa jumlahnya?"
         rubrik = [f"Anak menyatakan bahwa bangun ini {jwb}",
                   "Anak membedakan titik sudut dari sisi"]
     elif ciri == 'batas':
         jwb = "lengkung" if lengkung else "lurus"
-        pinta  = "Minta anak menyatakan apakah batas bangun ini lurus atau lengkung."
+        pertanyaan  = "Apakah batas bangun ini lurus atau lengkung?"
         rubrik = [f"Anak menyatakan bahwa batas bangun ini {jwb}",
                   "Anak menjelaskan alasannya dengan menunjuk tepi gambar"]
     else:   # panjang sisi
         if lengkung:
-            pinta  = (f"Minta anak menjelaskan mengapa panjang sisi {bangun} "
-                      f"tidak dapat dibandingkan.")
+            pertanyaan  = (f"Jelaskan mengapa panjang sisi {bangun} "
+                           "tidak dapat dibandingkan.")
             rubrik = [f"Anak menyatakan bahwa {bangun} {hub_sisi}",
                       "Anak menjelaskan bahwa batasnya satu garis lengkung, bukan beberapa sisi"]
         else:
-            pinta  = "Minta anak membandingkan panjang sisi-sisi bangun ini."
+            pertanyaan  = "Bandingkan panjang sisi-sisi bangun ini."
             rubrik = [f"Anak menyatakan bahwa pada {bangun}, {hub_sisi}",
                       "Anak menunjukkan pasangan sisi yang dibandingkan pada gambar"]
 
     tampak = "batas lengkungnya terlihat jelas" if lengkung \
              else "sisi dan sudutnya terlihat jelas"
     panduan = (f"Tampilkan gambar {bangun} ({orientasi}) dengan {tampak}. "
-               f"{pinta} ✅ {rubrik[0]}.")
+               "Amati respons anak dan nilai sesuai rubrik.")
     return {
         "id": soal_id(ind_id, jenis, no),
         "jenis": jenis,
@@ -2173,6 +2478,7 @@ def build_bangun_berlabel(ind_id, jenis, no, combo):
         "jumlah_sisi": jumlah_sisi,
         "orientasi": orientasi,
         "ciri_ditanya": ciri,
+        "pertanyaan": pertanyaan,
         "panduan": panduan,
         "rubrik": rubrik
     }
@@ -2276,6 +2582,7 @@ def build_pengukuran_cara(ind_id, jenis, no, combo):
         "id": soal_id(ind_id, jenis, no), "jenis": jenis, "no": no,
         "benda": benda, "satuan": satuan, "n_satuan": n,
         "dimensi": "panjang", "cara_benar": benar,
+        "cara_pembanding": opsi_salah,
         "pertanyaan": pertanyaan,
         "pilihan": pilihan, "jawaban": jawaban,
         "panduan": (f"Tampilkan {benda} dengan {n} {satuan} di bawahnya, satu susunan benar dan "
@@ -2292,8 +2599,7 @@ def build_pengukuran_acuan(ind_id, jenis, no, combo):
     else:
         benar = "Sama panjang"
     opts = [f"{benda_a} lebih panjang", f"{benda_b} lebih panjang", "Sama panjang"]
-    pertanyaan = (f"{benda_a.capitalize()} sepanjang {na} {satuan} dan {benda_b} sepanjang "
-                  f"{nb} {satuan}. Mana yang lebih panjang?")
+    pertanyaan = "Benda mana yang lebih panjang berdasarkan gambar?"
     pilihan, jawaban = make_pilihan_teks(
         opts.index(benar), opts,
         f"{seed_base(ind_id)}:{jenis}:{benda_a}:{benda_b}:{satuan}:{na}:{nb}")
@@ -2372,9 +2678,9 @@ def build_teks_pecahan(ind_id, jenis, no, combo):
         nama_fraksi = "setengah"
     else:
         nama_fraksi = "seperempat"
-    teks = (f"{tokoh} punya {n} {benda}. {tokoh} membagi rata menjadi {pb} bagian, "
-            f"jadi setiap bagian adalah {nama_fraksi} dari seluruhnya. "
-            f"Berapa {benda} di setiap bagian?")
+    teks = (f"{tokoh} punya {n} {benda}. "
+            f"{tokoh} membaginya sama rata menjadi {pb} bagian.")
+    pertanyaan = f"Berapa {benda} di setiap bagian?"
     pilihan, jawaban = make_pilihan_angka(bagian, f"{seed_base(ind_id)}:{jenis}:{tokoh}:{benda}:{n}:{pb}")
     return {
         "id": soal_id(ind_id, jenis, no),
@@ -2387,10 +2693,11 @@ def build_teks_pecahan(ind_id, jenis, no, combo):
         "nama_fraksi": nama_fraksi,
         "bagian": bagian,
         "teks": teks,
-        "pertanyaan": teks,
+        "pertanyaan": pertanyaan,
         "pilihan": pilihan,
         "jawaban": jawaban,
-        "panduan": f"Bacakan: '{teks}' Jawaban: {bagian}."
+        "panduan": (f"Tampilkan stimulus cerita: '{teks}'. Sampaikan pertanyaan: "
+                    f"'{pertanyaan}' Jawaban: {bagian}.")
     }
 
 def build_perbandingan_angka(ind_id, jenis, no, combo):
@@ -2401,7 +2708,7 @@ def build_perbandingan_angka(ind_id, jenis, no, combo):
         sim, jawaban = "<", "b"
     else:
         sim, jawaban = "=", "c"
-    pertanyaan = f"Apa simbol yang tepat antara {a} ___ {b}?"
+    pertanyaan = "Apa simbol yang tepat untuk membandingkan bilangan pada gambar?"
     pilihan = {"a": ">", "b": "<", "c": "="}
     return {
         "id": soal_id(ind_id, jenis, no),
@@ -2436,7 +2743,7 @@ def build_urutan_angka(ind_id, jenis, no, combo):
     assert len(set(opts)) == 3, f'pilihan kembar pada {angka} arah {arah}'
     pilihan, jawaban = make_pilihan_teks(
         0, opts, f"{seed_base(ind_id)}:{jenis}:{'-'.join(map(str, angka))}:{arah}")
-    pertanyaan = f"Urutkan angka-angka ini dari {'terkecil ke terbesar' if arah=='naik' else 'terbesar ke terkecil'}: {angka}"
+    pertanyaan = f"Urutkan bilangan pada kartu dari {'terkecil ke terbesar' if arah=='naik' else 'terbesar ke terkecil'}."
     return {
         "id": soal_id(ind_id, jenis, no),
         "jenis": jenis,
@@ -2461,7 +2768,7 @@ def build_kalimat_bersesuaian(ind_id, jenis, no, combo):
         diberi  = f"{a} − {b} = {h}"
         benar   = f"{h} + {b} = {a}"
         salah   = [f"{h} − {b} = {a}", f"{a} + {b} = {h}"]
-    pertanyaan = f"Kalimat matematika mana yang bersesuaian dengan '{diberi}'?"
+    pertanyaan = "Kalimat matematika mana yang setara dengan kalimat pada gambar?"
     pilihan, jawaban = make_pilihan_teks(
         0, [benar] + salah, f"{seed_base(ind_id)}:{jenis}:{a}:{b}:{h}")
     return {
@@ -2491,17 +2798,18 @@ def build_pecahan_gambar_tulis(ind_id, jenis, no, combo):
         acuan  = f"satu dari {pb} bagian sama besar"
 
     if sumber == 'nama':
-        panduan = (f"Sebutkan kata '{nama}' kepada anak, lalu tampilkan {sajian} sebagai "
-                   f"pengingat. Minta anak menuliskan simbol pecahan dari kata yang didengarnya. "
-                   f"✅ Benar jika anak menulis {simbol}.")
+        pertanyaan = "Tuliskan lambang pecahan yang sesuai dengan nama pecahan yang ditampilkan."
+        panduan = (f"Tampilkan kata '{nama}' sebagai teks bersama {sajian}. "
+                   "Bila diperlukan, bacakan kata yang sama sambil teksnya tetap terlihat. "
+                   "Amati tulisan anak dan nilai sesuai rubrik.")
         rubrik = [
-            f"Anak menuliskan simbol {simbol} dari kata '{nama}' yang didengarnya",
+            f"Anak menuliskan simbol {simbol} berdasarkan kata '{nama}' yang terlihat pada teks",
             f"Anak menuliskan simbol dengan susunan yang benar (angka 1 di atas, {pb} di bawah)",
         ]
     else:
-        panduan = (f"Tampilkan {sajian}, tanpa menyebut namanya. "
-                   f"Minta anak menuliskan simbol pecahan yang sesuai dengan gambar. "
-                   f"✅ Benar jika anak menulis {simbol} ({nama}).")
+        pertanyaan = "Tuliskan lambang pecahan yang ditunjukkan oleh gambar."
+        panduan = (f"Tampilkan {sajian}, tanpa menyebut nama pecahannya. "
+                   "Amati tulisan anak dan nilai sesuai rubrik.")
         rubrik = [
             f"Anak mengenali bahwa gambar menunjukkan {acuan}, yaitu {nama}",
             f"Anak menuliskan simbol {simbol} dengan susunan yang benar (angka 1 di atas, {pb} di bawah)",
@@ -2511,6 +2819,7 @@ def build_pecahan_gambar_tulis(ind_id, jenis, no, combo):
         "bentuk": bentuk, "pembagi": pb, "benda": benda,
         "sumber": sumber, "wadah": wadah,
         "nama_fraksi": nama, "simbol": simbol,
+        "pertanyaan": pertanyaan,
         "panduan": panduan,
         "rubrik": rubrik,
     }
@@ -2546,16 +2855,15 @@ def build_bangun_susun(ind_id, jenis, no, combo):
         "bangun_hasil": hasil, "varian": varian, "orientasi": orientasi,
         "pertanyaan": pertanyaan,
         "pilihan": pilihan, "jawaban": jawaban,
-        "panduan": (f"Tampilkan {n} keping {komponen} ({varian}, tersusun {orientasi}) di satu sisi "
-                    f"dan bangun sasaran di sisi lain. {pertanyaan} Jawaban: {hasil}."),
+        "panduan": (f"Tampilkan {n} keping {komponen} ({varian}, tersusun {orientasi}) "
+                    "sesuai deskripsi gambar. Sampaikan pertanyaan yang tercantum pada soal."),
     }
 
 
 def build_bangun_bagi(ind_id, jenis, no, combo):
     bangun, n, hasil, varian, orientasi = combo
     lain = [b for b in _SEMUA_BANGUN if b != hasil][:2]
-    pertanyaan = (f"{bangun.capitalize()} ini dipotong menurut garis putus-putus menjadi {n} bagian "
-                  f"sama besar. Bangun apa setiap bagiannya?")
+    pertanyaan = "Bangun apa bentuk setiap bagian pada gambar?"
     pilihan, jawaban = make_pilihan_teks(
         0, [hasil] + lain,
         f"{seed_base(ind_id)}:{jenis}:{bangun}:{n}:{hasil}:{varian}:{orientasi}")
@@ -2573,12 +2881,17 @@ def build_bangun_bagi(ind_id, jenis, no, combo):
 def build_bangun_ruang_grid(ind_id, jenis, no, combo):
     bangun, posisi, susunan, jumlah = combo
     lain = [b for b in _CIRI_RUANG if b != bangun][:2]
+    semua_bangun = ['kubus', 'balok', 'kerucut', 'bola']
+    lainnya = [b for b in semua_bangun if b != bangun]
+    urutan_bangun = list(lainnya)
+    urutan_bangun.insert(max(0, min(posisi - 1, len(urutan_bangun))), bangun)
     pertanyaan = f"Bangun ke-{posisi} pada gambar berbentuk apa?"
     pilihan, jawaban = make_pilihan_teks(
         0, [bangun] + lain, f"{seed_base(ind_id)}:{jenis}:{bangun}:{posisi}:{susunan}")
     return {
         "id": soal_id(ind_id, jenis, no), "jenis": jenis, "no": no,
         "bangun": bangun, "posisi": posisi, "susunan": susunan, "jumlah": jumlah,
+        "urutan_bangun": urutan_bangun,
         "pertanyaan": pertanyaan,
         "pilihan": pilihan, "jawaban": jawaban,
         "panduan": (f"Tampilkan {jumlah} bangun ruang dalam susunan {susunan}; bangun ke-{posisi} "
@@ -2606,13 +2919,17 @@ def build_bangun_ruang_berlabel(ind_id, jenis, no, combo):
     bangun, aspek, varian = combo
     c = _CIRI_RUANG[bangun]
     if aspek == 'bentuk keseluruhan':
+        pertanyaan = "Apa nama bangun ruang ini? Jelaskan bentuk keseluruhannya."
         rubrik = [f"Anak menyebut nama bangun dengan benar: {bangun}",
                   f"Anak menyebut bentuk keseluruhannya, bukan hanya satu sisinya"]
     elif aspek == 'permukaan':
+        pertanyaan = (f"Berapa permukaan datar yang dimiliki bangun ini? "
+                      "Apakah bangun ini memiliki permukaan lengkung?")
         rubrik = [f"Anak menyebut jumlah permukaan datar: {c['datar']}",
                   f"Anak menyatakan ada atau tidaknya permukaan lengkung "
                   f"({'ada' if c['lengkung'] else 'tidak ada'})"]
     else:
+        pertanyaan = "Berapa rusuk dan titik sudut yang dimiliki bangun ruang ini?"
         rubrik = [f"Anak menyebut jumlah rusuk: {c['rusuk']}",
                   f"Anak menyebut jumlah titik sudut: {c['sudut']}"
                   + (f" dan adanya titik puncak" if c['puncak'] else "")]
@@ -2621,9 +2938,9 @@ def build_bangun_ruang_berlabel(ind_id, jenis, no, combo):
         "bangun": bangun, "aspek": aspek, "varian": varian,
         "permukaan_datar": c['datar'], "permukaan_lengkung": c['lengkung'],
         "rusuk": c['rusuk'], "titik_sudut": c['sudut'],
-        "panduan": (f"Tampilkan {bangun} ({varian}) dengan label pada permukaan, rusuk, dan titik sudut. "
-                    f"Minta anak mendeskripsikan {aspek} bangun itu. "
-                    f"✅ Anak menyebut ciri yang sesuai tanpa dibantu."),
+        "pertanyaan": pertanyaan,
+        "panduan": (f"Tampilkan {bangun} ({varian}) dengan permukaan, rusuk, dan titik sudut terlihat jelas. "
+                    "Catat deskripsi anak dan nilai sesuai rubrik."),
         "rubrik": rubrik,
     }
 
@@ -2641,7 +2958,7 @@ def build_bangun_ruang_ciri(ind_id, jenis, no, combo):
                      else ("punya satu titik puncak" if c['puncak'] else "tidak punya titik sudut")),
     }[unsur]
     lain = [b for b in _CIRI_RUANG if b != bangun][:2]
-    pertanyaan = f"Bangun ruang mana yang {frasa}?"
+    pertanyaan = "Bangun ruang mana yang memiliki ciri tertulis pada gambar?"
     pilihan, jawaban = make_pilihan_teks(
         0, [bangun] + lain, f"{seed_base(ind_id)}:{jenis}:{bangun}:{unsur}:{varian}")
     return {
@@ -2649,8 +2966,8 @@ def build_bangun_ruang_ciri(ind_id, jenis, no, combo):
         "bangun": bangun, "unsur": unsur, "ciri": frasa, "varian": varian,
         "pertanyaan": pertanyaan,
         "pilihan": pilihan, "jawaban": jawaban,
-        "panduan": (f"Bacakan ciri '{frasa}', lalu tampilkan ketiga ilustrasi bangun ruang sebagai pilihan. "
-                    f"{pertanyaan} Jawaban: {bangun}."),
+        "panduan": ("Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. "
+                    "Sampaikan pertanyaan yang tercantum pada soal."),
     }
 
 
@@ -2659,15 +2976,17 @@ def build_bangun_ruang_detail(ind_id, jenis, no, combo):
     c = _CIRI_RUANG[bangun]
     nilai = {'permukaan datar': c['datar'], 'permukaan lengkung': c['lengkung'],
              'rusuk': c['rusuk'], 'titik sudut': c['sudut']}[unsur]
+    pertanyaan = (f"Apakah {bangun} memiliki {unsur}? Tunjukkan alasanmu pada gambar."
+                  if nilai == 0 else
+                  f"Berapa {unsur} yang dimiliki {bangun}? Tunjukkan bagian-bagiannya pada gambar.")
     return {
         "id": soal_id(ind_id, jenis, no), "jenis": jenis, "no": no,
         "bangun": bangun, "unsur": unsur, "nilai": nilai, "varian": varian,
         "bentuk_sisi": c['bentuk_sisi'],
+        "pertanyaan": pertanyaan,
         "panduan": (f"Tampilkan {bangun} ({varian}) dengan permukaan diberi arsir sesuai jenisnya, "
                     f"titik sudut ditandai titik, dan rusuk digaris tebal. "
-                    f"Minta anak menyatakan banyaknya {unsur}. "
-                    + (f"✅ Anak menjawab bahwa {bangun} tidak punya {unsur}."
-                       if nilai == 0 else f"✅ Anak menjawab {nilai}.")),
+                    "Amati respons dan penunjukan anak, lalu nilai sesuai rubrik."),
         "rubrik": (
             [f"Anak menyatakan bahwa {bangun} tidak punya {unsur}",
              f"Anak menunjukkan alasannya pada gambar, bukan hanya menjawab 'tidak ada'"]
@@ -2700,9 +3019,9 @@ def build_posisi_relatif(ind_id, jenis, no, combo):
     return {
         "id": soal_id(ind_id, jenis, no), "jenis": jenis, "no": no,
         "benda": benda, "acuan": acuan, "relasi": relasi, "jumlah_benda": jumlah,
+        "pertanyaan": f"Di mana posisi {benda} terhadap {acuan}?",
         "panduan": (f"Tampilkan ilustrasi ruangan dengan {jumlah} benda; letakkan {benda} "
-                    f"{relasi} {acuan}. Tanyakan: 'Di mana posisi {benda} terhadap {acuan}?' "
-                    f"✅ Anak menjawab '{relasi} {acuan}'."),
+                    f"{relasi} {acuan}. Catat jawaban anak dan nilai sesuai rubrik."),
         "rubrik": [
             f"Anak menyatakan posisi {benda} dengan kata yang tepat: {relasi}",
             f"Anak menyebut {acuan} sebagai acuan posisinya, bukan benda lain",
@@ -2710,7 +3029,10 @@ def build_posisi_relatif(ind_id, jenis, no, combo):
     }
 
 
-_KOLOM = ['A', 'B', 'C', 'D', 'E']
+_PENANDA_LOKASI = [
+    'pohon', 'rumah', 'taman', 'sekolah', 'kolam', 'lapangan',
+    'perpustakaan', 'ayunan', 'kebun', 'halte', 'kantin', 'air mancur',
+]
 
 def build_denah_grid(ind_id, jenis, no, combo):
     n, kol, bar, urut = combo
@@ -2720,27 +3042,32 @@ def build_denah_grid(ind_id, jenis, no, combo):
         elif a == 'kiri': c -= 1
         elif a == 'atas': r -= 1
         else:             r += 1
-    awal   = f"{_KOLOM[kol]}{bar + 1}"
-    akhir  = f"{_KOLOM[c]}{r + 1}"
+    awal_sel = bar * n + kol
+    akhir_sel = r * n + c
     langkah = ', '.join(f"satu kotak ke {a}" for a in urut)
-    salah = []
-    for dc, dr in ((1, 0), (0, 1), (-1, 0), (0, -1), (1, 1), (-1, -1), (2, 0), (0, 2)):
-        cc, rr = c + dc, r + dr
-        kotak = f"{_KOLOM[cc]}{rr + 1}" if 0 <= cc < n and 0 <= rr < n else None
-        if kotak and kotak != akhir and kotak != awal and kotak not in salah:
-            salah.append(kotak)
-        if len(salah) == 2:
-            break
-    pertanyaan = f"Mulai dari kotak {awal}, berjalan {langkah}. Berhenti di kotak mana?"
+    rng = random.Random(int(hashlib.md5(
+        f"{seed_base(ind_id)}:{jenis}:landmark:{n}:{kol}:{bar}:{'-'.join(urut)}".encode()
+    ).hexdigest(), 16) % 2**32)
+    lokasi = rng.sample(_PENANDA_LOKASI, 3)
+    lokasi_benar = lokasi[0]
+    sel_bebas = [i for i in range(n * n) if i not in (awal_sel, akhir_sel)]
+    rng.shuffle(sel_bebas)
+    posisi_penanda = [
+        {"lokasi": lokasi_benar, "sel": akhir_sel},
+        {"lokasi": lokasi[1], "sel": sel_bebas[0]},
+        {"lokasi": lokasi[2], "sel": sel_bebas[1]},
+    ]
+    pertanyaan = f"Mulai dari bintang. Bergerak {langkah}. Ikon tempat apa yang dicapai?"
     pilihan, jawaban = make_pilihan_teks(
-        0, [akhir] + salah, f"{seed_base(ind_id)}:{jenis}:{awal}:{'-'.join(urut)}")
+        0, lokasi, f"{seed_base(ind_id)}:{jenis}:{awal_sel}:{'-'.join(urut)}")
     return {
         "id": soal_id(ind_id, jenis, no), "jenis": jenis, "no": no,
-        "ukuran": f"{n}x{n}", "awal": awal, "akhir": akhir, "arah": list(urut),
+        "ukuran": f"{n}x{n}", "awal_sel": awal_sel, "tujuan": lokasi_benar,
+        "penanda_lokasi": posisi_penanda, "arah": list(urut),
         "pertanyaan": pertanyaan,
         "pilihan": pilihan, "jawaban": jawaban,
-        "panduan": (f"Tampilkan petak {n}×{n} dengan kotak {awal} ditandai sebagai titik mulai. "
-                    f"{pertanyaan} Jawaban: {akhir}."),
+        "panduan": (f"Tampilkan petak {n}×{n} tanpa label baris-kolom. Tandai titik mulai dengan bintang "
+                    f"dan tampilkan ikon tempat di petak yang ditentukan. {pertanyaan} Jawaban: {lokasi_benar}."),
     }
 
 
@@ -2756,8 +3083,7 @@ def build_durasi_aktivitas(ind_id, jenis, no, combo):
             dur_b += faktor
         benar = f"{akt_a.capitalize()} lebih lama" if dur_a > dur_b else f"{akt_b.capitalize()} lebih lama"
     opts = [f"{akt_a.capitalize()} lebih lama", f"{akt_b.capitalize()} lebih lama", "Sama lama"]
-    pertanyaan = (f"{akt_a.capitalize()} berlangsung {dur_a} menit dan {akt_b} berlangsung "
-                  f"{dur_b} menit. Mana yang lebih lama?")
+    pertanyaan = "Aktivitas mana yang berlangsung lebih lama berdasarkan gambar?"
     pilihan, jawaban = make_pilihan_teks(
         opts.index(benar), opts, f"{seed_base(ind_id)}:{jenis}:{akt_a}:{akt_b}:{dur_a}:{dur_b}")
     return {
@@ -2826,14 +3152,19 @@ def build_data_tabel(ind_id, jenis, no, combo, mode):
     kategori, jml = combo
     pasang = list(zip(kategori, jml))
     simbol = "turus (IIII dicoret untuk lima)" if mode == 'turus' else "satu gambar untuk satu benda"
+    pertanyaan = ("Sajikan data pada tabel dalam bentuk turus. Kelompokkan setiap lima turus "
+                  "dengan satu garis menyilang." if mode == 'turus' else
+                  "Sajikan data pada tabel dalam bentuk piktogram. Gunakan satu gambar "
+                  "untuk mewakili satu benda.")
     return {
         "id": soal_id(ind_id, jenis, no), "jenis": jenis, "no": no,
         "mode": mode, "kategori": list(kategori), "jumlah": list(jml),
         "total": sum(jml),
+        "pertanyaan": pertanyaan,
         "panduan": (f"Tampilkan tabel data dua kolom: "
                     + "; ".join(f"{k} = {v}" for k, v in pasang)
-                    + f". Minta anak menyajikannya sebagai {mode} memakai {simbol}. "
-                    f"✅ Setiap kategori tergambar sesuai jumlahnya."),
+                    + f". Contoh cara mencatat: {simbol}. Pastikan ruang jawaban pada halaman "
+                    "cukup untuk setiap kategori. Amati penyajian anak dan nilai sesuai rubrik."),
         "rubrik": [
             f"Anak membuat {mode} untuk seluruh {len(kategori)} kategori tanpa ada yang terlewat",
             f"Banyaknya tanda pada setiap kategori sesuai datanya ("
@@ -2906,7 +3237,11 @@ def _penjelasan_pgt(soal, st, operasi):
         return (f"Cara mudah menghitung pengurangan adalah dengan gambar: "
                 f"gambar semua {benda}, lalu silang sebanyak yang diambil. "
                 f"Ada {jml} {benda}, kita coret {coret}—benda yang tidak tercoret itulah sisanya.")
-    if st in ('teks_cerita', 'teks_cerita_tulis', 'teks_cerita_nonrutin'):
+    if st == 'teks_cerita_nonrutin':
+        return ("Masalah ini memiliki dua perubahan. Catat jumlah awal, lalu "
+                "perhatikan apa yang bertambah dan apa yang diberikan. Susun "
+                "langkah sesuai urutan cerita, kemudian periksa jumlah akhirnya.")
+    if st in ('teks_cerita', 'teks_cerita_tulis'):
         op = soal.get('operasi', operasi)
         if op == 'penj':
             return (f"Soal cerita penjumlahan menceritakan situasi di mana ada sesuatu yang bertambah—"
@@ -3016,6 +3351,10 @@ def _penjelasan_pgt(soal, st, operasi):
         return (f"Mengurutkan bilangan artinya menyusunnya dari terkecil ke terbesar atau sebaliknya. "
                 f"Bandingkan setiap pasang bilangan untuk menentukan mana yang lebih kecil. "
                 f"Coba urutkan bilangan-bilangan ini dengan benar.")
+    if st == 'kalimat_kotak':
+        return (f"Kotak kosong mewakili tepat satu bilangan yang belum diketahui. Gunakan hubungan "
+                f"penjumlahan atau pengurangan pada cerita untuk menemukan bilangan yang membuat "
+                f"kalimat matematika itu benar.")
     if st == 'perbandingan':
         bl = soal.get('benda_kiri', 'kiri')
         br = soal.get('benda_kanan', 'kanan')
@@ -3055,9 +3394,9 @@ def _penjelasan_pgt(soal, st, operasi):
                 f"Benda yang sama bisa disebut 'di kiri' atau 'di kanan' tergantung acuannya. "
                 f"Tentukan dulu acuannya, baru sebutkan posisinya.")
     if st == 'denah_grid':
-        return (f"Pada petak, setiap kotak punya nama dari huruf kolom dan angka barisnya. "
-                f"Melangkah ke kanan mengubah hurufnya, melangkah ke atas atau bawah mengubah angkanya. "
-                f"Ikuti petunjuknya satu langkah demi satu langkah, jangan dilompati.")
+        return (f"Petak membantu kita melihat perpindahan. Mulailah dari tanda bintang, lalu ikuti setiap "
+                f"petunjuk arah satu petak demi satu petak. Perhatikan ikon tempat untuk mengetahui "
+                f"lokasi akhir; huruf atau nomor koordinat tidak diperlukan.")
     if st == 'durasi_aktivitas':
         return (f"Lama suatu kegiatan diukur dengan satuan waktu seperti menit. "
                 f"Semakin besar angka menitnya, semakin lama kegiatan itu berlangsung. "
@@ -3134,7 +3473,12 @@ def _penerapan_nyata_pyn(soal, st, operasi):
         return (f"Model coretan membantu kita 'melihat' pengurangan. "
                 f"Nanti kamu akan bisa menghitung pengurangan di kepala tanpa perlu menggambar—"
                 f"ini disebut hitung mental. Latihan terus agar semakin mahir!")
-    if st in ('teks_cerita', 'teks_cerita_tulis', 'teks_cerita_nonrutin'):
+    if st == 'teks_cerita_nonrutin':
+        return ("Masalah dua langkah dapat diselesaikan dengan mengikuti perubahan "
+                "secara berurutan. Tandai jumlah awal, tambahkan benda yang "
+                "didapatkan, lalu kurangi benda yang diberikan. Strategi yang "
+                "kamu susun membantu memeriksa bahwa hasilnya sesuai cerita.")
+    if st in ('teks_cerita', 'teks_cerita_tulis'):
         return (f"Matematika ada di mana-mana dalam cerita kehidupan! "
                 f"Ketika menghitung uang jajan, menghitung teman yang datang, atau berbagi makanan—"
                 f"kamu sedang menggunakan operasi hitung. "
@@ -3252,9 +3596,9 @@ def _penerapan_nyata_pyn(soal, st, operasi):
                 f"menyebutkan letak barang yang dicari ibu, atau membaca peta. "
                 f"Pilot dan nahkoda pun bekerja dengan acuan posisi yang jelas.")
     if st == 'denah_grid':
-        return (f"Petak berkoordinat dipakai pada peta, papan catur, dan permainan kapal perang. "
-                f"Aplikasi penunjuk jalan di ponsel bekerja dengan gagasan yang sama: "
-                f"posisi dinyatakan dengan dua angka, lalu rute dihitung langkah demi langkah!")
+        return (f"Petunjuk arah dan langkah dipakai saat membaca denah sederhana, mengikuti peta taman, "
+                f"atau mencari tempat di lingkungan sekitar. Kita mulai dari satu lokasi, lalu mengikuti "
+                f"arah dengan teliti sampai tiba di tujuan.")
     if st == 'durasi_aktivitas':
         return (f"Membandingkan lama kegiatan menolongmu mengatur hari: mana yang dikerjakan dulu, "
                 f"cukupkah waktu sebelum berangkat sekolah. "
@@ -3296,11 +3640,12 @@ _STIMULUS_TYPE = {
     'kalimat_kotak':     'Kalimat matematika',
     'pecahan_benda':     'Gambar',
     'pecahan_kumpulan':  'Gambar',
+    'pecahan_gambar_tulis': 'Kombinasi',
     'pola_visual':       'Gambar',
     'pola_salin':        'Gambar',
     'pola_lanjut':       'Gambar',
     'pola_lengkap':      'Gambar',
-    'pola_buat':         'Gambar',
+    'pola_buat':         'Kombinasi',
     'atribut_pola':      'Gambar',
     'sortir_atribut':    'Gambar',
     'atribut_lanjut':    'Gambar',
@@ -3342,8 +3687,7 @@ def _deskripsi_gambar(soal, st):
             'sebaris':   "tersusun sebaris rapat dengan jarak sama",
             'acak':      "tersebar acak tanpa pola, tidak bertumpang tindih",
         }.get(susunan, f"dalam pola {pola}")
-        return (f"Ilustrasi kumpulan kecil: {n} {benda} {tata}; "
-                f"ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan.")
+        return f"Ilustrasi kumpulan kecil: {n} {benda} {tata}; setiap benda tampak utuh dan tidak bertumpang tindih."
     if st == 'perbandingan':
         bl = soal.get('benda_kiri', '')
         nl = soal.get('n_kiri', '')
@@ -3366,22 +3710,26 @@ def _deskripsi_gambar(soal, st):
         if soal.get('arah_baca') == 'lambang_ke_nama':
             if sajian == 'dalam kalimat':
                 return (f"Kalimat bergambar: 'Ada {n} benda di meja' ditulis besar, "
-                        f"lambang bilangan {n} dicetak tebal; anak menuliskan nama bilangannya.")
+                        f"lambang bilangan {n} dicetak tebal.")
+            if sajian == 'balon kata':
+                return (f"Balon kata bergambar berisi lambang bilangan '{n}' yang dicetak tebal; "
+                        "terdapat area jawaban kosong di bawahnya.")
             return (f"Kartu lambang bilangan: angka '{n}' ditulis tebal di kartu "
-                    f"horizontal; anak menuliskan nama bilangannya.")
-        if sajian == 'dibacakan':
-            # Nama bilangan dibacakan, jadi gambar tidak boleh memuat tulisannya.
-            return (f"Area jawaban kosong bergaris untuk anak menuliskan lambang "
-                    f"bilangan; nama bilangan '{nama}' dibacakan orang tua dan "
-                    f"tidak ditampilkan sebagai tulisan.")
+                    f"horizontal.")
+        if sajian == 'balon kata':
+            return (f"Balon kata bergambar berisi nama bilangan '{nama}' yang dicetak tebal; "
+                    "terdapat area jawaban kosong di bawahnya.")
         if sajian == 'dalam kalimat':
             return (f"Kalimat bergambar: 'Ibu membeli {nama} buah jeruk' ditulis besar "
                     f"dengan kata '{nama}' dicetak tebal; tersedia area kosong "
-                    f"untuk anak menuliskan lambangnya.")
+                    f"untuk jawaban.")
         return (f"Kartu nama bilangan: kata '{nama}' ditulis tebal di kartu "
-                f"horizontal; anak menuliskan lambangnya.")
+                f"horizontal; terdapat area jawaban kosong di bawahnya.")
     if st == 'kumpulan_kartu':
-        return f"Ilustrasi kumpulan benda + kartu angka: gambar {n} {benda} di kiri; tiga kartu angka sebagai pilihan di kanan (a/b/c)."
+        pilihan = soal.get('pilihan', {})
+        isi_pilihan = '; '.join(f"{label}: {angka}" for label, angka in pilihan.items())
+        return (f"Ilustrasi kumpulan {n} {benda} di kiri. Di kanan, tampilkan tiga kartu angka "
+                f"berlabel a, b, dan c dengan isi: {isi_pilihan}.")
     if st == 'kartu_angka_tersebar':
         kartu = soal.get('kartu', [])
         return f"Kartu angka tersebar: {len(kartu)} kartu angka ({kartu}) berbentuk persegi panjang tersebar acak dalam satu area; angka ditulis tebal di tengah kartu."
@@ -3398,7 +3746,7 @@ def _deskripsi_gambar(soal, st):
             return (f"{len(bagian)} kelompok blok terpisah berisi "
                     f"{', '.join(str(b) for b in bagian)} blok, masing-masing "
                     f"dalam kotak bergaris sendiri dan berwarna berbeda; "
-                    f"anak menggabungkan seluruh blok untuk menentukan bilangannya.")
+                    f"seluruh kelompok tampak utuh dan terpisah satu sama lain.")
         p = soal.get('puluhan', 0)
         s = soal.get('satuan', 0)
         return f"Diagram blok nilai tempat: {p} batang puluhan dan {s} kubus satuan tersusun rapi; label 'Puluhan' dan 'Satuan' di bawah."
@@ -3427,7 +3775,15 @@ def _deskripsi_gambar(soal, st):
         return f"Kumpulan benda dengan benda dicoret: {a} {bl}; {b} benda diberi tanda silang merah; benda tersisa terlihat jelas."
     if st == 'kalimat_nb_operasi':
         kalimat = soal.get('kalimat', f"{a} + {b} = ___")
-        return f"Kalimat matematika '{kalimat}' di atas; diagram number bond terkait di bawah menunjukkan dekomposisi bilangan."
+        if soal.get('operasi') == 'kur':
+            return (f"Kalimat matematika '{kalimat}' ditulis di bagian atas. Di bawahnya, "
+                    f"diagram number bond menampilkan bilangan utuh {soal.get('nb_a', a)} "
+                    f"pada lingkaran atas, bagian {soal.get('nb_b', b)} pada lingkaran kiri, "
+                    "dan lingkaran kanan kosong; tanpa angka hasil pengurangan.")
+        return (f"Kalimat matematika '{kalimat}' ditulis di bagian atas. Di bawahnya, "
+                f"diagram number bond menampilkan bagian {soal.get('nb_a', a)} dan "
+                f"{soal.get('nb_b', b)} pada dua lingkaran bawah serta lingkaran total "
+                "atas kosong; tanpa angka hasil penjumlahan.")
     if st == 'kumpulan_coret':
         jml   = soal.get('jumlah_awal', '')
         coret = soal.get('jumlah_coret', '')
@@ -3435,9 +3791,21 @@ def _deskripsi_gambar(soal, st):
     if st in ('teks_cerita', 'teks_cerita_tulis', 'teks_cerita_nonrutin'):
         tokoh = soal.get('tokoh', '')
         teks  = soal.get('teks', '')
-        return f"Teks cerita: '{teks[:80]}...' dalam font 16–18pt; ilustrasi kecil konteks ({tokoh} dengan {benda}) di sudut; tidak mengandung angka jawaban."
+        if st == 'teks_cerita_tulis':
+            return (f"Stimulus teks cerita: '{teks}' ditampilkan utuh dalam font 16–18pt; "
+                    "tanpa pertanyaan, ekspresi matematika, atau ilustrasi konteks tambahan.")
+        if soal.get('stimulus') == 'Teks cerita':
+            return (f"Teks cerita lengkap: '{teks}' ditampilkan utuh dalam font 16–18pt; "
+                    "tanpa ilustrasi atau teks tambahan.")
+        return (f"Teks cerita lengkap: '{teks}' ditampilkan utuh dalam font 16–18pt; "
+                f"disertai ilustrasi kecil {tokoh} dalam konteks cerita tanpa menampilkan "
+                "jumlah benda yang disebutkan; tanpa teks tambahan.")
     if st == 'kalimat_kotak':
         teks = soal.get('teks', '')
+        cerita = soal.get('cerita')
+        if cerita:
+            return (f"Teks cerita '{cerita}' ditampilkan di atas kalimat matematika dengan satu kotak kosong: "
+                    f"'{teks}'. Kotak kosong mencolok sebagai tempat jawaban.")
         return f"Kalimat matematika dengan kotak kosong: '{teks}' ditulis besar; kotak kosong mencolok sebagai tempat jawaban."
     if st == 'pecahan_benda':
         bentuk   = soal.get('bentuk', 'bulat')
@@ -3469,25 +3837,29 @@ def _deskripsi_gambar(soal, st):
                        else f"deret {wujud} yang berulang")
 
         if st == 'pola_buat':
-            # Polanya justru tidak boleh tampak: anak harus menghasilkannya
-            # sendiri dari aturan yang dibacakan.
+            # Polanya tidak boleh tampak; aturan disajikan sebagai teks dan
+            # bahan/area susun sebagai gambar agar stimulus tetap teks+gambar.
             tersedia = ', '.join(soal.get('unsur_tersedia', []))
+            aturan = soal.get('aturan', '')
             wadah = (f"{soal.get('jumlah_kelompok') or 3} area kelompok kosong yang "
                      f"dipisahkan garis, berurutan dari yang terkecil" if bertumbuh
                      else f"{soal.get('panjang_target', 6)} posisi kosong berderet")
-            return (f"Kotak bahan berisi {wujud} yang tersedia ({tersedia}) di sisi kiri "
-                    f"atau bawah, dan {wadah} di sisi lain untuk anak menyusun sendiri; "
-                    f"pola yang diharapkan TIDAK ditampilkan, hanya aturannya yang "
-                    f"dibacakan orang tua.")
+            return (f"Teks aturan pola '{aturan}' ditampilkan pada kotak instruksi yang "
+                    f"terbaca jelas; kotak bahan berisi {wujud} yang tersedia ({tersedia}) di sisi kiri "
+                    f"atau bawah, dan {wadah} kosong di sisi lain; "
+                    "pola yang diharapkan TIDAK ditampilkan.")
 
         if st in ('pola_visual', 'pola_salin'):
             # Yang dinilai adalah ketepatan menyusun, jadi contoh satu unit
             # berada di atas dan tiga susunan lengkap berjajar sebagai pilihan.
-            return (f"Contoh satu unit pola berupa {wujud} di bagian atas "
-                    f"('{soal.get('contoh_pola', '')}'), diberi label \"contoh\"; "
-                    f"di bawahnya tiga susunan lengkap berupa {bentuk_pola}, "
-                    f"berjajar sebagai pilihan a, b, dan c dengan panjang yang sama; "
-                    f"tidak ada posisi yang dikosongkan.")
+            pilihan = soal.get('pilihan', {})
+            isi_pilihan = '; '.join(
+                f"{label}: {urutan}" for label, urutan in pilihan.items())
+            return (f"Contoh satu unit pola berupa {wujud} dengan urutan "
+                    f"'{soal.get('contoh_pola', '')}' di bagian atas, diberi label \"contoh\". "
+                    f"Di bawahnya tampil tiga susunan lengkap berupa {bentuk_pola}, "
+                    f"masing-masing sesuai urutan berikut: {isi_pilihan}. "
+                    "Beri label a, b, dan c sesuai urutan tersebut; tidak ada posisi yang dikosongkan.")
 
         pola = soal.get('pola', '')
         if st in ('pola_lanjut', 'atribut_lanjut'):
@@ -3496,8 +3868,8 @@ def _deskripsi_gambar(soal, st):
                        if bertumbuh else
                        "1–2 unit pola lengkap ditampilkan; satu posisi terakhir "
                        "kosong (kotak tanda tanya)."))
-        return (f"Pola berupa {bentuk_pola}: '{pola}', ditampilkan utuh tanpa posisi "
-                f"maupun kelompok yang dikosongkan; anak menjelaskan aturan polanya.")
+        return (f"Pola berupa {bentuk_pola}: urutan lengkap '{pola}', ditampilkan tanpa "
+                f"posisi maupun kelompok yang dikosongkan.")
     if st == 'sortir_atribut':
         kategori = soal.get('kategori', [])
         bd       = soal.get('benda', 'benda')
@@ -3505,7 +3877,7 @@ def _deskripsi_gambar(soal, st):
         target   = kategori[0] if kategori else ''
         return (f"Kumpulan {bd} campuran dengan atribut {', '.join(kategori)} tersebar acak di area atas; "
                 f"{len(kategori)} kotak kelompok berlabel {', '.join(kategori)} berjajar di bawahnya; "
-                f"satu {bd} {frasa} {target} ditandai untuk ditempatkan.")
+                    f"satu {bd} {frasa} {target} diberi penanda khusus.")
     if st == 'neraca_seimbang':
         nk = soal.get('nilai_kiri', '')
         nkn = soal.get('nilai_kanan', '')
@@ -3515,7 +3887,16 @@ def _deskripsi_gambar(soal, st):
     if st == 'neraca_operasi':
         kiri  = soal.get('kiri', '')
         kanan = soal.get('kanan', '')
-        return f"Diagram neraca: sisi kiri berisi ekspresi '{kiri}'; sisi kanan berisi '{kanan}'; kemiringan neraca sesuai setara/tidak setara."
+        kiri_nilai = soal.get('hasil', 0)
+        kanan_nilai = soal.get('kanan', 0)
+        if kiri_nilai == kanan_nilai:
+            kemiringan = "lengan neraca horizontal"
+        elif kiri_nilai > kanan_nilai:
+            kemiringan = "lengan neraca turun ke sisi kiri"
+        else:
+            kemiringan = "lengan neraca turun ke sisi kanan"
+        return (f"Diagram neraca dengan ekspresi '{kiri}' di sisi kiri dan '{kanan}' di sisi kanan; "
+                f"{kemiringan}.")
     if st == 'bangun_datar_grid':
         bangun = soal.get('bangun', [])
         return f"Grid bangun datar: {', '.join(bangun) if bangun else '4 bangun berbeda'} dalam susunan 2×2; masing-masing berwarna solid berbeda."
@@ -3530,8 +3911,7 @@ def _deskripsi_gambar(soal, st):
         if sisi == 0:
             # Bangun berbatas lengkung tidak punya sisi maupun sudut untuk dilabeli.
             return (f"Bangun datar tunggal: gambar {bangun} varian {orient}, batas "
-                    f"lengkungnya tegas tanpa label sisi atau simbol sudut; "
-                    f"ciri yang ditanyakan: {ciri}.")
+                    f"lengkungnya tegas tanpa label sisi atau simbol sudut.")
         tanda = {
             'bentuk':      "seluruh bangun tampak utuh tanpa penekanan pada bagian tertentu",
             'sisi':        "setiap sisi diberi huruf label dan ditebalkan",
@@ -3541,7 +3921,7 @@ def _deskripsi_gambar(soal, st):
             'batas':        "seluruh tepi ditebalkan agar terlihat lurus seluruhnya",
         }.get(ciri, "sisi dan sudut diberi label")
         return (f"Bangun datar tunggal berlabel: gambar {bangun} varian {orient} "
-                f"dengan {sisi} sisi; {tanda}; ciri yang ditanyakan: {ciri}.")
+                f"dengan {sisi} sisi; {tanda}.")
     if st == 'perbandingan_panjang':
         ba = soal.get('benda_a', '')
         bb = soal.get('benda_b', '')
@@ -3553,9 +3933,20 @@ def _deskripsi_gambar(soal, st):
                 f"{soal.get('satuan', '')} tersusun rapat di sepanjangnya dari ujung ke ujung; "
                 f"setiap satuan terhitung jelas.")
     if st == 'pengukuran_cara':
-        return (f"Tiga susunan pengukuran {benda} dengan {soal.get('satuan', '')} berjajar: satu "
-                f"susunan rapat dari ujung ke ujung dan dua susunan keliru sebagai pembanding; "
-                f"anak memilih susunan yang benar.")
+        pembanding = soal.get('cara_pembanding', [])
+        cara_benar = soal.get('cara_benar', 'disusun rapat dari ujung ke ujung tanpa celah')
+        pilihan = soal.get('pilihan')
+        if isinstance(pilihan, dict):
+            susunan = '; '.join(
+                f"{label}: '{cara}'" for label, cara in pilihan.items())
+        else:
+            opsi = [cara_benar] + list(pembanding)
+            susunan = '; '.join(
+                f"{label}: '{cara}'" for label, cara in zip(('a', 'b', 'c'), opsi))
+        return (f"Tiga panel berlabel a, b, dan c. Setiap panel menampilkan {benda} dan "
+                f"{soal.get('n_satuan', '')} {soal.get('satuan', '')} sebagai satuan ukur. "
+                f"Tampilkan susunan pada setiap panel sesuai labelnya: {susunan}. "
+                "Jangan memberi tanda yang menunjukkan panel mana yang benar.")
     if st == 'pengukuran_acuan':
         return (f"Tiga benda sejajar: {soal.get('benda_a', '')} terukur "
                 f"{soal.get('n_satuan_a', '')} {soal.get('acuan', '')} dan "
@@ -3569,7 +3960,7 @@ def _deskripsi_gambar(soal, st):
     if st in ('perkiraan_panjang', 'perkiraan_berat'):
         return (f"Dua gambar berdampingan: {benda} di satu sisi dan satu "
                 f"{soal.get('satuan', '')} sebagai acuan di sisi lain; satuan acuan hanya satu buah "
-                f"sehingga anak memperkirakan, bukan menghitung susunan lengkap.")
+                f"yang tampak; tidak ada deretan satuan pengukur lengkap.")
     if st == 'neraca_miring':
         ba = soal.get('benda_a', '')
         bb = soal.get('benda_b', '')
@@ -3581,20 +3972,24 @@ def _deskripsi_gambar(soal, st):
         acu = soal.get('acuan', '')
         return f"Dua neraca terpisah berdampingan: neraca 1 ({ba} vs {acu}), neraca 2 ({bb} vs {acu}); acuan {acu} identik di kedua neraca."
     if st == 'teks_pecahan':
-        tokoh   = soal.get('tokoh', '')
+        teks    = soal.get('teks', '')
         n_total = soal.get('n_total', '')
         pembagi = soal.get('pembagi', 2)
-        return f"Teks cerita pecahan: '{tokoh} punya {n_total} {benda}...' dengan ilustrasi {n_total} {benda} dibagi ke {pembagi} kelompok."
+        return (f"Teks cerita pecahan lengkap: '{teks}' ditampilkan utuh; "
+                f"di bawahnya ilustrasi {n_total} {benda} terbagi rata ke dalam "
+                f"{pembagi} kelompok yang batasnya terlihat jelas; tanpa teks tambahan.")
     if st == 'perbandingan_angka':
         aa = soal.get('a', '')
         bb = soal.get('b', '')
         return f"Dua kartu angka berdampingan: '{aa}' di kiri dan '{bb}' di kanan; kotak simbol kosong (>, <, atau =) di tengah sebagai jawaban."
     if st == 'urutan_angka':
         angka = soal.get('angka', [])
-        return f"Kartu angka tersebar: {len(angka)} kartu ({angka}) tersebar acak; anak mengurutkan dari {'terkecil' if soal.get('arah') == 'naik' else 'terbesar'}."
+        return f"Kartu angka tersebar: {len(angka)} kartu ({angka}) berbentuk persegi panjang dan tersebar acak; angka dicetak jelas di tengah setiap kartu."
     if st == 'kalimat_bersesuaian':
+        pilihan = soal.get('pilihan', {})
+        isi_pilihan = '; '.join(f"{label}: {kalimat}" for label, kalimat in pilihan.items())
         return (f"Kalimat matematika '{soal.get('kalimat', '')}' ditulis besar di bagian atas; "
-                f"tiga kalimat matematika lain berjajar di bawahnya sebagai pilihan a, b, dan c.")
+                f"di bawahnya tampil pilihan kalimat matematika berlabel a, b, dan c: {isi_pilihan}.")
     if st == 'pecahan_gambar_tulis':
         bd  = soal.get('benda', 'benda')
         pb  = soal.get('pembagi', 2)
@@ -3607,64 +4002,96 @@ def _deskripsi_gambar(soal, st):
                       f"{pb} bagian sama besar dengan garis pemisah tegas; "
                       f"satu bagian diarsir mencolok")
         if soal.get('sumber') == 'nama':
-            # Nama pecahannya yang diberikan, jadi gambar hanya pengingat dan
-            # namanya tidak boleh tertulis di gambar.
-            return (f"{sajian}; nama pecahan '{soal.get('nama_fraksi', '')}' "
-                    f"dibacakan orang tua dan tidak ditulis pada gambar; "
-                    f"tersedia ruang kosong untuk anak menuliskan simbol.")
+            return (f"{sajian}; teks nama pecahan "
+                    f"'{soal.get('nama_fraksi', '')}' ditampilkan dengan jelas pada gambar; "
+                    "tersedia ruang jawaban kosong.")
         return (f"{sajian}; tanpa tulisan nama pecahan; tersedia ruang kosong "
-                f"untuk anak menuliskan simbol.")
+                f"untuk jawaban.")
     if st == 'bangun_koleksi':
         return (f"Koleksi {soal.get('jumlah', 8)} bangun datar beragam jenis, ukuran, dan orientasi "
                 f"tersebar acak dalam satu area; {soal.get('n_target', '')} di antaranya "
                 f"{soal.get('kriteria', '')}.")
     if st == 'bangun_susun':
         return (f"{soal.get('jumlah_komponen', 2)} keping {soal.get('bangun_komponen', '')} "
-                f"({soal.get('varian', '')}) berjajar di sisi kiri; satu bangun sasaran berbentuk "
-                f"{soal.get('bangun_hasil', '')} digambar bergaris putus-putus di sisi kanan.")
+                f"({soal.get('varian', '')}) berorientasi {soal.get('orientasi', '')}; keping "
+                f"ditampilkan terpisah tetapi dapat disatukan tepat pada sisi-sisinya untuk "
+                f"membentuk {soal.get('bangun_hasil', '')}. Jangan "
+                "menampilkan gabungan, garis bentuk sasaran, atau label nama hasilnya.")
     if st == 'bangun_bagi':
         return (f"Satu {soal.get('bangun_awal', '')} ({soal.get('varian', '')}) berukuran besar; "
                 f"garis putus-putus di dalamnya membaginya menjadi "
                 f"{soal.get('jumlah_bagian', 2)} bagian sama besar berbentuk "
                 f"{soal.get('bangun_hasil', '')}.")
     if st == 'bangun_ruang_grid':
-        return (f"{soal.get('jumlah', 4)} bangun ruang dalam susunan {soal.get('susunan', '2x2')} "
-                f"dengan perspektif 3D sederhana dan nomor urut di bawah setiap bangun; "
-                f"bangun ke-{soal.get('posisi', 1)} adalah {soal.get('bangun', '')}.")
+        posisi = soal.get('posisi', 1)
+        urutan = soal.get('urutan_bangun')
+        if not urutan:
+            bangun = soal.get('bangun', '')
+            lainnya = [b for b in ('kubus', 'balok', 'kerucut', 'bola') if b != bangun]
+            urutan = list(lainnya)
+            urutan.insert(max(0, min(posisi - 1, 3)), bangun)
+        rincian = '; '.join(f"nomor {i}: {b}" for i, b in enumerate(urutan, 1))
+        return (f"{soal.get('jumlah', 4)} bangun ruang dalam susunan {soal.get('susunan', '2x2')}, "
+                f"berperspektif 3D sederhana dan bernomor urut dari kiri ke kanan, lalu baris "
+                f"berikutnya. Urutan bangun: {rincian}.")
     if st == 'bangun_ruang_benda':
         return (f"Satu gambar {soal.get('benda', '')} ({soal.get('varian', '')}) dengan bentuk "
                 f"keseluruhan {soal.get('bangun', '')} yang dominan dan jelas; latar bersih.")
     if st == 'bangun_ruang_berlabel':
-        return (f"Satu {soal.get('bangun', '')} ({soal.get('varian', '')}) dengan panah berlabel: "
-                f"{soal.get('permukaan_datar', 0)} permukaan datar, "
-                f"{soal.get('rusuk', 0)} rusuk, dan {soal.get('titik_sudut', 0)} titik sudut.")
+        return (f"Satu {soal.get('bangun', '')} ({soal.get('varian', '')}) dalam "
+                "perspektif 3D yang jelas; permukaan, rusuk, dan titik sudut tampak "
+                "tegas; tanpa label nama bagian atau jumlahnya.")
     if st == 'bangun_ruang_ciri':
+        pilihan = soal.get('pilihan', {})
+        isi_pilihan = '; '.join(f"{label}: {bentuk}" for label, bentuk in pilihan.items())
         return (f"Teks ciri '{soal.get('ciri', '')}' ditulis di bagian atas; tiga ilustrasi bangun "
-                f"ruang berperspektif 3D berjajar di bawahnya sebagai pilihan a, b, dan c.")
+                f"ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: {isi_pilihan}.")
     if st == 'bangun_ruang_detail':
-        return (f"Satu {soal.get('bangun', '')} ({soal.get('varian', '')}): permukaan datar diarsir "
-                f"searah dan permukaan lengkung diarsir silang, titik sudut ditandai titik tebal, "
-                f"rusuk digaris tebal; unsur {soal.get('unsur', '')} paling ditonjolkan.")
+        bangun = soal.get('bangun', '')
+        unsur = soal.get('unsur', '')
+        nilai = soal.get('nilai', 0)
+        if nilai == 0:
+            return (f"Satu {bangun} ({soal.get('varian', '')}) digambar dengan bentuk geometris "
+                    f"yang akurat dan batasnya jelas; bangun ini tidak memiliki {unsur}, jadi "
+                    "jangan menambahkan atau menandai unsur tersebut. Tanpa label atau angka.")
+        rincian_unsur = {
+            'permukaan datar': "permukaan datar yang tampak dipisahkan tegas oleh garis batas",
+            'permukaan lengkung': "permukaan lengkung yang tampak halus dan jelas",
+            'rusuk': "garis pertemuan permukaan digambar jelas",
+            'titik sudut': "titik pertemuan rusuk terlihat jelas",
+            'titik puncak': "puncak bangun terlihat jelas",
+        }.get(unsur, f"bagian {unsur} terlihat jelas")
+        return (f"Satu {bangun} ({soal.get('varian', '')}) digambar dengan bentuk geometris "
+                f"yang akurat; {rincian_unsur}. Jangan menuliskan atau menandai jumlahnya.")
     if st == 'bangun_ruang_koleksi':
         return (f"Koleksi {soal.get('jumlah', 6)} bangun ruang berbeda jenis tersebar dalam satu area "
                 f"dengan perspektif 3D sederhana; {soal.get('n_target', '')} di antaranya "
                 f"{soal.get('kriteria', '')}.")
     if st == 'posisi_relatif':
-        return (f"Ilustrasi ruangan dengan {soal.get('jumlah_benda', 3)} benda dan titik pandang jelas; "
+        return ("Ilustrasi ruangan dengan pengamat berada di sisi depan/bawah gambar dan arah "
+                "kedalaman ruang terlihat jelas; "
                 f"{soal.get('benda', '')} diletakkan {soal.get('relasi', '')} "
                 f"{soal.get('acuan', '')} sebagai acuan.")
     if st == 'denah_grid':
-        return (f"Petak {soal.get('ukuran', '4x4')} dengan kolom berhuruf dan baris berangka; "
-                f"kotak {soal.get('awal', '')} ditandai sebagai titik mulai; urutan arah "
-                f"{', '.join(soal.get('arah', []))} ditulis di luar petak.")
+        penanda = soal.get('penanda_lokasi', [])
+        rincian = '; '.join(f"ikon {p['lokasi']} pada petak ke-{p['sel'] + 1}" for p in penanda)
+        return (f"Petak {soal.get('ukuran', '4x4')} tanpa label koordinat baris-kolom; bintang menandai "
+                f"titik mulai pada petak ke-{soal.get('awal_sel', 0) + 1}; {rincian}.")
     if st == 'durasi_aktivitas':
         return (f"Dua panel berdampingan: {soal.get('aktivitas_a', '')} dengan bilah waktu "
                 f"{soal.get('durasi_a', '')} menit dan {soal.get('aktivitas_b', '')} dengan bilah "
                 f"waktu {soal.get('durasi_b', '')} menit; panjang bilah sebanding dengan durasinya.")
     if st == 'turus_piktogram':
         pas = list(zip(soal.get('kategori', []), soal.get('jumlah', [])))
-        return (f"Tabel {soal.get('mode', 'turus')} dengan {len(pas)} baris berlabel: "
-                + "; ".join(f"{k} sebanyak {v}" for k, v in pas) + ".")
+        mode = soal.get('mode', 'turus')
+        data = "; ".join(f"{k}: {v}" for k, v in pas)
+        if mode == 'piktogram':
+            return (f"Tabel piktogram dengan {len(pas)} baris berlabel dan data {data}. "
+                    "Gunakan satu ikon yang sama untuk satu benda dan tampilkan keterangan "
+                    "'1 ikon = 1 benda'.")
+        return (f"Tabel turus dengan {len(pas)} baris berlabel dan data {data}; "
+                "setiap turus tegak mewakili satu benda; untuk jumlah lima atau lebih, "
+                "kelompok lima ditunjukkan dengan empat garis tegak yang disilang garis kelima.")
     if st == 'sortir_kategori':
         return (f"{soal.get('benda_per_kategori', 3) * len(soal.get('kategori', []))} benda "
                 f"tersebar acak dalam satu area, dapat dikelompokkan menurut "
@@ -3675,9 +4102,9 @@ def _deskripsi_gambar(soal, st):
         pas = list(zip(soal.get('kategori', []), soal.get('jumlah', [])))
         return (f"Tabel data mentah dua kolom (Kategori dan Jumlah) dengan {len(pas)} baris: "
                 + "; ".join(f"{k} = {v}" for k, v in pas)
-                + f"; disediakan area kosong bergaris untuk anak menggambar "
+                + f"; disediakan area kosong bergaris untuk jawaban "
                   f"{soal.get('mode', 'turus')}.")
-    return f"Gambar stimulus untuk soal {st}; lihat spesifikasi_gambar_soal.md untuk detail."
+    return f"Gambar stimulus untuk soal {st}; lihat dokumen hierarki, Lampiran B, untuk detail."
 
 
 def tambah_stimulus_gambar(soal, st, ind_cfg):
@@ -3746,7 +4173,7 @@ def get_param_space(ind_id, ind_cfg, jenis, global_cfg):
     elif st == 'teks_cerita_tulis':
         return space_teks_cerita_tulis(global_cfg, jp, benda, tokoh, operasi)
     elif st in ('teks_cerita_nonrutin',):
-        return space_teks_cerita(global_cfg, jp, benda, tokoh, operasi)
+        return space_teks_cerita_nonrutin(global_cfg, jp, benda, tokoh)
     elif st == 'kalimat_kotak':
         return space_kalimat_kotak(global_cfg, jp, operasi)
     elif st == 'pecahan_benda':
@@ -3866,10 +4293,15 @@ def build_soal(ind_id, ind_cfg, jenis, no, combo, global_cfg):
         soal = build_kumpulan_coret(ind_id, jenis, no, combo)
     elif st == 'teks_cerita':
         soal = build_teks_cerita(ind_id, jenis, no, combo, operasi)
-    elif st in ('teks_cerita_tulis', 'teks_cerita_nonrutin'):
+    elif st == 'teks_cerita_tulis':
         soal = build_teks_cerita_tulis(ind_id, jenis, no, combo, operasi)
+    elif st == 'teks_cerita_nonrutin':
+        kategori = ind_cfg['kategori_per_jenis'][jenis][no - 1]
+        soal = build_teks_cerita_nonrutin(ind_id, jenis, no, combo, kategori)
     elif st == 'kalimat_kotak':
-        soal = build_kalimat_kotak(ind_id, jenis, no, combo, operasi)
+        soal = build_kalimat_kotak(
+            ind_id, jenis, no, combo, operasi,
+            konteks_cerita=bool(ind_cfg.get('konteks_cerita')))
     elif st == 'pecahan_benda':
         soal = build_pecahan_benda(ind_id, jenis, no, combo, mode=ind_cfg.get('mode'))
     elif st == 'pecahan_kumpulan':
@@ -3960,6 +4392,12 @@ def build_soal(ind_id, ind_cfg, jenis, no, combo, global_cfg):
 
     tambah_penjelasan(soal, st, jenis, operasi)
     tambah_stimulus_gambar(soal, st, ind_cfg)
+    kategori = ind_cfg['kategori_per_jenis'][jenis][no - 1]
+    soal = terapkan_kategori_dan_penilaian(
+        soal, kategori, ind_cfg['penilaian'], soal_type=st)
+    soal = pisahkan_pertanyaan_dari_panduan(soal)
+    soal = rapikan_panduan(soal)
+    soal['spesifikasi_visual'] = build_visual_spec(ind_id, st, soal)
     return soal
 
 # ── alokasi kombinasi untuk seluruh bank soal ────────────────────────────────
@@ -3968,7 +4406,6 @@ def build_soal(ind_id, ind_cfg, jenis, no, combo, global_cfg):
 # menghasilkan soal yang sama meskipun soal_type-nya tertulis berbeda. Yang
 # menentukan isi soal adalah pembangunnya, bukan nama soal_type-nya.
 _SATU_PEMBANGUN = {
-    'teks_cerita_nonrutin': 'teks_cerita_tulis',
     'pola_salin':     'pola_susun',
     'pola_visual':    'pola_susun',
     'atribut_lanjut': 'pola_lanjut',
@@ -3987,7 +4424,6 @@ _ARG_ISI = {
     'kalimat_nb_operasi':   ('operasi',),
     'teks_cerita':          ('operasi',),
     'teks_cerita_tulis':    ('operasi',),
-    'teks_cerita_nonrutin': ('operasi',),
     'kalimat_kotak':        ('operasi',),
     'neraca_operasi':       ('operasi',),
 }
@@ -4094,7 +4530,7 @@ def alokasi_kombinasi(global_cfg=None):
 
 # ── main generator ───────────────────────────────────────────────────────────
 
-def generate_indicator(ind_id, force=False):
+def generate_indicator(ind_id, force=False, persist_registry=True):
     """
     Generate 40 soal (10 per jenis) untuk satu indikator.
     - Jika file JSON sudah ada dan force=False, skip.
@@ -4128,20 +4564,20 @@ def generate_indicator(ind_id, force=False):
             soal = build_soal(ind_id, ind_cfg, jenis, no, combo, global_cfg)
             soal_list.append(soal)
 
-    save_registry()
+    if persist_registry:
+        save_registry()
     return soal_list
 
 def save_soal_json(ind_id, soal_list):
     SOAL_DIR.mkdir(exist_ok=True)
     out_path = SOAL_DIR / f"{ind_id}.json"
     ind_cfg = load_config()['indicators'][ind_id]
+    metode_per_soal = {s['metode_penilaian'] for s in soal_list}
+    metode_ringkasan = (next(iter(metode_per_soal)) if len(metode_per_soal) == 1
+                        else 'Bervariasi')
     data = {
         "indikator_id": ind_id,
-        # Kategori kecakapan berpikir adalah atribut indikator dan menurut
-        # bagian 3.7 tetap sama di seluruh 40 soal turunannya, jadi dicatat
-        # satu kali di tingkat berkas, seperti metode penilaian.
-        "kategori_kecakapan": ind_cfg['kategori'],
-        "metode_penilaian": ind_cfg['penilaian'],
+        "metode_penilaian": metode_ringkasan,
         "total_soal": len(soal_list),
         "soal": soal_list
     }
@@ -4165,4 +4601,4 @@ if __name__ == '__main__':
         for ind_id in ids:
             generate_and_save(ind_id.strip(), force=force)
     else:
-        print("Usage: python generator.py IDR-MTK-A-K1-B.2-KM01-I01 [--force]")
+        print("Usage: python generator.py IDR-MTK-A-K1-B.3-KM01-I01 [--force]")

@@ -27,6 +27,7 @@ import json
 import re
 
 import generator as G
+from visual_spec import build_visual_spec
 
 # Pola id soal diturunkan dari id indikatornya sendiri, bukan dari kode mapel
 # atau fase tertentu, agar berlaku juga untuk mapel dan fase lain.
@@ -37,7 +38,7 @@ _POLA_NO = re.compile(r'^(0[1-9]|10)$')
 _POLA_RANGKA = re.compile(r'TODO|belum diimplementasi|^\s*\[.*\]\s*$', re.I)
 
 # Bahan di luar teks dan gambar. Stimulus bank soal terbatas pada teks/kalimat
-# dan gambar (hierarki bagian 1, keputusan_arsitektur.md bagian 7), sehingga
+# dan gambar (hierarki bagian 1 dan Lampiran C bagian 7), sehingga
 # tidak ada teks soal maupun panduan yang boleh menuntut orang tua menyediakan
 # benda fisik, memperdengarkan bunyi, atau memperagakan gerakan.
 _POLA_LUAR_LINGKUP = {
@@ -55,11 +56,17 @@ _FIELD_TERBACA = ('pertanyaan', 'panduan', 'deskripsi_gambar',
 SOAL_PER_JENIS = 10
 PENILAIAN_SAH  = ('Otomatis', 'Orang tua')
 KATEGORI_SAH   = ('I', 'II', 'III')
+_KATEGORI_PER_VARIAN = {
+    'ambil_informasi': 'I',
+    'selesaikan_masalah': 'II',
+    'susun_strategi_dan_alasan': 'III',
+}
 
 # Field yang tidak menentukan isi soal: diabaikan saat membandingkan dua soal.
 # `jenis` ikut diabaikan karena dua soal yang hanya berbeda jenisnya tetap soal
 # yang sama bagi anak yang mengerjakan keduanya.
-_ABAI = ('id', 'no', 'jenis', 'penjelasan_konsep', 'penerapan_nyata')
+_ABAI = ('id', 'no', 'jenis', 'penjelasan_konsep', 'penerapan_nyata',
+         'spesifikasi_visual')
 
 
 def _kunci_isi(soal):
@@ -84,15 +91,28 @@ def periksa_config(cfg=None):
     # C1–C3: kelengkapan dan nilai yang sah
     for i in sorted(ind):
         v = ind[i]
-        for kunci in ('soal_type', 'penilaian', 'kategori', 'jenis_params'):
+        for kunci in ('soal_type', 'penilaian', 'kategori_per_jenis', 'jenis_params'):
             if kunci not in v:
                 masalah.append(f"{i}: kunci '{kunci}' tidak ada di config")
         if v.get('penilaian') not in PENILAIAN_SAH:
             masalah.append(f"{i}: penilaian '{v.get('penilaian')}' bukan "
                            f"salah satu dari {PENILAIAN_SAH}")
-        if v.get('kategori') not in KATEGORI_SAH:
-            masalah.append(f"{i}: kategori '{v.get('kategori')}' bukan "
-                           f"salah satu dari {KATEGORI_SAH}")
+        kategori_per_jenis = v.get('kategori_per_jenis') or {}
+        if set(kategori_per_jenis) != set(G.JENIS_SOAL):
+            masalah.append(f"{i}: kategori_per_jenis memuat "
+                           f"{sorted(kategori_per_jenis)}, harap {G.JENIS_SOAL}")
+        for jenis, kategori in kategori_per_jenis.items():
+            if not isinstance(kategori, list) or len(kategori) != SOAL_PER_JENIS:
+                masalah.append(f"{i}/{jenis}: kategori harus berupa daftar "
+                               f"{SOAL_PER_JENIS} kategori per soal")
+            elif any(k not in KATEGORI_SAH for k in kategori):
+                masalah.append(f"{i}/{jenis}: ada kategori yang bukan "
+                               f"salah satu dari {KATEGORI_SAH}")
+            elif (len({k for k in kategori if k in ('I', 'II')}) > 1
+                  and v.get('soal_type') != 'teks_cerita_nonrutin'):
+                masalah.append(
+                    f"{i}/{jenis}: campuran Kategori I/II belum memiliki "
+                    f"varian tugas terdefinisi untuk soal_type '{v.get('soal_type')}'")
         jp = v.get('jenis_params') or {}
         if set(jp) != set(G.JENIS_SOAL):
             masalah.append(f"{i}: jenis_params memuat {sorted(jp)}, "
@@ -242,9 +262,21 @@ def _periksa_pembangun_tak_bergantung_nomor(cfg, ind, ruang):
             if (i, j) not in ruang or not ruang[(i, j)][0]:
                 continue
             combo = ruang[(i, j)][0][0]
+            nomor_a, nomor_b = 1, 7
+            kategori = ind[i].get('kategori_per_jenis', {}).get(j, [])
+            if len(set(kategori)) > 1:
+                pasangan = next(((a, b) for a in range(1, len(kategori) + 1)
+                                 for b in range(a + 1, len(kategori) + 1)
+                                 if kategori[a - 1] == kategori[b - 1]), None)
+                if pasangan is None:
+                    masalah.append(f"{i}/{j}: tidak ada dua nomor dengan kategori "
+                                   "sama untuk memeriksa kestabilan pembangun")
+                    diuji.add(st)
+                    break
+                nomor_a, nomor_b = pasangan
             try:
-                a = G.build_soal(i, ind[i], j, 1, combo, cfg)
-                b = G.build_soal(i, ind[i], j, 7, combo, cfg)
+                a = G.build_soal(i, ind[i], j, nomor_a, combo, cfg)
+                b = G.build_soal(i, ind[i], j, nomor_b, combo, cfg)
             except Exception as e:
                 masalah.append(f"{i}/{j} (soal_type '{st}'): pembangun gagal — "
                                f"{type(e).__name__}: {e}")
@@ -253,7 +285,7 @@ def _periksa_pembangun_tak_bergantung_nomor(cfg, ind, ruang):
             if _kunci_isi(a) != _kunci_isi(b):
                 masalah.append(
                     f"soal_type '{st}' (diuji pada {i}/{j}): kombinasi yang sama "
-                    f"menghasilkan isi berbeda pada nomor soal 1 dan 7 — "
+                    f"menghasilkan isi berbeda pada nomor soal {nomor_a} dan {nomor_b} — "
                     f"pembangunnya mengundi sesuatu dari nomor soal")
             diuji.add(st)
             break
@@ -280,7 +312,6 @@ def periksa_hasil(data, cfg=None):
             masalah.append(f"{i}: ada di data tetapi tidak ada di config")
             continue
         daftar   = data[i]
-        penilaian = ind[i]['penilaian']
         harap_n  = SOAL_PER_JENIS * len(G.JENIS_SOAL)
         if len(daftar) != harap_n:
             masalah.append(f"{i}: {len(daftar)} soal, harap {harap_n}")
@@ -289,6 +320,78 @@ def periksa_hasil(data, cfg=None):
         stimulus  = set()
         for s in daftar:
             per_jenis.setdefault(s.get('jenis'), []).append(s)
+            sid = s.get('id', i)
+            visual_spec = s.get('spesifikasi_visual')
+            expected_spec = build_visual_spec(i, ind[i]['soal_type'], s)
+            if visual_spec != expected_spec:
+                masalah.append(
+                    f"{sid}: spesifikasi_visual tidak ada, tidak lengkap, atau tidak sesuai "
+                    "dengan field soal sumber")
+            pertanyaan = s.get('pertanyaan')
+            if not isinstance(pertanyaan, str) or not pertanyaan.strip():
+                masalah.append(f"{sid}: field pertanyaan kosong atau tidak ada")
+            elif pertanyaan.strip() in (s.get('panduan') or ''):
+                masalah.append(f"{sid}: pertanyaan masih diulang di panduan orang tua")
+
+            # Keselarasan panduan: tidak boleh memuat kunci atau mengubah
+            # tuntutan soal; tugas hanya disampaikan dari field pertanyaan.
+            panduan = str(s.get('panduan') or '')
+            if re.search(r'\bJawaban(?:\s+benar)?(?:\s*\([^)]*\))?\s*:|✅', panduan, re.I):
+                masalah.append(f"{sid}: panduan orang tua memuat kunci/penilaian jawaban")
+            if re.search(r'\bMinta anak\b', panduan, re.I):
+                masalah.append(f"{sid}: panduan menambahkan atau mengulang tindakan tugas")
+
+            # Keselarasan panduan dengan spesifikasi gambar.
+            deskripsi = str(s.get('deskripsi_gambar') or '')
+            if (re.search(r'\bdengan label\b', panduan, re.I)
+                    and re.search(r'\btanpa label\b', deskripsi, re.I)):
+                masalah.append(f"{sid}: panduan meminta label yang dilarang deskripsi_gambar")
+            if (re.search(r'\bbangun sasaran\b.*\bsisi lain\b', panduan, re.I)
+                    and re.search(r'\bjangan menampilkan\b.*\b(?:gabungan|sasaran|hasil)\b', deskripsi, re.I)):
+                masalah.append(f"{sid}: panduan meminta bangun sasaran yang dilarang deskripsi_gambar")
+
+            # Dua kumpulan sejenis harus dibedakan berdasarkan posisi agar
+            # pertanyaan tidak menyebut objek yang sama sebagai dua opsi.
+            if (s.get('benda_kiri') and s.get('benda_kanan')
+                    and s.get('benda_kiri') == s.get('benda_kanan')
+                    and not re.search(r'\b(?:kiri|kanan)\b', str(pertanyaan), re.I)):
+                masalah.append(f"{sid}: pertanyaan tidak membedakan dua kumpulan sejenis")
+
+            # D9: spesifikasi visual harus utuh dan hanya berisi isi yang tampak.
+            deskripsi = s.get('deskripsi_gambar')
+            if not isinstance(deskripsi, str) or not deskripsi.strip():
+                masalah.append(f"{sid}: deskripsi_gambar kosong atau tidak ada")
+            else:
+                if '...' in deskripsi or '…' in deskripsi:
+                    masalah.append(f"{sid}: deskripsi_gambar memotong isi dengan elipsis")
+                if re.search(r'\banak\b|ciri yang ditanyakan', deskripsi, re.I):
+                    masalah.append(f"{sid}: deskripsi_gambar memuat instruksi/tugas, bukan isi visual")
+
+            # Kategori kecakapan berpikir adalah atribut setiap soal. Nilainya
+            # harus sama dengan alokasi eksplisit untuk jenis dan nomor soal.
+            jenis_soal = s.get('jenis')
+            no_soal = s.get('no')
+            daftar_kategori = ind[i].get('kategori_per_jenis', {}).get(jenis_soal, [])
+            if s.get('kategori_kecakapan') not in KATEGORI_SAH:
+                masalah.append(f"{s.get('id', i)}: kategori_kecakapan tidak sah")
+            elif not isinstance(no_soal, int) or not 1 <= no_soal <= len(daftar_kategori):
+                masalah.append(f"{s.get('id', i)}: nomor soal tidak cocok untuk kategori")
+            elif s.get('kategori_kecakapan') != daftar_kategori[no_soal - 1]:
+                masalah.append(f"{s.get('id', i)}: kategori soal tidak sama dengan config")
+            if ind[i].get('soal_type') == 'teks_cerita_nonrutin':
+                kategori_varian = _KATEGORI_PER_VARIAN.get(s.get('varian_tugas'))
+                if kategori_varian != s.get('kategori_kecakapan'):
+                    masalah.append(f"{s.get('id', i)}: varian_tugas tidak sesuai kategori")
+            metode_soal = s.get('metode_penilaian')
+            if metode_soal not in PENILAIAN_SAH:
+                masalah.append(f"{s.get('id', i)}: metode_penilaian soal tidak sah")
+            kategori_soal = s.get('kategori_kecakapan')
+            metode_harapan = ('Orang tua' if kategori_soal == 'III'
+                              else ind[i].get('penilaian'))
+            if metode_soal != metode_harapan:
+                masalah.append(
+                    f"{s.get('id', i)}: metode {metode_soal!r} tidak sesuai "
+                    f"kategori {kategori_soal} (seharusnya {metode_harapan})")
 
             # D2: id unik dan diturunkan dari id indikatornya
             sid = s.get('id', '')
@@ -302,7 +405,7 @@ def periksa_hasil(data, cfg=None):
             id_global[sid] = i
 
             # D3/D4: bentuk jawaban wajib cocok dengan metode penilaiannya
-            if penilaian == 'Otomatis':
+            if metode_soal == 'Otomatis':
                 pil = s.get('pilihan')
                 if not isinstance(pil, dict):
                     masalah.append(f"{sid}: metode Otomatis tetapi tidak berpilihan")
@@ -324,6 +427,9 @@ def periksa_hasil(data, cfg=None):
                                    f"kosong atau bukan daftar")
                 if 'pilihan' in s:
                     masalah.append(f"{sid}: metode Orang tua tetapi berpilihan")
+                if any('bagaimana gambar atau informasi yang ditampilkan digunakan' in str(r).lower()
+                       for r in (rub or [])):
+                    masalah.append(f"{sid}: kriteria alasan masih generik dan tidak memeriksa hubungan stimulus-jawaban")
 
             # D5: tidak boleh ada sisa rangka
             for kunci in ('pertanyaan', 'panduan', 'catatan'):
@@ -377,13 +483,15 @@ def periksa_berkas(cfg=None):
             masalah.append(f"{i}: berkas soal belum ada")
             continue
         d = json.loads(p.read_text(encoding='utf-8'))
-        if d.get('metode_penilaian') != cfg['indicators'][i]['penilaian']:
-            masalah.append(f"{i}: metode_penilaian pada berkas "
-                           f"('{d.get('metode_penilaian')}') tidak sama dengan config")
-        if d.get('kategori_kecakapan') != cfg['indicators'][i]['kategori']:
-            masalah.append(f"{i}: kategori_kecakapan pada berkas "
-                           f"('{d.get('kategori_kecakapan')}') tidak sama dengan config")
-        data[i] = d.get('soal', [])
+        if 'kategori_kecakapan' in d:
+            masalah.append(f"{i}: kategori_kecakapan masih tercatat pada tingkat berkas")
+        soal_data = d.get('soal', [])
+        metode = {s.get('metode_penilaian') for s in soal_data}
+        ringkasan = (next(iter(metode)) if len(metode) == 1 else 'Bervariasi')
+        if d.get('metode_penilaian') != ringkasan:
+            masalah.append(f"{i}: ringkasan metode penilaian berkas tidak cocok "
+                           "dengan metode pada setiap soal")
+        data[i] = soal_data
     return masalah + periksa_hasil(data, cfg)
 
 

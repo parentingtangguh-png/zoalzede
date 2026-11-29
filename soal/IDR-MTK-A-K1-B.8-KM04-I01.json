@@ -1,7 +1,6 @@
 {
   "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
-  "kategori_kecakapan": "I",
-  "metode_penilaian": "Otomatis",
+  "metode_penilaian": "Bervariasi",
   "total_soal": 40,
   "soal": [
     {
@@ -13,16 +12,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 2,
       "sama_banyak": false,
-      "pertanyaan": "Ada 8 apel dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Ya, setiap kelompok sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Tidak, kelompoknya tidak sama banyak"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 8 apel dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 8 apel dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a0b345665467589e4e22f546460fb0428d2bb49bd5b70f1f812c2f2f9b408718"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-02",
@@ -33,16 +57,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 2,
       "sama_banyak": true,
-      "pertanyaan": "Ada 8 jeruk dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh jeruk?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Tidak, kelompoknya tidak sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Ya, setiap kelompok sama banyak (2 jeruk)"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 8 jeruk dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 8 jeruk dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3f8085dd85e5ffb1be88890910510a47e85d6fb54189e37ea78bc63beff08d59"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-03",
@@ -53,16 +102,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 1,
       "sama_banyak": true,
-      "pertanyaan": "Ada 4 bebek dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh bebek?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Ya, setiap kelompok sama banyak (1 bebek)",
         "b": "Tidak, kelompoknya tidak sama banyak",
         "c": "Tidak bisa ditentukan"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan 4 bebek dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 4 bebek dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "75dd11fd83c919911f37f9c07cd47e97f046c770172e650b16dbb0fbd43ba505"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-04",
@@ -73,16 +147,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 1,
       "sama_banyak": false,
-      "pertanyaan": "Ada 4 apel dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
-      "pilihan": {
-        "a": "Ya, setiap kelompok sama banyak",
-        "b": "Tidak bisa ditentukan",
-        "c": "Tidak, kelompoknya tidak sama banyak"
-      },
-      "jawaban": "c",
-      "panduan": "Tampilkan 4 apel dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Tidak, kelompoknya tidak sama banyak",
+      "panduan": "Tampilkan 4 apel dibagi ke 4 kelompok TIDAK SAMA BANYAK. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Tidak, kelompoknya tidak sama banyak.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "223838e07932b71aa598641a05e4465abbf2027de9469c05082dc52e5c248337"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-05",
@@ -93,16 +192,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 2,
       "sama_banyak": false,
-      "pertanyaan": "Ada 8 jeruk dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Ya, setiap kelompok sama banyak",
         "b": "Tidak, kelompoknya tidak sama banyak",
         "c": "Tidak bisa ditentukan"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan 8 jeruk dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 8 jeruk dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c3e69fd433f5e88cf7888fc364f7b4632edfec2d8b90fabb853eb63d84291417"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-06",
@@ -113,16 +237,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 2,
       "sama_banyak": false,
-      "pertanyaan": "Ada 8 mangga dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Tidak, kelompoknya tidak sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Ya, setiap kelompok sama banyak"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan 8 mangga dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 8 mangga dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9ea6bffa33ee320f030b1239b6241b259a6571e123242ffae45d16575b6c2b6e"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-07",
@@ -133,16 +282,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 2,
       "sama_banyak": false,
-      "pertanyaan": "Ada 8 pensil dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Tidak bisa ditentukan",
         "b": "Tidak, kelompoknya tidak sama banyak",
         "c": "Ya, setiap kelompok sama banyak"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan 8 pensil dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 8 pensil dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "50854b3709d74d95a1be797e96eabf4f8aa1a492b0a3d6261fa696eb1aa38c79"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-08",
@@ -153,16 +327,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 1,
       "sama_banyak": true,
-      "pertanyaan": "Ada 4 mangga dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh mangga?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Tidak, kelompoknya tidak sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Ya, setiap kelompok sama banyak (1 mangga)"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 4 mangga dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 4 mangga dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c79278f23393bed3dae840560fec385d6f2e0011219fd1634801cb86c6a06c79"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-09",
@@ -173,16 +372,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 2,
       "sama_banyak": true,
-      "pertanyaan": "Ada 8 apel dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh apel?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Ya, setiap kelompok sama banyak (2 apel)",
         "b": "Tidak bisa ditentukan",
         "c": "Tidak, kelompoknya tidak sama banyak"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan 8 apel dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 8 apel dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9a60052bae72c762b96752d17d1abd8edc40965e34e1c669ddedee1a708263b0"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-10",
@@ -193,16 +417,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 2,
       "sama_banyak": true,
-      "pertanyaan": "Ada 8 kelereng dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh kelereng?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Tidak bisa ditentukan",
         "b": "Tidak, kelompoknya tidak sama banyak",
         "c": "Ya, setiap kelompok sama banyak (2 kelereng)"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 8 kelereng dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 8 kelereng dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "96eed68df411744e0a6941d843dd4930c5931f25a88c72392ec63424bca16116"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-01",
@@ -213,17 +462,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 2,
       "sama_banyak": false,
-      "pertanyaan": "Ada 8 kelereng dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
-      "pilihan": {
-        "a": "Tidak, kelompoknya tidak sama banyak",
-        "b": "Ya, setiap kelompok sama banyak",
-        "c": "Tidak bisa ditentukan"
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan 8 kelereng dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Tidak, kelompoknya tidak sama banyak",
+      "panduan": "Tampilkan 8 kelereng dibagi ke 4 kelompok TIDAK SAMA BANYAK. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Tidak, kelompoknya tidak sama banyak.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a362bf1503ea8a027bec3e949ea6935a46b9b121008916e514c66dafe9c5dcbe"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-02",
@@ -234,17 +508,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 3,
       "sama_banyak": false,
-      "pertanyaan": "Ada 12 apel dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Ya, setiap kelompok sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Tidak, kelompoknya tidak sama banyak"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 12 apel dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 12 apel dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2101413903da62fcfdb06342c7f850913196e9d21922b6c40ba1e21afb020c61"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-03",
@@ -255,17 +554,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 2,
       "sama_banyak": false,
-      "pertanyaan": "Ada 8 bebek dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Ya, setiap kelompok sama banyak",
         "b": "Tidak, kelompoknya tidak sama banyak",
         "c": "Tidak bisa ditentukan"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan 8 bebek dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 8 bebek dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9703e08952caa83ccdb2e443c81409951092c464e94812e08eaa0f98962d0525"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-04",
@@ -276,17 +600,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 3,
       "sama_banyak": true,
-      "pertanyaan": "Ada 12 apel dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh apel?",
-      "pilihan": {
-        "a": "Tidak, kelompoknya tidak sama banyak",
-        "b": "Tidak bisa ditentukan",
-        "c": "Ya, setiap kelompok sama banyak (3 apel)"
-      },
-      "jawaban": "c",
-      "panduan": "Tampilkan 12 apel dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Ya, setiap kelompok sama banyak (3 apel)",
+      "panduan": "Tampilkan 12 apel dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Ya, setiap kelompok sama banyak (3 apel).",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0fc757c8ea09bfd752a9a5a23c2ac0676bde48da821a03312cbe40a3f322c6cb"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-05",
@@ -297,17 +646,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 1,
       "sama_banyak": false,
-      "pertanyaan": "Ada 4 kupu-kupu dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Tidak, kelompoknya tidak sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Ya, setiap kelompok sama banyak"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan 4 kupu-kupu dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 4 kupu-kupu dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "89c3b0dead075c2f6490cbccb856ae500fa4513483b61b8e9480d337195287be"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-06",
@@ -318,17 +692,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 3,
       "sama_banyak": false,
-      "pertanyaan": "Ada 12 kupu-kupu dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Tidak, kelompoknya tidak sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Ya, setiap kelompok sama banyak"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan 12 kupu-kupu dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 12 kupu-kupu dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a571a274277055c0326a3fced8eeafcf658ae1d4bc1cf8048ec4afa4eeeae06a"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-07",
@@ -339,17 +738,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 2,
       "sama_banyak": true,
-      "pertanyaan": "Ada 8 pensil dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh pensil?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Tidak bisa ditentukan",
         "b": "Tidak, kelompoknya tidak sama banyak",
         "c": "Ya, setiap kelompok sama banyak (2 pensil)"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 8 pensil dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 8 pensil dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "347281e22de3715e6ea03da0a58dfc8b97e6341d4f88e0a59da66769083da1bc"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-08",
@@ -360,17 +784,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 3,
       "sama_banyak": true,
-      "pertanyaan": "Ada 12 mangga dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh mangga?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Tidak, kelompoknya tidak sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Ya, setiap kelompok sama banyak (3 mangga)"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 12 mangga dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 12 mangga dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b0508c9659ff8c1d762b8f8bbc4e22620ddf7fa2d071de9037a16a5826d953ce"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-09",
@@ -381,17 +830,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 3,
       "sama_banyak": true,
-      "pertanyaan": "Ada 12 jeruk dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh jeruk?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Tidak bisa ditentukan",
         "b": "Ya, setiap kelompok sama banyak (3 jeruk)",
         "c": "Tidak, kelompoknya tidak sama banyak"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan 12 jeruk dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 12 jeruk dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a0efab78581c187fda4954c79c20f130e4b5531e829e1e69b35591d5d75512d5"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-10",
@@ -402,17 +876,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 3,
       "sama_banyak": true,
-      "pertanyaan": "Ada 12 pensil dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh pensil?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Tidak bisa ditentukan",
         "b": "Tidak, kelompoknya tidak sama banyak",
         "c": "Ya, setiap kelompok sama banyak (3 pensil)"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 12 pensil dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 12 pensil dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3f72ec81dd159a9664f970846b10454b1dcf3d461a85bb96abeb39f64dceb072"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-01",
@@ -423,17 +922,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 1,
       "sama_banyak": true,
-      "pertanyaan": "Ada 4 kelereng dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh kelereng?",
-      "pilihan": {
-        "a": "Tidak bisa ditentukan",
-        "b": "Ya, setiap kelompok sama banyak (1 kelereng)",
-        "c": "Tidak, kelompoknya tidak sama banyak"
-      },
-      "jawaban": "b",
-      "panduan": "Tampilkan 4 kelereng dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Ya, setiap kelompok sama banyak (1 kelereng)",
+      "panduan": "Tampilkan 4 kelereng dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Ya, setiap kelompok sama banyak (1 kelereng).",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b009baf768ecdf67b0e8bf5484fe60453ee52a33155b091c38c3704c0949e5eb"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-02",
@@ -444,17 +968,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 2,
       "sama_banyak": true,
-      "pertanyaan": "Ada 8 kupu-kupu dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh kupu-kupu?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Ya, setiap kelompok sama banyak (2 kupu-kupu)",
         "b": "Tidak bisa ditentukan",
         "c": "Tidak, kelompoknya tidak sama banyak"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan 8 kupu-kupu dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 8 kupu-kupu dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8ed4fc56e6b8971e6308f309c1dec847eec8070ea4356fe278db7ea0dcc29819"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-03",
@@ -465,17 +1014,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 1,
       "sama_banyak": true,
-      "pertanyaan": "Ada 4 kupu-kupu dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh kupu-kupu?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Tidak, kelompoknya tidak sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Ya, setiap kelompok sama banyak (1 kupu-kupu)"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 4 kupu-kupu dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 4 kupu-kupu dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "36ddad0548c88b35e7eefc04163b4d0b4606e02cb16294a10b5d03bb550ef487"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-04",
@@ -486,17 +1060,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 1,
       "sama_banyak": false,
-      "pertanyaan": "Ada 4 pensil dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
-      "pilihan": {
-        "a": "Ya, setiap kelompok sama banyak",
-        "b": "Tidak bisa ditentukan",
-        "c": "Tidak, kelompoknya tidak sama banyak"
-      },
-      "jawaban": "c",
-      "panduan": "Tampilkan 4 pensil dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Tidak, kelompoknya tidak sama banyak",
+      "panduan": "Tampilkan 4 pensil dibagi ke 4 kelompok TIDAK SAMA BANYAK. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Tidak, kelompoknya tidak sama banyak.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6efa2e173182b6852354275b795c05248f3e7ebc9a261bec907ba37c061c9d79"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-05",
@@ -507,17 +1106,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 1,
       "sama_banyak": false,
-      "pertanyaan": "Ada 4 kelereng dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Tidak bisa ditentukan",
         "b": "Tidak, kelompoknya tidak sama banyak",
         "c": "Ya, setiap kelompok sama banyak"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan 4 kelereng dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 4 kelereng dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "20fbba4831ba4a83e58db6bfdfc439d851ac4843aa52da646388f999d6644863"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-06",
@@ -528,17 +1152,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 3,
       "sama_banyak": false,
-      "pertanyaan": "Ada 12 bebek dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Ya, setiap kelompok sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Tidak, kelompoknya tidak sama banyak"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 12 bebek dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 12 bebek dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bf6eb102a4e285f3ad3661ac113cb959c04fb4adaa9a9ef091eeb7ad4520f464"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-07",
@@ -549,17 +1198,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 4,
       "sama_banyak": true,
-      "pertanyaan": "Ada 16 mangga dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh mangga?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Ya, setiap kelompok sama banyak (4 mangga)",
         "b": "Tidak bisa ditentukan",
         "c": "Tidak, kelompoknya tidak sama banyak"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan 16 mangga dibagi ke 4 kelompok SAMA BANYAK (4 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 16 mangga dibagi ke 4 kelompok SAMA BANYAK (4 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 16,
+          "pembagi": 4,
+          "bagian_per_kelompok": 4,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5fc1b017b126edda73c74a4bd2209bf919b1dd6dbcc88547c9afa405d89833c9"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-08",
@@ -570,17 +1244,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 1,
       "sama_banyak": true,
-      "pertanyaan": "Ada 4 apel dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh apel?",
-      "pilihan": {
-        "a": "Tidak bisa ditentukan",
-        "b": "Ya, setiap kelompok sama banyak (1 apel)",
-        "c": "Tidak, kelompoknya tidak sama banyak"
-      },
-      "jawaban": "b",
-      "panduan": "Tampilkan 4 apel dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Ya, setiap kelompok sama banyak (1 apel)",
+      "panduan": "Tampilkan 4 apel dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Ya, setiap kelompok sama banyak (1 apel).",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3f2ad23f572bed1a3ae0973a4f66b92ee3ca3fe196f70629b3ea60c8ed9a36a9"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-09",
@@ -591,17 +1290,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 1,
       "sama_banyak": false,
-      "pertanyaan": "Ada 4 bebek dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Tidak bisa ditentukan",
         "b": "Tidak, kelompoknya tidak sama banyak",
         "c": "Ya, setiap kelompok sama banyak"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan 4 bebek dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 4 bebek dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f75316eaabdc1f15d45fd0506973b2a8faf3a58217649ec0379170fd5f56c74c"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-10",
@@ -612,17 +1336,42 @@
       "pembagi": 4,
       "bagian_per_kelompok": 1,
       "sama_banyak": false,
-      "pertanyaan": "Ada 4 jeruk dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Ya, setiap kelompok sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Tidak, kelompoknya tidak sama banyak"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 4 jeruk dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 4 jeruk dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0bd53583fb654737b9d8e9515460d00a419d12fd2c854aec3d42d0e3f7268a6d"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-01",
@@ -633,16 +1382,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 1,
       "sama_banyak": true,
-      "pertanyaan": "Ada 4 jeruk dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh jeruk?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Tidak bisa ditentukan",
         "b": "Tidak, kelompoknya tidak sama banyak",
         "c": "Ya, setiap kelompok sama banyak (1 jeruk)"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 4 jeruk dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 4 jeruk dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 jeruk dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1829a75d6a8aaa2f522f5c7517009969364f4e2832732af7ffea836ff0106122"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-02",
@@ -653,16 +1427,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 2,
       "sama_banyak": true,
-      "pertanyaan": "Ada 8 bebek dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh bebek?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Tidak bisa ditentukan",
         "b": "Tidak, kelompoknya tidak sama banyak",
         "c": "Ya, setiap kelompok sama banyak (2 bebek)"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 8 bebek dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 8 bebek dibagi ke 4 kelompok SAMA BANYAK (2 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "25300bbf634c580af6a3fbbc9698f7f752224077b34b74cdbd92e7bc1be31342"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-03",
@@ -673,16 +1472,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 3,
       "sama_banyak": true,
-      "pertanyaan": "Ada 12 bebek dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh bebek?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Tidak bisa ditentukan",
         "b": "Tidak, kelompoknya tidak sama banyak",
         "c": "Ya, setiap kelompok sama banyak (3 bebek)"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 12 bebek dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 12 bebek dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "61a96a9e6dccc2b50e3c24f842a64214874d6d9f2264bec6d9bde7006376ff47"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-04",
@@ -693,16 +1517,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 4,
       "sama_banyak": false,
-      "pertanyaan": "Ada 16 apel dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Tidak bisa ditentukan",
         "b": "Tidak, kelompoknya tidak sama banyak",
         "c": "Ya, setiap kelompok sama banyak"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan 16 apel dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 16 apel dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 16,
+          "pembagi": 4,
+          "bagian_per_kelompok": 4,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 apel dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d98aa0929a110fbe2229f7335754805fd4b1cf0752ab151f6eb49915743ac5ae"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-05",
@@ -713,16 +1562,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 1,
       "sama_banyak": true,
-      "pertanyaan": "Ada 4 pensil dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh pensil?",
-      "pilihan": {
-        "a": "Tidak, kelompoknya tidak sama banyak",
-        "b": "Ya, setiap kelompok sama banyak (1 pensil)",
-        "c": "Tidak bisa ditentukan"
-      },
-      "jawaban": "b",
-      "panduan": "Tampilkan 4 pensil dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Ya, setiap kelompok sama banyak (1 pensil)",
+      "panduan": "Tampilkan 4 pensil dibagi ke 4 kelompok SAMA BANYAK (1 tiap kelompok). Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Ya, setiap kelompok sama banyak (1 pensil).",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 pensil dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "51c6d42ac0f8d0b5023d77ba26d6ae015829347966470265e25c238053884dc6"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-06",
@@ -733,16 +1607,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 1,
       "sama_banyak": false,
-      "pertanyaan": "Ada 4 mangga dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Tidak, kelompoknya tidak sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Ya, setiap kelompok sama banyak"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan 4 mangga dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 4 mangga dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 4,
+          "pembagi": 4,
+          "bagian_per_kelompok": 1,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 4 mangga dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (1 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "19411e0b4182c145494ae754bfd5f18f70f3662089cf18216086f7373bb84128"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-07",
@@ -753,16 +1652,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 4,
       "sama_banyak": false,
-      "pertanyaan": "Ada 16 bebek dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Ya, setiap kelompok sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Tidak, kelompoknya tidak sama banyak"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 16 bebek dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 16 bebek dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 16,
+          "pembagi": 4,
+          "bagian_per_kelompok": 4,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6ef9359c2ea49609915f638c531b1435f6dc88f5a9be0b9bfb0f73c1b52b5a0f"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-08",
@@ -773,16 +1697,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 4,
       "sama_banyak": true,
-      "pertanyaan": "Ada 16 bebek dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh bebek?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Tidak, kelompoknya tidak sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Ya, setiap kelompok sama banyak (4 bebek)"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 16 bebek dibagi ke 4 kelompok SAMA BANYAK (4 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 16 bebek dibagi ke 4 kelompok SAMA BANYAK (4 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 16,
+          "pembagi": 4,
+          "bagian_per_kelompok": 4,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 16 bebek dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (4 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "730030173cf3c15277e66d9d210a776aeb0cb4c63dd9e9bd2a89acc5c12177d1"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-09",
@@ -793,16 +1742,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 2,
       "sama_banyak": false,
-      "pertanyaan": "Ada 8 kupu-kupu dibagi menjadi 4 kelompok. Apakah pembagian ini menunjukkan seperempat yang benar?",
+      "pertanyaan": "Apakah pembagian pada gambar menunjukkan seperempat yang benar?",
       "pilihan": {
         "a": "Tidak, kelompoknya tidak sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Ya, setiap kelompok sama banyak"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan 8 kupu-kupu dibagi ke 4 kelompok TIDAK SAMA BANYAK. Tanya: 'Apakah pembagian ini menunjukkan seperempat?' ✅ Anak menjawab tidak karena kelompoknya tidak sama banyak.",
+      "panduan": "Tampilkan 8 kupu-kupu dibagi ke 4 kelompok TIDAK SAMA BANYAK. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 8,
+          "pembagi": 4,
+          "bagian_per_kelompok": 2,
+          "sama_banyak": false
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 8 kupu-kupu dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (2 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9732990cf697980f4c251b18deae2cd7f252d953e8db0c11c2ba8c9cef7adc98"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-10",
@@ -813,16 +1787,41 @@
       "pembagi": 4,
       "bagian_per_kelompok": 3,
       "sama_banyak": true,
-      "pertanyaan": "Ada 12 kelereng dibagi menjadi 4 kelompok sama banyak. Apakah setiap kelompok menunjukkan seperempat dari seluruh kelereng?",
+      "pertanyaan": "Apakah setiap kelompok pada gambar menunjukkan seperempat dari seluruh kumpulan?",
       "pilihan": {
         "a": "Tidak, kelompoknya tidak sama banyak",
         "b": "Tidak bisa ditentukan",
         "c": "Ya, setiap kelompok sama banyak (3 kelereng)"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan 12 kelereng dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Tanya: 'Apakah setiap kelompok adalah seperempat?' ✅ Anak menjawab ya karena kelompoknya sama banyak.",
+      "panduan": "Tampilkan 12 kelereng dibagi ke 4 kelompok SAMA BANYAK (3 tiap kelompok). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok)."
+      "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM04-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM04-I01",
+        "template": "pecahan_kumpulan",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 12,
+          "pembagi": 4,
+          "bagian_per_kelompok": 3,
+          "sama_banyak": true
+        },
+        "deskripsi_gambar": "Kumpulan benda dalam 4 kelompok: 12 kelereng dibagi rata ke dalam 4 kotak/lingkaran bersebelahan (3 per kelompok).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "428e5ece94f7a711d72c97857e24f10f74188b6def231c6cffa891f0a0b7ca37"
+      }
     }
   ]
 }

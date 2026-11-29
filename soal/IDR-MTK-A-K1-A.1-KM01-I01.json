@@ -1,6 +1,5 @@
 {
   "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
-  "kategori_kecakapan": "III",
   "metode_penilaian": "Orang tua",
   "total_soal": 40,
   "soal": [
@@ -11,13 +10,37 @@
       "nilai_kiri": 10,
       "nilai_kanan": 9,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 10 di kiri dan 9 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 10 = 9?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 10 di kiri dan 9 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 10 ≠ 9",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 10 di kiri dan 9 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 10 di kiri dan 9 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 10,
+          "nilai_kanan": 9,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 10 di kiri dan 9 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "baa954f4891327d94d8ba3c379e0cd57a770cf4a3337573be76f924fe2bc6795"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-02",
@@ -26,13 +49,37 @@
       "nilai_kiri": 7,
       "nilai_kanan": 7,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 7 di kiri dan 7 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 7 = 7?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 7 di kiri dan 7 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 7 = 7",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 7 di kiri dan 7 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 7 di kiri dan 7 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 7,
+          "nilai_kanan": 7,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 7 di kiri dan 7 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5d93bc371f6a9e581e67dba558a206ecad371b845ffb999004d54b4579530b01"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-03",
@@ -41,13 +88,37 @@
       "nilai_kiri": 9,
       "nilai_kanan": 9,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 9 di kiri dan 9 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 9 = 9?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 9 di kiri dan 9 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 9 = 9",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 9 di kiri dan 9 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 9 di kiri dan 9 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 9,
+          "nilai_kanan": 9,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 9 di kiri dan 9 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3dc75d6a407f4b9734c330cfa6a8c883720dff1d123925b670d268e660b0fd25"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-04",
@@ -56,13 +127,37 @@
       "nilai_kiri": 6,
       "nilai_kanan": 7,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 6 di kiri dan 7 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 6 = 7?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 6 di kiri dan 7 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 6 ≠ 7",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 6 di kiri dan 7 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 6 di kiri dan 7 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 6,
+          "nilai_kanan": 7,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 6 di kiri dan 7 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d58ca0dd62075a10850cd363d374aa059b0acdc9bee88145cd0390b8e578ade7"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-05",
@@ -71,13 +166,37 @@
       "nilai_kiri": 6,
       "nilai_kanan": 6,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 6 di kiri dan 6 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 6 = 6?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 6 di kiri dan 6 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 6 = 6",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 6 di kiri dan 6 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 6 di kiri dan 6 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 6,
+          "nilai_kanan": 6,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 6 di kiri dan 6 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "be72a75e3be044f81ebc7aa625d1f2988eb56671ad6068f56d654e0bbf9f9e03"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-06",
@@ -86,13 +205,37 @@
       "nilai_kiri": 1,
       "nilai_kanan": 2,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 1 di kiri dan 2 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 1 = 2?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 1 di kiri dan 2 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 1 ≠ 2",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 1 di kiri dan 2 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 1 di kiri dan 2 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 1,
+          "nilai_kanan": 2,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 1 di kiri dan 2 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0d3ac393cd6a048ed755337f9571a3d42c0dc3760f12a6d0274230aa378f4599"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-07",
@@ -101,13 +244,37 @@
       "nilai_kiri": 8,
       "nilai_kanan": 8,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 8 di kiri dan 8 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 8 = 8?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 8 di kiri dan 8 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 8 = 8",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 8 di kiri dan 8 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 8 di kiri dan 8 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 8,
+          "nilai_kanan": 8,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 8 di kiri dan 8 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4c8d58b832e2f4f7ef42b00b05a9b5ebe4766aa512891a62ccb2cae08d442a61"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-08",
@@ -116,13 +283,37 @@
       "nilai_kiri": 8,
       "nilai_kanan": 9,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 8 di kiri dan 9 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 8 = 9?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 8 di kiri dan 9 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 8 ≠ 9",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 8 di kiri dan 9 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 8 di kiri dan 9 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 8,
+          "nilai_kanan": 9,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 8 di kiri dan 9 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5eaad057d01ad94174396db450b426e4375e9b5c3de2e31108c25d46bffdb9cd"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-09",
@@ -131,13 +322,37 @@
       "nilai_kiri": 1,
       "nilai_kanan": 1,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 1 di kiri dan 1 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 1 = 1?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 1 di kiri dan 1 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 1 = 1",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 1 di kiri dan 1 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 1 di kiri dan 1 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 1,
+          "nilai_kanan": 1,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 1 di kiri dan 1 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d49a898b9ec98cec3a48ecfa003c38d5535cfce3d9849b5e1dbb804d2c1ee55c"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-10",
@@ -146,13 +361,37 @@
       "nilai_kiri": 7,
       "nilai_kanan": 8,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 7 di kiri dan 8 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 7 = 8?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 7 di kiri dan 8 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 7 ≠ 8",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 7 di kiri dan 8 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 7 di kiri dan 8 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 7,
+          "nilai_kanan": 8,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 7 di kiri dan 8 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4682e3be6d09a5f9e59cf44a43ec9a75158c5687aa8f41db304cc4b665daf05e"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-01",
@@ -161,14 +400,38 @@
       "nilai_kiri": 12,
       "nilai_kanan": 12,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 12 di kiri dan 12 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 12 = 12?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 12 di kiri dan 12 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 12 = 12",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 12 di kiri dan 12 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 12 di kiri dan 12 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 12,
+          "nilai_kanan": 12,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 12 di kiri dan 12 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6101fed69dbee0580d59657f751ad6513b94eb5995bc6e34e0f59444d01d5550"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-02",
@@ -177,14 +440,38 @@
       "nilai_kiri": 15,
       "nilai_kanan": 14,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 15 di kiri dan 14 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 15 = 14?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 15 di kiri dan 14 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 15 ≠ 14",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 15 di kiri dan 14 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 15 di kiri dan 14 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 15,
+          "nilai_kanan": 14,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 15 di kiri dan 14 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fe3454bb6e706500834d0b536c3dc38ac580c0a28a8fdcafd379874dbd469995"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-03",
@@ -193,14 +480,38 @@
       "nilai_kiri": 15,
       "nilai_kanan": 15,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 15 di kiri dan 15 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 15 = 15?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 15 di kiri dan 15 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 15 = 15",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 15 di kiri dan 15 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 15 di kiri dan 15 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 15,
+          "nilai_kanan": 15,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 15 di kiri dan 15 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8922418a5888b57217480221eeddfe1e94a8845f04e1267895a974c1c399c82f"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-04",
@@ -209,14 +520,38 @@
       "nilai_kiri": 2,
       "nilai_kanan": 2,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 2 di kiri dan 2 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 2 = 2?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 2 di kiri dan 2 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 2 = 2",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 2 di kiri dan 2 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 2 di kiri dan 2 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 2,
+          "nilai_kanan": 2,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 2 di kiri dan 2 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "56d679e51673e26262d31fa5777f5fd20acc87b1376c444e1abd018da52e1794"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-05",
@@ -225,14 +560,38 @@
       "nilai_kiri": 3,
       "nilai_kanan": 4,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 3 di kiri dan 4 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 3 = 4?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 3 di kiri dan 4 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 3 ≠ 4",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 3 di kiri dan 4 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 3 di kiri dan 4 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 3,
+          "nilai_kanan": 4,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 3 di kiri dan 4 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c304eaef7f4a1148d380b4ff526b0b1f5990299a5f5f10bd3a8e50d662ae113a"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-06",
@@ -241,14 +600,38 @@
       "nilai_kiri": 4,
       "nilai_kanan": 4,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 4 di kiri dan 4 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 4 = 4?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 4 di kiri dan 4 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 4 = 4",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 4 di kiri dan 4 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 4 di kiri dan 4 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 4,
+          "nilai_kanan": 4,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 4 di kiri dan 4 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f477f1b7c2afe07975cae3bdb5a078e898fe89d70f89a5e292517e1f9280eb25"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-07",
@@ -257,14 +640,38 @@
       "nilai_kiri": 2,
       "nilai_kanan": 3,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 2 di kiri dan 3 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 2 = 3?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 2 di kiri dan 3 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 2 ≠ 3",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 2 di kiri dan 3 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 2 di kiri dan 3 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 2,
+          "nilai_kanan": 3,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 2 di kiri dan 3 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4564212e01d3ed7a544cbc4984ef1d5a1c1113c6ae93540576c2e22b296b6bab"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-08",
@@ -273,14 +680,38 @@
       "nilai_kiri": 11,
       "nilai_kanan": 11,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 11 di kiri dan 11 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 11 = 11?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 11 di kiri dan 11 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 11 = 11",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 11 di kiri dan 11 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 11 di kiri dan 11 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 11,
+          "nilai_kanan": 11,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 11 di kiri dan 11 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "96d31bfca49c5cdecf3f1faad23165f2b9c5e10e56998e3835c03e41b2a728e4"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-09",
@@ -289,14 +720,38 @@
       "nilai_kiri": 5,
       "nilai_kanan": 5,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 5 di kiri dan 5 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 5 = 5?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 5 di kiri dan 5 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 5 = 5",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 5 di kiri dan 5 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 5 di kiri dan 5 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 5,
+          "nilai_kanan": 5,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 5 di kiri dan 5 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9fe4b8035ea11e222b911aee61a5f9ea70e7a7064769b8c4d3a1353a06073157"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-10",
@@ -305,14 +760,38 @@
       "nilai_kiri": 14,
       "nilai_kanan": 15,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 14 di kiri dan 15 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 14 = 15?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 14 di kiri dan 15 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 14 ≠ 15",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "penjelasan_konsep": "Tanda '=' dalam matematika artinya SAMA NILAINYA. Neraca seimbang ketika kedua sisinya bernilai sama—tidak ada yang lebih berat. Lihat neraca ini: apakah kedua sisinya sama?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 14 di kiri dan 15 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 14 di kiri dan 15 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 14,
+          "nilai_kanan": 15,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 14 di kiri dan 15 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b18ec573a84afd1eaa9def37fbaad338ba443f9d84b745eb5d39a2d6f5556070"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-01",
@@ -321,14 +800,38 @@
       "nilai_kiri": 20,
       "nilai_kanan": 20,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 20 di kiri dan 20 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 20 = 20?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 20 di kiri dan 20 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 20 = 20",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 20 di kiri dan 20 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 20 di kiri dan 20 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 20,
+          "nilai_kanan": 20,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 20 di kiri dan 20 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d8fff505c7e35216458c1c306f3abbc11be98f27dea94299ada8667b460f6351"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-02",
@@ -337,14 +840,38 @@
       "nilai_kiri": 13,
       "nilai_kanan": 13,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 13 di kiri dan 13 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 13 = 13?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 13 di kiri dan 13 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 13 = 13",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 13 di kiri dan 13 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 13 di kiri dan 13 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 13,
+          "nilai_kanan": 13,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 13 di kiri dan 13 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "15506d2915f0e740c868a762084ffc1cf93ee8bf23aab8c31c05495fe373f41d"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-03",
@@ -353,14 +880,38 @@
       "nilai_kiri": 12,
       "nilai_kanan": 13,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 12 di kiri dan 13 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 12 = 13?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 12 di kiri dan 13 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 12 ≠ 13",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 12 di kiri dan 13 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 12 di kiri dan 13 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 12,
+          "nilai_kanan": 13,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 12 di kiri dan 13 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "472229354a32edb211f5884738d22047952d08a21fb587110b4331001d6a419a"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-04",
@@ -369,14 +920,38 @@
       "nilai_kiri": 10,
       "nilai_kanan": 11,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 10 di kiri dan 11 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 10 = 11?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 10 di kiri dan 11 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 10 ≠ 11",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 10 di kiri dan 11 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 10 di kiri dan 11 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 10,
+          "nilai_kanan": 11,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 10 di kiri dan 11 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e6dfc583982b711ea00b39140bff9faee631b8cb55366e1354730309a9c52e02"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-05",
@@ -385,14 +960,38 @@
       "nilai_kiri": 18,
       "nilai_kanan": 18,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 18 di kiri dan 18 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 18 = 18?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 18 di kiri dan 18 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 18 = 18",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 18 di kiri dan 18 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 18 di kiri dan 18 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 18,
+          "nilai_kanan": 18,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 18 di kiri dan 18 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d07875c311fa195242a750c4f213ac018c4eb6852ac131b00cc63bf1d72eeee8"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-06",
@@ -401,14 +1000,38 @@
       "nilai_kiri": 17,
       "nilai_kanan": 18,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 17 di kiri dan 18 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 17 = 18?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 17 di kiri dan 18 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 17 ≠ 18",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 17 di kiri dan 18 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 17 di kiri dan 18 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 17,
+          "nilai_kanan": 18,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 17 di kiri dan 18 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "98668f9992624f1e48108d9a1d0e783f12dc2709280fc0d4a165f5a7e0e39b9d"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-07",
@@ -417,14 +1040,38 @@
       "nilai_kiri": 14,
       "nilai_kanan": 14,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 14 di kiri dan 14 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 14 = 14?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 14 di kiri dan 14 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 14 = 14",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 14 di kiri dan 14 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 14 di kiri dan 14 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 14,
+          "nilai_kanan": 14,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 14 di kiri dan 14 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1ede107df4cef52f0581363633b29f176619529fab3fc1e71402e06a83f8584a"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-08",
@@ -433,14 +1080,38 @@
       "nilai_kiri": 17,
       "nilai_kanan": 17,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 17 di kiri dan 17 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 17 = 17?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 17 di kiri dan 17 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 17 = 17",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 17 di kiri dan 17 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 17 di kiri dan 17 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 17,
+          "nilai_kanan": 17,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 17 di kiri dan 17 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d1a9db8feb3d0617818f0bf36982a5fe7afe6da7b6b5c7b18494bb9807133a2f"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-09",
@@ -449,14 +1120,38 @@
       "nilai_kiri": 11,
       "nilai_kanan": 12,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 11 di kiri dan 12 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 11 = 12?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 11 di kiri dan 12 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 11 ≠ 12",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 11 di kiri dan 12 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 11 di kiri dan 12 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 11,
+          "nilai_kanan": 12,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 11 di kiri dan 12 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8e7b0c795a2be9d7a7cc764f82daaecced7eb87dc82ac8019789058def84c6de"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-10",
@@ -465,14 +1160,38 @@
       "nilai_kiri": 19,
       "nilai_kanan": 20,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 19 di kiri dan 20 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 19 = 20?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 19 di kiri dan 20 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 19 ≠ 20",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "penerapan_nyata": "Tanda '=' disebut tanda kesamaan dan berarti 'sama nilainya'. Kita pakai konsep kesamaan saat membagi sesuatu secara adil atau menukar barang dengan nilai yang setara. Kesamaan adalah dasar dari keadilan!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 19 di kiri dan 20 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 19 di kiri dan 20 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 19,
+          "nilai_kanan": 20,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 19 di kiri dan 20 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "044753f98b777c247f8ade7073a35e32b022084326ec7d38739949e2e80ec97c"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-01",
@@ -481,13 +1200,37 @@
       "nilai_kiri": 18,
       "nilai_kanan": 19,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 18 di kiri dan 19 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 18 = 19?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 18 di kiri dan 19 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 18 ≠ 19",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 18 di kiri dan 19 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 18 di kiri dan 19 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 18,
+          "nilai_kanan": 19,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 18 di kiri dan 19 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "96a3922eb827a66febb2605f04f442fd8e209f21597db185b1ee65625d1ef795"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-02",
@@ -496,13 +1239,37 @@
       "nilai_kiri": 9,
       "nilai_kanan": 10,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 9 di kiri dan 10 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 9 = 10?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 9 di kiri dan 10 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 9 ≠ 10",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 9 di kiri dan 10 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 9 di kiri dan 10 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 9,
+          "nilai_kanan": 10,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 9 di kiri dan 10 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "22ca70183438e6f268b04aa11474938c79fd98f119a63304fdf0473e1744eb9b"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-03",
@@ -511,13 +1278,37 @@
       "nilai_kiri": 5,
       "nilai_kanan": 6,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 5 di kiri dan 6 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 5 = 6?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 5 di kiri dan 6 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 5 ≠ 6",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 5 di kiri dan 6 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 5 di kiri dan 6 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 5,
+          "nilai_kanan": 6,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 5 di kiri dan 6 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f453ff11fb09270a52609b7f1e17ca2e39013b013bf4626a6490b6454e0f0aa6"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-04",
@@ -526,13 +1317,37 @@
       "nilai_kiri": 10,
       "nilai_kanan": 10,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 10 di kiri dan 10 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 10 = 10?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 10 di kiri dan 10 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 10 = 10",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 10 di kiri dan 10 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 10 di kiri dan 10 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 10,
+          "nilai_kanan": 10,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 10 di kiri dan 10 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "985ee553b2b6131257da2998ef7419455bf77c3435742cd5548ca86e62a7cef0"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-05",
@@ -541,13 +1356,37 @@
       "nilai_kiri": 16,
       "nilai_kanan": 17,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 16 di kiri dan 17 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 16 = 17?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 16 di kiri dan 17 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 16 ≠ 17",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 16 di kiri dan 17 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 16 di kiri dan 17 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 16,
+          "nilai_kanan": 17,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 16 di kiri dan 17 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "273aad2b1243d425a4badc6b1706909cafebbbb02f3374779bbb71760655c196"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-06",
@@ -556,13 +1395,37 @@
       "nilai_kiri": 20,
       "nilai_kanan": 19,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 20 di kiri dan 19 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 20 = 19?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 20 di kiri dan 19 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 20 ≠ 19",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 20 di kiri dan 19 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 20 di kiri dan 19 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 20,
+          "nilai_kanan": 19,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 20 di kiri dan 19 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "82a93c0416b3fc4733624879d9d5ca75f806b9161fc1b70cd697f59d40dbd20f"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-07",
@@ -571,13 +1434,37 @@
       "nilai_kiri": 13,
       "nilai_kanan": 14,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 13 di kiri dan 14 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 13 = 14?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 13 di kiri dan 14 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 13 ≠ 14",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 13 di kiri dan 14 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 13 di kiri dan 14 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 13,
+          "nilai_kanan": 14,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 13 di kiri dan 14 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "aeda4718cc09418efd8eb7ecb48d406dfc9fe21842450b9ff47bde530394eca6"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-08",
@@ -586,13 +1473,37 @@
       "nilai_kiri": 15,
       "nilai_kanan": 16,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 15 di kiri dan 16 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 15 = 16?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 15 di kiri dan 16 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 15 ≠ 16",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 15 di kiri dan 16 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 15 di kiri dan 16 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 15,
+          "nilai_kanan": 16,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 15 di kiri dan 16 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7cdf6d3fdfc8141d84dad9d44fa5e1928342a4848e45494984d24f44d4d36dd2"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-09",
@@ -601,13 +1512,37 @@
       "nilai_kiri": 4,
       "nilai_kanan": 5,
       "seimbang": false,
-      "panduan": "Tampilkan diagram neraca dengan nilai 4 di kiri dan 5 di kanan (tidak seimbang). Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 4 = 5?' ✅ Anak menjawab tidak dan menjelaskan bahwa nilainya berbeda.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 4 di kiri dan 5 di kanan (tidak seimbang). Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi TIDAK SAMA karena 4 ≠ 5",
         "Anak menjelaskan bahwa tanda '=' tidak tepat digunakan karena nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 4 di kiri dan 5 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 4 di kiri dan 5 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 4,
+          "nilai_kanan": 5,
+          "seimbang": false
+        },
+        "deskripsi_gambar": "Diagram neraca miring (tidak seimbang): nilai 4 di kiri dan 5 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2c2af2d80e619596ba35eb5092b1fceab605c63971604ed4d583ceb550a0d959"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-10",
@@ -616,13 +1551,37 @@
       "nilai_kiri": 3,
       "nilai_kanan": 3,
       "seimbang": true,
-      "panduan": "Tampilkan diagram neraca dengan nilai 3 di kiri dan 3 di kanan. Tanya: 'Apakah kedua sisi sama? Bolehkah kita tulis 3 = 3?' ✅ Anak menjawab ya dan menjelaskan bahwa nilainya sama.",
+      "pertanyaan": "Apakah tanda sama dengan sesuai untuk menunjukkan hubungan pada neraca? Jelaskan jawabanmu.",
+      "panduan": "Tampilkan diagram neraca dengan nilai 3 di kiri dan 3 di kanan. Catat jawaban dan penjelasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan kedua sisi SAMA karena 3 = 3",
         "Anak menjelaskan bahwa tanda '=' tepat digunakan karena nilainya sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 3 di kiri dan 3 di kanan; label nilai terlihat jelas."
+      "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 3 di kiri dan 3 di kanan; label nilai terlihat jelas.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM01-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM01-I01",
+        "template": "neraca_seimbang",
+        "stimulus": "Gambar",
+        "data": {
+          "nilai_kiri": 3,
+          "nilai_kanan": 3,
+          "seimbang": true
+        },
+        "deskripsi_gambar": "Diagram neraca seimbang (lengan horizontal): nilai 3 di kiri dan 3 di kanan; label nilai terlihat jelas.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ef74f219b1c241f30f6c09f4cb79038d7d8d922e8d0b523d45586ab25eb3f25c"
+      }
     }
   ]
 }

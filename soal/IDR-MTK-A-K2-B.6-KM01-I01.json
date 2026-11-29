@@ -1,7 +1,6 @@
 {
   "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
-  "kategori_kecakapan": "II",
-  "metode_penilaian": "Otomatis",
+  "metode_penilaian": "Bervariasi",
   "total_soal": 40,
   "soal": [
     {
@@ -14,17 +13,40 @@
       "b": 9,
       "hasil": 14,
       "operasi": "penj",
-      "teks": "Di meja ada 5 permen. Nana meletakkan 9 permen lagi. Ada berapa permen di meja?",
-      "pertanyaan": "Di meja ada 5 permen. Nana meletakkan 9 permen lagi. Ada berapa permen di meja?",
+      "teks": "Di meja ada 5 permen. Nana meletakkan 9 permen lagi.",
+      "pertanyaan": "Berapa jumlah permen sekarang?",
       "pilihan": {
         "a": 17,
         "b": 12,
         "c": 14
       },
       "jawaban": "c",
-      "panduan": "Bacakan cerita kepada anak: 'Di meja ada 5 permen. Nana meletakkan 9 permen lagi. Ada berapa permen di meja?' Jawaban: 14.",
+      "panduan": "Tampilkan stimulus cerita: 'Di meja ada 5 permen. Nana meletakkan 9 permen lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Di meja ada 5 permen. Nana meletakkan 9 permen lagi. Ada berapa permen di meja?...' dalam font 16–18pt; ilustrasi kecil konteks (Nana dengan permen) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Di meja ada 5 permen. Nana meletakkan 9 permen lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Nana dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Di meja ada 5 permen. Nana meletakkan 9 permen lagi.",
+          "tokoh": "Nana",
+          "benda": "permen"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Di meja ada 5 permen. Nana meletakkan 9 permen lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Nana dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "082223bf83e6a3892700850e34b854ab53f0a3235587d7fffd854f42cad9456e"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-02",
@@ -36,17 +58,40 @@
       "b": 8,
       "hasil": 12,
       "operasi": "penj",
-      "teks": "Bagas mempunyai 4 apel. Ibu memberi Bagas 8 apel lagi. Ada berapa apel Bagas sekarang?",
-      "pertanyaan": "Bagas mempunyai 4 apel. Ibu memberi Bagas 8 apel lagi. Ada berapa apel Bagas sekarang?",
-      "pilihan": {
-        "a": 10,
-        "b": 12,
-        "c": 11
-      },
-      "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Bagas mempunyai 4 apel. Ibu memberi Bagas 8 apel lagi. Ada berapa apel Bagas sekarang?' Jawaban: 12.",
+      "teks": "Bagas mempunyai 4 apel. Ibu memberi Bagas 8 apel lagi.",
+      "pertanyaan": "Berapa jumlah apel sekarang? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 12,
+      "panduan": "Tampilkan stimulus cerita: 'Bagas mempunyai 4 apel. Ibu memberi Bagas 8 apel lagi.'. Bacakan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Bagas mempunyai 4 apel. Ibu memberi Bagas 8 apel lagi. Ada berapa apel Bagas sek...' dalam font 16–18pt; ilustrasi kecil konteks (Bagas dengan apel) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Bagas mempunyai 4 apel. Ibu memberi Bagas 8 apel lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Bagas dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 12.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Bagas mempunyai 4 apel. Ibu memberi Bagas 8 apel lagi.",
+          "tokoh": "Bagas",
+          "benda": "apel"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Bagas mempunyai 4 apel. Ibu memberi Bagas 8 apel lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Bagas dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9c79ddbf7c6732db032249c0608c271cc2cbd51152d79d887e852c4b74c5b9c9"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-03",
@@ -58,17 +103,40 @@
       "b": 5,
       "hasil": 12,
       "operasi": "penj",
-      "teks": "Lina membawa 7 mangga dari rumah. Di sekolah, guru memberi 5 mangga lagi. Berapa jumlah mangga Lina?",
-      "pertanyaan": "Lina membawa 7 mangga dari rumah. Di sekolah, guru memberi 5 mangga lagi. Berapa jumlah mangga Lina?",
+      "teks": "Lina membawa 7 mangga dari rumah. Di sekolah, guru memberi 5 mangga lagi.",
+      "pertanyaan": "Berapa jumlah mangga sekarang?",
       "pilihan": {
         "a": 13,
         "b": 12,
         "c": 14
       },
       "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Lina membawa 7 mangga dari rumah. Di sekolah, guru memberi 5 mangga lagi. Berapa jumlah mangga Lina?' Jawaban: 12.",
+      "panduan": "Tampilkan stimulus cerita: 'Lina membawa 7 mangga dari rumah. Di sekolah, guru memberi 5 mangga lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Lina membawa 7 mangga dari rumah. Di sekolah, guru memberi 5 mangga lagi. Berapa...' dalam font 16–18pt; ilustrasi kecil konteks (Lina dengan mangga) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Lina membawa 7 mangga dari rumah. Di sekolah, guru memberi 5 mangga lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Lina dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Lina membawa 7 mangga dari rumah. Di sekolah, guru memberi 5 mangga lagi.",
+          "tokoh": "Lina",
+          "benda": "mangga"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Lina membawa 7 mangga dari rumah. Di sekolah, guru memberi 5 mangga lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Lina dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b7586b796f26ba3e869e0b1b0a56d21b93864cdb7ed2da3b96c22d9a84eec1c4"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-04",
@@ -80,17 +148,40 @@
       "b": 2,
       "hasil": 7,
       "operasi": "penj",
-      "teks": "Ani mempunyai 5 jeruk. Ibu memberi Ani 2 jeruk lagi. Ada berapa jeruk Ani sekarang?",
-      "pertanyaan": "Ani mempunyai 5 jeruk. Ibu memberi Ani 2 jeruk lagi. Ada berapa jeruk Ani sekarang?",
+      "teks": "Ani mempunyai 5 jeruk. Ibu memberi Ani 2 jeruk lagi.",
+      "pertanyaan": "Berapa jumlah jeruk sekarang?",
       "pilihan": {
         "a": 7,
         "b": 10,
         "c": 8
       },
       "jawaban": "a",
-      "panduan": "Bacakan cerita kepada anak: 'Ani mempunyai 5 jeruk. Ibu memberi Ani 2 jeruk lagi. Ada berapa jeruk Ani sekarang?' Jawaban: 7.",
+      "panduan": "Tampilkan stimulus cerita: 'Ani mempunyai 5 jeruk. Ibu memberi Ani 2 jeruk lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Ani mempunyai 5 jeruk. Ibu memberi Ani 2 jeruk lagi. Ada berapa jeruk Ani sekara...' dalam font 16–18pt; ilustrasi kecil konteks (Ani dengan jeruk) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Ani mempunyai 5 jeruk. Ibu memberi Ani 2 jeruk lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Ani dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Ani mempunyai 5 jeruk. Ibu memberi Ani 2 jeruk lagi.",
+          "tokoh": "Ani",
+          "benda": "jeruk"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Ani mempunyai 5 jeruk. Ibu memberi Ani 2 jeruk lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Ani dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1500d278bbcad2d6a831a77874a39086568a0883a7f5695ea70b80c512b17d31"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-05",
@@ -102,17 +193,40 @@
       "b": 3,
       "hasil": 5,
       "operasi": "penj",
-      "teks": "Bagas mempunyai 2 permen. Ibu memberi Bagas 3 permen lagi. Ada berapa permen Bagas sekarang?",
-      "pertanyaan": "Bagas mempunyai 2 permen. Ibu memberi Bagas 3 permen lagi. Ada berapa permen Bagas sekarang?",
+      "teks": "Bagas mempunyai 2 permen. Ibu memberi Bagas 3 permen lagi.",
+      "pertanyaan": "Berapa jumlah permen sekarang?",
       "pilihan": {
         "a": 3,
         "b": 5,
         "c": 2
       },
       "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Bagas mempunyai 2 permen. Ibu memberi Bagas 3 permen lagi. Ada berapa permen Bagas sekarang?' Jawaban: 5.",
+      "panduan": "Tampilkan stimulus cerita: 'Bagas mempunyai 2 permen. Ibu memberi Bagas 3 permen lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Bagas mempunyai 2 permen. Ibu memberi Bagas 3 permen lagi. Ada berapa permen Bag...' dalam font 16–18pt; ilustrasi kecil konteks (Bagas dengan permen) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Bagas mempunyai 2 permen. Ibu memberi Bagas 3 permen lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Bagas dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Bagas mempunyai 2 permen. Ibu memberi Bagas 3 permen lagi.",
+          "tokoh": "Bagas",
+          "benda": "permen"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Bagas mempunyai 2 permen. Ibu memberi Bagas 3 permen lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Bagas dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0d3c6707848e3cec6ed89052cc2de64d0046bd71afb9ff6807665e5cc024b0ec"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-06",
@@ -124,17 +238,40 @@
       "b": 8,
       "hasil": 0,
       "operasi": "kur",
-      "teks": "Bagas punya 8 kue. 8 kue diberikan kepada temannya. Berapa sisa kue Bagas?",
-      "pertanyaan": "Bagas punya 8 kue. 8 kue diberikan kepada temannya. Berapa sisa kue Bagas?",
+      "teks": "Bagas punya 8 kue. 8 kue diberikan kepada temannya.",
+      "pertanyaan": "Berapa kue yang masih ada?",
       "pilihan": {
         "a": 0,
         "b": 1,
         "c": 2
       },
       "jawaban": "a",
-      "panduan": "Bacakan cerita kepada anak: 'Bagas punya 8 kue. 8 kue diberikan kepada temannya. Berapa sisa kue Bagas?' Jawaban: 0.",
+      "panduan": "Tampilkan stimulus cerita: 'Bagas punya 8 kue. 8 kue diberikan kepada temannya.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Bagas punya 8 kue. 8 kue diberikan kepada temannya. Berapa sisa kue Bagas?...' dalam font 16–18pt; ilustrasi kecil konteks (Bagas dengan kue) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Bagas punya 8 kue. 8 kue diberikan kepada temannya.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Bagas dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Bagas punya 8 kue. 8 kue diberikan kepada temannya.",
+          "tokoh": "Bagas",
+          "benda": "kue"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Bagas punya 8 kue. 8 kue diberikan kepada temannya.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Bagas dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9c6368e28a76200cda7f5ddea86c4f2a11f3f585d7c15a46f9d17b36be514b43"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-07",
@@ -146,17 +283,40 @@
       "b": 1,
       "hasil": 8,
       "operasi": "penj",
-      "teks": "Lina membawa 7 apel dari rumah. Di sekolah, guru memberi 1 apel lagi. Berapa jumlah apel Lina?",
-      "pertanyaan": "Lina membawa 7 apel dari rumah. Di sekolah, guru memberi 1 apel lagi. Berapa jumlah apel Lina?",
+      "teks": "Lina membawa 7 apel dari rumah. Di sekolah, guru memberi 1 apel lagi.",
+      "pertanyaan": "Berapa jumlah apel sekarang?",
       "pilihan": {
         "a": 8,
         "b": 11,
         "c": 7
       },
       "jawaban": "a",
-      "panduan": "Bacakan cerita kepada anak: 'Lina membawa 7 apel dari rumah. Di sekolah, guru memberi 1 apel lagi. Berapa jumlah apel Lina?' Jawaban: 8.",
+      "panduan": "Tampilkan stimulus cerita: 'Lina membawa 7 apel dari rumah. Di sekolah, guru memberi 1 apel lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Lina membawa 7 apel dari rumah. Di sekolah, guru memberi 1 apel lagi. Berapa jum...' dalam font 16–18pt; ilustrasi kecil konteks (Lina dengan apel) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Lina membawa 7 apel dari rumah. Di sekolah, guru memberi 1 apel lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Lina dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Lina membawa 7 apel dari rumah. Di sekolah, guru memberi 1 apel lagi.",
+          "tokoh": "Lina",
+          "benda": "apel"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Lina membawa 7 apel dari rumah. Di sekolah, guru memberi 1 apel lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Lina dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "508647f6318845d330d3088d950d578e1db9361a63e9d774a31f8e1ebfc68afd"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-08",
@@ -168,17 +328,40 @@
       "b": 7,
       "hasil": 1,
       "operasi": "kur",
-      "teks": "Lina membawa 8 mangga. 7 mangga jatuh di jalan. Berapa mangga yang masih dibawa Lina?",
-      "pertanyaan": "Lina membawa 8 mangga. 7 mangga jatuh di jalan. Berapa mangga yang masih dibawa Lina?",
+      "teks": "Lina membawa 8 mangga. 7 mangga jatuh di jalan.",
+      "pertanyaan": "Berapa mangga yang masih ada?",
       "pilihan": {
         "a": 0,
         "b": 3,
         "c": 1
       },
       "jawaban": "c",
-      "panduan": "Bacakan cerita kepada anak: 'Lina membawa 8 mangga. 7 mangga jatuh di jalan. Berapa mangga yang masih dibawa Lina?' Jawaban: 1.",
+      "panduan": "Tampilkan stimulus cerita: 'Lina membawa 8 mangga. 7 mangga jatuh di jalan.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Lina membawa 8 mangga. 7 mangga jatuh di jalan. Berapa mangga yang masih dibawa ...' dalam font 16–18pt; ilustrasi kecil konteks (Lina dengan mangga) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Lina membawa 8 mangga. 7 mangga jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Lina dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Lina membawa 8 mangga. 7 mangga jatuh di jalan.",
+          "tokoh": "Lina",
+          "benda": "mangga"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Lina membawa 8 mangga. 7 mangga jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Lina dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cfe02edf8091f519a44d7ccb440132b5a7676441acf756dfb27981438a697cd2"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-09",
@@ -190,17 +373,40 @@
       "b": 3,
       "hasil": 9,
       "operasi": "penj",
-      "teks": "Dini punya 6 pensil. Adik memberi 3 pensil. Berapa pensil Dini sekarang?",
-      "pertanyaan": "Dini punya 6 pensil. Adik memberi 3 pensil. Berapa pensil Dini sekarang?",
-      "pilihan": {
-        "a": 9,
-        "b": 7,
-        "c": 8
-      },
-      "jawaban": "a",
-      "panduan": "Bacakan cerita kepada anak: 'Dini punya 6 pensil. Adik memberi 3 pensil. Berapa pensil Dini sekarang?' Jawaban: 9.",
+      "teks": "Dini punya 6 pensil. Adik memberi 3 pensil.",
+      "pertanyaan": "Berapa jumlah pensil sekarang? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 9,
+      "panduan": "Tampilkan stimulus cerita: 'Dini punya 6 pensil. Adik memberi 3 pensil.'. Bacakan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Dini punya 6 pensil. Adik memberi 3 pensil. Berapa pensil Dini sekarang?...' dalam font 16–18pt; ilustrasi kecil konteks (Dini dengan pensil) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Dini punya 6 pensil. Adik memberi 3 pensil.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Dini dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 9.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Dini punya 6 pensil. Adik memberi 3 pensil.",
+          "tokoh": "Dini",
+          "benda": "pensil"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Dini punya 6 pensil. Adik memberi 3 pensil.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Dini dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c64e88af19ae7f18e59fb441eeb2c4b1c988574e32e67cae2bd404095f81366c"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-10",
@@ -212,17 +418,40 @@
       "b": 5,
       "hasil": 2,
       "operasi": "kur",
-      "teks": "Raka membawa 7 apel. 5 apel jatuh di jalan. Berapa apel yang masih dibawa Raka?",
-      "pertanyaan": "Raka membawa 7 apel. 5 apel jatuh di jalan. Berapa apel yang masih dibawa Raka?",
+      "teks": "Raka membawa 7 apel. 5 apel jatuh di jalan.",
+      "pertanyaan": "Berapa apel yang masih ada?",
       "pilihan": {
         "a": 5,
         "b": 2,
         "c": 4
       },
       "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Raka membawa 7 apel. 5 apel jatuh di jalan. Berapa apel yang masih dibawa Raka?' Jawaban: 2.",
+      "panduan": "Tampilkan stimulus cerita: 'Raka membawa 7 apel. 5 apel jatuh di jalan.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Raka membawa 7 apel. 5 apel jatuh di jalan. Berapa apel yang masih dibawa Raka?...' dalam font 16–18pt; ilustrasi kecil konteks (Raka dengan apel) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Raka membawa 7 apel. 5 apel jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Raka membawa 7 apel. 5 apel jatuh di jalan.",
+          "tokoh": "Raka",
+          "benda": "apel"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Raka membawa 7 apel. 5 apel jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ac19be17bd155b7c7f3d23c1c930ea5531d866e7d5c9063fd805b4e1515488b4"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-01",
@@ -234,18 +463,41 @@
       "b": 4,
       "hasil": 6,
       "operasi": "kur",
-      "teks": "Budi membawa 10 jeruk. 4 jeruk jatuh di jalan. Berapa jeruk yang masih dibawa Budi?",
-      "pertanyaan": "Budi membawa 10 jeruk. 4 jeruk jatuh di jalan. Berapa jeruk yang masih dibawa Budi?",
+      "teks": "Budi membawa 10 jeruk. 4 jeruk jatuh di jalan.",
+      "pertanyaan": "Berapa jeruk yang masih ada?",
       "pilihan": {
         "a": 4,
         "b": 9,
         "c": 6
       },
       "jawaban": "c",
-      "panduan": "Bacakan cerita kepada anak: 'Budi membawa 10 jeruk. 4 jeruk jatuh di jalan. Berapa jeruk yang masih dibawa Budi?' Jawaban: 6.",
+      "panduan": "Tampilkan stimulus cerita: 'Budi membawa 10 jeruk. 4 jeruk jatuh di jalan.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Soal cerita pengurangan menceritakan situasi di mana ada sesuatu yang berkurang—diambil, dimakan, diberikan, atau hilang. Dengarkan ceritanya, temukan angka-angkanya, lalu kurangkan.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Budi membawa 10 jeruk. 4 jeruk jatuh di jalan. Berapa jeruk yang masih dibawa Bu...' dalam font 16–18pt; ilustrasi kecil konteks (Budi dengan jeruk) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Budi membawa 10 jeruk. 4 jeruk jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Budi dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Budi membawa 10 jeruk. 4 jeruk jatuh di jalan.",
+          "tokoh": "Budi",
+          "benda": "jeruk"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Budi membawa 10 jeruk. 4 jeruk jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Budi dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "63538904317640117539ae18383e620e4b93ca0f48896f311a9fe8943d0f5819"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-02",
@@ -257,18 +509,41 @@
       "b": 4,
       "hasil": 16,
       "operasi": "penj",
-      "teks": "Lina mempunyai 12 pensil. Ibu memberi Lina 4 pensil lagi. Ada berapa pensil Lina sekarang?",
-      "pertanyaan": "Lina mempunyai 12 pensil. Ibu memberi Lina 4 pensil lagi. Ada berapa pensil Lina sekarang?",
-      "pilihan": {
-        "a": 16,
-        "b": 15,
-        "c": 19
-      },
-      "jawaban": "a",
-      "panduan": "Bacakan cerita kepada anak: 'Lina mempunyai 12 pensil. Ibu memberi Lina 4 pensil lagi. Ada berapa pensil Lina sekarang?' Jawaban: 16.",
+      "teks": "Lina mempunyai 12 pensil. Ibu memberi Lina 4 pensil lagi.",
+      "pertanyaan": "Berapa jumlah pensil sekarang? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 16,
+      "panduan": "Tampilkan stimulus cerita: 'Lina mempunyai 12 pensil. Ibu memberi Lina 4 pensil lagi.'. Bacakan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Soal cerita penjumlahan menceritakan situasi di mana ada sesuatu yang bertambah—diberi, dikumpulkan, atau bergabung. Dengarkan ceritanya, temukan angka-angkanya, lalu tambahkan.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Lina mempunyai 12 pensil. Ibu memberi Lina 4 pensil lagi. Ada berapa pensil Lina...' dalam font 16–18pt; ilustrasi kecil konteks (Lina dengan pensil) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Lina mempunyai 12 pensil. Ibu memberi Lina 4 pensil lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Lina dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 16.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Lina mempunyai 12 pensil. Ibu memberi Lina 4 pensil lagi.",
+          "tokoh": "Lina",
+          "benda": "pensil"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Lina mempunyai 12 pensil. Ibu memberi Lina 4 pensil lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Lina dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "710dbdbcd8bac456f5ff7c1b70f4ffcb450b3ff6d15a715681e917ea6ace49e2"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-03",
@@ -280,18 +555,41 @@
       "b": 2,
       "hasil": 11,
       "operasi": "penj",
-      "teks": "Di meja ada 9 apel. Nana meletakkan 2 apel lagi. Ada berapa apel di meja?",
-      "pertanyaan": "Di meja ada 9 apel. Nana meletakkan 2 apel lagi. Ada berapa apel di meja?",
+      "teks": "Di meja ada 9 apel. Nana meletakkan 2 apel lagi.",
+      "pertanyaan": "Berapa jumlah apel sekarang?",
       "pilihan": {
         "a": 11,
         "b": 9,
         "c": 14
       },
       "jawaban": "a",
-      "panduan": "Bacakan cerita kepada anak: 'Di meja ada 9 apel. Nana meletakkan 2 apel lagi. Ada berapa apel di meja?' Jawaban: 11.",
+      "panduan": "Tampilkan stimulus cerita: 'Di meja ada 9 apel. Nana meletakkan 2 apel lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Soal cerita penjumlahan menceritakan situasi di mana ada sesuatu yang bertambah—diberi, dikumpulkan, atau bergabung. Dengarkan ceritanya, temukan angka-angkanya, lalu tambahkan.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Di meja ada 9 apel. Nana meletakkan 2 apel lagi. Ada berapa apel di meja?...' dalam font 16–18pt; ilustrasi kecil konteks (Nana dengan apel) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Di meja ada 9 apel. Nana meletakkan 2 apel lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Nana dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Di meja ada 9 apel. Nana meletakkan 2 apel lagi.",
+          "tokoh": "Nana",
+          "benda": "apel"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Di meja ada 9 apel. Nana meletakkan 2 apel lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Nana dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "722181778515608566533f01b2f2e031c2b8f133d68a58d5b46777d8e559f6a1"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-04",
@@ -303,18 +601,41 @@
       "b": 7,
       "hasil": 8,
       "operasi": "kur",
-      "teks": "Raka membawa 15 mangga. 7 mangga jatuh di jalan. Berapa mangga yang masih dibawa Raka?",
-      "pertanyaan": "Raka membawa 15 mangga. 7 mangga jatuh di jalan. Berapa mangga yang masih dibawa Raka?",
+      "teks": "Raka membawa 15 mangga. 7 mangga jatuh di jalan.",
+      "pertanyaan": "Berapa mangga yang masih ada?",
       "pilihan": {
         "a": 6,
         "b": 10,
         "c": 8
       },
       "jawaban": "c",
-      "panduan": "Bacakan cerita kepada anak: 'Raka membawa 15 mangga. 7 mangga jatuh di jalan. Berapa mangga yang masih dibawa Raka?' Jawaban: 8.",
+      "panduan": "Tampilkan stimulus cerita: 'Raka membawa 15 mangga. 7 mangga jatuh di jalan.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Soal cerita pengurangan menceritakan situasi di mana ada sesuatu yang berkurang—diambil, dimakan, diberikan, atau hilang. Dengarkan ceritanya, temukan angka-angkanya, lalu kurangkan.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Raka membawa 15 mangga. 7 mangga jatuh di jalan. Berapa mangga yang masih dibawa...' dalam font 16–18pt; ilustrasi kecil konteks (Raka dengan mangga) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Raka membawa 15 mangga. 7 mangga jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Raka membawa 15 mangga. 7 mangga jatuh di jalan.",
+          "tokoh": "Raka",
+          "benda": "mangga"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Raka membawa 15 mangga. 7 mangga jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "94e77384bf11cfcdb71e58fd4c39d16ad031d5779047d7330467e9ca5bdeb9aa"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-05",
@@ -326,18 +647,41 @@
       "b": 2,
       "hasil": 13,
       "operasi": "penj",
-      "teks": "Raka punya 11 kelereng. Adik memberi 2 kelereng. Berapa kelereng Raka sekarang?",
-      "pertanyaan": "Raka punya 11 kelereng. Adik memberi 2 kelereng. Berapa kelereng Raka sekarang?",
+      "teks": "Raka punya 11 kelereng. Adik memberi 2 kelereng.",
+      "pertanyaan": "Berapa jumlah kelereng sekarang?",
       "pilihan": {
         "a": 10,
         "b": 13,
         "c": 16
       },
       "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Raka punya 11 kelereng. Adik memberi 2 kelereng. Berapa kelereng Raka sekarang?' Jawaban: 13.",
+      "panduan": "Tampilkan stimulus cerita: 'Raka punya 11 kelereng. Adik memberi 2 kelereng.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Soal cerita penjumlahan menceritakan situasi di mana ada sesuatu yang bertambah—diberi, dikumpulkan, atau bergabung. Dengarkan ceritanya, temukan angka-angkanya, lalu tambahkan.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Raka punya 11 kelereng. Adik memberi 2 kelereng. Berapa kelereng Raka sekarang?...' dalam font 16–18pt; ilustrasi kecil konteks (Raka dengan kelereng) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Raka punya 11 kelereng. Adik memberi 2 kelereng.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Raka punya 11 kelereng. Adik memberi 2 kelereng.",
+          "tokoh": "Raka",
+          "benda": "kelereng"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Raka punya 11 kelereng. Adik memberi 2 kelereng.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "581665bb5dadc7565a3014c419f43a27315e5287d3f34c0d24ce5a76979ae74c"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-06",
@@ -349,18 +693,41 @@
       "b": 1,
       "hasil": 13,
       "operasi": "kur",
-      "teks": "Siti punya 14 mangga. 1 mangga diberikan kepada temannya. Berapa sisa mangga Siti?",
-      "pertanyaan": "Siti punya 14 mangga. 1 mangga diberikan kepada temannya. Berapa sisa mangga Siti?",
-      "pilihan": {
-        "a": 16,
-        "b": 13,
-        "c": 14
-      },
-      "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Siti punya 14 mangga. 1 mangga diberikan kepada temannya. Berapa sisa mangga Siti?' Jawaban: 13.",
+      "teks": "Siti punya 14 mangga. 1 mangga diberikan kepada temannya.",
+      "pertanyaan": "Berapa mangga yang masih ada? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 13,
+      "panduan": "Tampilkan stimulus cerita: 'Siti punya 14 mangga. 1 mangga diberikan kepada temannya.'. Bacakan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Soal cerita pengurangan menceritakan situasi di mana ada sesuatu yang berkurang—diambil, dimakan, diberikan, atau hilang. Dengarkan ceritanya, temukan angka-angkanya, lalu kurangkan.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Siti punya 14 mangga. 1 mangga diberikan kepada temannya. Berapa sisa mangga Sit...' dalam font 16–18pt; ilustrasi kecil konteks (Siti dengan mangga) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Siti punya 14 mangga. 1 mangga diberikan kepada temannya.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Siti dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 13.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Siti punya 14 mangga. 1 mangga diberikan kepada temannya.",
+          "tokoh": "Siti",
+          "benda": "mangga"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Siti punya 14 mangga. 1 mangga diberikan kepada temannya.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Siti dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "dab181fc33455bbedbb530468da1b59fd8fe162821ece4e697337a602fd02cb1"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-07",
@@ -372,18 +739,41 @@
       "b": 4,
       "hasil": 2,
       "operasi": "kur",
-      "teks": "Ibu punya 6 apel. Bagas memakan 4 apel. Berapa apel ibu yang tersisa?",
-      "pertanyaan": "Ibu punya 6 apel. Bagas memakan 4 apel. Berapa apel ibu yang tersisa?",
+      "teks": "Ibu punya 6 apel. Bagas memakan 4 apel.",
+      "pertanyaan": "Berapa apel yang masih ada?",
       "pilihan": {
         "a": 1,
         "b": 2,
         "c": 5
       },
       "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Ibu punya 6 apel. Bagas memakan 4 apel. Berapa apel ibu yang tersisa?' Jawaban: 2.",
+      "panduan": "Tampilkan stimulus cerita: 'Ibu punya 6 apel. Bagas memakan 4 apel.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Soal cerita pengurangan menceritakan situasi di mana ada sesuatu yang berkurang—diambil, dimakan, diberikan, atau hilang. Dengarkan ceritanya, temukan angka-angkanya, lalu kurangkan.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Ibu punya 6 apel. Bagas memakan 4 apel. Berapa apel ibu yang tersisa?...' dalam font 16–18pt; ilustrasi kecil konteks (Bagas dengan apel) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Ibu punya 6 apel. Bagas memakan 4 apel.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Bagas dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Ibu punya 6 apel. Bagas memakan 4 apel.",
+          "tokoh": "Bagas",
+          "benda": "apel"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Ibu punya 6 apel. Bagas memakan 4 apel.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Bagas dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7f04bed27e3f15c58b79b8dabab9cae9d611865df9498c5c7790f80fdfb756bc"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-08",
@@ -395,18 +785,41 @@
       "b": 5,
       "hasil": 3,
       "operasi": "kur",
-      "teks": "Lina punya 8 apel. 5 apel diberikan kepada temannya. Berapa sisa apel Lina?",
-      "pertanyaan": "Lina punya 8 apel. 5 apel diberikan kepada temannya. Berapa sisa apel Lina?",
+      "teks": "Lina punya 8 apel. 5 apel diberikan kepada temannya.",
+      "pertanyaan": "Berapa apel yang masih ada?",
       "pilihan": {
         "a": 2,
         "b": 1,
         "c": 3
       },
       "jawaban": "c",
-      "panduan": "Bacakan cerita kepada anak: 'Lina punya 8 apel. 5 apel diberikan kepada temannya. Berapa sisa apel Lina?' Jawaban: 3.",
+      "panduan": "Tampilkan stimulus cerita: 'Lina punya 8 apel. 5 apel diberikan kepada temannya.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Soal cerita pengurangan menceritakan situasi di mana ada sesuatu yang berkurang—diambil, dimakan, diberikan, atau hilang. Dengarkan ceritanya, temukan angka-angkanya, lalu kurangkan.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Lina punya 8 apel. 5 apel diberikan kepada temannya. Berapa sisa apel Lina?...' dalam font 16–18pt; ilustrasi kecil konteks (Lina dengan apel) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Lina punya 8 apel. 5 apel diberikan kepada temannya.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Lina dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Lina punya 8 apel. 5 apel diberikan kepada temannya.",
+          "tokoh": "Lina",
+          "benda": "apel"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Lina punya 8 apel. 5 apel diberikan kepada temannya.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Lina dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ee215d77fb7ee427b2c1aa31dc7b3a5efa7b3b9336381ab1846b802138c2ea80"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-09",
@@ -418,18 +831,41 @@
       "b": 6,
       "hasil": 1,
       "operasi": "kur",
-      "teks": "Raka membawa 7 jeruk. 6 jeruk jatuh di jalan. Berapa jeruk yang masih dibawa Raka?",
-      "pertanyaan": "Raka membawa 7 jeruk. 6 jeruk jatuh di jalan. Berapa jeruk yang masih dibawa Raka?",
-      "pilihan": {
-        "a": 1,
-        "b": 4,
-        "c": 2
-      },
-      "jawaban": "a",
-      "panduan": "Bacakan cerita kepada anak: 'Raka membawa 7 jeruk. 6 jeruk jatuh di jalan. Berapa jeruk yang masih dibawa Raka?' Jawaban: 1.",
+      "teks": "Raka membawa 7 jeruk. 6 jeruk jatuh di jalan.",
+      "pertanyaan": "Berapa jeruk yang masih ada? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 1,
+      "panduan": "Tampilkan stimulus cerita: 'Raka membawa 7 jeruk. 6 jeruk jatuh di jalan.'. Bacakan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Soal cerita pengurangan menceritakan situasi di mana ada sesuatu yang berkurang—diambil, dimakan, diberikan, atau hilang. Dengarkan ceritanya, temukan angka-angkanya, lalu kurangkan.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Raka membawa 7 jeruk. 6 jeruk jatuh di jalan. Berapa jeruk yang masih dibawa Rak...' dalam font 16–18pt; ilustrasi kecil konteks (Raka dengan jeruk) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Raka membawa 7 jeruk. 6 jeruk jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Raka membawa 7 jeruk. 6 jeruk jatuh di jalan.",
+          "tokoh": "Raka",
+          "benda": "jeruk"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Raka membawa 7 jeruk. 6 jeruk jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fadd1a505509a5042c93c870767cd41387d3aa39f63fcdeba1bf3069284a5d01"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-10",
@@ -441,18 +877,41 @@
       "b": 6,
       "hasil": 2,
       "operasi": "kur",
-      "teks": "Raka punya 8 buku. 6 buku diberikan kepada temannya. Berapa sisa buku Raka?",
-      "pertanyaan": "Raka punya 8 buku. 6 buku diberikan kepada temannya. Berapa sisa buku Raka?",
+      "teks": "Raka punya 8 buku. 6 buku diberikan kepada temannya.",
+      "pertanyaan": "Berapa buku yang masih ada?",
       "pilihan": {
         "a": 2,
         "b": 3,
         "c": 1
       },
       "jawaban": "a",
-      "panduan": "Bacakan cerita kepada anak: 'Raka punya 8 buku. 6 buku diberikan kepada temannya. Berapa sisa buku Raka?' Jawaban: 2.",
+      "panduan": "Tampilkan stimulus cerita: 'Raka punya 8 buku. 6 buku diberikan kepada temannya.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Soal cerita pengurangan menceritakan situasi di mana ada sesuatu yang berkurang—diambil, dimakan, diberikan, atau hilang. Dengarkan ceritanya, temukan angka-angkanya, lalu kurangkan.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Raka punya 8 buku. 6 buku diberikan kepada temannya. Berapa sisa buku Raka?...' dalam font 16–18pt; ilustrasi kecil konteks (Raka dengan buku) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Raka punya 8 buku. 6 buku diberikan kepada temannya.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Raka punya 8 buku. 6 buku diberikan kepada temannya.",
+          "tokoh": "Raka",
+          "benda": "buku"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Raka punya 8 buku. 6 buku diberikan kepada temannya.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "09c4f583c18b7a74b5a51a6732089f2e8859c76c2ad6f22a86740e82e9f7c86d"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-01",
@@ -464,18 +923,41 @@
       "b": 9,
       "hasil": 0,
       "operasi": "kur",
-      "teks": "Ibu punya 9 jeruk. Lina memakan 9 jeruk. Berapa jeruk ibu yang tersisa?",
-      "pertanyaan": "Ibu punya 9 jeruk. Lina memakan 9 jeruk. Berapa jeruk ibu yang tersisa?",
+      "teks": "Ibu punya 9 jeruk. Lina memakan 9 jeruk.",
+      "pertanyaan": "Berapa jeruk yang masih ada?",
       "pilihan": {
         "a": 3,
         "b": 1,
         "c": 0
       },
       "jawaban": "c",
-      "panduan": "Bacakan cerita kepada anak: 'Ibu punya 9 jeruk. Lina memakan 9 jeruk. Berapa jeruk ibu yang tersisa?' Jawaban: 0.",
+      "panduan": "Tampilkan stimulus cerita: 'Ibu punya 9 jeruk. Lina memakan 9 jeruk.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Matematika ada di mana-mana dalam cerita kehidupan! Ketika menghitung uang jajan, menghitung teman yang datang, atau berbagi makanan—kamu sedang menggunakan operasi hitung. Coba buat cerita sendiri yang melibatkan angka-angka!",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Ibu punya 9 jeruk. Lina memakan 9 jeruk. Berapa jeruk ibu yang tersisa?...' dalam font 16–18pt; ilustrasi kecil konteks (Lina dengan jeruk) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Ibu punya 9 jeruk. Lina memakan 9 jeruk.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Lina dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Ibu punya 9 jeruk. Lina memakan 9 jeruk.",
+          "tokoh": "Lina",
+          "benda": "jeruk"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Ibu punya 9 jeruk. Lina memakan 9 jeruk.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Lina dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4a6b17c507319edd1372de7484416529ee80355a29f1fc43ca36c8e06087bade"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-02",
@@ -487,18 +969,41 @@
       "b": 4,
       "hasil": 1,
       "operasi": "kur",
-      "teks": "Ani membawa 5 pensil. 4 pensil jatuh di jalan. Berapa pensil yang masih dibawa Ani?",
-      "pertanyaan": "Ani membawa 5 pensil. 4 pensil jatuh di jalan. Berapa pensil yang masih dibawa Ani?",
+      "teks": "Ani membawa 5 pensil. 4 pensil jatuh di jalan.",
+      "pertanyaan": "Berapa pensil yang masih ada?",
       "pilihan": {
         "a": 1,
         "b": 2,
         "c": 3
       },
       "jawaban": "a",
-      "panduan": "Bacakan cerita kepada anak: 'Ani membawa 5 pensil. 4 pensil jatuh di jalan. Berapa pensil yang masih dibawa Ani?' Jawaban: 1.",
+      "panduan": "Tampilkan stimulus cerita: 'Ani membawa 5 pensil. 4 pensil jatuh di jalan.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Matematika ada di mana-mana dalam cerita kehidupan! Ketika menghitung uang jajan, menghitung teman yang datang, atau berbagi makanan—kamu sedang menggunakan operasi hitung. Coba buat cerita sendiri yang melibatkan angka-angka!",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Ani membawa 5 pensil. 4 pensil jatuh di jalan. Berapa pensil yang masih dibawa A...' dalam font 16–18pt; ilustrasi kecil konteks (Ani dengan pensil) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Ani membawa 5 pensil. 4 pensil jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Ani dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Ani membawa 5 pensil. 4 pensil jatuh di jalan.",
+          "tokoh": "Ani",
+          "benda": "pensil"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Ani membawa 5 pensil. 4 pensil jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Ani dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "23bfd940b23ab053422605b43f072c01b0828412209b142811ab890fa1e0684d"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-03",
@@ -510,18 +1015,41 @@
       "b": 6,
       "hasil": 9,
       "operasi": "kur",
-      "teks": "Nana membawa 15 mangga. 6 mangga jatuh di jalan. Berapa mangga yang masih dibawa Nana?",
-      "pertanyaan": "Nana membawa 15 mangga. 6 mangga jatuh di jalan. Berapa mangga yang masih dibawa Nana?",
-      "pilihan": {
-        "a": 8,
-        "b": 9,
-        "c": 7
-      },
-      "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Nana membawa 15 mangga. 6 mangga jatuh di jalan. Berapa mangga yang masih dibawa Nana?' Jawaban: 9.",
+      "teks": "Nana membawa 15 mangga. 6 mangga jatuh di jalan.",
+      "pertanyaan": "Berapa mangga yang masih ada? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 9,
+      "panduan": "Tampilkan stimulus cerita: 'Nana membawa 15 mangga. 6 mangga jatuh di jalan.'. Bacakan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Matematika ada di mana-mana dalam cerita kehidupan! Ketika menghitung uang jajan, menghitung teman yang datang, atau berbagi makanan—kamu sedang menggunakan operasi hitung. Coba buat cerita sendiri yang melibatkan angka-angka!",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Nana membawa 15 mangga. 6 mangga jatuh di jalan. Berapa mangga yang masih dibawa...' dalam font 16–18pt; ilustrasi kecil konteks (Nana dengan mangga) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Nana membawa 15 mangga. 6 mangga jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Nana dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 9.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Nana membawa 15 mangga. 6 mangga jatuh di jalan.",
+          "tokoh": "Nana",
+          "benda": "mangga"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Nana membawa 15 mangga. 6 mangga jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Nana dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ff8648390ed557bc5cc0f292beca4a8a7e7141239799340bc1be7b3f5d38ea57"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-04",
@@ -533,18 +1061,41 @@
       "b": 5,
       "hasil": 10,
       "operasi": "kur",
-      "teks": "Ani membawa 15 buku. 5 buku jatuh di jalan. Berapa buku yang masih dibawa Ani?",
-      "pertanyaan": "Ani membawa 15 buku. 5 buku jatuh di jalan. Berapa buku yang masih dibawa Ani?",
+      "teks": "Ani membawa 15 buku. 5 buku jatuh di jalan.",
+      "pertanyaan": "Berapa buku yang masih ada?",
       "pilihan": {
         "a": 9,
         "b": 10,
         "c": 12
       },
       "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Ani membawa 15 buku. 5 buku jatuh di jalan. Berapa buku yang masih dibawa Ani?' Jawaban: 10.",
+      "panduan": "Tampilkan stimulus cerita: 'Ani membawa 15 buku. 5 buku jatuh di jalan.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Matematika ada di mana-mana dalam cerita kehidupan! Ketika menghitung uang jajan, menghitung teman yang datang, atau berbagi makanan—kamu sedang menggunakan operasi hitung. Coba buat cerita sendiri yang melibatkan angka-angka!",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Ani membawa 15 buku. 5 buku jatuh di jalan. Berapa buku yang masih dibawa Ani?...' dalam font 16–18pt; ilustrasi kecil konteks (Ani dengan buku) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Ani membawa 15 buku. 5 buku jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Ani dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Ani membawa 15 buku. 5 buku jatuh di jalan.",
+          "tokoh": "Ani",
+          "benda": "buku"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Ani membawa 15 buku. 5 buku jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Ani dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "94cea11a29f9b22be08302db36d96aa7afb0a810a454ef6c4d838a84f928c14a"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-05",
@@ -556,18 +1107,41 @@
       "b": 10,
       "hasil": 19,
       "operasi": "penj",
-      "teks": "Bagas membawa 9 mangga dari rumah. Di sekolah, guru memberi 10 mangga lagi. Berapa jumlah mangga Bagas?",
-      "pertanyaan": "Bagas membawa 9 mangga dari rumah. Di sekolah, guru memberi 10 mangga lagi. Berapa jumlah mangga Bagas?",
+      "teks": "Bagas membawa 9 mangga dari rumah. Di sekolah, guru memberi 10 mangga lagi.",
+      "pertanyaan": "Berapa jumlah mangga sekarang?",
       "pilihan": {
         "a": 16,
         "b": 19,
         "c": 22
       },
       "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Bagas membawa 9 mangga dari rumah. Di sekolah, guru memberi 10 mangga lagi. Berapa jumlah mangga Bagas?' Jawaban: 19.",
+      "panduan": "Tampilkan stimulus cerita: 'Bagas membawa 9 mangga dari rumah. Di sekolah, guru memberi 10 mangga lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Matematika ada di mana-mana dalam cerita kehidupan! Ketika menghitung uang jajan, menghitung teman yang datang, atau berbagi makanan—kamu sedang menggunakan operasi hitung. Coba buat cerita sendiri yang melibatkan angka-angka!",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Bagas membawa 9 mangga dari rumah. Di sekolah, guru memberi 10 mangga lagi. Bera...' dalam font 16–18pt; ilustrasi kecil konteks (Bagas dengan mangga) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Bagas membawa 9 mangga dari rumah. Di sekolah, guru memberi 10 mangga lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Bagas dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Bagas membawa 9 mangga dari rumah. Di sekolah, guru memberi 10 mangga lagi.",
+          "tokoh": "Bagas",
+          "benda": "mangga"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Bagas membawa 9 mangga dari rumah. Di sekolah, guru memberi 10 mangga lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Bagas dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e2076cc386698eb18ca6212d7d8d44c6c22733387a61be462766c954c2b8a409"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-06",
@@ -579,18 +1153,41 @@
       "b": 1,
       "hasil": 4,
       "operasi": "kur",
-      "teks": "Siti membawa 5 permen. 1 permen jatuh di jalan. Berapa permen yang masih dibawa Siti?",
-      "pertanyaan": "Siti membawa 5 permen. 1 permen jatuh di jalan. Berapa permen yang masih dibawa Siti?",
+      "teks": "Siti membawa 5 permen. 1 permen jatuh di jalan.",
+      "pertanyaan": "Berapa permen yang masih ada?",
       "pilihan": {
         "a": 1,
         "b": 4,
         "c": 3
       },
       "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Siti membawa 5 permen. 1 permen jatuh di jalan. Berapa permen yang masih dibawa Siti?' Jawaban: 4.",
+      "panduan": "Tampilkan stimulus cerita: 'Siti membawa 5 permen. 1 permen jatuh di jalan.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Matematika ada di mana-mana dalam cerita kehidupan! Ketika menghitung uang jajan, menghitung teman yang datang, atau berbagi makanan—kamu sedang menggunakan operasi hitung. Coba buat cerita sendiri yang melibatkan angka-angka!",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Siti membawa 5 permen. 1 permen jatuh di jalan. Berapa permen yang masih dibawa ...' dalam font 16–18pt; ilustrasi kecil konteks (Siti dengan permen) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Siti membawa 5 permen. 1 permen jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Siti dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Siti membawa 5 permen. 1 permen jatuh di jalan.",
+          "tokoh": "Siti",
+          "benda": "permen"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Siti membawa 5 permen. 1 permen jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Siti dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e96c0cb5c32b52a2e2c13bed678b815f1e7c0730b9ce85b755a5d8a1a671e407"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-07",
@@ -602,18 +1199,41 @@
       "b": 3,
       "hasil": 13,
       "operasi": "penj",
-      "teks": "Budi mempunyai 10 permen. Ibu memberi Budi 3 permen lagi. Ada berapa permen Budi sekarang?",
-      "pertanyaan": "Budi mempunyai 10 permen. Ibu memberi Budi 3 permen lagi. Ada berapa permen Budi sekarang?",
+      "teks": "Budi mempunyai 10 permen. Ibu memberi Budi 3 permen lagi.",
+      "pertanyaan": "Berapa jumlah permen sekarang?",
       "pilihan": {
         "a": 10,
         "b": 13,
         "c": 11
       },
       "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Budi mempunyai 10 permen. Ibu memberi Budi 3 permen lagi. Ada berapa permen Budi sekarang?' Jawaban: 13.",
+      "panduan": "Tampilkan stimulus cerita: 'Budi mempunyai 10 permen. Ibu memberi Budi 3 permen lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Matematika ada di mana-mana dalam cerita kehidupan! Ketika menghitung uang jajan, menghitung teman yang datang, atau berbagi makanan—kamu sedang menggunakan operasi hitung. Coba buat cerita sendiri yang melibatkan angka-angka!",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Budi mempunyai 10 permen. Ibu memberi Budi 3 permen lagi. Ada berapa permen Budi...' dalam font 16–18pt; ilustrasi kecil konteks (Budi dengan permen) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Budi mempunyai 10 permen. Ibu memberi Budi 3 permen lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Budi dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Budi mempunyai 10 permen. Ibu memberi Budi 3 permen lagi.",
+          "tokoh": "Budi",
+          "benda": "permen"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Budi mempunyai 10 permen. Ibu memberi Budi 3 permen lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Budi dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3fcd526e7da9b3998b5a075393184f7df91ce63159dbd0e8f613ed1a378bb094"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-08",
@@ -625,18 +1245,41 @@
       "b": 4,
       "hasil": 12,
       "operasi": "penj",
-      "teks": "Di meja ada 8 jeruk. Raka meletakkan 4 jeruk lagi. Ada berapa jeruk di meja?",
-      "pertanyaan": "Di meja ada 8 jeruk. Raka meletakkan 4 jeruk lagi. Ada berapa jeruk di meja?",
+      "teks": "Di meja ada 8 jeruk. Raka meletakkan 4 jeruk lagi.",
+      "pertanyaan": "Berapa jumlah jeruk sekarang?",
       "pilihan": {
         "a": 15,
         "b": 12,
         "c": 11
       },
       "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Di meja ada 8 jeruk. Raka meletakkan 4 jeruk lagi. Ada berapa jeruk di meja?' Jawaban: 12.",
+      "panduan": "Tampilkan stimulus cerita: 'Di meja ada 8 jeruk. Raka meletakkan 4 jeruk lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Matematika ada di mana-mana dalam cerita kehidupan! Ketika menghitung uang jajan, menghitung teman yang datang, atau berbagi makanan—kamu sedang menggunakan operasi hitung. Coba buat cerita sendiri yang melibatkan angka-angka!",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Di meja ada 8 jeruk. Raka meletakkan 4 jeruk lagi. Ada berapa jeruk di meja?...' dalam font 16–18pt; ilustrasi kecil konteks (Raka dengan jeruk) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Di meja ada 8 jeruk. Raka meletakkan 4 jeruk lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Di meja ada 8 jeruk. Raka meletakkan 4 jeruk lagi.",
+          "tokoh": "Raka",
+          "benda": "jeruk"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Di meja ada 8 jeruk. Raka meletakkan 4 jeruk lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "eae7dd88947308cc5cb67406a756c8e3e3859f94c8e3038ddb2f59b22c75362e"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-09",
@@ -648,18 +1291,41 @@
       "b": 6,
       "hasil": 3,
       "operasi": "kur",
-      "teks": "Ani membawa 9 apel. 6 apel jatuh di jalan. Berapa apel yang masih dibawa Ani?",
-      "pertanyaan": "Ani membawa 9 apel. 6 apel jatuh di jalan. Berapa apel yang masih dibawa Ani?",
+      "teks": "Ani membawa 9 apel. 6 apel jatuh di jalan.",
+      "pertanyaan": "Berapa apel yang masih ada?",
       "pilihan": {
         "a": 2,
         "b": 3,
         "c": 6
       },
       "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Ani membawa 9 apel. 6 apel jatuh di jalan. Berapa apel yang masih dibawa Ani?' Jawaban: 3.",
+      "panduan": "Tampilkan stimulus cerita: 'Ani membawa 9 apel. 6 apel jatuh di jalan.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Matematika ada di mana-mana dalam cerita kehidupan! Ketika menghitung uang jajan, menghitung teman yang datang, atau berbagi makanan—kamu sedang menggunakan operasi hitung. Coba buat cerita sendiri yang melibatkan angka-angka!",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Ani membawa 9 apel. 6 apel jatuh di jalan. Berapa apel yang masih dibawa Ani?...' dalam font 16–18pt; ilustrasi kecil konteks (Ani dengan apel) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Ani membawa 9 apel. 6 apel jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Ani dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Ani membawa 9 apel. 6 apel jatuh di jalan.",
+          "tokoh": "Ani",
+          "benda": "apel"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Ani membawa 9 apel. 6 apel jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Ani dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b8f9e85b0e9566ccca383b4375c302ec9da35dd6c16fc108c131ca8eb5ac4e40"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-10",
@@ -671,18 +1337,41 @@
       "b": 1,
       "hasil": 7,
       "operasi": "penj",
-      "teks": "Raka membawa 6 kue dari rumah. Di sekolah, guru memberi 1 kue lagi. Berapa jumlah kue Raka?",
-      "pertanyaan": "Raka membawa 6 kue dari rumah. Di sekolah, guru memberi 1 kue lagi. Berapa jumlah kue Raka?",
+      "teks": "Raka membawa 6 kue dari rumah. Di sekolah, guru memberi 1 kue lagi.",
+      "pertanyaan": "Berapa jumlah kue sekarang?",
       "pilihan": {
         "a": 4,
         "b": 7,
         "c": 8
       },
       "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Raka membawa 6 kue dari rumah. Di sekolah, guru memberi 1 kue lagi. Berapa jumlah kue Raka?' Jawaban: 7.",
+      "panduan": "Tampilkan stimulus cerita: 'Raka membawa 6 kue dari rumah. Di sekolah, guru memberi 1 kue lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Matematika ada di mana-mana dalam cerita kehidupan! Ketika menghitung uang jajan, menghitung teman yang datang, atau berbagi makanan—kamu sedang menggunakan operasi hitung. Coba buat cerita sendiri yang melibatkan angka-angka!",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Raka membawa 6 kue dari rumah. Di sekolah, guru memberi 1 kue lagi. Berapa jumla...' dalam font 16–18pt; ilustrasi kecil konteks (Raka dengan kue) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Raka membawa 6 kue dari rumah. Di sekolah, guru memberi 1 kue lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Raka membawa 6 kue dari rumah. Di sekolah, guru memberi 1 kue lagi.",
+          "tokoh": "Raka",
+          "benda": "kue"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Raka membawa 6 kue dari rumah. Di sekolah, guru memberi 1 kue lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "86a354ef641b105d6e377f515cff9ae6d5244df87cc1f9f87402097be4319c63"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-01",
@@ -694,17 +1383,40 @@
       "b": 9,
       "hasil": 18,
       "operasi": "penj",
-      "teks": "Di meja ada 9 kue. Ani meletakkan 9 kue lagi. Ada berapa kue di meja?",
-      "pertanyaan": "Di meja ada 9 kue. Ani meletakkan 9 kue lagi. Ada berapa kue di meja?",
+      "teks": "Di meja ada 9 kue. Ani meletakkan 9 kue lagi.",
+      "pertanyaan": "Berapa jumlah kue sekarang?",
       "pilihan": {
         "a": 21,
         "b": 17,
         "c": 18
       },
       "jawaban": "c",
-      "panduan": "Bacakan cerita kepada anak: 'Di meja ada 9 kue. Ani meletakkan 9 kue lagi. Ada berapa kue di meja?' Jawaban: 18.",
+      "panduan": "Tampilkan stimulus cerita: 'Di meja ada 9 kue. Ani meletakkan 9 kue lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Di meja ada 9 kue. Ani meletakkan 9 kue lagi. Ada berapa kue di meja?...' dalam font 16–18pt; ilustrasi kecil konteks (Ani dengan kue) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Di meja ada 9 kue. Ani meletakkan 9 kue lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Ani dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Di meja ada 9 kue. Ani meletakkan 9 kue lagi.",
+          "tokoh": "Ani",
+          "benda": "kue"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Di meja ada 9 kue. Ani meletakkan 9 kue lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Ani dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d9e15b82284fe62512fb8b706c84a52626536d101ae7dd357f498bfd92e0b32b"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-02",
@@ -716,17 +1428,40 @@
       "b": 2,
       "hasil": 4,
       "operasi": "penj",
-      "teks": "Ani membawa 2 kelereng dari rumah. Di sekolah, guru memberi 2 kelereng lagi. Berapa jumlah kelereng Ani?",
-      "pertanyaan": "Ani membawa 2 kelereng dari rumah. Di sekolah, guru memberi 2 kelereng lagi. Berapa jumlah kelereng Ani?",
+      "teks": "Ani membawa 2 kelereng dari rumah. Di sekolah, guru memberi 2 kelereng lagi.",
+      "pertanyaan": "Berapa jumlah kelereng sekarang?",
       "pilihan": {
         "a": 7,
         "b": 2,
         "c": 4
       },
       "jawaban": "c",
-      "panduan": "Bacakan cerita kepada anak: 'Ani membawa 2 kelereng dari rumah. Di sekolah, guru memberi 2 kelereng lagi. Berapa jumlah kelereng Ani?' Jawaban: 4.",
+      "panduan": "Tampilkan stimulus cerita: 'Ani membawa 2 kelereng dari rumah. Di sekolah, guru memberi 2 kelereng lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Ani membawa 2 kelereng dari rumah. Di sekolah, guru memberi 2 kelereng lagi. Ber...' dalam font 16–18pt; ilustrasi kecil konteks (Ani dengan kelereng) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Ani membawa 2 kelereng dari rumah. Di sekolah, guru memberi 2 kelereng lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Ani dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Ani membawa 2 kelereng dari rumah. Di sekolah, guru memberi 2 kelereng lagi.",
+          "tokoh": "Ani",
+          "benda": "kelereng"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Ani membawa 2 kelereng dari rumah. Di sekolah, guru memberi 2 kelereng lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Ani dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "48f65ab1e3a43e31ed15e9a8b6e8fae68086414a65806aed9cf16300aab094ea"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-03",
@@ -738,17 +1473,40 @@
       "b": 3,
       "hasil": 3,
       "operasi": "kur",
-      "teks": "Ada 6 permen di meja. Lina mengambil 3 permen. Berapa permen yang tersisa?",
-      "pertanyaan": "Ada 6 permen di meja. Lina mengambil 3 permen. Berapa permen yang tersisa?",
-      "pilihan": {
-        "a": 1,
-        "b": 4,
-        "c": 3
-      },
-      "jawaban": "c",
-      "panduan": "Bacakan cerita kepada anak: 'Ada 6 permen di meja. Lina mengambil 3 permen. Berapa permen yang tersisa?' Jawaban: 3.",
+      "teks": "Ada 6 permen di meja. Lina mengambil 3 permen.",
+      "pertanyaan": "Berapa permen yang masih ada? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 3,
+      "panduan": "Tampilkan stimulus cerita: 'Ada 6 permen di meja. Lina mengambil 3 permen.'. Bacakan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Ada 6 permen di meja. Lina mengambil 3 permen. Berapa permen yang tersisa?...' dalam font 16–18pt; ilustrasi kecil konteks (Lina dengan permen) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Ada 6 permen di meja. Lina mengambil 3 permen.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Lina dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Ada 6 permen di meja. Lina mengambil 3 permen.",
+          "tokoh": "Lina",
+          "benda": "permen"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Ada 6 permen di meja. Lina mengambil 3 permen.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Lina dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "64d9a882f8f31d804d69985c9784c151d844e60f3a48f9c754065b41adc395a5"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-04",
@@ -760,17 +1518,40 @@
       "b": 11,
       "hasil": 12,
       "operasi": "penj",
-      "teks": "Nana membawa 1 mangga dari rumah. Di sekolah, guru memberi 11 mangga lagi. Berapa jumlah mangga Nana?",
-      "pertanyaan": "Nana membawa 1 mangga dari rumah. Di sekolah, guru memberi 11 mangga lagi. Berapa jumlah mangga Nana?",
+      "teks": "Nana membawa 1 mangga dari rumah. Di sekolah, guru memberi 11 mangga lagi.",
+      "pertanyaan": "Berapa jumlah mangga sekarang?",
       "pilihan": {
         "a": 9,
         "b": 12,
         "c": 11
       },
       "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Nana membawa 1 mangga dari rumah. Di sekolah, guru memberi 11 mangga lagi. Berapa jumlah mangga Nana?' Jawaban: 12.",
+      "panduan": "Tampilkan stimulus cerita: 'Nana membawa 1 mangga dari rumah. Di sekolah, guru memberi 11 mangga lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Nana membawa 1 mangga dari rumah. Di sekolah, guru memberi 11 mangga lagi. Berap...' dalam font 16–18pt; ilustrasi kecil konteks (Nana dengan mangga) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Nana membawa 1 mangga dari rumah. Di sekolah, guru memberi 11 mangga lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Nana dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Nana membawa 1 mangga dari rumah. Di sekolah, guru memberi 11 mangga lagi.",
+          "tokoh": "Nana",
+          "benda": "mangga"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Nana membawa 1 mangga dari rumah. Di sekolah, guru memberi 11 mangga lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Nana dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7f86e74d3544e59d85fcf917160d8af65617f3b39a72e10ee61773a92f54f5c2"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-05",
@@ -782,17 +1563,40 @@
       "b": 7,
       "hasil": 13,
       "operasi": "penj",
-      "teks": "Raka mempunyai 6 permen. Ibu memberi Raka 7 permen lagi. Ada berapa permen Raka sekarang?",
-      "pertanyaan": "Raka mempunyai 6 permen. Ibu memberi Raka 7 permen lagi. Ada berapa permen Raka sekarang?",
+      "teks": "Raka mempunyai 6 permen. Ibu memberi Raka 7 permen lagi.",
+      "pertanyaan": "Berapa jumlah permen sekarang?",
       "pilihan": {
         "a": 15,
         "b": 11,
         "c": 13
       },
       "jawaban": "c",
-      "panduan": "Bacakan cerita kepada anak: 'Raka mempunyai 6 permen. Ibu memberi Raka 7 permen lagi. Ada berapa permen Raka sekarang?' Jawaban: 13.",
+      "panduan": "Tampilkan stimulus cerita: 'Raka mempunyai 6 permen. Ibu memberi Raka 7 permen lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Raka mempunyai 6 permen. Ibu memberi Raka 7 permen lagi. Ada berapa permen Raka ...' dalam font 16–18pt; ilustrasi kecil konteks (Raka dengan permen) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Raka mempunyai 6 permen. Ibu memberi Raka 7 permen lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Raka mempunyai 6 permen. Ibu memberi Raka 7 permen lagi.",
+          "tokoh": "Raka",
+          "benda": "permen"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Raka mempunyai 6 permen. Ibu memberi Raka 7 permen lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bdd46d8667de34813788dd972c503c042c08e4518f7cd2d32351c451476881f8"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-06",
@@ -804,17 +1608,40 @@
       "b": 2,
       "hasil": 3,
       "operasi": "kur",
-      "teks": "Budi punya 5 permen. 2 permen diberikan kepada temannya. Berapa sisa permen Budi?",
-      "pertanyaan": "Budi punya 5 permen. 2 permen diberikan kepada temannya. Berapa sisa permen Budi?",
+      "teks": "Budi punya 5 permen. 2 permen diberikan kepada temannya.",
+      "pertanyaan": "Berapa permen yang masih ada?",
       "pilihan": {
         "a": 0,
         "b": 5,
         "c": 3
       },
       "jawaban": "c",
-      "panduan": "Bacakan cerita kepada anak: 'Budi punya 5 permen. 2 permen diberikan kepada temannya. Berapa sisa permen Budi?' Jawaban: 3.",
+      "panduan": "Tampilkan stimulus cerita: 'Budi punya 5 permen. 2 permen diberikan kepada temannya.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Budi punya 5 permen. 2 permen diberikan kepada temannya. Berapa sisa permen Budi...' dalam font 16–18pt; ilustrasi kecil konteks (Budi dengan permen) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Budi punya 5 permen. 2 permen diberikan kepada temannya.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Budi dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Budi punya 5 permen. 2 permen diberikan kepada temannya.",
+          "tokoh": "Budi",
+          "benda": "permen"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Budi punya 5 permen. 2 permen diberikan kepada temannya.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Budi dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "83321bcf83e0eb18ffc4d77ccb429e3b9315bc313dc92bd8993ecf13930580fb"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-07",
@@ -826,17 +1653,40 @@
       "b": 1,
       "hasil": 4,
       "operasi": "penj",
-      "teks": "Di meja ada 3 kue. Raka meletakkan 1 kue lagi. Ada berapa kue di meja?",
-      "pertanyaan": "Di meja ada 3 kue. Raka meletakkan 1 kue lagi. Ada berapa kue di meja?",
+      "teks": "Di meja ada 3 kue. Raka meletakkan 1 kue lagi.",
+      "pertanyaan": "Berapa jumlah kue sekarang?",
       "pilihan": {
         "a": 6,
         "b": 4,
         "c": 2
       },
       "jawaban": "b",
-      "panduan": "Bacakan cerita kepada anak: 'Di meja ada 3 kue. Raka meletakkan 1 kue lagi. Ada berapa kue di meja?' Jawaban: 4.",
+      "panduan": "Tampilkan stimulus cerita: 'Di meja ada 3 kue. Raka meletakkan 1 kue lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Di meja ada 3 kue. Raka meletakkan 1 kue lagi. Ada berapa kue di meja?...' dalam font 16–18pt; ilustrasi kecil konteks (Raka dengan kue) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Di meja ada 3 kue. Raka meletakkan 1 kue lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Di meja ada 3 kue. Raka meletakkan 1 kue lagi.",
+          "tokoh": "Raka",
+          "benda": "kue"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Di meja ada 3 kue. Raka meletakkan 1 kue lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Raka dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4928cd94b5a1b244c2be76f6240b97aa0aeacc72f7098f8ea4bc8eec748d4b80"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-08",
@@ -848,17 +1698,40 @@
       "b": 10,
       "hasil": 3,
       "operasi": "kur",
-      "teks": "Bagas membawa 13 kue. 10 kue jatuh di jalan. Berapa kue yang masih dibawa Bagas?",
-      "pertanyaan": "Bagas membawa 13 kue. 10 kue jatuh di jalan. Berapa kue yang masih dibawa Bagas?",
+      "teks": "Bagas membawa 13 kue. 10 kue jatuh di jalan.",
+      "pertanyaan": "Berapa kue yang masih ada?",
       "pilihan": {
         "a": 3,
         "b": 6,
         "c": 5
       },
       "jawaban": "a",
-      "panduan": "Bacakan cerita kepada anak: 'Bagas membawa 13 kue. 10 kue jatuh di jalan. Berapa kue yang masih dibawa Bagas?' Jawaban: 3.",
+      "panduan": "Tampilkan stimulus cerita: 'Bagas membawa 13 kue. 10 kue jatuh di jalan.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Bagas membawa 13 kue. 10 kue jatuh di jalan. Berapa kue yang masih dibawa Bagas?...' dalam font 16–18pt; ilustrasi kecil konteks (Bagas dengan kue) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Bagas membawa 13 kue. 10 kue jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Bagas dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Bagas membawa 13 kue. 10 kue jatuh di jalan.",
+          "tokoh": "Bagas",
+          "benda": "kue"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Bagas membawa 13 kue. 10 kue jatuh di jalan.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Bagas dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3199a43f744b7a51da7118e73572d6149c706bc1b12374fd2173c761c515a8d9"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-09",
@@ -870,17 +1743,40 @@
       "b": 1,
       "hasil": 5,
       "operasi": "penj",
-      "teks": "Budi membawa 4 permen dari rumah. Di sekolah, guru memberi 1 permen lagi. Berapa jumlah permen Budi?",
-      "pertanyaan": "Budi membawa 4 permen dari rumah. Di sekolah, guru memberi 1 permen lagi. Berapa jumlah permen Budi?",
+      "teks": "Budi membawa 4 permen dari rumah. Di sekolah, guru memberi 1 permen lagi.",
+      "pertanyaan": "Berapa jumlah permen sekarang?",
       "pilihan": {
         "a": 5,
         "b": 7,
         "c": 6
       },
       "jawaban": "a",
-      "panduan": "Bacakan cerita kepada anak: 'Budi membawa 4 permen dari rumah. Di sekolah, guru memberi 1 permen lagi. Berapa jumlah permen Budi?' Jawaban: 5.",
+      "panduan": "Tampilkan stimulus cerita: 'Budi membawa 4 permen dari rumah. Di sekolah, guru memberi 1 permen lagi.'. Bacakan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Budi membawa 4 permen dari rumah. Di sekolah, guru memberi 1 permen lagi. Berapa...' dalam font 16–18pt; ilustrasi kecil konteks (Budi dengan permen) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Budi membawa 4 permen dari rumah. Di sekolah, guru memberi 1 permen lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Budi dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Budi membawa 4 permen dari rumah. Di sekolah, guru memberi 1 permen lagi.",
+          "tokoh": "Budi",
+          "benda": "permen"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Budi membawa 4 permen dari rumah. Di sekolah, guru memberi 1 permen lagi.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Budi dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8003798e735c919fe8bd1e428ca51416a50b297d285d0b2208bdf1338f7ee1d4"
+      }
     },
     {
       "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-10",
@@ -892,17 +1788,40 @@
       "b": 3,
       "hasil": 10,
       "operasi": "kur",
-      "teks": "Ada 13 apel di meja. Nana mengambil 3 apel. Berapa apel yang tersisa?",
-      "pertanyaan": "Ada 13 apel di meja. Nana mengambil 3 apel. Berapa apel yang tersisa?",
-      "pilihan": {
-        "a": 9,
-        "b": 11,
-        "c": 10
-      },
-      "jawaban": "c",
-      "panduan": "Bacakan cerita kepada anak: 'Ada 13 apel di meja. Nana mengambil 3 apel. Berapa apel yang tersisa?' Jawaban: 10.",
+      "teks": "Ada 13 apel di meja. Nana mengambil 3 apel.",
+      "pertanyaan": "Berapa apel yang masih ada? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 10,
+      "panduan": "Tampilkan stimulus cerita: 'Ada 13 apel di meja. Nana mengambil 3 apel.'. Bacakan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks cerita: 'Ada 13 apel di meja. Nana mengambil 3 apel. Berapa apel yang tersisa?...' dalam font 16–18pt; ilustrasi kecil konteks (Nana dengan apel) di sudut; tidak mengandung angka jawaban."
+      "deskripsi_gambar": "Teks cerita lengkap: 'Ada 13 apel di meja. Nana mengambil 3 apel.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Nana dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 10.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K2-B.6-KM01-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K2-B.6-KM01-I01",
+        "template": "teks_cerita",
+        "stimulus": "Kombinasi",
+        "data": {
+          "teks": "Ada 13 apel di meja. Nana mengambil 3 apel.",
+          "tokoh": "Nana",
+          "benda": "apel"
+        },
+        "deskripsi_gambar": "Teks cerita lengkap: 'Ada 13 apel di meja. Nana mengambil 3 apel.' ditampilkan utuh dalam font 16–18pt; disertai ilustrasi kecil Nana dalam konteks cerita tanpa menampilkan jumlah benda yang disebutkan; tanpa teks tambahan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "852a33578178a78659c52bf2e186b0ccc3489200734f6c0542c26af68101e894"
+      }
     }
   ]
 }

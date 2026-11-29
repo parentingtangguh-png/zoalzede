@@ -1,7 +1,6 @@
 {
   "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
-  "kategori_kecakapan": "I",
-  "metode_penilaian": "Otomatis",
+  "metode_penilaian": "Bervariasi",
   "total_soal": 40,
   "soal": [
     {
@@ -23,9 +22,36 @@
         "c": "segitiga"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan grid bangun: persegi, segitiga, lingkaran, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: segitiga.",
+      "panduan": "Tampilkan grid bangun: persegi, segitiga, lingkaran, persegi panjang. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi, segitiga, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi, segitiga, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi",
+            "segitiga",
+            "lingkaran",
+            "persegi panjang"
+          ],
+          "susunan": "2x2"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi, segitiga, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "00bfe74d0f95bc2ca24630307d5cbf93bcd2d4bb8de0691c13c8d3b3c1e8076d"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-02",
@@ -39,16 +65,43 @@
       ],
       "susunan": "2x2",
       "bangun_benar": "persegi",
-      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini?",
-      "pilihan": {
-        "a": "belah ketupat",
-        "b": "trapesium",
-        "c": "persegi"
-      },
-      "jawaban": "c",
-      "panduan": "Tampilkan grid bangun: persegi panjang, persegi, segitiga, lingkaran. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi.",
+      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "persegi",
+      "panduan": "Tampilkan grid bangun: persegi panjang, persegi, segitiga, lingkaran. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi panjang, persegi, segitiga, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi panjang, persegi, segitiga, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: persegi.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi panjang",
+            "persegi",
+            "segitiga",
+            "lingkaran"
+          ],
+          "susunan": "2x2"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi panjang, persegi, segitiga, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "98c09923690ea300ca0da138f810ffdee722f422c65e66b415cf61d4f6bb3836"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-03",
@@ -69,9 +122,36 @@
         "c": "layang-layang"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan grid bangun: lingkaran, segitiga, persegi, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi panjang.",
+      "panduan": "Tampilkan grid bangun: lingkaran, segitiga, persegi, persegi panjang. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: lingkaran, segitiga, persegi, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: lingkaran, segitiga, persegi, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "lingkaran",
+            "segitiga",
+            "persegi",
+            "persegi panjang"
+          ],
+          "susunan": "2x2"
+        },
+        "deskripsi_gambar": "Grid bangun datar: lingkaran, segitiga, persegi, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3cb9ea137452f0c276a67ec87ecad3a4bca75f61561c026b161ec45fb5687184"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-04",
@@ -92,9 +172,36 @@
         "c": "layang-layang"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan grid bangun: persegi panjang, lingkaran, persegi, segitiga. Bangun datar mana yang ADA dalam gambar ini? Jawaban: lingkaran.",
+      "panduan": "Tampilkan grid bangun: persegi panjang, lingkaran, persegi, segitiga. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi panjang, lingkaran, persegi, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi panjang, lingkaran, persegi, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi panjang",
+            "lingkaran",
+            "persegi",
+            "segitiga"
+          ],
+          "susunan": "2x2"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi panjang, lingkaran, persegi, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "28882ae28acd66ad2b7174291b6e8f4fa221b8a896396bb9a4a220e353aae0cf"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-05",
@@ -115,9 +222,36 @@
         "c": "segitiga"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan grid bangun: lingkaran, persegi, segitiga, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: segitiga.",
+      "panduan": "Tampilkan grid bangun: lingkaran, persegi, segitiga, persegi panjang. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi, segitiga, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi, segitiga, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "lingkaran",
+            "persegi",
+            "segitiga",
+            "persegi panjang"
+          ],
+          "susunan": "2x2"
+        },
+        "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi, segitiga, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "32c59016143abb0d32d71062a69d64f84b6934f678d5ca9a2dfab33e87886529"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-06",
@@ -131,16 +265,43 @@
       ],
       "susunan": "2x2",
       "bangun_benar": "persegi panjang",
-      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini?",
-      "pilihan": {
-        "a": "jajar genjang",
-        "b": "persegi panjang",
-        "c": "layang-layang"
-      },
-      "jawaban": "b",
-      "panduan": "Tampilkan grid bangun: segitiga, lingkaran, persegi, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi panjang.",
+      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "persegi panjang",
+      "panduan": "Tampilkan grid bangun: segitiga, lingkaran, persegi, persegi panjang. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: segitiga, lingkaran, persegi, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: segitiga, lingkaran, persegi, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: persegi panjang.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "segitiga",
+            "lingkaran",
+            "persegi",
+            "persegi panjang"
+          ],
+          "susunan": "2x2"
+        },
+        "deskripsi_gambar": "Grid bangun datar: segitiga, lingkaran, persegi, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c5d729452aa593ec667f26c32c33263eeb6de4f37c4b28f711791f69e50d2ea3"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-07",
@@ -161,9 +322,36 @@
         "c": "belah ketupat"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan grid bangun: segitiga, persegi, lingkaran, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: segitiga.",
+      "panduan": "Tampilkan grid bangun: segitiga, persegi, lingkaran, persegi panjang. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "segitiga",
+            "persegi",
+            "lingkaran",
+            "persegi panjang"
+          ],
+          "susunan": "2x2"
+        },
+        "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fac6de258232e00f49ab2325003a9ed00401ba43e80b0c15939cfa8496ae4051"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-08",
@@ -184,9 +372,36 @@
         "c": "trapesium"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan grid bangun: segitiga, persegi panjang, lingkaran, persegi. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi.",
+      "panduan": "Tampilkan grid bangun: segitiga, persegi panjang, lingkaran, persegi. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi panjang, lingkaran, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi panjang, lingkaran, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "segitiga",
+            "persegi panjang",
+            "lingkaran",
+            "persegi"
+          ],
+          "susunan": "2x2"
+        },
+        "deskripsi_gambar": "Grid bangun datar: segitiga, persegi panjang, lingkaran, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9d9fab4b312f5a31cb19cbd8baccf97a40b86a0b1baf65fabe2bdedfd6fb392d"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-09",
@@ -200,16 +415,43 @@
       ],
       "susunan": "2x2",
       "bangun_benar": "lingkaran",
-      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini?",
-      "pilihan": {
-        "a": "lingkaran",
-        "b": "layang-layang",
-        "c": "trapesium"
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan grid bangun: persegi, persegi panjang, segitiga, lingkaran. Bangun datar mana yang ADA dalam gambar ini? Jawaban: lingkaran.",
+      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lingkaran",
+      "panduan": "Tampilkan grid bangun: persegi, persegi panjang, segitiga, lingkaran. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi, persegi panjang, segitiga, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi, persegi panjang, segitiga, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lingkaran.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi",
+            "persegi panjang",
+            "segitiga",
+            "lingkaran"
+          ],
+          "susunan": "2x2"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi, persegi panjang, segitiga, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1f261a6ebb8e948fdccd324f7d7682b6318c6d63180fb94e1c2241ffbc7884d1"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-10",
@@ -230,9 +472,36 @@
         "c": "belah ketupat"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan grid bangun: lingkaran, persegi, segitiga, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi panjang.",
+      "panduan": "Tampilkan grid bangun: lingkaran, persegi, segitiga, persegi panjang. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi, segitiga, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi, segitiga, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "lingkaran",
+            "persegi",
+            "segitiga",
+            "persegi panjang"
+          ],
+          "susunan": "2x2"
+        },
+        "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi, segitiga, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4e01585c8ebb788351a4d9d25424b0c703ea85b3ccf1b26c91672f701cf2787e"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-01",
@@ -253,10 +522,37 @@
         "c": "trapesium"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan grid bangun: segitiga, lingkaran, persegi, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: lingkaran.",
+      "panduan": "Tampilkan grid bangun: segitiga, lingkaran, persegi, persegi panjang. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: segitiga, lingkaran, persegi, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: segitiga, lingkaran, persegi, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "segitiga",
+            "lingkaran",
+            "persegi",
+            "persegi panjang"
+          ],
+          "susunan": "deret"
+        },
+        "deskripsi_gambar": "Grid bangun datar: segitiga, lingkaran, persegi, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "37446b11756e6207d1d0366a38b1bd7f0fe30ea966f62770c6e365ca1b852fcc"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-02",
@@ -277,10 +573,37 @@
         "c": "layang-layang"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan grid bangun: lingkaran, persegi panjang, segitiga, persegi. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi panjang.",
+      "panduan": "Tampilkan grid bangun: lingkaran, persegi panjang, segitiga, persegi. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi panjang, segitiga, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi panjang, segitiga, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "lingkaran",
+            "persegi panjang",
+            "segitiga",
+            "persegi"
+          ],
+          "susunan": "deret"
+        },
+        "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi panjang, segitiga, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7296280096a1eeed77dda2ab26b5b619b2e5d11c1133b81be4bfa900b55f81f7"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-03",
@@ -294,17 +617,44 @@
       ],
       "susunan": "deret",
       "bangun_benar": "segitiga",
-      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini?",
-      "pilihan": {
-        "a": "trapesium",
-        "b": "belah ketupat",
-        "c": "segitiga"
-      },
-      "jawaban": "c",
-      "panduan": "Tampilkan grid bangun: persegi, lingkaran, segitiga, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: segitiga.",
+      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "segitiga",
+      "panduan": "Tampilkan grid bangun: persegi, lingkaran, segitiga, persegi panjang. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi, lingkaran, segitiga, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi, lingkaran, segitiga, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: segitiga.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi",
+            "lingkaran",
+            "segitiga",
+            "persegi panjang"
+          ],
+          "susunan": "deret"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi, lingkaran, segitiga, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d0b03bb0b5a29229468f9a616c58fd8a19904131ba165f2bba6cd940aa18a221"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-04",
@@ -325,10 +675,37 @@
         "c": "layang-layang"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan grid bangun: persegi, segitiga, persegi panjang, lingkaran. Bangun datar mana yang ADA dalam gambar ini? Jawaban: segitiga.",
+      "panduan": "Tampilkan grid bangun: persegi, segitiga, persegi panjang, lingkaran. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi, segitiga, persegi panjang, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi, segitiga, persegi panjang, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi",
+            "segitiga",
+            "persegi panjang",
+            "lingkaran"
+          ],
+          "susunan": "deret"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi, segitiga, persegi panjang, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "57bc7bcabcfbe946d5a3321573bad0c7ab08f9d597704c6543c3eca057773428"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-05",
@@ -349,10 +726,37 @@
         "c": "layang-layang"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan grid bangun: persegi panjang, lingkaran, segitiga, persegi. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi.",
+      "panduan": "Tampilkan grid bangun: persegi panjang, lingkaran, segitiga, persegi. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi panjang, lingkaran, segitiga, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi panjang, lingkaran, segitiga, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi panjang",
+            "lingkaran",
+            "segitiga",
+            "persegi"
+          ],
+          "susunan": "deret"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi panjang, lingkaran, segitiga, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f3cffd2ee3e0fb378d7882379ef195dd82db4fea5c56647fa26d5f846a6e9043"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-06",
@@ -373,10 +777,37 @@
         "c": "layang-layang"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan grid bangun: persegi panjang, segitiga, lingkaran, persegi. Bangun datar mana yang ADA dalam gambar ini? Jawaban: segitiga.",
+      "panduan": "Tampilkan grid bangun: persegi panjang, segitiga, lingkaran, persegi. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi panjang, segitiga, lingkaran, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi panjang, segitiga, lingkaran, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi panjang",
+            "segitiga",
+            "lingkaran",
+            "persegi"
+          ],
+          "susunan": "deret"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi panjang, segitiga, lingkaran, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2cd98ecee98b16db2acbb3c91550c128d6166707341848f55223da078e54ae71"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-07",
@@ -397,10 +828,37 @@
         "c": "segitiga"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan grid bangun: segitiga, lingkaran, persegi panjang, persegi. Bangun datar mana yang ADA dalam gambar ini? Jawaban: segitiga.",
+      "panduan": "Tampilkan grid bangun: segitiga, lingkaran, persegi panjang, persegi. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: segitiga, lingkaran, persegi panjang, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: segitiga, lingkaran, persegi panjang, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "segitiga",
+            "lingkaran",
+            "persegi panjang",
+            "persegi"
+          ],
+          "susunan": "deret"
+        },
+        "deskripsi_gambar": "Grid bangun datar: segitiga, lingkaran, persegi panjang, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d75d4b661ff1a27bf2f903abc5090e8d8a74a815f8de75fe6be7d3891ef9f377"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-08",
@@ -421,10 +879,37 @@
         "c": "persegi panjang"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan grid bangun: segitiga, persegi, lingkaran, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi panjang.",
+      "panduan": "Tampilkan grid bangun: segitiga, persegi, lingkaran, persegi panjang. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "segitiga",
+            "persegi",
+            "lingkaran",
+            "persegi panjang"
+          ],
+          "susunan": "deret"
+        },
+        "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f4c191e617d6b5f7450f44dcdceb05ca6e515774aafa4521ec8ef2ea49cfccc0"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-09",
@@ -445,10 +930,37 @@
         "c": "trapesium"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan grid bangun: segitiga, persegi, lingkaran, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi.",
+      "panduan": "Tampilkan grid bangun: segitiga, persegi, lingkaran, persegi panjang. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "segitiga",
+            "persegi",
+            "lingkaran",
+            "persegi panjang"
+          ],
+          "susunan": "deret"
+        },
+        "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e89b8c5a27c88ef284c5e24e4f03c73831586295b6c5be7d4b3159cdc1f717f9"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-10",
@@ -469,10 +981,37 @@
         "c": "persegi panjang"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan grid bangun: persegi, persegi panjang, lingkaran, segitiga. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi panjang.",
+      "panduan": "Tampilkan grid bangun: persegi, persegi panjang, lingkaran, segitiga. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun datar adalah bentuk yang punya panjang dan lebar. Segitiga punya 3 sisi, persegi punya 4 sisi sama panjang, persegi panjang punya 4 sisi, dan lingkaran tidak punya sisi lurus. Coba kenali bangun datar dalam gambar ini.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi, persegi panjang, lingkaran, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi, persegi panjang, lingkaran, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi",
+            "persegi panjang",
+            "lingkaran",
+            "segitiga"
+          ],
+          "susunan": "deret"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi, persegi panjang, lingkaran, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ef82ef5f59b9c2a975124376c390dfe34aa8d5500b54e5e65102c2940336ff7f"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-01",
@@ -493,10 +1032,37 @@
         "c": "segitiga"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan grid bangun: persegi panjang, segitiga, persegi, lingkaran. Bangun datar mana yang ADA dalam gambar ini? Jawaban: segitiga.",
+      "panduan": "Tampilkan grid bangun: persegi panjang, segitiga, persegi, lingkaran. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi panjang, segitiga, persegi, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi panjang, segitiga, persegi, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi panjang",
+            "segitiga",
+            "persegi",
+            "lingkaran"
+          ],
+          "susunan": "acak"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi panjang, segitiga, persegi, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "28f857e7bd69f612d3b8ea3b33acb9b6683e463bb4d9caf8c9878cf00188c27d"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-02",
@@ -517,10 +1083,37 @@
         "c": "trapesium"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan grid bangun: segitiga, persegi, lingkaran, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: segitiga.",
+      "panduan": "Tampilkan grid bangun: segitiga, persegi, lingkaran, persegi panjang. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "segitiga",
+            "persegi",
+            "lingkaran",
+            "persegi panjang"
+          ],
+          "susunan": "acak"
+        },
+        "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f6560bd9a2cb79930a4651a81cf92a2472ff4fd0fd40e9f25ba436d392a18678"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-03",
@@ -534,17 +1127,44 @@
       ],
       "susunan": "acak",
       "bangun_benar": "lingkaran",
-      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini?",
-      "pilihan": {
-        "a": "belah ketupat",
-        "b": "layang-layang",
-        "c": "lingkaran"
-      },
-      "jawaban": "c",
-      "panduan": "Tampilkan grid bangun: persegi panjang, segitiga, lingkaran, persegi. Bangun datar mana yang ADA dalam gambar ini? Jawaban: lingkaran.",
+      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lingkaran",
+      "panduan": "Tampilkan grid bangun: persegi panjang, segitiga, lingkaran, persegi. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi panjang, segitiga, lingkaran, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi panjang, segitiga, lingkaran, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lingkaran.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi panjang",
+            "segitiga",
+            "lingkaran",
+            "persegi"
+          ],
+          "susunan": "acak"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi panjang, segitiga, lingkaran, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a6b78d3e4ffaf6db3cf80ea77bee57b5ecf5aeb6c74b091b7d152419c6d0d411"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-04",
@@ -565,10 +1185,37 @@
         "c": "lingkaran"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan grid bangun: persegi, lingkaran, segitiga, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: lingkaran.",
+      "panduan": "Tampilkan grid bangun: persegi, lingkaran, segitiga, persegi panjang. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi, lingkaran, segitiga, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi, lingkaran, segitiga, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi",
+            "lingkaran",
+            "segitiga",
+            "persegi panjang"
+          ],
+          "susunan": "acak"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi, lingkaran, segitiga, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "051093ae7944561b32adb899f7bdf62128afc4bdbf3d2e01e4da2ff4c9cf68a3"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-05",
@@ -589,10 +1236,37 @@
         "c": "belah ketupat"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan grid bangun: lingkaran, persegi, segitiga, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: lingkaran.",
+      "panduan": "Tampilkan grid bangun: lingkaran, persegi, segitiga, persegi panjang. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi, segitiga, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi, segitiga, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "lingkaran",
+            "persegi",
+            "segitiga",
+            "persegi panjang"
+          ],
+          "susunan": "acak"
+        },
+        "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi, segitiga, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3470d1875ef37bb8ab8f4e3a8ef6af151162de49d1276233d524ca56eef4c2f7"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-06",
@@ -613,10 +1287,37 @@
         "c": "layang-layang"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan grid bangun: persegi panjang, segitiga, lingkaran, persegi. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi panjang.",
+      "panduan": "Tampilkan grid bangun: persegi panjang, segitiga, lingkaran, persegi. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi panjang, segitiga, lingkaran, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi panjang, segitiga, lingkaran, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi panjang",
+            "segitiga",
+            "lingkaran",
+            "persegi"
+          ],
+          "susunan": "acak"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi panjang, segitiga, lingkaran, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "189fd5e39208fbae0095f3d98b6cc54c4f8408f1dff9caaac639d7f40105156b"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-07",
@@ -637,10 +1338,37 @@
         "c": "lingkaran"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan grid bangun: persegi panjang, segitiga, persegi, lingkaran. Bangun datar mana yang ADA dalam gambar ini? Jawaban: lingkaran.",
+      "panduan": "Tampilkan grid bangun: persegi panjang, segitiga, persegi, lingkaran. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi panjang, segitiga, persegi, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi panjang, segitiga, persegi, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi panjang",
+            "segitiga",
+            "persegi",
+            "lingkaran"
+          ],
+          "susunan": "acak"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi panjang, segitiga, persegi, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5cc2ac1c2a2fe4808bf15920ae8440fdada637f8a2e03c080ee3d8637693de08"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-08",
@@ -661,10 +1389,37 @@
         "c": "trapesium"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan grid bangun: persegi, segitiga, lingkaran, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: segitiga.",
+      "panduan": "Tampilkan grid bangun: persegi, segitiga, lingkaran, persegi panjang. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi, segitiga, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi, segitiga, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi",
+            "segitiga",
+            "lingkaran",
+            "persegi panjang"
+          ],
+          "susunan": "acak"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi, segitiga, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ab5f94681fd17ac62b64fc8465b93c9b970a3b669792d9968c110fec27b02a16"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-09",
@@ -685,10 +1440,37 @@
         "c": "persegi"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan grid bangun: lingkaran, persegi, persegi panjang, segitiga. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi.",
+      "panduan": "Tampilkan grid bangun: lingkaran, persegi, persegi panjang, segitiga. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi, persegi panjang, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi, persegi panjang, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "lingkaran",
+            "persegi",
+            "persegi panjang",
+            "segitiga"
+          ],
+          "susunan": "acak"
+        },
+        "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi, persegi panjang, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c590209142f823e26935418ff5c9347c1bd85eee9d64a387dae5e03d7e7abcb5"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-10",
@@ -702,17 +1484,44 @@
       ],
       "susunan": "acak",
       "bangun_benar": "segitiga",
-      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini?",
-      "pilihan": {
-        "a": "layang-layang",
-        "b": "belah ketupat",
-        "c": "segitiga"
-      },
-      "jawaban": "c",
-      "panduan": "Tampilkan grid bangun: segitiga, persegi panjang, persegi, lingkaran. Bangun datar mana yang ADA dalam gambar ini? Jawaban: segitiga.",
+      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "segitiga",
+      "panduan": "Tampilkan grid bangun: segitiga, persegi panjang, persegi, lingkaran. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Bangun datar ada di sekitar kita! Roda = lingkaran, pintu = persegi panjang, atap rumah = segitiga, ubin lantai = persegi. Dapatkah kamu menemukan bangun datar lain di sekitarmu?",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi panjang, persegi, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi panjang, persegi, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: segitiga.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "segitiga",
+            "persegi panjang",
+            "persegi",
+            "lingkaran"
+          ],
+          "susunan": "acak"
+        },
+        "deskripsi_gambar": "Grid bangun datar: segitiga, persegi panjang, persegi, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9f230d84a587230b7307c2cc8379778a1c73e13b50c7c2d6b9f106d567250c3c"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-01",
@@ -733,9 +1542,36 @@
         "c": "trapesium"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan grid bangun: persegi panjang, persegi, lingkaran, segitiga. Bangun datar mana yang ADA dalam gambar ini? Jawaban: lingkaran.",
+      "panduan": "Tampilkan grid bangun: persegi panjang, persegi, lingkaran, segitiga. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi panjang, persegi, lingkaran, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi panjang, persegi, lingkaran, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi panjang",
+            "persegi",
+            "lingkaran",
+            "segitiga"
+          ],
+          "susunan": "mixed"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi panjang, persegi, lingkaran, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0dad2cd4ab9c65b2b6d7155d777e960a71218191890deffad4551523f598725b"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-02",
@@ -756,9 +1592,36 @@
         "c": "trapesium"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan grid bangun: segitiga, persegi, lingkaran, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: segitiga.",
+      "panduan": "Tampilkan grid bangun: segitiga, persegi, lingkaran, persegi panjang. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "segitiga",
+            "persegi",
+            "lingkaran",
+            "persegi panjang"
+          ],
+          "susunan": "mixed"
+        },
+        "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "59b7c5608031a062023b3020f579b347f757c5f424bdb06eb0b19cf431213234"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-03",
@@ -772,16 +1635,43 @@
       ],
       "susunan": "mixed",
       "bangun_benar": "persegi panjang",
-      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini?",
-      "pilihan": {
-        "a": "persegi panjang",
-        "b": "trapesium",
-        "c": "layang-layang"
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan grid bangun: segitiga, lingkaran, persegi, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi panjang.",
+      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "persegi panjang",
+      "panduan": "Tampilkan grid bangun: segitiga, lingkaran, persegi, persegi panjang. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: segitiga, lingkaran, persegi, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: segitiga, lingkaran, persegi, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: persegi panjang.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "segitiga",
+            "lingkaran",
+            "persegi",
+            "persegi panjang"
+          ],
+          "susunan": "mixed"
+        },
+        "deskripsi_gambar": "Grid bangun datar: segitiga, lingkaran, persegi, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "56c1931ac97079ce62d9938ccd1a4c77a486c5f5e65699e193f7470cd71e8705"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-04",
@@ -802,9 +1692,36 @@
         "c": "trapesium"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan grid bangun: persegi, lingkaran, persegi panjang, segitiga. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi.",
+      "panduan": "Tampilkan grid bangun: persegi, lingkaran, persegi panjang, segitiga. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi, lingkaran, persegi panjang, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi, lingkaran, persegi panjang, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi",
+            "lingkaran",
+            "persegi panjang",
+            "segitiga"
+          ],
+          "susunan": "mixed"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi, lingkaran, persegi panjang, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f6edf2587dbedf65273eb56a42709d50e4b701a204b522fa1f938be2174147e6"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-05",
@@ -825,9 +1742,36 @@
         "c": "trapesium"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan grid bangun: persegi panjang, persegi, lingkaran, segitiga. Bangun datar mana yang ADA dalam gambar ini? Jawaban: segitiga.",
+      "panduan": "Tampilkan grid bangun: persegi panjang, persegi, lingkaran, segitiga. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi panjang, persegi, lingkaran, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi panjang, persegi, lingkaran, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi panjang",
+            "persegi",
+            "lingkaran",
+            "segitiga"
+          ],
+          "susunan": "mixed"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi panjang, persegi, lingkaran, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "012c8ce346a8b3d2c4bd3f34a96e03443b310b787a6faeac128640dd179b8b6e"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-06",
@@ -848,9 +1792,36 @@
         "c": "segitiga"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan grid bangun: lingkaran, persegi, persegi panjang, segitiga. Bangun datar mana yang ADA dalam gambar ini? Jawaban: segitiga.",
+      "panduan": "Tampilkan grid bangun: lingkaran, persegi, persegi panjang, segitiga. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi, persegi panjang, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi, persegi panjang, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "lingkaran",
+            "persegi",
+            "persegi panjang",
+            "segitiga"
+          ],
+          "susunan": "mixed"
+        },
+        "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi, persegi panjang, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e9392566826f704a1f68d8efad4dd8ad26edacd2c508341b98c13b91064d379a"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-07",
@@ -864,16 +1835,43 @@
       ],
       "susunan": "mixed",
       "bangun_benar": "persegi panjang",
-      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini?",
-      "pilihan": {
-        "a": "persegi panjang",
-        "b": "jajar genjang",
-        "c": "belah ketupat"
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan grid bangun: lingkaran, persegi panjang, persegi, segitiga. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi panjang.",
+      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "persegi panjang",
+      "panduan": "Tampilkan grid bangun: lingkaran, persegi panjang, persegi, segitiga. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi panjang, persegi, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi panjang, persegi, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: persegi panjang.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "lingkaran",
+            "persegi panjang",
+            "persegi",
+            "segitiga"
+          ],
+          "susunan": "mixed"
+        },
+        "deskripsi_gambar": "Grid bangun datar: lingkaran, persegi panjang, persegi, segitiga dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "224c71978bf5517516cc63b7c7697b68c6a2cbd4af808b725caacd1cfbf51643"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-08",
@@ -894,9 +1892,36 @@
         "c": "jajar genjang"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan grid bangun: segitiga, persegi, lingkaran, persegi panjang. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi panjang.",
+      "panduan": "Tampilkan grid bangun: segitiga, persegi, lingkaran, persegi panjang. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "segitiga",
+            "persegi",
+            "lingkaran",
+            "persegi panjang"
+          ],
+          "susunan": "mixed"
+        },
+        "deskripsi_gambar": "Grid bangun datar: segitiga, persegi, lingkaran, persegi panjang dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e28c0c9217a98d9f51594dc9e286da6524515183492559717d62b778e44aabbf"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-09",
@@ -917,9 +1942,36 @@
         "c": "layang-layang"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan grid bangun: segitiga, lingkaran, persegi panjang, persegi. Bangun datar mana yang ADA dalam gambar ini? Jawaban: persegi.",
+      "panduan": "Tampilkan grid bangun: segitiga, lingkaran, persegi panjang, persegi. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: segitiga, lingkaran, persegi panjang, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: segitiga, lingkaran, persegi panjang, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "segitiga",
+            "lingkaran",
+            "persegi panjang",
+            "persegi"
+          ],
+          "susunan": "mixed"
+        },
+        "deskripsi_gambar": "Grid bangun datar: segitiga, lingkaran, persegi panjang, persegi dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d467de85c309d88164d94daf1658cc2a39c18bd0869e1159532748c26dac4fb4"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-10",
@@ -933,16 +1985,43 @@
       ],
       "susunan": "mixed",
       "bangun_benar": "lingkaran",
-      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini?",
-      "pilihan": {
-        "a": "trapesium",
-        "b": "lingkaran",
-        "c": "jajar genjang"
-      },
-      "jawaban": "b",
-      "panduan": "Tampilkan grid bangun: persegi, persegi panjang, segitiga, lingkaran. Bangun datar mana yang ADA dalam gambar ini? Jawaban: lingkaran.",
+      "pertanyaan": "Bangun datar mana yang ADA dalam gambar ini? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "lingkaran",
+      "panduan": "Tampilkan grid bangun: persegi, persegi panjang, segitiga, lingkaran. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Grid bangun datar: persegi, persegi panjang, segitiga, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda."
+      "deskripsi_gambar": "Grid bangun datar: persegi, persegi panjang, segitiga, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: lingkaran.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-G.1-KM01-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K1-G.1-KM01-I01",
+        "template": "bangun_datar_grid",
+        "stimulus": "Gambar",
+        "data": {
+          "bangun": [
+            "persegi",
+            "persegi panjang",
+            "segitiga",
+            "lingkaran"
+          ],
+          "susunan": "mixed"
+        },
+        "deskripsi_gambar": "Grid bangun datar: persegi, persegi panjang, segitiga, lingkaran dalam susunan 2×2; masing-masing berwarna solid berbeda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c2939401add06e47605709a9bb5d9438ca0c6d707849183f154fc0553a58e065"
+      }
     }
   ]
 }

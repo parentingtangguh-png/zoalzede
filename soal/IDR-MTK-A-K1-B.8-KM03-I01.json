@@ -1,7 +1,6 @@
 {
   "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
-  "kategori_kecakapan": "I",
-  "metode_penilaian": "Otomatis",
+  "metode_penilaian": "Bervariasi",
   "total_soal": 40,
   "soal": [
     {
@@ -20,9 +19,34 @@
         "c": "Ya, bagiannya sama besar"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan apel bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kiri bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan apel bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kiri bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: apel bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: apel bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kiri bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: apel bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "889ccab9a3fc1a0ed42f680e68cf10e873b8224d62e0d703fd2082278fe4bd29"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-02",
@@ -33,16 +57,41 @@
       "pembagi": 4,
       "sama_besar": true,
       "bagian_diarsir": "kanan atas",
-      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari semangka dengan benar?",
-      "pilihan": {
-        "a": "Tidak bisa ditentukan",
-        "b": "Tidak, bagiannya tidak sama besar",
-        "c": "Ya, bagiannya sama besar"
-      },
-      "jawaban": "c",
-      "panduan": "Tampilkan semangka bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari semangka dengan benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Ya, bagiannya sama besar",
+      "panduan": "Tampilkan semangka bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Ya, bagiannya sama besar.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "semangka",
+          "bentuk": "persegi",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kanan atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "87410c2e505758b151dddcf2cc43dfed6f2b70f9ece461f7d9025bc2c7fabb52"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-03",
@@ -60,9 +109,34 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan semangka bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kanan bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "panduan": "Tampilkan semangka bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kanan bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "semangka",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kanan bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "06f33e76d8661b503a97058a925a205b0ec0df83c0d88d95a50fe9a4ca92f1aa"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-04",
@@ -80,9 +154,34 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan roti bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kiri atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan roti bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kiri atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "roti",
+          "bentuk": "persegi",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kiri atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "801af40c637d422a683587fef15dac213c552e2e2b0a568ee6d8770dac5788ad"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-05",
@@ -93,16 +192,41 @@
       "pembagi": 4,
       "sama_besar": false,
       "bagian_diarsir": "kanan atas",
-      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari roti dengan benar?",
-      "pilihan": {
-        "a": "Tidak, bagiannya tidak sama besar",
-        "b": "Tidak bisa ditentukan",
-        "c": "Ya, bagiannya sama besar"
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan roti bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kanan atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari roti dengan benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Tidak, bagiannya tidak sama besar",
+      "panduan": "Tampilkan roti bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kanan atas diarsir. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan atas diarsir/diwarnai.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Tidak, bagiannya tidak sama besar.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "roti",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kanan atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "63c352d0e20170ae7e55483bed443d74ae219af1edc1fd77f331275155dce32d"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-06",
@@ -120,9 +244,34 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan coklat bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kiri bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan coklat bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kiri bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: coklat bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: coklat bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "coklat",
+          "bentuk": "persegi",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kiri bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: coklat bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fbbdfd24cc2fa18287c7c29980864789db5d0e7cdce3a0ccc510230bbe86416b"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-07",
@@ -140,9 +289,34 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan apel bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "panduan": "Tampilkan apel bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: apel bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: apel bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kiri atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: apel bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "15d85e06f9339de9dec4af5962165882197a7341b7e0bde55ac58f60f969e5a5"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-08",
@@ -160,9 +334,34 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan pizza bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kanan atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "panduan": "Tampilkan pizza bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kanan atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pizza",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kanan atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b4a2ae09e85e3d9b10cfa8c86f894494b660b3feb391cbcc823ab51ce0883586"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-09",
@@ -180,9 +379,34 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan roti bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kiri bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan roti bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kiri bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "roti",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kiri bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1aa09fb025ca7b798e11c0f471073866230d1ea2daeb98a8ca03840648d8490f"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-10",
@@ -200,9 +424,34 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan apel bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kanan bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "panduan": "Tampilkan apel bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kanan bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: apel bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: apel bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kanan bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: apel bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4b34e3581349c6b235392dfb3a59348c3fa4d5d33bfd15f8240d18dae37c4b87"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-01",
@@ -220,10 +469,35 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan coklat bentuk persegi panjang dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan coklat bentuk persegi panjang dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: coklat bentuk persegi panjang dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: coklat bentuk persegi panjang dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "coklat",
+          "bentuk": "persegi panjang",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kanan atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: coklat bentuk persegi panjang dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0d5658c9088d32df58e6bd787ae38d12ef235df1f18a13ae62517373949cc9a7"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-02",
@@ -234,17 +508,42 @@
       "pembagi": 4,
       "sama_besar": true,
       "bagian_diarsir": "kiri bawah",
-      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari pizza dengan benar?",
-      "pilihan": {
-        "a": "Tidak, bagiannya tidak sama besar",
-        "b": "Ya, bagiannya sama besar",
-        "c": "Tidak bisa ditentukan"
-      },
-      "jawaban": "b",
-      "panduan": "Tampilkan pizza bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kiri bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari pizza dengan benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Ya, bagiannya sama besar",
+      "panduan": "Tampilkan pizza bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kiri bawah diarsir. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Ya, bagiannya sama besar.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pizza",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kiri bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "694d6df9a4eeae39c7bc7a7a94f6115479d93ef6fb7b86d7acbf844cf528dbf8"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-03",
@@ -262,10 +561,35 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan pizza bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "panduan": "Tampilkan pizza bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pizza",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kiri bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "602e15514c3f2787b58e7a10a8f5e48a9eeb028b985878ce5a05c72a25050da6"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-04",
@@ -283,10 +607,35 @@
         "c": "Ya, bagiannya sama besar"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan semangka bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kiri bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan semangka bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kiri bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "semangka",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kiri bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "61dcfdc68b08163d18257b89c97c3aaadb6ca56cb76d1e6a074b812a5477378b"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-05",
@@ -297,17 +646,42 @@
       "pembagi": 4,
       "sama_besar": false,
       "bagian_diarsir": "kanan atas",
-      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari pizza dengan benar?",
-      "pilihan": {
-        "a": "Tidak, bagiannya tidak sama besar",
-        "b": "Ya, bagiannya sama besar",
-        "c": "Tidak bisa ditentukan"
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan pizza bentuk persegi panjang dibagi 4 bagian TIDAK SAMA BESAR, bagian kanan atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari pizza dengan benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Tidak, bagiannya tidak sama besar",
+      "panduan": "Tampilkan pizza bentuk persegi panjang dibagi 4 bagian TIDAK SAMA BESAR, bagian kanan atas diarsir. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk persegi panjang dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk persegi panjang dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan atas diarsir/diwarnai.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Tidak, bagiannya tidak sama besar.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pizza",
+          "bentuk": "persegi panjang",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kanan atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk persegi panjang dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ceca0cc7717665b59326371d5cd17f993af00f7408bdd5cb702f5edf696171bf"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-06",
@@ -325,10 +699,35 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan pizza bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan pizza bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pizza",
+          "bentuk": "persegi",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kanan atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6da86a007bdd0b2127534c4986c0b67908048c97bcac18c38240f0bb292f3481"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-07",
@@ -346,10 +745,35 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan pizza bentuk persegi panjang dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan pizza bentuk persegi panjang dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk persegi panjang dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk persegi panjang dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pizza",
+          "bentuk": "persegi panjang",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kanan atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk persegi panjang dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "161982f10f5567ba14c0d9c8cb3c1aa0b62466c4adf3d3a6b1817f60568b287d"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-08",
@@ -367,10 +791,35 @@
         "c": "Ya, bagiannya sama besar"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan apel bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan apel bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: apel bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: apel bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kanan atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: apel bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7d644ffae3417a3dd2655e29f27d562537bc95dda44110ba0b83eb0d7b088cce"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-09",
@@ -381,17 +830,42 @@
       "pembagi": 4,
       "sama_besar": false,
       "bagian_diarsir": "kanan bawah",
-      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari pizza dengan benar?",
-      "pilihan": {
-        "a": "Ya, bagiannya sama besar",
-        "b": "Tidak bisa ditentukan",
-        "c": "Tidak, bagiannya tidak sama besar"
-      },
-      "jawaban": "c",
-      "panduan": "Tampilkan pizza bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kanan bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari pizza dengan benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Tidak, bagiannya tidak sama besar",
+      "panduan": "Tampilkan pizza bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kanan bawah diarsir. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Tidak, bagiannya tidak sama besar.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pizza",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kanan bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3a2c5c466847d42e969c1a5f92021de7bb6cf963eab305df4afbce413993a7cc"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-10",
@@ -409,10 +883,35 @@
         "c": "Tidak bisa ditentukan"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan kue bentuk persegi dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "panduan": "Tampilkan kue bentuk persegi dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Seperempat artinya satu benda (atau kumpulan) dibagi menjadi empat bagian yang SAMA BESAR (atau sama banyak). Jika bagian-bagiannya tidak sama, itu bukan seperempat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: kue bentuk persegi dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: kue bentuk persegi dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kue",
+          "bentuk": "persegi",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kiri bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: kue bentuk persegi dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "312be55cb542b9c3da2c2ca8ef7008f3ea95f625ba554a97237a9c6b9261ad75"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-01",
@@ -430,10 +929,35 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan pizza bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kanan bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan pizza bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kanan bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pizza",
+          "bentuk": "persegi",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kanan bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e0279be9970e6152d8d504f28f0d18a28d6d5f140788364c3246edc511c36252"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-02",
@@ -451,10 +975,35 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan pizza bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kiri atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan pizza bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kiri atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pizza",
+          "bentuk": "persegi",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kiri atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: pizza bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4d460c85fcc27e188dd08f0327343d7fa31738349ee49fb25afb4e6bc74dfba8"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-03",
@@ -472,10 +1021,35 @@
         "c": "Tidak bisa ditentukan"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan roti bentuk persegi dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "panduan": "Tampilkan roti bentuk persegi dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk persegi dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk persegi dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "roti",
+          "bentuk": "persegi",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kiri atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk persegi dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1d51ff1bea73ca7c2b6c9e776e97a8378ca5ca7c21d6d9e111c6b36f9fc465a3"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-04",
@@ -493,10 +1067,35 @@
         "c": "Tidak bisa ditentukan"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan roti bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan roti bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "roti",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kanan atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d9bb7011f0d24e495b9b38b538c588dc59b7df6e53b44c5bd8585caab3efa3f4"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-05",
@@ -514,10 +1113,35 @@
         "c": "Ya, bagiannya sama besar"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan apel bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan apel bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: apel bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: apel bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "bentuk": "persegi",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kanan atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: apel bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "51353d3ac6140124da9775494439eecff7759519ea0a1480ff29f6ce7adc102c"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-06",
@@ -528,17 +1152,42 @@
       "pembagi": 4,
       "sama_besar": true,
       "bagian_diarsir": "kanan atas",
-      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari kue dengan benar?",
-      "pilihan": {
-        "a": "Tidak bisa ditentukan",
-        "b": "Tidak, bagiannya tidak sama besar",
-        "c": "Ya, bagiannya sama besar"
-      },
-      "jawaban": "c",
-      "panduan": "Tampilkan kue bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari kue dengan benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Ya, bagiannya sama besar",
+      "panduan": "Tampilkan kue bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: kue bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: kue bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Ya, bagiannya sama besar.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kue",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kanan atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: kue bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "40316e10c2d56ca1c4ed0f0712060277baceafd6680bf1e5eae5460bdf2acb04"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-07",
@@ -556,10 +1205,35 @@
         "c": "Tidak bisa ditentukan"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan semangka bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kiri bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan semangka bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kiri bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "semangka",
+          "bentuk": "persegi",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kiri bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cad33f0d26cbf6e52c83eb68302ef111de017e5567b1e4ba91e19affc57944fd"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-08",
@@ -577,10 +1251,35 @@
         "c": "Tidak bisa ditentukan"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan coklat bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "panduan": "Tampilkan coklat bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: coklat bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: coklat bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "coklat",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kiri bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: coklat bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2ace1bfc6dc92d9866644895b947e7dee6b8d962728381fe69e6b037d496873c"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-09",
@@ -598,10 +1297,35 @@
         "c": "Ya, bagiannya sama besar"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan kue bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kanan atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "panduan": "Tampilkan kue bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kanan atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: kue bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: kue bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kue",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kanan atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: kue bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kanan atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b39c8e74b88dc12da4711a9fdfbf653d84e6bdf0620e1792c056c484d77c965c"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-10",
@@ -619,10 +1343,35 @@
         "c": "Tidak bisa ditentukan"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan semangka bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kanan bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan semangka bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kanan bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Pecahan ada di kehidupan sehari-hari! Seperempat roti, seperempat gelas air, seperempat jam—semuanya adalah pecahan. Kunci utamanya selalu sama: bagian-bagiannya HARUS sama besar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "semangka",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kanan bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "eabefa93bc562655deb9e162d15d3ef74e843f3fb1e7fe08c59f9430c22f376d"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-01",
@@ -640,9 +1389,34 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan kue bentuk persegi panjang dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "panduan": "Tampilkan kue bentuk persegi panjang dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: kue bentuk persegi panjang dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: kue bentuk persegi panjang dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kue",
+          "bentuk": "persegi panjang",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kiri bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: kue bentuk persegi panjang dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9feac0734f63c841a866e5dd540ad82a2ce89db10ae8a2c4200c7164173e8bc8"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-02",
@@ -660,9 +1434,34 @@
         "c": "Tidak bisa ditentukan"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan roti bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan roti bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "roti",
+          "bentuk": "persegi",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kanan atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "dd1513b02b42ade5b6582a33f8b17d6b62ba29192bae4c7cc7a65478187ee3b7"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-03",
@@ -673,16 +1472,41 @@
       "pembagi": 4,
       "sama_besar": false,
       "bagian_diarsir": "kiri bawah",
-      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari coklat dengan benar?",
-      "pilihan": {
-        "a": "Tidak, bagiannya tidak sama besar",
-        "b": "Tidak bisa ditentukan",
-        "c": "Ya, bagiannya sama besar"
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan coklat bentuk persegi panjang dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari coklat dengan benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Tidak, bagiannya tidak sama besar",
+      "panduan": "Tampilkan coklat bentuk persegi panjang dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: coklat bentuk persegi panjang dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: coklat bentuk persegi panjang dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Tidak, bagiannya tidak sama besar.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "coklat",
+          "bentuk": "persegi panjang",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kiri bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: coklat bentuk persegi panjang dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1d9d3cfc1b3e0cf9a34382b8415870b9e88dd1eed4841d68841840b8b65c23f1"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-04",
@@ -700,9 +1524,34 @@
         "c": "Tidak bisa ditentukan"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan semangka bentuk persegi panjang dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "panduan": "Tampilkan semangka bentuk persegi panjang dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk persegi panjang dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk persegi panjang dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "semangka",
+          "bentuk": "persegi panjang",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kiri bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk persegi panjang dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f1912d1f309d86b8b731315b6fac5eb6ecf873b1ca9e9959f9b6f168d1203593"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-05",
@@ -720,9 +1569,34 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan semangka bentuk persegi panjang dibagi 4 bagian SAMA BESAR, bagian kiri atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan semangka bentuk persegi panjang dibagi 4 bagian SAMA BESAR, bagian kiri atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk persegi panjang dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk persegi panjang dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "semangka",
+          "bentuk": "persegi panjang",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kiri atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk persegi panjang dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5599103bd04d78d5b8fb7f33c0256e9b8f633e22a7cf49442aa5a91040ae6414"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-06",
@@ -733,16 +1607,41 @@
       "pembagi": 4,
       "sama_besar": false,
       "bagian_diarsir": "kiri bawah",
-      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari roti dengan benar?",
-      "pilihan": {
-        "a": "Ya, bagiannya sama besar",
-        "b": "Tidak bisa ditentukan",
-        "c": "Tidak, bagiannya tidak sama besar"
-      },
-      "jawaban": "c",
-      "panduan": "Tampilkan roti bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "pertanyaan": "Apakah gambar ini menunjukkan seperempat dari roti dengan benar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": "Tidak, bagiannya tidak sama besar",
+      "panduan": "Tampilkan roti bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: Tidak, bagiannya tidak sama besar.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "roti",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kiri bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e18226329e00f6babf55fee462e9d283c2dc5db3cc1f44c2c5c98f952b82a204"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-07",
@@ -760,9 +1659,34 @@
         "c": "Tidak, bagiannya tidak sama besar"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan roti bentuk persegi dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "panduan": "Tampilkan roti bentuk persegi dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk persegi dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk persegi dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "roti",
+          "bentuk": "persegi",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kiri bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: roti bentuk persegi dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "841ead4a0fdc7814801e3185402f854ca25647cafa8875fa1250db7e6af60d9d"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-08",
@@ -780,9 +1704,34 @@
         "c": "Tidak bisa ditentukan"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan coklat bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan coklat bentuk persegi dibagi 4 bagian SAMA BESAR, bagian kanan atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: coklat bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: coklat bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "coklat",
+          "bentuk": "persegi",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kanan atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: coklat bentuk persegi dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kanan atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d50f0afcb39f64ce7ab2e8a2a106a2abfa9b6826d6832a234e8727d5507931cb"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-09",
@@ -800,9 +1749,34 @@
         "c": "Ya, bagiannya sama besar"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan kue bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kiri bawah diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab ya karena bagian-bagiannya sama besar.",
+      "panduan": "Tampilkan kue bentuk bulat dibagi 4 bagian SAMA BESAR, bagian kiri bawah diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: kue bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: kue bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kue",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": true,
+          "bagian_diarsir": "kiri bawah"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: kue bentuk bulat dibagi 4 bagian sama besar dengan garis pemisah tepat di tengah; bagian kiri bawah diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fb28c2c5f7ba32047d4bca27b30786aa5b5ee2e2680fc7c800e7f8c494e3eb0a"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-10",
@@ -820,9 +1794,34 @@
         "c": "Ya, bagiannya sama besar"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan semangka bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri atas diarsir. Tanya: 'Apakah ini seperempat?' ✅ Anak menjawab tidak karena bagian-bagiannya tidak sama besar.",
+      "panduan": "Tampilkan semangka bentuk bulat dibagi 4 bagian TIDAK SAMA BESAR, bagian kiri atas diarsir. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri atas diarsir/diwarnai."
+      "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri atas diarsir/diwarnai.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.8-KM03-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K1-B.8-KM03-I01",
+        "template": "pecahan_benda",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "semangka",
+          "bentuk": "bulat",
+          "pembagi": 4,
+          "sama_besar": false,
+          "bagian_diarsir": "kiri atas"
+        },
+        "deskripsi_gambar": "Benda utuh dibagi empat: semangka bentuk bulat dibagi 4 bagian yang JELAS TIDAK sama besar, garis pemisah tidak di tengah; bagian kiri atas diarsir/diwarnai.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4d0a1d4094d45a918eda1f95c94aea4c62a8beb03c5e735c41a76f224b50aa14"
+      }
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
-  "kategori_kecakapan": "III",
   "metode_penilaian": "Orang tua",
   "total_soal": 40,
   "soal": [
@@ -15,13 +14,39 @@
       "hasil": 7,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 2 + 5, sisi kanan = 7. Tanya: 'Apakah 2 + 5 = 7 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 2 + 5, sisi kanan = 7. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 2 + 5 = 7 adalah BENAR karena 2 + 5 = 7",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '2 + 5'; sisi kanan berisi '7'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 5' di sisi kiri dan '7' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "2 + 5",
+          "kanan": 7,
+          "hasil": 7,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 5' di sisi kiri dan '7' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "28e5a9ca355a70dc245d225e9c93f5bd4f6e7d903dce42eecb4619e3d0ebaad6"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-02",
@@ -34,13 +59,39 @@
       "hasil": 7,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 3 + 4, sisi kanan = 8 (tidak setara). Tanya: 'Apakah 3 + 4 = 8 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 3 + 4, sisi kanan = 8 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 3 + 4 = 8 adalah SALAH karena 3 + 4 = 7, bukan 8",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '3 + 4'; sisi kanan berisi '8'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '3 + 4' di sisi kiri dan '8' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "3 + 4",
+          "kanan": 8,
+          "hasil": 7,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '3 + 4' di sisi kiri dan '8' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d924a04053d5afcc4ae1dc7704adc453ae4881ef4ae3eb865f5d087f18067cf2"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-03",
@@ -53,13 +104,39 @@
       "hasil": 7,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 3 + 4, sisi kanan = 7. Tanya: 'Apakah 3 + 4 = 7 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 3 + 4, sisi kanan = 7. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 3 + 4 = 7 adalah BENAR karena 3 + 4 = 7",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '3 + 4'; sisi kanan berisi '7'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '3 + 4' di sisi kiri dan '7' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "3 + 4",
+          "kanan": 7,
+          "hasil": 7,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '3 + 4' di sisi kiri dan '7' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5cd0b793b67f168c8a1f0ffabac5f574033e4a5b2ca611503e3771aedc8cb6ee"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-04",
@@ -72,13 +149,39 @@
       "hasil": 6,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 2 + 4, sisi kanan = 7 (tidak setara). Tanya: 'Apakah 2 + 4 = 7 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 2 + 4, sisi kanan = 7 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 2 + 4 = 7 adalah SALAH karena 2 + 4 = 6, bukan 7",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '2 + 4'; sisi kanan berisi '7'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 4' di sisi kiri dan '7' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "2 + 4",
+          "kanan": 7,
+          "hasil": 6,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 4' di sisi kiri dan '7' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a3a5d0a79c5dafb9b3be51b614427cb9a03695dfbb3eb75daf7230d8fbf3c4b5"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-05",
@@ -91,13 +194,39 @@
       "hasil": 7,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 5 + 2, sisi kanan = 8 (tidak setara). Tanya: 'Apakah 5 + 2 = 8 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 5 + 2, sisi kanan = 8 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 5 + 2 = 8 adalah SALAH karena 5 + 2 = 7, bukan 8",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '5 + 2'; sisi kanan berisi '8'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '5 + 2' di sisi kiri dan '8' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "5 + 2",
+          "kanan": 8,
+          "hasil": 7,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '5 + 2' di sisi kiri dan '8' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ba1099c9750afa0b5bab66776b48cab2345a4cd25ecacea335e5b10534f7747b"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-06",
@@ -110,13 +239,39 @@
       "hasil": 3,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 1 + 2, sisi kanan = 3. Tanya: 'Apakah 1 + 2 = 3 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 1 + 2, sisi kanan = 3. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 1 + 2 = 3 adalah BENAR karena 1 + 2 = 3",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '1 + 2'; sisi kanan berisi '3'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '1 + 2' di sisi kiri dan '3' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "1 + 2",
+          "kanan": 3,
+          "hasil": 3,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '1 + 2' di sisi kiri dan '3' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9cc0bfb4e8eb3734c1091664acd64b06260618a0d2ac384cfe7c9b242542cc6e"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-07",
@@ -129,13 +284,39 @@
       "hasil": 9,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 4 + 5, sisi kanan = 9. Tanya: 'Apakah 4 + 5 = 9 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 4 + 5, sisi kanan = 9. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 4 + 5 = 9 adalah BENAR karena 4 + 5 = 9",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '4 + 5'; sisi kanan berisi '9'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '4 + 5' di sisi kiri dan '9' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "4 + 5",
+          "kanan": 9,
+          "hasil": 9,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '4 + 5' di sisi kiri dan '9' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4f971d256a67a178afbad690b7f2b21fa00ee59e79bd247b3a2bf92f86020b3a"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-08",
@@ -148,13 +329,39 @@
       "hasil": 4,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 2 + 2, sisi kanan = 4. Tanya: 'Apakah 2 + 2 = 4 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 2 + 2, sisi kanan = 4. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 2 + 2 = 4 adalah BENAR karena 2 + 2 = 4",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '2 + 2'; sisi kanan berisi '4'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 2' di sisi kiri dan '4' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "2 + 2",
+          "kanan": 4,
+          "hasil": 4,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 2' di sisi kiri dan '4' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e07648e320358842ffcbd4a9be3d0c493920971761ec54708473f203dd4f3012"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-09",
@@ -167,13 +374,39 @@
       "hasil": 2,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 1 + 1, sisi kanan = 3 (tidak setara). Tanya: 'Apakah 1 + 1 = 3 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 1 + 1, sisi kanan = 3 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 1 + 1 = 3 adalah SALAH karena 1 + 1 = 2, bukan 3",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '1 + 1'; sisi kanan berisi '3'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '1 + 1' di sisi kiri dan '3' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "1 + 1",
+          "kanan": 3,
+          "hasil": 2,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '1 + 1' di sisi kiri dan '3' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ed041086395c4e3207ac6a569b862c12e3479ea4e40a697b3ae7a6c0f8df217d"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-10",
@@ -186,13 +419,39 @@
       "hasil": 8,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 5 + 3, sisi kanan = 8. Tanya: 'Apakah 5 + 3 = 8 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 5 + 3, sisi kanan = 8. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 5 + 3 = 8 adalah BENAR karena 5 + 3 = 8",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '5 + 3'; sisi kanan berisi '8'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '5 + 3' di sisi kiri dan '8' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "5 + 3",
+          "kanan": 8,
+          "hasil": 8,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '5 + 3' di sisi kiri dan '8' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c8448e66a91bf50a332b771a715f94c1203d3e148b9ac0d28d6ade217e4108bf"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-01",
@@ -205,14 +464,40 @@
       "hasil": 8,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 2 + 6, sisi kanan = 8. Tanya: 'Apakah 2 + 6 = 8 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 2 + 6, sisi kanan = 8. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 2 + 6 = 8 adalah BENAR karena 2 + 6 = 8",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "penjelasan_konsep": "Kita bisa mengecek kebenaran kalimat matematika dengan neraca: sisi kiri adalah kalimat operasinya, sisi kanan adalah hasilnya. Jika neraca seimbang, kalimatnya benar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '2 + 6'; sisi kanan berisi '8'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 6' di sisi kiri dan '8' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "2 + 6",
+          "kanan": 8,
+          "hasil": 8,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 6' di sisi kiri dan '8' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "295854064892cefa0924b2b27cb7faf03f303f96875c551cd59eb5e78deadaf0"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-02",
@@ -225,14 +510,40 @@
       "hasil": 13,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 4 + 9, sisi kanan = 14 (tidak setara). Tanya: 'Apakah 4 + 9 = 14 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 4 + 9, sisi kanan = 14 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 4 + 9 = 14 adalah SALAH karena 4 + 9 = 13, bukan 14",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "penjelasan_konsep": "Kita bisa mengecek kebenaran kalimat matematika dengan neraca: sisi kiri adalah kalimat operasinya, sisi kanan adalah hasilnya. Jika neraca seimbang, kalimatnya benar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '4 + 9'; sisi kanan berisi '14'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '4 + 9' di sisi kiri dan '14' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "4 + 9",
+          "kanan": 14,
+          "hasil": 13,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '4 + 9' di sisi kiri dan '14' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3e5fe1f6cf7a9f1dd588aaae30ede0f5ed94447ac8178341e12ffa432674c0ec"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-03",
@@ -245,14 +556,40 @@
       "hasil": 7,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 6 + 1, sisi kanan = 8 (tidak setara). Tanya: 'Apakah 6 + 1 = 8 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 6 + 1, sisi kanan = 8 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 6 + 1 = 8 adalah SALAH karena 6 + 1 = 7, bukan 8",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "penjelasan_konsep": "Kita bisa mengecek kebenaran kalimat matematika dengan neraca: sisi kiri adalah kalimat operasinya, sisi kanan adalah hasilnya. Jika neraca seimbang, kalimatnya benar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '6 + 1'; sisi kanan berisi '8'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '6 + 1' di sisi kiri dan '8' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "6 + 1",
+          "kanan": 8,
+          "hasil": 7,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '6 + 1' di sisi kiri dan '8' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "36d21bc92ae6367ff124153c51c504290f288b6415d11c2ce98186c468ba933b"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-04",
@@ -265,14 +602,40 @@
       "hasil": 12,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 5 + 7, sisi kanan = 12. Tanya: 'Apakah 5 + 7 = 12 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 5 + 7, sisi kanan = 12. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 5 + 7 = 12 adalah BENAR karena 5 + 7 = 12",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "penjelasan_konsep": "Kita bisa mengecek kebenaran kalimat matematika dengan neraca: sisi kiri adalah kalimat operasinya, sisi kanan adalah hasilnya. Jika neraca seimbang, kalimatnya benar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '5 + 7'; sisi kanan berisi '12'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '5 + 7' di sisi kiri dan '12' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "5 + 7",
+          "kanan": 12,
+          "hasil": 12,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '5 + 7' di sisi kiri dan '12' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "46402dacec531f0808f4cdcfccb1db50f64ee6d8b46381a8fc253688382ed894"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-05",
@@ -285,14 +648,40 @@
       "hasil": 10,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 5 + 5, sisi kanan = 11 (tidak setara). Tanya: 'Apakah 5 + 5 = 11 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 5 + 5, sisi kanan = 11 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 5 + 5 = 11 adalah SALAH karena 5 + 5 = 10, bukan 11",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "penjelasan_konsep": "Kita bisa mengecek kebenaran kalimat matematika dengan neraca: sisi kiri adalah kalimat operasinya, sisi kanan adalah hasilnya. Jika neraca seimbang, kalimatnya benar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '5 + 5'; sisi kanan berisi '11'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '5 + 5' di sisi kiri dan '11' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "5 + 5",
+          "kanan": 11,
+          "hasil": 10,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '5 + 5' di sisi kiri dan '11' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3f5c2729ddd9ee663905cf495a074e1bc7dc20c18c19e8a9bcc9ebae50bfa5db"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-06",
@@ -305,14 +694,40 @@
       "hasil": 6,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 3 + 3, sisi kanan = 7 (tidak setara). Tanya: 'Apakah 3 + 3 = 7 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 3 + 3, sisi kanan = 7 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 3 + 3 = 7 adalah SALAH karena 3 + 3 = 6, bukan 7",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "penjelasan_konsep": "Kita bisa mengecek kebenaran kalimat matematika dengan neraca: sisi kiri adalah kalimat operasinya, sisi kanan adalah hasilnya. Jika neraca seimbang, kalimatnya benar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '3 + 3'; sisi kanan berisi '7'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '3 + 3' di sisi kiri dan '7' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "3 + 3",
+          "kanan": 7,
+          "hasil": 6,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '3 + 3' di sisi kiri dan '7' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3d76f6003339be45801f0f90c1f45282dee78f803e2944074ed902eede4ff48a"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-07",
@@ -325,14 +740,40 @@
       "hasil": 9,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 6 + 3, sisi kanan = 9. Tanya: 'Apakah 6 + 3 = 9 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 6 + 3, sisi kanan = 9. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 6 + 3 = 9 adalah BENAR karena 6 + 3 = 9",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "penjelasan_konsep": "Kita bisa mengecek kebenaran kalimat matematika dengan neraca: sisi kiri adalah kalimat operasinya, sisi kanan adalah hasilnya. Jika neraca seimbang, kalimatnya benar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '6 + 3'; sisi kanan berisi '9'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '6 + 3' di sisi kiri dan '9' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "6 + 3",
+          "kanan": 9,
+          "hasil": 9,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '6 + 3' di sisi kiri dan '9' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3c9d53dd05ed2f3edfead58a21c40dec29d448c188b38661467484b419d35463"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-08",
@@ -345,14 +786,40 @@
       "hasil": 13,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 6 + 7, sisi kanan = 14 (tidak setara). Tanya: 'Apakah 6 + 7 = 14 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 6 + 7, sisi kanan = 14 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 6 + 7 = 14 adalah SALAH karena 6 + 7 = 13, bukan 14",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "penjelasan_konsep": "Kita bisa mengecek kebenaran kalimat matematika dengan neraca: sisi kiri adalah kalimat operasinya, sisi kanan adalah hasilnya. Jika neraca seimbang, kalimatnya benar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '6 + 7'; sisi kanan berisi '14'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '6 + 7' di sisi kiri dan '14' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "6 + 7",
+          "kanan": 14,
+          "hasil": 13,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '6 + 7' di sisi kiri dan '14' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d056fdc937d65077e58f6c582dfca68af4e8672c15b38cee817b1661552cfaff"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-09",
@@ -365,14 +832,40 @@
       "hasil": 15,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 7 + 8, sisi kanan = 15. Tanya: 'Apakah 7 + 8 = 15 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 7 + 8, sisi kanan = 15. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 7 + 8 = 15 adalah BENAR karena 7 + 8 = 15",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "penjelasan_konsep": "Kita bisa mengecek kebenaran kalimat matematika dengan neraca: sisi kiri adalah kalimat operasinya, sisi kanan adalah hasilnya. Jika neraca seimbang, kalimatnya benar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '7 + 8'; sisi kanan berisi '15'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '7 + 8' di sisi kiri dan '15' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "7 + 8",
+          "kanan": 15,
+          "hasil": 15,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '7 + 8' di sisi kiri dan '15' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3b60437f4f5af080335e77ff15b2b45ca793e8f2af9b11269c54c3000b47ee65"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-10",
@@ -385,14 +878,40 @@
       "hasil": 14,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 8 + 6, sisi kanan = 14. Tanya: 'Apakah 8 + 6 = 14 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 8 + 6, sisi kanan = 14. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 8 + 6 = 14 adalah BENAR karena 8 + 6 = 14",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "penjelasan_konsep": "Kita bisa mengecek kebenaran kalimat matematika dengan neraca: sisi kiri adalah kalimat operasinya, sisi kanan adalah hasilnya. Jika neraca seimbang, kalimatnya benar.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '8 + 6'; sisi kanan berisi '14'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '8 + 6' di sisi kiri dan '14' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "8 + 6",
+          "kanan": 14,
+          "hasil": 14,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '8 + 6' di sisi kiri dan '14' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "10260f1dd2bc802e069d84772946f5a63f72947e313f675f011965168af066ac"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-01",
@@ -405,14 +924,40 @@
       "hasil": 20,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 11 + 9, sisi kanan = 20. Tanya: 'Apakah 11 + 9 = 20 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 11 + 9, sisi kanan = 20. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 11 + 9 = 20 adalah BENAR karena 11 + 9 = 20",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "penerapan_nyata": "Kalimat matematika adalah pernyataan kebenaran. Kita bisa mengecek kebenarannya seperti neraca: jika kedua sisi seimbang, kalimatnya benar. Ini adalah cara berpikir logis yang sangat berguna!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '11 + 9'; sisi kanan berisi '20'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '11 + 9' di sisi kiri dan '20' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "11 + 9",
+          "kanan": 20,
+          "hasil": 20,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '11 + 9' di sisi kiri dan '20' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e35e86e441e0d9fb6d6a2cb0997bfb8469210a1a1e2c509a724f75177def71e2"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-02",
@@ -425,14 +970,40 @@
       "hasil": 17,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 14 + 3, sisi kanan = 17. Tanya: 'Apakah 14 + 3 = 17 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 14 + 3, sisi kanan = 17. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 14 + 3 = 17 adalah BENAR karena 14 + 3 = 17",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "penerapan_nyata": "Kalimat matematika adalah pernyataan kebenaran. Kita bisa mengecek kebenarannya seperti neraca: jika kedua sisi seimbang, kalimatnya benar. Ini adalah cara berpikir logis yang sangat berguna!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '14 + 3'; sisi kanan berisi '17'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '14 + 3' di sisi kiri dan '17' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "14 + 3",
+          "kanan": 17,
+          "hasil": 17,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '14 + 3' di sisi kiri dan '17' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8619191b9c6adb333677fe5debce94c49eea4a09ec4181ad55a75f7c0e1be967"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-03",
@@ -445,14 +1016,40 @@
       "hasil": 8,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 6 + 2, sisi kanan = 9 (tidak setara). Tanya: 'Apakah 6 + 2 = 9 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 6 + 2, sisi kanan = 9 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 6 + 2 = 9 adalah SALAH karena 6 + 2 = 8, bukan 9",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "penerapan_nyata": "Kalimat matematika adalah pernyataan kebenaran. Kita bisa mengecek kebenarannya seperti neraca: jika kedua sisi seimbang, kalimatnya benar. Ini adalah cara berpikir logis yang sangat berguna!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '6 + 2'; sisi kanan berisi '9'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '6 + 2' di sisi kiri dan '9' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "6 + 2",
+          "kanan": 9,
+          "hasil": 8,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '6 + 2' di sisi kiri dan '9' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "dae85564a7ad110aa5a24264a654f8762b6a7ed43d88b0ab4eb838428fe11dd5"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-04",
@@ -465,14 +1062,40 @@
       "hasil": 16,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 15 + 1, sisi kanan = 16. Tanya: 'Apakah 15 + 1 = 16 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 15 + 1, sisi kanan = 16. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 15 + 1 = 16 adalah BENAR karena 15 + 1 = 16",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "penerapan_nyata": "Kalimat matematika adalah pernyataan kebenaran. Kita bisa mengecek kebenarannya seperti neraca: jika kedua sisi seimbang, kalimatnya benar. Ini adalah cara berpikir logis yang sangat berguna!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '15 + 1'; sisi kanan berisi '16'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '15 + 1' di sisi kiri dan '16' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "15 + 1",
+          "kanan": 16,
+          "hasil": 16,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '15 + 1' di sisi kiri dan '16' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "dd2fdaed624fff9e9d01c662d1fd2cb178ba7ef458ce3b8f63da207a637969e2"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-05",
@@ -485,14 +1108,40 @@
       "hasil": 5,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 1 + 4, sisi kanan = 5. Tanya: 'Apakah 1 + 4 = 5 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 1 + 4, sisi kanan = 5. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 1 + 4 = 5 adalah BENAR karena 1 + 4 = 5",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "penerapan_nyata": "Kalimat matematika adalah pernyataan kebenaran. Kita bisa mengecek kebenarannya seperti neraca: jika kedua sisi seimbang, kalimatnya benar. Ini adalah cara berpikir logis yang sangat berguna!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '1 + 4'; sisi kanan berisi '5'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '1 + 4' di sisi kiri dan '5' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "1 + 4",
+          "kanan": 5,
+          "hasil": 5,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '1 + 4' di sisi kiri dan '5' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "90b12885c72d3245d79368e3794b3b2f63845d7779508f9c7057117ead17cecf"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-06",
@@ -505,14 +1154,40 @@
       "hasil": 10,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 1 + 9, sisi kanan = 10. Tanya: 'Apakah 1 + 9 = 10 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 1 + 9, sisi kanan = 10. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 1 + 9 = 10 adalah BENAR karena 1 + 9 = 10",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "penerapan_nyata": "Kalimat matematika adalah pernyataan kebenaran. Kita bisa mengecek kebenarannya seperti neraca: jika kedua sisi seimbang, kalimatnya benar. Ini adalah cara berpikir logis yang sangat berguna!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '1 + 9'; sisi kanan berisi '10'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '1 + 9' di sisi kiri dan '10' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "1 + 9",
+          "kanan": 10,
+          "hasil": 10,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '1 + 9' di sisi kiri dan '10' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "437104a8f2fefac4a8b6df17404ac4d9928c888e8804e86ac2d40531ea66e94f"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-07",
@@ -525,14 +1200,40 @@
       "hasil": 3,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 2 + 1, sisi kanan = 3. Tanya: 'Apakah 2 + 1 = 3 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 2 + 1, sisi kanan = 3. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 2 + 1 = 3 adalah BENAR karena 2 + 1 = 3",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "penerapan_nyata": "Kalimat matematika adalah pernyataan kebenaran. Kita bisa mengecek kebenarannya seperti neraca: jika kedua sisi seimbang, kalimatnya benar. Ini adalah cara berpikir logis yang sangat berguna!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '2 + 1'; sisi kanan berisi '3'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 1' di sisi kiri dan '3' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "2 + 1",
+          "kanan": 3,
+          "hasil": 3,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 1' di sisi kiri dan '3' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "602ba20925b49972d872a938ed6f0436cc33093d5e3f91c5f107e6fd0307e14a"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-08",
@@ -545,14 +1246,40 @@
       "hasil": 10,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 9 + 1, sisi kanan = 11 (tidak setara). Tanya: 'Apakah 9 + 1 = 11 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 9 + 1, sisi kanan = 11 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 9 + 1 = 11 adalah SALAH karena 9 + 1 = 10, bukan 11",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "penerapan_nyata": "Kalimat matematika adalah pernyataan kebenaran. Kita bisa mengecek kebenarannya seperti neraca: jika kedua sisi seimbang, kalimatnya benar. Ini adalah cara berpikir logis yang sangat berguna!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '9 + 1'; sisi kanan berisi '11'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '9 + 1' di sisi kiri dan '11' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "9 + 1",
+          "kanan": 11,
+          "hasil": 10,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '9 + 1' di sisi kiri dan '11' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "db761981dc19eeac231644f973c3641a9ef68087f5725c2b1eb70a21e8b7209b"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-09",
@@ -565,14 +1292,40 @@
       "hasil": 5,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 2 + 3, sisi kanan = 5. Tanya: 'Apakah 2 + 3 = 5 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 2 + 3, sisi kanan = 5. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 2 + 3 = 5 adalah BENAR karena 2 + 3 = 5",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "penerapan_nyata": "Kalimat matematika adalah pernyataan kebenaran. Kita bisa mengecek kebenarannya seperti neraca: jika kedua sisi seimbang, kalimatnya benar. Ini adalah cara berpikir logis yang sangat berguna!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '2 + 3'; sisi kanan berisi '5'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 3' di sisi kiri dan '5' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "2 + 3",
+          "kanan": 5,
+          "hasil": 5,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 3' di sisi kiri dan '5' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0d77175d2d06e2f9007463d1c7b239d6eb6f7c3b1fe1553cb2e2ad04b5654fa3"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-10",
@@ -585,14 +1338,40 @@
       "hasil": 7,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 2 + 5, sisi kanan = 8 (tidak setara). Tanya: 'Apakah 2 + 5 = 8 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 2 + 5, sisi kanan = 8 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 2 + 5 = 8 adalah SALAH karena 2 + 5 = 7, bukan 8",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "penerapan_nyata": "Kalimat matematika adalah pernyataan kebenaran. Kita bisa mengecek kebenarannya seperti neraca: jika kedua sisi seimbang, kalimatnya benar. Ini adalah cara berpikir logis yang sangat berguna!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '2 + 5'; sisi kanan berisi '8'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 5' di sisi kiri dan '8' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "2 + 5",
+          "kanan": 8,
+          "hasil": 7,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 5' di sisi kiri dan '8' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "496b61b5e2a08ea2d889d6e638e4e11a2c60c85575e3335c5a66bb7189bca0d3"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-01",
@@ -605,13 +1384,39 @@
       "hasil": 9,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 3 + 6, sisi kanan = 10 (tidak setara). Tanya: 'Apakah 3 + 6 = 10 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 3 + 6, sisi kanan = 10 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 3 + 6 = 10 adalah SALAH karena 3 + 6 = 9, bukan 10",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '3 + 6'; sisi kanan berisi '10'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '3 + 6' di sisi kiri dan '10' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "3 + 6",
+          "kanan": 10,
+          "hasil": 9,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '3 + 6' di sisi kiri dan '10' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "83da2effb688fc8deff0f45ca575b2f292a4f0129722ab8d2e605388260e9711"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-02",
@@ -624,13 +1429,39 @@
       "hasil": 11,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 2 + 9, sisi kanan = 12 (tidak setara). Tanya: 'Apakah 2 + 9 = 12 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 2 + 9, sisi kanan = 12 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 2 + 9 = 12 adalah SALAH karena 2 + 9 = 11, bukan 12",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '2 + 9'; sisi kanan berisi '12'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 9' di sisi kiri dan '12' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "2 + 9",
+          "kanan": 12,
+          "hasil": 11,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '2 + 9' di sisi kiri dan '12' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b2784f4daa34c721ff4066f762d4edd96a8daae42222a3db5ebfff037718f9a2"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-03",
@@ -643,13 +1474,39 @@
       "hasil": 19,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 14 + 5, sisi kanan = 19. Tanya: 'Apakah 14 + 5 = 19 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 14 + 5, sisi kanan = 19. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 14 + 5 = 19 adalah BENAR karena 14 + 5 = 19",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '14 + 5'; sisi kanan berisi '19'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '14 + 5' di sisi kiri dan '19' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "14 + 5",
+          "kanan": 19,
+          "hasil": 19,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '14 + 5' di sisi kiri dan '19' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6136277f359adb9bb6ff6d78ac28f907cec72049cad336f731e9ae41298b29d4"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-04",
@@ -662,13 +1519,39 @@
       "hasil": 16,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 14 + 2, sisi kanan = 16. Tanya: 'Apakah 14 + 2 = 16 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 14 + 2, sisi kanan = 16. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 14 + 2 = 16 adalah BENAR karena 14 + 2 = 16",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '14 + 2'; sisi kanan berisi '16'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '14 + 2' di sisi kiri dan '16' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "14 + 2",
+          "kanan": 16,
+          "hasil": 16,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '14 + 2' di sisi kiri dan '16' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7b36afd608b68118c00bb2b81cce03445dbe0287b7f4a7ee6c02c834a498cffa"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-05",
@@ -681,13 +1564,39 @@
       "hasil": 6,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 1 + 5, sisi kanan = 7 (tidak setara). Tanya: 'Apakah 1 + 5 = 7 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 1 + 5, sisi kanan = 7 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 1 + 5 = 7 adalah SALAH karena 1 + 5 = 6, bukan 7",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '1 + 5'; sisi kanan berisi '7'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '1 + 5' di sisi kiri dan '7' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "1 + 5",
+          "kanan": 7,
+          "hasil": 6,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '1 + 5' di sisi kiri dan '7' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5ef2de780d1166fd1641489a25d4f988602537585ca7454a3f00ac6db8d0ba60"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-06",
@@ -700,13 +1609,39 @@
       "hasil": 9,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 5 + 4, sisi kanan = 9. Tanya: 'Apakah 5 + 4 = 9 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 5 + 4, sisi kanan = 9. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 5 + 4 = 9 adalah BENAR karena 5 + 4 = 9",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '5 + 4'; sisi kanan berisi '9'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '5 + 4' di sisi kiri dan '9' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "5 + 4",
+          "kanan": 9,
+          "hasil": 9,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '5 + 4' di sisi kiri dan '9' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "acad796f6f0412e66405886f6ec9b9df8cdf29a11e2b077d8029d281ea128415"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-07",
@@ -719,13 +1654,39 @@
       "hasil": 15,
       "setara": false,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 12 + 3, sisi kanan = 16 (tidak setara). Tanya: 'Apakah 12 + 3 = 16 benar?' ✅ Anak menjawab tidak dan menjelaskan perbedaannya.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca miring: sisi kiri = 12 + 3, sisi kanan = 16 (tidak setara). Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 12 + 3 = 16 adalah SALAH karena 12 + 3 = 15, bukan 16",
         "Anak menjelaskan bahwa tanda '=' tidak tepat karena kedua sisi nilainya berbeda"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '12 + 3'; sisi kanan berisi '16'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '12 + 3' di sisi kiri dan '16' di sisi kanan; lengan neraca turun ke sisi kanan.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "12 + 3",
+          "kanan": 16,
+          "hasil": 15,
+          "setara": false,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '12 + 3' di sisi kiri dan '16' di sisi kanan; lengan neraca turun ke sisi kanan.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "07785e4fc366f654dbeedb2ae7db784879702d1249e1fe38b7ac47d4134dac48"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-08",
@@ -738,13 +1699,39 @@
       "hasil": 10,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 7 + 3, sisi kanan = 10. Tanya: 'Apakah 7 + 3 = 10 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 7 + 3, sisi kanan = 10. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 7 + 3 = 10 adalah BENAR karena 7 + 3 = 10",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '7 + 3'; sisi kanan berisi '10'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '7 + 3' di sisi kiri dan '10' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "7 + 3",
+          "kanan": 10,
+          "hasil": 10,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '7 + 3' di sisi kiri dan '10' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "62ba6459ee64239f01c6ffc1d5777c32d75bcc4bcc6c2de25d3b00a5ec0cdb57"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-09",
@@ -757,13 +1744,39 @@
       "hasil": 20,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 8 + 12, sisi kanan = 20. Tanya: 'Apakah 8 + 12 = 20 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 8 + 12, sisi kanan = 20. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 8 + 12 = 20 adalah BENAR karena 8 + 12 = 20",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '8 + 12'; sisi kanan berisi '20'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '8 + 12' di sisi kiri dan '20' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "kategori_II",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "8 + 12",
+          "kanan": 20,
+          "hasil": 20,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '8 + 12' di sisi kiri dan '20' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4a6c65c834fdd05fe88db50bea2ee157f9f48ca0d06a500e9ef7c8ffccf70236"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-10",
@@ -776,13 +1789,39 @@
       "hasil": 10,
       "setara": true,
       "operasi": "penj",
-      "panduan": "Tampilkan diagram neraca: sisi kiri = 3 + 7, sisi kanan = 10. Tanya: 'Apakah 3 + 7 = 10 benar?' ✅ Anak menjawab ya dan menjelaskan kedua sisi sama.",
+      "pertanyaan": "Apakah persamaan pada gambar benar? Jelaskan alasanmu.",
+      "panduan": "Tampilkan diagram neraca: sisi kiri = 3 + 7, sisi kanan = 10. Catat jawaban dan alasan anak, lalu nilai sesuai rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "rubrik": [
         "Anak menyatakan bahwa 3 + 7 = 10 adalah BENAR karena 3 + 7 = 10",
         "Anak menjelaskan bahwa tanda '=' tepat karena kedua sisi bernilai sama"
       ],
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Diagram neraca: sisi kiri berisi ekspresi '3 + 7'; sisi kanan berisi '10'; kemiringan neraca sesuai setara/tidak setara."
+      "deskripsi_gambar": "Diagram neraca dengan ekspresi '3 + 7' di sisi kiri dan '10' di sisi kanan; lengan neraca horizontal.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-A.1-KM02-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K1-A.1-KM02-I01",
+        "template": "neraca_operasi",
+        "stimulus": "Gambar",
+        "data": {
+          "kiri": "3 + 7",
+          "kanan": 10,
+          "hasil": 10,
+          "setara": true,
+          "operasi": "penj"
+        },
+        "deskripsi_gambar": "Diagram neraca dengan ekspresi '3 + 7' di sisi kiri dan '10' di sisi kanan; lengan neraca horizontal.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "840456271c19aeb41b96d2936a50557fa937551627e32ef5383a328499d976de"
+      }
     }
   ]
 }

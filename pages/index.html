@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b3c3b">
+    <meta name="description" content="Jelajahi bank soal matematika berdasarkan fase, kelas, indikator, jenis soal, dan kecakapan berpikir.">
+    <title>Bank Soal Matematika</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div>
+          <p class="eyebrow">BANK SOAL · MATEMATIKA</p>
+          <h1>Jelajah Soal</h1>
+          <p class="subtitle">Pilih indikator untuk melihat soal, stimulus, dan panduan pendamping.</p>
+        </div>
+        <button class="mode-toggle" id="mode-toggle" type="button" aria-pressed="false">Mode orang tua <span aria-hidden="true">＋</span></button>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="filters panel" aria-labelledby="filter-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">PENELUSURAN</p><h2 id="filter-title">Pilih bank soal</h2></div>
+          <span class="data-count" id="data-count">Memuat data…</span>
+        </div>
+        <div class="filter-grid">
+          <label>Fase<select id="phase-filter"><option value="">Semua fase</option></select></label>
+          <label>Kelas<select id="grade-filter"><option value="">Semua kelas</option></select></label>
+          <label>Mata pelajaran<select id="subject-filter"><option value="">Semua mapel</option></select></label>
+          <label class="indicator-filter">Indikator<select id="indicator-filter"><option value="">Pilih indikator</option></select></label>
+        </div>
+        <label class="search-label">Cari kode indikator<input id="search-filter" type="search" placeholder="Contoh: IDR-MTK-A-K1" autocomplete="off"></label>
+      </section>
+
+      <section class="workspace" aria-live="polite">
+        <div class="question-column">
+          <section class="progress-card panel" aria-label="Navigasi soal">
+            <div class="progress-top"><strong id="position-label">Pilih indikator</strong><span class="stage-pill" id="stage-label">—</span></div>
+            <div class="progress-track" aria-hidden="true"><span id="progress-fill"></span></div>
+            <div class="navigation-row">
+              <button class="button button-light" id="previous-button" type="button" disabled>← Sebelumnya</button>
+              <div class="type-navigation" id="type-navigation" aria-label="Jenis soal">
+                <button type="button" data-type="DIA">DIA</button><button type="button" data-type="PGT">PGT</button><button type="button" data-type="PYN">PYN</button><button type="button" data-type="CU">CU</button>
+              </div>
+              <button class="button button-primary" id="next-button" type="button" disabled>Berikutnya →</button>
+            </div>
+          </section>
+
+          <section class="concept-card panel" id="concept-card" hidden>
+            <p class="card-label">Penjelasan konsep</p><p id="concept-text"></p>
+          </section>
+
+          <section class="parent-card panel" id="parent-card" hidden>
+            <div class="parent-heading"><div><p class="card-label">PANDUAN PENDAMPING</p><h2>Panduan orang tua</h2></div><span aria-hidden="true">✦</span></div>
+            <p id="guide-text"></p>
+            <details id="rubric-details"><summary>Rubrik penilaian</summary><ul id="rubric-list"></ul></details>
+            <details id="visual-details"><summary>Spesifikasi stimulus</summary><p class="visual-description" id="visual-description"></p><pre id="visual-data"></pre></details>
+          </section>
+
+          <div class="question-grid">
+            <section class="stimulus-card panel">
+              <div class="card-title-row"><h2>Stimulus</h2><span id="stimulus-kind"></span></div>
+              <div class="visual-frame" id="visual-frame"><p class="empty-state">Pilih indikator untuk melihat stimulus.</p></div>
+            </section>
+            <section class="prompt-card panel">
+              <p class="card-label">PERTANYAAN</p><p id="question-text" class="question-text">Soal akan tampil di sini.</p>
+              <div class="question-meta"><span id="category-label"></span><span id="method-label"></span></div>
+            </section>
+          </div>
+
+          <section class="concept-card panel concept-after" id="concept-after" hidden>
+            <p class="card-label">Penjelasan konsep</p><p id="concept-after-text"></p>
+          </section>
+          <p class="load-error" id="load-error" role="alert" hidden></p>
+        </div>
+        <aside class="side-column">
+          <section class="summary-card panel">
+            <p class="eyebrow">INDIKATOR AKTIF</p><h2 id="active-indicator">Belum dipilih</h2>
+            <dl><div><dt>Jenis soal</dt><dd id="summary-types">—</dd></div><div><dt>Jumlah soal</dt><dd id="summary-total">—</dd></div><div><dt>Metode</dt><dd id="summary-methods">—</dd></div></dl>
+          </section>
+          <section class="legend-card panel">
+            <p class="eyebrow">KODE SOAL</p>
+            <div><b>DIA</b><span>Diagnostik</span></div><div><b>PGT</b><span>Penguatan</span></div><div><b>PYN</b><span>Pengayaan</span></div><div><b>CU</b><span>Cek ulang</span></div>
+            <p class="note">Jumlah dan kategori mengikuti data pada indikator yang dipilih.</p>
+          </section>
+        </aside>
+      </section>
+      <footer><span>Bank Soal Matematika</span><span id="footer-count"></span></footer>
+    </main>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

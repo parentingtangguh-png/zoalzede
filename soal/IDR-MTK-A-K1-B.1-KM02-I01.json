@@ -1,7 +1,6 @@
 {
   "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
-  "kategori_kecakapan": "II",
-  "metode_penilaian": "Otomatis",
+  "metode_penilaian": "Bervariasi",
   "total_soal": 40,
   "soal": [
     {
@@ -12,16 +11,40 @@
       "n": 3,
       "susunan": "acak",
       "pola": "acak",
-      "pertanyaan": "Ada berapa apel yang kamu lihat?",
-      "pilihan": {
-        "a": 1,
-        "b": 5,
-        "c": 3
-      },
-      "jawaban": "c",
-      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. Tanya: 'Ada berapa apel?' tanpa membiarkan anak menghitung satu per satu. Jawaban benar: 3.",
+      "pertanyaan": "Ada berapa apel yang kamu lihat? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 3,
+      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. tanpa membiarkan anak menghitung satu per satu. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 apel tersebar acak tanpa pola, tidak bertumpang tindih; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 apel tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-01",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 3,
+          "susunan": "acak",
+          "pola": "acak"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 apel tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e8b6a943c28e9f045d78291728492bb223fe25d54dd08926a90b87516fd62c71"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-02",
@@ -38,9 +61,33 @@
         "c": 4
       },
       "jawaban": "b",
-      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. Tanya: 'Ada berapa jeruk?' tanpa membiarkan anak menghitung satu per satu. Jawaban benar: 3.",
+      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. tanpa membiarkan anak menghitung satu per satu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 jeruk tersebar acak tanpa pola, tidak bertumpang tindih; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 jeruk tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-02",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 3,
+          "susunan": "acak",
+          "pola": "acak"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 jeruk tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "904e256fca1232c685278a201092bb686392fb4fb55ddcf0546a4e2f06dfbc94"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-03",
@@ -57,9 +104,33 @@
         "c": 2
       },
       "jawaban": "b",
-      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. Tanya: 'Ada berapa kupu-kupu?' tanpa membiarkan anak menghitung satu per satu. Jawaban benar: 1.",
+      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. tanpa membiarkan anak menghitung satu per satu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 kupu-kupu tersebar acak tanpa pola, tidak bertumpang tindih; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 kupu-kupu tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-03",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 1,
+          "susunan": "acak",
+          "pola": "acak"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 kupu-kupu tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c1bbaa12e285e7d31c385cd8e5efabe1970d982c01c86b0f28a623d83ec92365"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-04",
@@ -76,9 +147,33 @@
         "c": 2
       },
       "jawaban": "c",
-      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. Tanya: 'Ada berapa jeruk?' tanpa membiarkan anak menghitung satu per satu. Jawaban benar: 2.",
+      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. tanpa membiarkan anak menghitung satu per satu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 jeruk tersusun sebaris rapat dengan jarak sama; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 jeruk tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-04",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 2,
+          "susunan": "sebaris",
+          "pola": "sebaris"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 jeruk tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "363e42cb242df31bdba5dc17de1bf4af5e58710c56fd00057cf22946313c59e7"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-05",
@@ -95,9 +190,33 @@
         "c": 4
       },
       "jawaban": "b",
-      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. Tanya: 'Ada berapa mangga?' tanpa membiarkan anak menghitung satu per satu. Jawaban benar: 1.",
+      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. tanpa membiarkan anak menghitung satu per satu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 mangga tersebar acak tanpa pola, tidak bertumpang tindih; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 mangga tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-05",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 1,
+          "susunan": "acak",
+          "pola": "acak"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 mangga tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c0b416e417ba34fcde67c6096b657ee88f23634993c9211951bcaeadb07264a2"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-06",
@@ -114,9 +233,33 @@
         "c": 2
       },
       "jawaban": "c",
-      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. Tanya: 'Ada berapa bebek?' tanpa membiarkan anak menghitung satu per satu. Jawaban benar: 2.",
+      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. tanpa membiarkan anak menghitung satu per satu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 bebek tersebar acak tanpa pola, tidak bertumpang tindih; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 bebek tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-06",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 2,
+          "susunan": "acak",
+          "pola": "acak"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 bebek tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a23ca848ebbadce35e4a2e4d23600f01efeaac88ceb9ac4276043c4f3fae581b"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-07",
@@ -133,9 +276,33 @@
         "c": 3
       },
       "jawaban": "b",
-      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. Tanya: 'Ada berapa jeruk?' tanpa membiarkan anak menghitung satu per satu. Jawaban benar: 2.",
+      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. tanpa membiarkan anak menghitung satu per satu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 jeruk tersusun dalam pola dadu (atas-bawah); ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 jeruk tersusun dalam pola dadu (atas-bawah); setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-07",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 2,
+          "susunan": "pola dadu",
+          "pola": "atas-bawah"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 jeruk tersusun dalam pola dadu (atas-bawah); setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ffb87f2cb8f5e4b1111d4cfd8ef117f9b7d6deaa5f8739427024487878dce422"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-08",
@@ -152,9 +319,33 @@
         "c": 1
       },
       "jawaban": "a",
-      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. Tanya: 'Ada berapa apel?' tanpa membiarkan anak menghitung satu per satu. Jawaban benar: 2.",
+      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. tanpa membiarkan anak menghitung satu per satu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 apel tersebar acak tanpa pola, tidak bertumpang tindih; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 apel tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-08",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 2,
+          "susunan": "acak",
+          "pola": "acak"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 apel tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "eb1101d72849ea95d25b51606a521fa37dc258251465d7b1c6e238389dabea89"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-09",
@@ -171,9 +362,33 @@
         "c": 5
       },
       "jawaban": "a",
-      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. Tanya: 'Ada berapa kupu-kupu?' tanpa membiarkan anak menghitung satu per satu. Jawaban benar: 2.",
+      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. tanpa membiarkan anak menghitung satu per satu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 kupu-kupu tersusun dalam pola dadu (atas-bawah); ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 kupu-kupu tersusun dalam pola dadu (atas-bawah); setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-09",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 2,
+          "susunan": "pola dadu",
+          "pola": "atas-bawah"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 kupu-kupu tersusun dalam pola dadu (atas-bawah); setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "575e31aa3d5f043dfe169e0a77e4acbf8965995838630868e10b8599a9994196"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-10",
@@ -190,9 +405,33 @@
         "c": 2
       },
       "jawaban": "a",
-      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. Tanya: 'Ada berapa mangga?' tanpa membiarkan anak menghitung satu per satu. Jawaban benar: 1.",
+      "panduan": "Tampilkan gambar ini sebentar (2–3 detik) lalu tutup. tanpa membiarkan anak menghitung satu per satu. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 mangga tersusun dalam pola dadu (tengah); ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 mangga tersusun dalam pola dadu (tengah); setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-DIA-10",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 1,
+          "susunan": "pola dadu",
+          "pola": "tengah"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 mangga tersusun dalam pola dadu (tengah); setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8edf68ce2653f10a9b27cd2c9baec7f9a8aec40e172266e758d2f7657a6f518f"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-01",
@@ -202,17 +441,41 @@
       "n": 2,
       "susunan": "pola dadu",
       "pola": "atas-bawah",
-      "pertanyaan": "Ada berapa kelereng yang kamu lihat?",
-      "pilihan": {
-        "a": 2,
-        "b": 4,
-        "c": 1
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan gambar sebentar (1–2 detik). Minta anak menyebut jumlah kelereng tanpa menghitung. Jawaban benar: 2.",
+      "pertanyaan": "Ada berapa kelereng yang kamu lihat? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 2,
+      "panduan": "Tampilkan gambar sebentar (1–2 detik). Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Ada angka yang bisa langsung kita kenali tanpa menghitung satu per satu—seperti titik-titik pada dadu. Coba lihat sebentar dan langsung katakan berapa banyaknya, tanpa menghitung satu per satu.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 kelereng tersusun dalam pola dadu (atas-bawah); ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 kelereng tersusun dalam pola dadu (atas-bawah); setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 2.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-01",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 2,
+          "susunan": "pola dadu",
+          "pola": "atas-bawah"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 kelereng tersusun dalam pola dadu (atas-bawah); setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "809a0227c35bf48bdb1877e9dfcae38b52ef51191fff0f186a48081c849eb1cf"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-02",
@@ -229,10 +492,34 @@
         "c": 4
       },
       "jawaban": "a",
-      "panduan": "Tampilkan gambar sebentar (1–2 detik). Minta anak menyebut jumlah bebek tanpa menghitung. Jawaban benar: 2.",
+      "panduan": "Tampilkan gambar sebentar (1–2 detik). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Ada angka yang bisa langsung kita kenali tanpa menghitung satu per satu—seperti titik-titik pada dadu. Coba lihat sebentar dan langsung katakan berapa banyaknya, tanpa menghitung satu per satu.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 bebek tersusun dalam pola dadu (atas-bawah); ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 bebek tersusun dalam pola dadu (atas-bawah); setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-02",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 2,
+          "susunan": "pola dadu",
+          "pola": "atas-bawah"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 bebek tersusun dalam pola dadu (atas-bawah); setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e78be4df9f36fbca4b65ea1c0f262cb4d712481890fac2fcde55693174995dda"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-03",
@@ -249,10 +536,34 @@
         "c": 1
       },
       "jawaban": "c",
-      "panduan": "Tampilkan gambar sebentar (1–2 detik). Minta anak menyebut jumlah pensil tanpa menghitung. Jawaban benar: 1.",
+      "panduan": "Tampilkan gambar sebentar (1–2 detik). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Ada angka yang bisa langsung kita kenali tanpa menghitung satu per satu—seperti titik-titik pada dadu. Coba lihat sebentar dan langsung katakan berapa banyaknya, tanpa menghitung satu per satu.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 pensil tersusun dalam pola dadu (tengah); ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 pensil tersusun dalam pola dadu (tengah); setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-03",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 1,
+          "susunan": "pola dadu",
+          "pola": "tengah"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 pensil tersusun dalam pola dadu (tengah); setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "818b6ff04a264e959e14454e77a7f66da1b1a7622df45e4eefc06b497a310f12"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-04",
@@ -269,10 +580,34 @@
         "c": 5
       },
       "jawaban": "a",
-      "panduan": "Tampilkan gambar sebentar (1–2 detik). Minta anak menyebut jumlah apel tanpa menghitung. Jawaban benar: 3.",
+      "panduan": "Tampilkan gambar sebentar (1–2 detik). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Ada angka yang bisa langsung kita kenali tanpa menghitung satu per satu—seperti titik-titik pada dadu. Coba lihat sebentar dan langsung katakan berapa banyaknya, tanpa menghitung satu per satu.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 apel tersusun sebaris rapat dengan jarak sama; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 apel tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-04",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 3,
+          "susunan": "sebaris",
+          "pola": "sebaris"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 apel tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6d7df2ff0e3039fdd70e0ce5e891154912dc9de2c929e97d98362af79c58cd9c"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-05",
@@ -289,10 +624,34 @@
         "c": 2
       },
       "jawaban": "b",
-      "panduan": "Tampilkan gambar sebentar (1–2 detik). Minta anak menyebut jumlah mangga tanpa menghitung. Jawaban benar: 3.",
+      "panduan": "Tampilkan gambar sebentar (1–2 detik). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Ada angka yang bisa langsung kita kenali tanpa menghitung satu per satu—seperti titik-titik pada dadu. Coba lihat sebentar dan langsung katakan berapa banyaknya, tanpa menghitung satu per satu.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 mangga tersebar acak tanpa pola, tidak bertumpang tindih; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 mangga tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-05",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 3,
+          "susunan": "acak",
+          "pola": "acak"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 mangga tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cc7cc9fd1e5382cd12da33d3eff8d949276f432799facfd30bfe9888b9751e2d"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-06",
@@ -309,10 +668,34 @@
         "c": 4
       },
       "jawaban": "b",
-      "panduan": "Tampilkan gambar sebentar (1–2 detik). Minta anak menyebut jumlah kelereng tanpa menghitung. Jawaban benar: 5.",
+      "panduan": "Tampilkan gambar sebentar (1–2 detik). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Ada angka yang bisa langsung kita kenali tanpa menghitung satu per satu—seperti titik-titik pada dadu. Coba lihat sebentar dan langsung katakan berapa banyaknya, tanpa menghitung satu per satu.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 5 kelereng tersusun sebaris rapat dengan jarak sama; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 5 kelereng tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-06",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 5,
+          "susunan": "sebaris",
+          "pola": "sebaris"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 5 kelereng tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f3e70ce5a41df28445d3890bc92c27eb1952b7e7f510133879b3a80f1da59baa"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-07",
@@ -329,10 +712,34 @@
         "c": 2
       },
       "jawaban": "b",
-      "panduan": "Tampilkan gambar sebentar (1–2 detik). Minta anak menyebut jumlah jeruk tanpa menghitung. Jawaban benar: 5.",
+      "panduan": "Tampilkan gambar sebentar (1–2 detik). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Ada angka yang bisa langsung kita kenali tanpa menghitung satu per satu—seperti titik-titik pada dadu. Coba lihat sebentar dan langsung katakan berapa banyaknya, tanpa menghitung satu per satu.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 5 jeruk tersusun dalam pola dadu (5-dadu); ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 5 jeruk tersusun dalam pola dadu (5-dadu); setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-07",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 5,
+          "susunan": "pola dadu",
+          "pola": "5-dadu"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 5 jeruk tersusun dalam pola dadu (5-dadu); setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f777857d15dbc739c3926879a6600595537282d07ed8e279f831b7013a0b8d76"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-08",
@@ -342,17 +749,41 @@
       "n": 4,
       "susunan": "sebaris",
       "pola": "sebaris",
-      "pertanyaan": "Ada berapa kelereng yang kamu lihat?",
-      "pilihan": {
-        "a": 4,
-        "b": 3,
-        "c": 5
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan gambar sebentar (1–2 detik). Minta anak menyebut jumlah kelereng tanpa menghitung. Jawaban benar: 4.",
+      "pertanyaan": "Ada berapa kelereng yang kamu lihat? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 4,
+      "panduan": "Tampilkan gambar sebentar (1–2 detik). Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Ada angka yang bisa langsung kita kenali tanpa menghitung satu per satu—seperti titik-titik pada dadu. Coba lihat sebentar dan langsung katakan berapa banyaknya, tanpa menghitung satu per satu.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 kelereng tersusun sebaris rapat dengan jarak sama; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 kelereng tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 4.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-08",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 4,
+          "susunan": "sebaris",
+          "pola": "sebaris"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 kelereng tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3a891d702918a8b2d912af5b7aeefc854a765abb2ceba4e24b2fe29ba54f9a14"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-09",
@@ -369,10 +800,34 @@
         "c": 5
       },
       "jawaban": "c",
-      "panduan": "Tampilkan gambar sebentar (1–2 detik). Minta anak menyebut jumlah pensil tanpa menghitung. Jawaban benar: 5.",
+      "panduan": "Tampilkan gambar sebentar (1–2 detik). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Ada angka yang bisa langsung kita kenali tanpa menghitung satu per satu—seperti titik-titik pada dadu. Coba lihat sebentar dan langsung katakan berapa banyaknya, tanpa menghitung satu per satu.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 5 pensil tersebar acak tanpa pola, tidak bertumpang tindih; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 5 pensil tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-09",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 5,
+          "susunan": "acak",
+          "pola": "acak"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 5 pensil tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9243eb830b99a20c10941befd816014f596ab9b80444f0d3f9c6d60ce6c62aef"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-10",
@@ -389,10 +844,34 @@
         "c": 5
       },
       "jawaban": "b",
-      "panduan": "Tampilkan gambar sebentar (1–2 detik). Minta anak menyebut jumlah mangga tanpa menghitung. Jawaban benar: 4.",
+      "panduan": "Tampilkan gambar sebentar (1–2 detik). Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Ada angka yang bisa langsung kita kenali tanpa menghitung satu per satu—seperti titik-titik pada dadu. Coba lihat sebentar dan langsung katakan berapa banyaknya, tanpa menghitung satu per satu.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 mangga tersusun sebaris rapat dengan jarak sama; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 mangga tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PGT-10",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 4,
+          "susunan": "sebaris",
+          "pola": "sebaris"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 mangga tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "04b80695d894c4e95d9d8a79a7e4512d3a276a39089fe791e3ec015e548129d1"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-01",
@@ -402,17 +881,41 @@
       "n": 4,
       "susunan": "pola dadu",
       "pola": "4-sudut",
-      "pertanyaan": "Ada berapa jeruk yang kamu lihat?",
-      "pilihan": {
-        "a": 4,
-        "b": 3,
-        "c": 2
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa jeruk yang terlihat. Jawaban benar: 4.",
+      "pertanyaan": "Ada berapa jeruk yang kamu lihat? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 4,
+      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa jeruk yang terlihat. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Kemampuan mengenali jumlah benda sekaligus tanpa menghitung disebut subitasi. Semakin sering berlatih, otak kita makin cepat mengenali pola. Ahli matematika bisa subitasi sampai 7 benda sekaligus!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 jeruk tersusun dalam pola dadu (4-sudut); ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 jeruk tersusun dalam pola dadu (4-sudut); setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 4.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-01",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 4,
+          "susunan": "pola dadu",
+          "pola": "4-sudut"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 jeruk tersusun dalam pola dadu (4-sudut); setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "16afa8d4a3869e2e0f727e19c0bb39124fa0d1f4f3580b9646bdab7c5fb8566d"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-02",
@@ -429,10 +932,34 @@
         "c": 5
       },
       "jawaban": "b",
-      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa jeruk yang terlihat. Jawaban benar: 3.",
+      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa jeruk yang terlihat. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Kemampuan mengenali jumlah benda sekaligus tanpa menghitung disebut subitasi. Semakin sering berlatih, otak kita makin cepat mengenali pola. Ahli matematika bisa subitasi sampai 7 benda sekaligus!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 jeruk tersusun dalam pola dadu (diagonal); ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 jeruk tersusun dalam pola dadu (diagonal); setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-02",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 3,
+          "susunan": "pola dadu",
+          "pola": "diagonal"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 jeruk tersusun dalam pola dadu (diagonal); setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8b232bb9762403c6a757028cf712a3aa6b70f7b132e1e1aef247e613eb64de5c"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-03",
@@ -449,10 +976,34 @@
         "c": 3
       },
       "jawaban": "c",
-      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa kupu-kupu yang terlihat. Jawaban benar: 3.",
+      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa kupu-kupu yang terlihat. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Kemampuan mengenali jumlah benda sekaligus tanpa menghitung disebut subitasi. Semakin sering berlatih, otak kita makin cepat mengenali pola. Ahli matematika bisa subitasi sampai 7 benda sekaligus!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 kupu-kupu tersusun sebaris rapat dengan jarak sama; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 kupu-kupu tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-03",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 3,
+          "susunan": "sebaris",
+          "pola": "sebaris"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 kupu-kupu tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ce8c0a6a5387d10e639071d426b4c132e7b55f05e42eb26361dd041bd806f798"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-04",
@@ -469,10 +1020,34 @@
         "c": 3
       },
       "jawaban": "c",
-      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa bebek yang terlihat. Jawaban benar: 3.",
+      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa bebek yang terlihat. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Kemampuan mengenali jumlah benda sekaligus tanpa menghitung disebut subitasi. Semakin sering berlatih, otak kita makin cepat mengenali pola. Ahli matematika bisa subitasi sampai 7 benda sekaligus!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 bebek tersusun sebaris rapat dengan jarak sama; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 bebek tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-04",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 3,
+          "susunan": "sebaris",
+          "pola": "sebaris"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 bebek tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6277ae8b5a9a91229ade9c8f0e2dd5d71d21862e6dc55d80c86e14204b43bb03"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-05",
@@ -482,17 +1057,41 @@
       "n": 4,
       "susunan": "acak",
       "pola": "acak",
-      "pertanyaan": "Ada berapa mangga yang kamu lihat?",
-      "pilihan": {
-        "a": 2,
-        "b": 4,
-        "c": 1
-      },
-      "jawaban": "b",
-      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa mangga yang terlihat. Jawaban benar: 4.",
+      "pertanyaan": "Ada berapa mangga yang kamu lihat? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 4,
+      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa mangga yang terlihat. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Kemampuan mengenali jumlah benda sekaligus tanpa menghitung disebut subitasi. Semakin sering berlatih, otak kita makin cepat mengenali pola. Ahli matematika bisa subitasi sampai 7 benda sekaligus!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 mangga tersebar acak tanpa pola, tidak bertumpang tindih; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 mangga tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 4.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-05",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 4,
+          "susunan": "acak",
+          "pola": "acak"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 mangga tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "11f291a6bea02b4478bf717b88bb3d8a1a16f5441823d9a581f660e0214c9d8b"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-06",
@@ -509,10 +1108,34 @@
         "c": 5
       },
       "jawaban": "c",
-      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa kupu-kupu yang terlihat. Jawaban benar: 5.",
+      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa kupu-kupu yang terlihat. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Kemampuan mengenali jumlah benda sekaligus tanpa menghitung disebut subitasi. Semakin sering berlatih, otak kita makin cepat mengenali pola. Ahli matematika bisa subitasi sampai 7 benda sekaligus!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 5 kupu-kupu tersusun sebaris rapat dengan jarak sama; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 5 kupu-kupu tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-06",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 5,
+          "susunan": "sebaris",
+          "pola": "sebaris"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 5 kupu-kupu tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d0476db55f7710dda728d2c5b98ab3420222469b12d3b178cb4b526b6b87c58f"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-07",
@@ -529,10 +1152,34 @@
         "c": 1
       },
       "jawaban": "a",
-      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa jeruk yang terlihat. Jawaban benar: 4.",
+      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa jeruk yang terlihat. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Kemampuan mengenali jumlah benda sekaligus tanpa menghitung disebut subitasi. Semakin sering berlatih, otak kita makin cepat mengenali pola. Ahli matematika bisa subitasi sampai 7 benda sekaligus!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 jeruk tersusun sebaris rapat dengan jarak sama; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 jeruk tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-07",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 4,
+          "susunan": "sebaris",
+          "pola": "sebaris"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 jeruk tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6b827deafa153a20a95a4d6cfeb2ed694208822d4f2f9c3d9f9abfe5847b7b8e"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-08",
@@ -542,17 +1189,41 @@
       "n": 3,
       "susunan": "pola dadu",
       "pola": "diagonal",
-      "pertanyaan": "Ada berapa kelereng yang kamu lihat?",
-      "pilihan": {
-        "a": 3,
-        "b": 1,
-        "c": 4
-      },
-      "jawaban": "a",
-      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa kelereng yang terlihat. Jawaban benar: 3.",
+      "pertanyaan": "Ada berapa kelereng yang kamu lihat? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 3,
+      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa kelereng yang terlihat. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Kemampuan mengenali jumlah benda sekaligus tanpa menghitung disebut subitasi. Semakin sering berlatih, otak kita makin cepat mengenali pola. Ahli matematika bisa subitasi sampai 7 benda sekaligus!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 kelereng tersusun dalam pola dadu (diagonal); ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 kelereng tersusun dalam pola dadu (diagonal); setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 3.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-08",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 3,
+          "susunan": "pola dadu",
+          "pola": "diagonal"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 kelereng tersusun dalam pola dadu (diagonal); setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b5b8287b8c2faf49022339e598e3901299f3396b949323d784042750d27014ce"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-09",
@@ -569,10 +1240,34 @@
         "c": 2
       },
       "jawaban": "b",
-      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa apel yang terlihat. Jawaban benar: 4.",
+      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa apel yang terlihat. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Kemampuan mengenali jumlah benda sekaligus tanpa menghitung disebut subitasi. Semakin sering berlatih, otak kita makin cepat mengenali pola. Ahli matematika bisa subitasi sampai 7 benda sekaligus!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 apel tersusun sebaris rapat dengan jarak sama; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 apel tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-09",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "apel",
+          "n": 4,
+          "susunan": "sebaris",
+          "pola": "sebaris"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 apel tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8b3eaa82156ebf1a62a10eea8e0bc1f54cc28f004d0486da7c4619ce3252f7f2"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-10",
@@ -589,10 +1284,34 @@
         "c": 3
       },
       "jawaban": "c",
-      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa jeruk yang terlihat. Jawaban benar: 3.",
+      "panduan": "Tampilkan gambar sangat sebentar (≤ 1 detik). Tanya berapa jeruk yang terlihat. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penerapan_nyata": "Kemampuan mengenali jumlah benda sekaligus tanpa menghitung disebut subitasi. Semakin sering berlatih, otak kita makin cepat mengenali pola. Ahli matematika bisa subitasi sampai 7 benda sekaligus!",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 jeruk tersusun sebaris rapat dengan jarak sama; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 jeruk tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-PYN-10",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 3,
+          "susunan": "sebaris",
+          "pola": "sebaris"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 jeruk tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3426e15f69ea6d42a004ec02ed437cb9a1accf7d6fba6c04dde60a2f6d7c25f7"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-01",
@@ -609,9 +1328,33 @@
         "c": 5
       },
       "jawaban": "c",
-      "panduan": "Tampilkan gambar sebentar. Minta anak menyebut jumlah kupu-kupu sekilas. Jawaban benar: 5.",
+      "panduan": "Tampilkan gambar sebentar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 5 kupu-kupu tersusun dalam pola dadu (5-dadu); ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 5 kupu-kupu tersusun dalam pola dadu (5-dadu); setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-01",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 5,
+          "susunan": "pola dadu",
+          "pola": "5-dadu"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 5 kupu-kupu tersusun dalam pola dadu (5-dadu); setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6d74cf1d0ade91c92431a49e46009fe0f06a3ba874a255f8f60f4ba4d055c3dd"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-02",
@@ -621,16 +1364,40 @@
       "n": 1,
       "susunan": "acak",
       "pola": "acak",
-      "pertanyaan": "Ada berapa kelereng yang kamu lihat?",
-      "pilihan": {
-        "a": 3,
-        "b": 2,
-        "c": 1
-      },
-      "jawaban": "c",
-      "panduan": "Tampilkan gambar sebentar. Minta anak menyebut jumlah kelereng sekilas. Jawaban benar: 1.",
+      "pertanyaan": "Ada berapa kelereng yang kamu lihat? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
+      "jawaban": 1,
+      "panduan": "Tampilkan gambar sebentar. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 kelereng tersebar acak tanpa pola, tidak bertumpang tindih; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 kelereng tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "III",
+      "metode_penilaian": "Orang tua",
+      "rubrik": [
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
+        "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
+      ],
+      "varian_tugas": "respons_terbuka_kategori_III",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-02",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 1,
+          "susunan": "acak",
+          "pola": "acak"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 kelereng tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4d21af6600c9848e6e909e653163f9eb2bbebc89ec2ee77ba42b21f490052ffd"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-03",
@@ -647,9 +1414,33 @@
         "c": 5
       },
       "jawaban": "b",
-      "panduan": "Tampilkan gambar sebentar. Minta anak menyebut jumlah kupu-kupu sekilas. Jawaban benar: 4.",
+      "panduan": "Tampilkan gambar sebentar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 kupu-kupu tersusun dalam pola dadu (4-sudut); ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 kupu-kupu tersusun dalam pola dadu (4-sudut); setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-03",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 4,
+          "susunan": "pola dadu",
+          "pola": "4-sudut"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 kupu-kupu tersusun dalam pola dadu (4-sudut); setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "37242f8d674e1770eb69d15f20721f924dec8bcf3ee5e35e4f9dee657916d32f"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-04",
@@ -666,9 +1457,33 @@
         "c": 4
       },
       "jawaban": "b",
-      "panduan": "Tampilkan gambar sebentar. Minta anak menyebut jumlah jeruk sekilas. Jawaban benar: 2.",
+      "panduan": "Tampilkan gambar sebentar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 jeruk tersebar acak tanpa pola, tidak bertumpang tindih; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 jeruk tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-04",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "jeruk",
+          "n": 2,
+          "susunan": "acak",
+          "pola": "acak"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 jeruk tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d282d2be0ebc5123e57956216196918ba84fb18639778ea0087ba857f98c618a"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-05",
@@ -685,9 +1500,33 @@
         "c": 5
       },
       "jawaban": "a",
-      "panduan": "Tampilkan gambar sebentar. Minta anak menyebut jumlah kelereng sekilas. Jawaban benar: 4.",
+      "panduan": "Tampilkan gambar sebentar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 kelereng tersebar acak tanpa pola, tidak bertumpang tindih; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 kelereng tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-05",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 4,
+          "susunan": "acak",
+          "pola": "acak"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 4 kelereng tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5fb5889dc9d1bafce370c1a3a3f798ea6e237945bdd600e54a41d4f6cf8ea209"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-06",
@@ -704,9 +1543,33 @@
         "c": 4
       },
       "jawaban": "a",
-      "panduan": "Tampilkan gambar sebentar. Minta anak menyebut jumlah kelereng sekilas. Jawaban benar: 1.",
+      "panduan": "Tampilkan gambar sebentar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 kelereng tersusun sebaris rapat dengan jarak sama; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 kelereng tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-06",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kelereng",
+          "n": 1,
+          "susunan": "sebaris",
+          "pola": "sebaris"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 1 kelereng tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9192b1d72277f73a86f0fda88231f2df7e33505b2400e76959c27399d4cbfe13"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-07",
@@ -723,9 +1586,33 @@
         "c": 5
       },
       "jawaban": "a",
-      "panduan": "Tampilkan gambar sebentar. Minta anak menyebut jumlah bebek sekilas. Jawaban benar: 3.",
+      "panduan": "Tampilkan gambar sebentar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 bebek tersusun dalam pola dadu (diagonal); ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 bebek tersusun dalam pola dadu (diagonal); setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-07",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "bebek",
+          "n": 3,
+          "susunan": "pola dadu",
+          "pola": "diagonal"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 3 bebek tersusun dalam pola dadu (diagonal); setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1abf7e5b0f0e0b83e7f921a98d37919d403b3a0c6708027a6a5aea40aa44aa26"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-08",
@@ -742,9 +1629,33 @@
         "c": 5
       },
       "jawaban": "a",
-      "panduan": "Tampilkan gambar sebentar. Minta anak menyebut jumlah kupu-kupu sekilas. Jawaban benar: 2.",
+      "panduan": "Tampilkan gambar sebentar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 kupu-kupu tersebar acak tanpa pola, tidak bertumpang tindih; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 kupu-kupu tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-08",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "kupu-kupu",
+          "n": 2,
+          "susunan": "acak",
+          "pola": "acak"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 kupu-kupu tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c57009d04053695fdd0f5c9602b2d76df106ca34017f2ccf6bf56d026c323b82"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-09",
@@ -761,9 +1672,33 @@
         "c": 4
       },
       "jawaban": "b",
-      "panduan": "Tampilkan gambar sebentar. Minta anak menyebut jumlah mangga sekilas. Jawaban benar: 2.",
+      "panduan": "Tampilkan gambar sebentar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 mangga tersebar acak tanpa pola, tidak bertumpang tindih; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 mangga tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-09",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "mangga",
+          "n": 2,
+          "susunan": "acak",
+          "pola": "acak"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 mangga tersebar acak tanpa pola, tidak bertumpang tindih; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e3a59177c5529e355002cc796ae38c4dbad143d2c7155b66de2ab5c4424d4569"
+      }
     },
     {
       "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-10",
@@ -780,9 +1715,33 @@
         "c": 3
       },
       "jawaban": "b",
-      "panduan": "Tampilkan gambar sebentar. Minta anak menyebut jumlah pensil sekilas. Jawaban benar: 2.",
+      "panduan": "Tampilkan gambar sebentar. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 pensil tersusun sebaris rapat dengan jarak sama; ditampilkan sebentar (flash 1–2 detik) lalu disembunyikan."
+      "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 pensil tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+      "kategori_kecakapan": "I",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_I",
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-A-K1-B.1-KM02-I01-CU-10",
+        "indikator_id": "IDR-MTK-A-K1-B.1-KM02-I01",
+        "template": "subitasi",
+        "stimulus": "Gambar",
+        "data": {
+          "benda": "pensil",
+          "n": 2,
+          "susunan": "sebaris",
+          "pola": "sebaris"
+        },
+        "deskripsi_gambar": "Ilustrasi kumpulan kecil: 2 pensil tersusun sebaris rapat dengan jarak sama; setiap benda tampak utuh dan tidak bertumpang tindih.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fc27acc81d0c9fc66e34564b86822d06dae422544cfc588b6241a35cc62b9308"
+      }
     }
   ]
 }

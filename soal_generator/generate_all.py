@@ -29,7 +29,8 @@ import json
 import sys
 
 import periksa
-from generator import load_config, generate_indicator, save_soal_json, SOAL_DIR
+from generator import (load_config, generate_indicator, save_soal_json,
+                      save_registry, SOAL_DIR)
 
 
 def _lengkapi_dari_cakram(data, semua_ids):
@@ -98,7 +99,7 @@ def main():
             skip += 1
             continue
         try:
-            soal_list = generate_indicator(ind_id, force=True)
+            soal_list = generate_indicator(ind_id, force=True, persist_registry=False)
             if soal_list:
                 data[ind_id] = soal_list
             else:
@@ -126,6 +127,9 @@ def main():
         print("\nDibatalkan: tidak ada berkas yang ditulis. Hasil pembentukan "
               "dibuang karena tidak memenuhi invarian.")
         return 1
+
+    # Perbarui registry sekali setelah seluruh soal lolos pemeriksaan.
+    save_registry()
 
     # ── tahap 4: tulis ───────────────────────────────────────────────────────
     print("\nTahap 4 — tulis berkas")
