@@ -2,7 +2,9 @@
 from __future__ import annotations
 
 import json
+import os
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -24,7 +26,11 @@ def clean_output() -> None:
 
 def build() -> tuple[int, int]:
     clean_output()
-    shutil.copy2(ROOT / "pages" / "index.html", OUTPUT / "index.html")
+    build_version = os.environ.get("GITHUB_SHA", "").strip()
+    if not build_version:
+        build_version = subprocess.check_output(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, text=True).strip()
+    html = (ROOT / "pages" / "index.html").read_text(encoding="utf-8")
+    (OUTPUT / "index.html").write_text(html.replace("__BUILD_VERSION__", build_version), encoding="utf-8")
     shutil.copy2(ROOT / "pages" / "style.css", OUTPUT / "style.css")
     shutil.copy2(ROOT / "pages" / "app.js", OUTPUT / "app.js")
 
