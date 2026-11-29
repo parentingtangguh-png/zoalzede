@@ -32,9 +32,10 @@ function optionsFor(select, values, firstLabel) {
 }
 
 function fillBaseFilters() {
-  const phases = [...new Set(state.manifest.map((x) => x.phase))].sort();
-  const grades = [...new Set(state.manifest.map((x) => x.grade))].sort((a, b) => Number(a.slice(1)) - Number(b.slice(1)));
-  const subjects = [...new Set(state.manifest.map((x) => x.subject))].sort();
+  const metadata = state.manifest.map((bank) => partsFromId(bank.id));
+  const phases = [...new Set(metadata.map((x) => x.phase).filter(Boolean))].sort();
+  const grades = [...new Set(metadata.map((x) => x.grade).filter(Boolean))].sort((a, b) => Number(a.slice(1)) - Number(b.slice(1)));
+  const subjects = [...new Set(metadata.map((x) => x.subject).filter(Boolean))].sort();
   optionsFor(els.phase, phases, "Semua fase");
   optionsFor(els.grade, grades, "Semua kelas");
   optionsFor(els.subject, subjects, "Semua mapel");
