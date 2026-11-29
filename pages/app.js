@@ -1,15 +1,14 @@
 const TYPE_LABELS = { DIA: "Diagnostik", PGT: "Penguatan", PYN: "Pengayaan", CU: "Cek ulang" };
 const TYPE_ORDER = ["DIA", "PGT", "PYN", "CU"];
 const $ = (id) => document.getElementById(id);
-const state = { manifest: [], activeBank: null, questions: [], visibleQuestions: [], index: 0, parentMode: false };
+const state = { manifest: [], activeBank: null, questions: [], visibleQuestions: [], index: 0 };
 
 const els = {
   phase: $("phase-filter"), grade: $("grade-filter"), subject: $("subject-filter"), indicator: $("indicator-filter"), search: $("search-filter"),
-  count: $("data-count"), footer: $("footer-count"), mode: $("mode-toggle"), position: $("position-label"), stage: $("stage-label"),
+  count: $("data-count"), footer: $("footer-count"), position: $("position-label"), stage: $("stage-label"),
   progress: $("progress-fill"), prev: $("previous-button"), next: $("next-button"), typeNav: $("type-navigation"),
   concept: $("concept-card"), conceptText: $("concept-text"), conceptAfter: $("concept-after"), conceptAfterText: $("concept-after-text"),
   parent: $("parent-card"), guide: $("guide-text"), rubricDetails: $("rubric-details"), rubric: $("rubric-list"),
-  visualDetails: $("visual-details"), visualDesc: $("visual-description"), visualData: $("visual-data"),
   visual: $("visual-frame"), stimulusKind: $("stimulus-kind"), question: $("question-text"), category: $("category-label"), method: $("method-label"),
   activeId: $("active-indicator"), summaryTypes: $("summary-types"), summaryTotal: $("summary-total"), summaryMethods: $("summary-methods"), error: $("load-error")
 };
@@ -178,28 +177,16 @@ function renderQuestion() {
   els.conceptAfter.hidden = !conceptAfter;
   els.conceptAfterText.textContent = conceptAfter ? question.penjelasan_konsep : "";
 
-  els.parent.hidden = !state.parentMode;
-  if (state.parentMode) {
-    els.guide.textContent = question.panduan || "Panduan orang tua belum tersedia.";
-    els.rubric.replaceChildren();
-    const rubric = Array.isArray(question.rubrik) ? question.rubrik : [];
-    for (const line of rubric) {
-      const item = document.createElement("li");
-      item.textContent = line;
-      els.rubric.append(item);
-    }
-    els.rubricDetails.hidden = rubric.length === 0;
-    els.visualDesc.textContent = question.deskripsi_gambar || "Deskripsi gambar belum tersedia.";
-    els.visualData.textContent = JSON.stringify(question.spesifikasi_visual || {}, null, 2);
+  els.parent.hidden = false;
+  els.guide.textContent = question.panduan || "Panduan orang tua belum tersedia.";
+  els.rubric.replaceChildren();
+  const rubric = Array.isArray(question.rubrik) ? question.rubrik : [];
+  for (const line of rubric) {
+    const item = document.createElement("li");
+    item.textContent = line;
+    els.rubric.append(item);
   }
-}
-
-function setParentMode(enabled) {
-  state.parentMode = enabled;
-  els.mode.setAttribute("aria-pressed", String(enabled));
-  els.mode.innerHTML = enabled ? 'Mode orang tua <span aria-hidden="true">✓</span>' : 'Mode orang tua <span aria-hidden="true">＋</span>';
-  els.parent.hidden = !enabled || !state.visibleQuestions.length;
-  if (state.visibleQuestions.length) renderQuestion();
+  els.rubricDetails.hidden = rubric.length === 0;
 }
 
 els.phase.addEventListener("change", () => updateBankChoices(false));
@@ -213,8 +200,6 @@ els.typeNav.addEventListener("click", (event) => {
   const button = event.target.closest("button[data-type]");
   if (button && !button.disabled) changeType(button.dataset.type);
 });
-els.mode.addEventListener("click", () => setParentMode(!state.parentMode));
-
 fetch("./bank-manifest.json", { cache: "no-cache" })
   .then((response) => { if (!response.ok) throw new Error(`Manifest tidak ditemukan (${response.status}).`); return response.json(); })
   .then((manifest) => {
@@ -228,3 +213,4 @@ fetch("./bank-manifest.json", { cache: "no-cache" })
     els.error.textContent = `Bank soal tidak dapat dimuat: ${error.message}`;
     els.error.hidden = false;
   });
+

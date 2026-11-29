@@ -22,4 +22,5 @@ Buka `http://localhost:8000` di browser. Situs memakai `fetch`, sehingga perlu d
 
 Workflow di `.github/workflows/pages.yml` membangun situs dari data dalam `soal/` dan menerbitkan folder `dist` ke GitHub Pages setiap kali data atau kode situs berubah di branch `main`. Di pengaturan repositori, pilih **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 
-Situs menampilkan soal dan stimulus. Panduan orang tua, rubrik, serta spesifikasi visual tampil setelah **Mode orang tua** diaktifkan.
+Situs menampilkan soal, stimulus, dan panduan orang tua sebagai satu alur penggunaan. Rubrik ceklis ditampilkan pada soal yang menggunakannya. Spesifikasi pembuatan gambar tetap menjadi data internal, bukan bagian dari tampilan pengguna.
+
