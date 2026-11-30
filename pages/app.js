@@ -426,6 +426,32 @@ function renderAssessment(question) {
   els.assessment.hidden = true;
 }
 
+function parseIllustration(markup) {
+  if (typeof markup !== "string" || !markup) return null;
+  const svg = new DOMParser().parseFromString(markup, "image/svg+xml").documentElement;
+  const namespace = "http://www.w3.org/2000/svg";
+  if (svg.localName !== "svg" || svg.namespaceURI !== namespace) return null;
+
+  // Embedded stimuli use static SVG geometry and text only.
+  const tags = new Set(["svg", "g", "rect", "path", "line", "circle", "text"]);
+  const attributes = new Set([
+    "viewBox", "role", "aria-label", "width", "height", "rx", "x", "y", "d",
+    "x1", "y1", "x2", "y2", "cx", "cy", "r", "stroke-width", "stroke-linecap",
+    "stroke-linejoin", "text-anchor", "font-family", "font-size", "font-weight"
+  ]);
+  for (const node of [svg, ...svg.querySelectorAll("*")]) {
+    if (node.namespaceURI !== namespace || !tags.has(node.localName)) return null;
+    for (const { name, value, namespaceURI } of node.attributes) {
+      if (node === svg && name === "xmlns" && value === namespace) continue;
+      if (namespaceURI) return null;
+      if (name === "fill" || name === "stroke") {
+        if (!/^(?:none|#[0-9a-f]{6})$/i.test(value)) return null;
+      } else if (!attributes.has(name)) return null;
+    }
+  }
+  return document.importNode(svg, true);
+}
+
 function renderQuestion() {
   const question = state.visibleQuestions[state.index];
   if (!question) return clearBank();
@@ -441,8 +467,11 @@ function renderQuestion() {
   els.category.textContent = question.kategori_kecakapan ? `Kategori ${question.kategori_kecakapan}` : "";
   els.method.textContent = question.metode_penilaian || "";
 
+  const illustration = parseIllustration(question.ilustrasi_svg);
   els.visual.replaceChildren();
-  if (question.spesifikasi_visual?.template === "neraca_seimbang") {
+  if (illustration) {
+    els.visual.append(illustration);
+  } else if (question.spesifikasi_visual?.template === "neraca_seimbang") {
     els.visual.append(createGeneratedBalanceScale(question));
   } else if (question.spesifikasi_visual?.template === "neraca_operasi") {
     const referenceId = "SOA-MTK-A-K1-A.1-KM02-I01-DIA-01";
