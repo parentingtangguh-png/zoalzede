@@ -29,7 +29,7 @@ QUESTION_REVIEW = OUT / 'kelayakan_soal.jsonl'
 IMAGE_REVIEW = OUT / 'kelayakan_gambar.jsonl'
 VISUAL_SPECS = OUT / 'spesifikasi_visual.jsonl'
 from visual_spec import (VISUAL_FIELDS, SCHEMA_VERSION, RENDERER_VERSION,
-                         build_visual_spec, source_hash)
+                         build_asset_prompts, build_visual_spec, source_hash)
 
 ITEM_CHECKLIST = (
     'stimulus_memuat_informasi_yang_diperlukan',
@@ -245,23 +245,14 @@ def run_audit_gambar():
 
 def run_asset_prompts():
     _, bank = load_bank()
-    tokens = set()
+    by_asset = {}
     for _, _, item in bank:
-        for field in ('benda', 'benda_kiri', 'benda_kanan', 'benda_a', 'benda_b',
-                      'bangun', 'bangun_awal', 'bangun_komponen'):
-            value = item.get(field)
-            if isinstance(value, str) and value.strip():
-                tokens.add(value.strip())
-    prompts = []
-    for name in sorted(tokens, key=str.casefold):
-        prompts.append({
-            'aset': name,
-            'prompt': (f"Buat satu aset ilustrasi pakai ulang untuk '{name}': "
-                       "satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali "
-                       "anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, "
-                       "objek lain, atau penanda jawaban."),
-            'status': 'PERLU_DITINJAU',
-        })
+        for prompt in build_asset_prompts(item):
+            by_asset[prompt['aset']] = {
+                **prompt,
+                'status': 'PERLU_DITINJAU',
+            }
+    prompts = [by_asset[name] for name in sorted(by_asset, key=str.casefold)]
     _write_jsonl(OUT / 'prompt_aset.jsonl', prompts)
     return len(prompts)
 

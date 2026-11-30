@@ -86,6 +86,11 @@ Setiap soal JSON sekarang menyimpan atribut turunan `spesifikasi_visual`, yang
 dibentuk dari field data visual yang diizinkan per `soal_type`; field kunci,
 rubrik, panduan, metode, dan kategori tidak dikirim sebagai data gambar.
 `spesifikasi_visual.jsonl` adalah ekspor audit dari atribut tersebut.
+Setiap soal juga menyimpan `prompt_gambar`, yaitu prompt lengkap berdasarkan
+deskripsi gambar soal, serta `prompt_aset`, yaitu daftar prompt aset pakai ulang
+yang relevan dengan objek pada soal. Keduanya merupakan atribut turunan, bukan
+data renderer. `prompt_aset.jsonl` tetap menjadi katalog prompt aset unik yang
+diringkas dari atribut per soal.
 `deskripsi_gambar` tetap tercatat untuk peninjauan, tetapi renderer tidak
 menafsirkannya sebagai kode atau memaparkannya sebagai teks aksesibilitas,
 karena uraian teknis dapat menyebut isi yang menjawab soal. Validator membangun

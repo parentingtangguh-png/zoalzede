@@ -5,7 +5,7 @@ seluruh bank soal: lihat alokasi_kombinasi() dan keluarga_isi().
 """
 import json, random, hashlib, re
 from pathlib import Path
-from visual_spec import build_visual_spec
+from visual_spec import build_asset_prompts, build_image_prompt, build_visual_spec
 
 BASE_DIR = Path(__file__).parent.parent
 SOAL_DIR = BASE_DIR / "soal"
@@ -4397,6 +4397,8 @@ def build_soal(ind_id, ind_cfg, jenis, no, combo, global_cfg):
         soal, kategori, ind_cfg['penilaian'], soal_type=st)
     soal = pisahkan_pertanyaan_dari_panduan(soal)
     soal = rapikan_panduan(soal)
+    soal['prompt_gambar'] = build_image_prompt(soal)
+    soal['prompt_aset'] = build_asset_prompts(soal)
     soal['spesifikasi_visual'] = build_visual_spec(ind_id, st, soal)
     return soal
 
