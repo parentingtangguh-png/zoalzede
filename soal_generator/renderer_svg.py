@@ -1,8 +1,8 @@
-"""Renderer SVG parametrik awal untuk pratinjau stimulus soal.
+"""Legacy renderer for preview and migration of existing question banks.
 
-Renderer menghasilkan SVG dari spesifikasi bertipe. SVG dipakai sebagai hasil
-render saat runtime atau pratinjau QA; bukan aset statis produksi per soal.
-Template yang belum ditangani secara khusus diberi penanda REVIEW.
+New production illustrations are created by ChatGPT Sites and stored in each
+question as an approved `ilustrasi_svg` artifact. This renderer remains for
+questions that predate that asset workflow and for local QA previews.
 """
 from __future__ import annotations
 
@@ -472,3 +472,56 @@ def validate_svg(svg, spec):
     if 'review-required' in svg:
         problems.append('template visual belum ditangani khusus; wajib tinjauan')
     return problems
+
+
+def validate_generated_svg(svg):
+    """Validate an SVG supplied by ChatGPT Sites before it becomes a Pages asset."""
+    problems = []
+    if not isinstance(svg, str) or not svg.strip():
+        return ['ilustrasi_svg kosong atau bukan teks']
+    if re.search(r'<!\s*(?:DOCTYPE|ENTITY)', svg, re.I):
+        return ['ilustrasi_svg tidak boleh memuat deklarasi DOCTYPE/ENTITY']
+    try:
+        root = ET.fromstring(svg)
+    except ET.ParseError as exc:
+        return [f'ilustrasi_svg bukan XML/SVG valid: {exc}']
+
+    if root.tag.rsplit('}', 1)[-1].lower() != 'svg':
+        problems.append('elemen akar ilustrasi_svg bukan <svg>')
+    view_box = root.attrib.get('viewBox') or root.attrib.get('viewbox')
+    if not view_box:
+        problems.append('ilustrasi_svg tidak memiliki viewBox yang responsif')
+    else:
+        try:
+            values = [float(value) for value in re.split(r'[ ,]+', view_box.strip())]
+            if len(values) != 4:
+                raise ValueError('viewBox harus memiliki empat angka')
+            width, height = values[2:]
+            if width <= 0 or height <= 0 or abs(width / height - 4 / 3) > 0.02:
+                problems.append('rasio viewBox ilustrasi_svg harus 4:3')
+        except (ValueError, TypeError):
+            problems.append('viewBox ilustrasi_svg tidak valid')
+
+    blocked_tags = {'script', 'foreignobject', 'iframe', 'object', 'embed'}
+    for element in root.iter():
+        tag = element.tag.rsplit('}', 1)[-1].lower()
+        if tag in blocked_tags:
+            problems.append(f'ilustrasi_svg memuat elemen terlarang <{tag}>')
+        if tag == 'style':
+            css = element.text or ''
+            if '@import' in css.lower():
+                problems.append('ilustrasi_svg memuat stylesheet eksternal')
+            for target in re.findall(r'url\(\s*([^)]*)\)', css, re.I):
+                if not target.strip().strip("\"'").startswith('#'):
+                    problems.append('ilustrasi_svg memuat URL eksternal pada stylesheet')
+        for attr, value in element.attrib.items():
+            name = attr.rsplit('}', 1)[-1].lower()
+            value = value.strip()
+            if name.startswith('on'):
+                problems.append(f'ilustrasi_svg memuat atribut event {name}')
+            elif name in {'href', 'src'} and value and not value.startswith('#'):
+                problems.append(f'ilustrasi_svg memuat rujukan eksternal pada {name}')
+            elif 'url(' in value.lower() and not re.fullmatch(r'.*url\(\s*["\']?#[-\w]+["\']?\s*\).*', value, re.I):
+                problems.append(f'ilustrasi_svg memuat URL eksternal pada atribut {name}')
+    return sorted(set(problems))
+

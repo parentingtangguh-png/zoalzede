@@ -452,7 +452,26 @@ function renderQuestion() {
   els.method.textContent = question.metode_penilaian || "";
 
   els.visual.replaceChildren();
-  if (question.spesifikasi_visual?.template === "neraca_seimbang") {
+  if (question.status_visual === "DISETUJUI_CHATGPT_SITES") {
+    const image = document.createElement("img");
+    image.alt = `Ilustrasi stimulus ${question.jenis || "soal"} ${question.no || position}`;
+    image.loading = "lazy";
+    image.src = `./visuals/${encodeURIComponent(question.id)}.svg`;
+    image.addEventListener("error", () => {
+      const fallback = document.createElement("p");
+      fallback.className = "empty-state";
+      fallback.textContent = "Ilustrasi hasil ChatGPT Sites belum tersedia pada build ini.";
+      els.visual.replaceChildren(fallback);
+    }, { once: true });
+    els.visual.append(image);
+  } else if (["MENUNGGU_CHATGPT_SITES", "PERLU_DITINJAU"].includes(question.status_visual)) {
+    const pending = document.createElement("p");
+    pending.className = "empty-state";
+    pending.textContent = question.status_visual === "MENUNGGU_CHATGPT_SITES"
+      ? "Ilustrasi menunggu dibuat oleh ChatGPT Sites."
+      : "Ilustrasi menunggu pemeriksaan sebelum diterbitkan.";
+    els.visual.append(pending);
+  } else if (question.spesifikasi_visual?.template === "neraca_seimbang") {
     els.visual.append(createGeneratedBalanceScale(question));
   } else if (question.spesifikasi_visual?.template === "neraca_operasi") {
     const referenceId = "SOA-MTK-A-K1-A.1-KM02-I01-DIA-01";

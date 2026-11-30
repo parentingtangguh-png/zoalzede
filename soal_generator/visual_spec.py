@@ -20,7 +20,9 @@ def _canonical(value):
 def source_hash(item, indicator_id):
     # Field turunan dikecualikan agar hash tidak melingkar dan tetap stabil.
     source_item = {k: v for k, v in item.items()
-                   if k not in ('spesifikasi_visual', 'prompt_gambar', 'prompt_aset')}
+                   if k not in ('spesifikasi_visual', 'prompt_gambar', 'prompt_aset',
+                                'ilustrasi_svg', 'ilustrasi_svg_source_hash',
+                                'status_visual')}
     payload = {'item': source_item, 'indicator_id': indicator_id,
                'spec_schema': SCHEMA_VERSION, 'renderer': RENDERER_VERSION}
     return hashlib.sha256(_canonical(payload).encode('utf-8')).hexdigest()
@@ -79,3 +81,4 @@ def build_visual_spec(indicator_id, soal_type, item):
         'spec_version': SCHEMA_VERSION,
         'source_hash': source_hash(item, indicator_id),
     }
+

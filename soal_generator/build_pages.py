@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "dist"
 sys.path.insert(0, str(ROOT / "soal_generator"))
-from renderer_svg import render_svg, validate_svg  # noqa: E402
+from renderer_svg import render_svg, validate_generated_svg, validate_svg  # noqa: E402
 
 
 def clean_output() -> None:
@@ -56,9 +56,43 @@ def build() -> tuple[int, int]:
             if not spec:
                 problems.append(f"{question.get('id')}: spesifikasi_visual tidak ada")
                 continue
+
+            question_id = question.get("id", "(tanpa ID)")
+            status = question.get("status_visual")
+            generated_svg = question.get("ilustrasi_svg")
+            source_hash = question.get("ilustrasi_svg_source_hash")
+
+            if status in {"MENUNGGU_CHATGPT_SITES", "PERLU_DITINJAU"}:
+                if status == "MENUNGGU_CHATGPT_SITES" and (generated_svg or source_hash):
+                    problems.append(f"{question_id}: status menunggu tetapi data SVG sudah terisi")
+                if status == "PERLU_DITINJAU":
+                    if not generated_svg:
+                        problems.append(f"{question_id}: status perlu ditinjau tetapi ilustrasi_svg kosong")
+                    if source_hash != spec.get("source_hash"):
+                        problems.append(f"{question_id}: hash sumber SVG tidak sesuai dengan spesifikasi visual")
+                    problems.extend(f"{question_id}: {problem}" for problem in validate_generated_svg(generated_svg))
+                continue
+
+            if status == "DISETUJUI_CHATGPT_SITES":
+                if not generated_svg:
+                    problems.append(f"{question_id}: SVG berstatus disetujui tetapi ilustrasi_svg kosong")
+                    continue
+                if source_hash != spec.get("source_hash"):
+                    problems.append(f"{question_id}: hash sumber SVG tidak sesuai dengan spesifikasi visual")
+                    continue
+                problems.extend(f"{question_id}: {problem}" for problem in validate_generated_svg(generated_svg))
+                (visual_out / f"{question_id}.svg").write_text(generated_svg, encoding="utf-8")
+                question_count += 1
+                continue
+
+            if status is not None:
+                problems.append(f"{question_id}: status_visual tidak dikenal: {status!r}")
+                continue
+
+            # Data lama tanpa status visual mempertahankan tampilan terdahulu.
             svg = render_svg(spec)
-            problems.extend(f"{question.get('id')}: {problem}" for problem in validate_svg(svg, spec))
-            (visual_out / f"{question['id']}.svg").write_text(svg, encoding="utf-8")
+            problems.extend(f"{question_id}: {problem}" for problem in validate_svg(svg, spec))
+            (visual_out / f"{question_id}.svg").write_text(svg, encoding="utf-8")
             question_count += 1
 
     if problems:
@@ -72,3 +106,4 @@ def build() -> tuple[int, int]:
 if __name__ == "__main__":
     indicator_count, question_count = build()
     print(f"GitHub Pages output dibuat: {indicator_count} indikator, {question_count} soal, {question_count} SVG.")
+

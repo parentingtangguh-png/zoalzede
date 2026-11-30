@@ -66,7 +66,8 @@ _KATEGORI_PER_VARIAN = {
 # `jenis` ikut diabaikan karena dua soal yang hanya berbeda jenisnya tetap soal
 # yang sama bagi anak yang mengerjakan keduanya.
 _ABAI = ('id', 'no', 'jenis', 'penjelasan_konsep', 'penerapan_nyata',
-         'spesifikasi_visual', 'prompt_gambar', 'prompt_aset')
+         'spesifikasi_visual', 'prompt_gambar', 'prompt_aset', 'status_visual',
+         'ilustrasi_svg', 'ilustrasi_svg_source_hash')
 
 
 def _kunci_isi(soal):
@@ -331,6 +332,25 @@ def periksa_hasil(data, cfg=None):
                 masalah.append(f"{sid}: prompt_gambar tidak ada atau tidak sesuai deskripsi gambar")
             if s.get('prompt_aset') != build_asset_prompts(s):
                 masalah.append(f"{sid}: prompt_aset tidak ada atau tidak sesuai dengan objek soal")
+
+            # Ilustrasi baru mengikuti jalur ChatGPT Sites. Data lama tanpa
+            # status tetap dikenali sebagai migrasi visual lama.
+            status_visual = s.get('status_visual')
+            ilustrasi = s.get('ilustrasi_svg')
+            hash_ilustrasi = s.get('ilustrasi_svg_source_hash')
+            status_visual_sah = (None, 'MENUNGGU_CHATGPT_SITES', 'PERLU_DITINJAU',
+                                 'DISETUJUI_CHATGPT_SITES')
+            if status_visual not in status_visual_sah:
+                masalah.append(f"{sid}: status_visual tidak dikenal")
+            elif status_visual is None and (ilustrasi or hash_ilustrasi):
+                masalah.append(f"{sid}: SVG Sites terisi tanpa status_visual")
+            elif status_visual == 'MENUNGGU_CHATGPT_SITES' and (ilustrasi or hash_ilustrasi):
+                masalah.append(f"{sid}: status menunggu tetapi data SVG sudah terisi")
+            elif status_visual in ('PERLU_DITINJAU', 'DISETUJUI_CHATGPT_SITES'):
+                if not isinstance(ilustrasi, str) or not ilustrasi.strip():
+                    masalah.append(f"{sid}: status visual memerlukan ilustrasi_svg")
+                if hash_ilustrasi != expected_spec.get('source_hash'):
+                    masalah.append(f"{sid}: ilustrasi_svg tidak terikat ke versi prompt/spec saat ini")
             pertanyaan = s.get('pertanyaan')
             if not isinstance(pertanyaan, str) or not pertanyaan.strip():
                 masalah.append(f"{sid}: field pertanyaan kosong atau tidak ada")
@@ -520,3 +540,4 @@ if __name__ == '__main__':
     print("Periksa berkas soal yang tersimpan")
     ok2 = laporkan(periksa_berkas(), "data")
     sys.exit(0 if (ok1 and ok2) else 1)
+
