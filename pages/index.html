@@ -63,7 +63,8 @@
           </section>
 
           <section class="concept-card panel" id="concept-card" hidden>
-            <p class="card-label">Penjelasan konsep</p><p id="concept-text"></p>
+            <button class="collapse-toggle" id="concept-toggle" type="button" aria-expanded="true" aria-controls="concept-body"><span class="card-label">Penjelasan konsep</span><span class="disclosure-icon" aria-hidden="true">⌄</span></button>
+            <div id="concept-body"><p id="concept-text"></p></div>
           </section>
 
           <div class="question-grid">
@@ -100,7 +101,8 @@
             <div id="assessment-body"><div id="assessment-content"></div><p class="assessment-score" id="assessment-score" aria-live="polite"></p></div>
           </section>
           <section class="concept-card panel concept-after" id="concept-after" hidden>
-            <p class="card-label">Penjelasan konsep</p><p id="concept-after-text"></p>
+            <button class="collapse-toggle" id="concept-after-toggle" type="button" aria-expanded="true" aria-controls="concept-after-body"><span class="card-label">Penjelasan konsep</span><span class="disclosure-icon" aria-hidden="true">⌄</span></button>
+            <div id="concept-after-body"><p id="concept-after-text"></p></div>
           </section>
           <p class="load-error" id="load-error" role="alert" hidden></p>
         </div>

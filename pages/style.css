@@ -230,6 +230,8 @@ button, select { touch-action: manipulation; }
   background: #eaf5f1;
 }
 
+.concept-card > .collapse-toggle .card-label { margin: 0; }
+.concept-card > .collapse-toggle[aria-expanded="true"] { margin-bottom: 10px; }
 .concept-card p:last-child { margin: 0; color: #315759; }
 
 .parent-card {
@@ -328,7 +330,7 @@ button, select { touch-action: manipulation; }
 .question-text {
   margin: 0;
   color: #123236;
-  font-size: clamp(1.25rem, 6vw, 1.7rem);
+  font-size: clamp(1.125rem, 4.8vw, 1.5rem);
   font-weight: 760;
   line-height: 1.42;
   letter-spacing: -.025em;

@@ -8,7 +8,7 @@ const els = {
   phase: $("phase-filter"), grade: $("grade-filter"), subject: $("subject-filter"), indicator: $("indicator-filter"), search: $("search-filter"),
   count: $("data-count"), footer: $("footer-count"), position: $("position-label"), stage: $("stage-label"),
   progress: $("progress-fill"), prev: $("previous-button"), next: $("next-button"), typeNav: $("type-navigation"),
-  concept: $("concept-card"), conceptText: $("concept-text"), conceptAfter: $("concept-after"), conceptAfterText: $("concept-after-text"),
+  concept: $("concept-card"), conceptToggle: $("concept-toggle"), conceptBody: $("concept-body"), conceptText: $("concept-text"), conceptAfter: $("concept-after"), conceptAfterToggle: $("concept-after-toggle"), conceptAfterBody: $("concept-after-body"), conceptAfterText: $("concept-after-text"),
   parent: $("parent-card"), guide: $("guide-text"), guideToggle: $("guide-toggle"),
   assessment: $("assessment-card"), assessmentToggle: $("assessment-toggle"), assessmentBody: $("assessment-body"), assessmentTitle: $("assessment-title"), assessmentContent: $("assessment-content"), assessmentScore: $("assessment-score"),
   visual: $("visual-frame"), balanceTemplate: $("balance-scale-template"), stimulusKind: $("stimulus-kind"), question: $("question-text"), category: $("category-label"), method: $("method-label"),
@@ -44,6 +44,8 @@ function setDisclosureDefaults() {
   const expanded = !mobileDisclosureMedia.matches;
   setDisclosure(els.guideToggle, els.guide, expanded);
   setDisclosure(els.assessmentToggle, els.assessmentBody, expanded);
+  setDisclosure(els.conceptToggle, els.conceptBody, expanded);
+  setDisclosure(els.conceptAfterToggle, els.conceptAfterBody, expanded);
 }
 
 function setSearchDrawer(open, restoreFocus = true) {
@@ -528,6 +530,8 @@ document.addEventListener("keydown", trapSearchDrawerFocus);
 mobileSearchMedia.addEventListener("change", () => setSearchDrawer(false, false));
 els.guideToggle.addEventListener("click", () => setDisclosure(els.guideToggle, els.guide, els.guide.hidden));
 els.assessmentToggle.addEventListener("click", () => setDisclosure(els.assessmentToggle, els.assessmentBody, els.assessmentBody.hidden));
+els.conceptToggle.addEventListener("click", () => setDisclosure(els.conceptToggle, els.conceptBody, els.conceptBody.hidden));
+els.conceptAfterToggle.addEventListener("click", () => setDisclosure(els.conceptAfterToggle, els.conceptAfterBody, els.conceptAfterBody.hidden));
 mobileDisclosureMedia.addEventListener("change", setDisclosureDefaults);
 setDisclosureDefaults();
 setSearchDrawer(false, false);
