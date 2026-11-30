@@ -279,9 +279,21 @@ button, select { touch-action: manipulation; }
 .empty-state { padding: 24px 16px; color: var(--muted); text-align: center; }
 .prompt-card { min-height: 180px; }
 
-.assessment-card { padding: 16px; }
+.assessment-card {
+  margin: 0 0 15px;
+  padding: 17px 16px;
+  border-color: #efdfa9;
+  background: var(--soft-gold);
+}
 .assessment-card > .collapse-toggle { margin-bottom: 10px; }
-.assessment-card .collapse-toggle .card-label { margin: 0; }
+.assessment-card .collapse-toggle .card-label {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.08rem;
+  font-weight: 750;
+  letter-spacing: 0;
+}
+.assessment-card .disclosure-icon { color: #bd9538; }
 .assessment-options { display: grid; gap: 9px; margin: 0; padding: 0; border: 0; }
 .assessment-options legend { margin-bottom: 8px; font-weight: 750; }
 .assessment-list { list-style: none; margin: 0; padding: 0; }
@@ -292,16 +304,17 @@ button, select { touch-action: manipulation; }
   gap: 11px;
   min-height: 48px;
   padding: 12px;
-  border: 1px solid var(--line);
+  border: 1px solid #ead9ae;
   border-radius: 11px;
-  background: #fff;
+  background: rgba(255,255,255,.8);
+  color: #514c3b;
   cursor: pointer;
 }
-.assessment-choice:has(input:checked) { border-color: var(--teal); background: #edf7f3; }
-.assessment-choice input { flex: 0 0 auto; width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--teal); }
+.assessment-choice:has(input:checked) { border-color: #bd9538; background: #fff0c8; }
+.assessment-choice input { flex: 0 0 auto; width: 20px; height: 20px; margin: 1px 0 0; accent-color: #997322; }
 .assessment-choice span { min-width: 0; }
-.assessment-choice .choice-key { min-width: 1.5rem; color: var(--teal); font-weight: 850; text-transform: uppercase; }
-.assessment-score { margin: 13px 0 0; padding: 10px 12px; border-radius: 10px; background: #e8f4ef; color: #075b4e; font-weight: 800; }
+.assessment-choice .choice-key { min-width: 1.5rem; color: #997322; font-weight: 850; text-transform: uppercase; }
+.assessment-score { margin: 13px 0 0; padding: 10px 12px; border-radius: 10px; background: #f6e9c6; color: #694d13; font-weight: 800; }
 .assessment-note { margin: 0 0 12px; color: var(--muted); }
 
 .card-label {
@@ -466,9 +479,9 @@ footer {
   .type-navigation { flex: 0 0 auto; }
   .type-navigation button { min-width: 44px; flex: 0 0 auto; padding: 8px 10px; }
   .concept-card { padding: 17px 20px; }
-  .parent-card { padding: 19px 21px; }
+  .parent-card, .assessment-card { padding: 19px 21px; }
   .question-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; }
-  .stimulus-card, .prompt-card, .assessment-card { padding: 20px; }
+  .stimulus-card, .prompt-card { padding: 20px; }
   .visual-frame { min-height: 270px; }
   .question-text { font-size: clamp(1.25rem, 2.1vw, 1.8rem); }
   .side-column { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
