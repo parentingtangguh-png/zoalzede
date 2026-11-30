@@ -113,7 +113,7 @@ async function loadBank(id) {
     els.summaryTotal.textContent = String(data.soal.length);
     els.summaryMethods.textContent = methods.join(", ") || "—";
     els.error.hidden = true;
-    updateTypeButtons(types);
+    updateTypeButtons();
     renderQuestion();
   } catch (error) {
     if (requestId !== state.loadRequestId) return;
@@ -123,11 +123,14 @@ async function loadBank(id) {
   }
 }
 
-function updateTypeButtons(types = []) {
+function updateTypeButtons() {
+  const types = new Set(state.questions.map((question) => question.jenis));
+  const activeType = state.visibleQuestions[state.index]?.jenis;
   els.typeNav.querySelectorAll("button").forEach((button) => {
-    const enabled = types.includes(button.dataset.type);
+    const enabled = types.has(button.dataset.type);
     button.disabled = !enabled;
-    button.classList.toggle("active", enabled && state.visibleQuestions.length === state.questions.length);
+    button.classList.toggle("active", enabled && button.dataset.type === activeType);
+    button.setAttribute("aria-pressed", String(enabled && button.dataset.type === activeType));
   });
 }
 
@@ -263,10 +266,12 @@ function createReferenceBalanceScale(question) {
 function changeType(type) {
   if (!state.questions.length) return;
   const current = state.visibleQuestions[state.index];
-  const wasAtStart = state.index === 0;
-  state.visibleQuestions = state.questions.filter((question) => question.jenis === type);
-  state.index = wasAtStart ? 0 : Math.max(0, state.visibleQuestions.findIndex((question) => question.id === current?.id));
-  updateTypeButtons([type]);
+  const nextQuestions = state.questions.filter((question) => question.jenis === type);
+  if (!nextQuestions.length) return;
+  const matchingNumber = nextQuestions.findIndex((question) => Number(question.no) === Number(current?.no));
+  state.visibleQuestions = nextQuestions;
+  state.index = matchingNumber >= 0 ? matchingNumber : Math.min(state.index, nextQuestions.length - 1);
+  updateTypeButtons();
   renderQuestion();
 }
 
