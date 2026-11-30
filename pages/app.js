@@ -185,9 +185,9 @@ function createBalanceScale(question) {
       fill: "#ffd166", stroke: "#b57b1f", "stroke-width": 8, "stroke-linejoin": "round"
     });
     add("text", {
-      x: center, y: 414, fill: "#153f49", "font-family": "system-ui, sans-serif",
+      x: center, y: 392, fill: "#153f49", "font-family": "system-ui, sans-serif",
       "font-size": label.length > 8 ? 34 : 44, "font-weight": 800,
-      "text-anchor": "middle", "dominant-baseline": "middle"
+      "text-anchor": "middle"
     }, label);
   };
   pan(true, left);
