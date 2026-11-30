@@ -58,7 +58,7 @@
           </section>
 
           <section class="parent-card panel" id="parent-card" hidden>
-            <div class="parent-heading"><div><p class="card-label">PANDUAN ORANG TUA</p><h2>Panduan pendampingan</h2></div><span aria-hidden="true">✦</span></div>
+            <div class="parent-heading"><div><p class="card-label">PANDUAN ORANG TUA</p><h2><button class="collapse-toggle" id="guide-toggle" type="button" aria-expanded="true" aria-controls="guide-text"><span>Panduan pendampingan</span><span class="disclosure-icon" aria-hidden="true">⌄</span></button></h2></div><span aria-hidden="true">✦</span></div>
             <p id="guide-text"></p>
           </section>
 
@@ -96,9 +96,8 @@
           </div>
 
           <section class="assessment-card panel" id="assessment-card" hidden>
-            <p class="card-label" id="assessment-title">Penilaian</p>
-            <div id="assessment-content"></div>
-            <p class="assessment-score" id="assessment-score" aria-live="polite"></p>
+            <button class="collapse-toggle" id="assessment-toggle" type="button" aria-expanded="true" aria-controls="assessment-body"><span class="card-label" id="assessment-title">Penilaian</span><span class="disclosure-icon" aria-hidden="true">⌄</span></button>
+            <div id="assessment-body"><div id="assessment-content"></div><p class="assessment-score" id="assessment-score" aria-live="polite"></p></div>
           </section>
           <section class="concept-card panel concept-after" id="concept-after" hidden>
             <p class="card-label">Penjelasan konsep</p><p id="concept-after-text"></p>
@@ -122,4 +121,3 @@
     <script src="./app.js?v=__BUILD_VERSION__" defer></script>
   </body>
 </html>
-

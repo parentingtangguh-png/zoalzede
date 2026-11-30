@@ -244,6 +244,9 @@ button, select { touch-action: manipulation; }
 .parent-heading h2 { margin: 2px 0 8px; font-size: 1.08rem; }
 .parent-heading span { flex: 0 0 auto; color: #bd9538; font-size: 1.4rem; }
 .parent-card > p { margin: 2px 0 14px; color: #514c3b; }
+.collapse-toggle { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 12px; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.disclosure-icon { flex: 0 0 auto; color: var(--muted); font-size: 1.25rem; transition: transform .16s ease; }
+.collapse-toggle[aria-expanded="true"] .disclosure-icon { transform: rotate(180deg); }
 .question-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -278,6 +281,8 @@ button, select { touch-action: manipulation; }
 .prompt-card { min-height: 180px; }
 
 .assessment-card { padding: 16px; }
+.assessment-card > .collapse-toggle { margin-bottom: 10px; }
+.assessment-card .collapse-toggle .card-label { margin: 0; }
 .assessment-options { display: grid; gap: 9px; margin: 0; padding: 0; border: 0; }
 .assessment-options legend { margin-bottom: 8px; font-weight: 750; }
 .assessment-list { list-style: none; margin: 0; padding: 0; }
@@ -481,4 +486,3 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
-

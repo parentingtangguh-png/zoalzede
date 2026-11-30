@@ -9,8 +9,8 @@ const els = {
   count: $("data-count"), footer: $("footer-count"), position: $("position-label"), stage: $("stage-label"),
   progress: $("progress-fill"), prev: $("previous-button"), next: $("next-button"), typeNav: $("type-navigation"),
   concept: $("concept-card"), conceptText: $("concept-text"), conceptAfter: $("concept-after"), conceptAfterText: $("concept-after-text"),
-  parent: $("parent-card"), guide: $("guide-text"),
-  assessment: $("assessment-card"), assessmentTitle: $("assessment-title"), assessmentContent: $("assessment-content"), assessmentScore: $("assessment-score"),
+  parent: $("parent-card"), guide: $("guide-text"), guideToggle: $("guide-toggle"),
+  assessment: $("assessment-card"), assessmentToggle: $("assessment-toggle"), assessmentBody: $("assessment-body"), assessmentTitle: $("assessment-title"), assessmentContent: $("assessment-content"), assessmentScore: $("assessment-score"),
   visual: $("visual-frame"), balanceTemplate: $("balance-scale-template"), stimulusKind: $("stimulus-kind"), question: $("question-text"), category: $("category-label"), method: $("method-label"),
   activeId: $("active-indicator"), summaryTypes: $("summary-types"), summaryTotal: $("summary-total"), summaryMethods: $("summary-methods"), error: $("load-error")
 };
@@ -33,6 +33,18 @@ function optionsFor(select, values, firstLabel) {
 }
 
 const mobileSearchMedia = window.matchMedia("(max-width: 599px)");
+const mobileDisclosureMedia = window.matchMedia("(max-width: 599px)");
+
+function setDisclosure(toggle, panel, expanded) {
+  toggle.setAttribute("aria-expanded", String(expanded));
+  panel.hidden = !expanded;
+}
+
+function setDisclosureDefaults() {
+  const expanded = !mobileDisclosureMedia.matches;
+  setDisclosure(els.guideToggle, els.guide, expanded);
+  setDisclosure(els.assessmentToggle, els.assessmentBody, expanded);
+}
 
 function setSearchDrawer(open, restoreFocus = true) {
   const mobile = mobileSearchMedia.matches;
@@ -463,6 +475,7 @@ function renderQuestion() {
   els.parent.hidden = false;
   els.guide.textContent = question.panduan || "Panduan orang tua belum tersedia.";
   renderAssessment(question);
+  setDisclosureDefaults();
 }
 
 els.phase.addEventListener("change", () => updateBankChoices(false));
@@ -481,6 +494,10 @@ document.addEventListener("keydown", (event) => {
 });
 document.addEventListener("keydown", trapSearchDrawerFocus);
 mobileSearchMedia.addEventListener("change", () => setSearchDrawer(false, false));
+els.guideToggle.addEventListener("click", () => setDisclosure(els.guideToggle, els.guide, els.guide.hidden));
+els.assessmentToggle.addEventListener("click", () => setDisclosure(els.assessmentToggle, els.assessmentBody, els.assessmentBody.hidden));
+mobileDisclosureMedia.addEventListener("change", setDisclosureDefaults);
+setDisclosureDefaults();
 setSearchDrawer(false, false);
 els.prev.addEventListener("click", () => { if (state.index > 0) { state.index -= 1; renderQuestion(); } });
 els.next.addEventListener("click", () => { if (state.index < state.visibleQuestions.length - 1) { state.index += 1; renderQuestion(); } });
@@ -501,4 +518,3 @@ fetch("./bank-manifest.json", { cache: "no-cache" })
     els.error.textContent = `Bank soal tidak dapat dimuat: ${error.message}`;
     els.error.hidden = false;
   });
-
