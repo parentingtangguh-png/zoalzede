@@ -8,7 +8,7 @@ const els = {
   phase: $("phase-filter"), grade: $("grade-filter"), subject: $("subject-filter"), indicator: $("indicator-filter"), search: $("search-filter"),
   count: $("data-count"), footer: $("footer-count"), position: $("position-label"), stage: $("stage-label"),
   progress: $("progress-fill"), prev: $("previous-button"), next: $("next-button"), typeNav: $("type-navigation"),
-  concept: $("concept-card"), conceptToggle: $("concept-toggle"), conceptBody: $("concept-body"), conceptText: $("concept-text"), conceptAfter: $("concept-after"), conceptAfterToggle: $("concept-after-toggle"), conceptAfterBody: $("concept-after-body"), conceptAfterText: $("concept-after-text"),
+  concept: $("concept-card"), conceptText: $("concept-text"), conceptAfter: $("concept-after"), conceptAfterText: $("concept-after-text"),
   parent: $("parent-card"), guide: $("guide-text"), guideToggle: $("guide-toggle"),
   assessment: $("assessment-card"), assessmentToggle: $("assessment-toggle"), assessmentBody: $("assessment-body"), assessmentTitle: $("assessment-title"), assessmentContent: $("assessment-content"), assessmentScore: $("assessment-score"),
   visual: $("visual-frame"), balanceTemplate: $("balance-scale-template"), stimulusKind: $("stimulus-kind"), question: $("question-text"), category: $("category-label"), method: $("method-label"),
@@ -44,8 +44,6 @@ function setDisclosureDefaults() {
   const expanded = !mobileDisclosureMedia.matches;
   setDisclosure(els.guideToggle, els.guide, expanded);
   setDisclosure(els.assessmentToggle, els.assessmentBody, expanded);
-  setDisclosure(els.conceptToggle, els.conceptBody, expanded);
-  setDisclosure(els.conceptAfterToggle, els.conceptAfterBody, expanded);
 }
 
 function setSearchDrawer(open, restoreFocus = true) {
@@ -264,20 +262,16 @@ function createBalanceScale(question) {
 function createGeneratedBalanceScale(question) {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   const data = question.spesifikasi_visual?.data || question;
-  const left = String(data.kiri ?? question.kiri ?? data.nilai_kiri ?? question.nilai_kiri ?? "");
-  const right = String(data.kanan ?? question.kanan ?? data.nilai_kanan ?? question.nilai_kanan ?? "");
-  const leftValue = Number(data.nilai_kiri ?? question.nilai_kiri ?? data.hasil ?? question.hasil ?? data.kiri ?? question.kiri);
-  const rightValue = Number(data.nilai_kanan ?? question.nilai_kanan ?? data.kanan ?? question.kanan);
-  const balanced = data.seimbang ?? data.setara ?? question.seimbang ?? question.setara ?? leftValue === rightValue;
-  const weightDifference = Number.isFinite(leftValue) && Number.isFinite(rightValue)
-    ? Math.sign(leftValue - rightValue) : 1;
-  const tilt = balanced ? 0 : 33 * (weightDifference || 1);
+  const left = Number(data.nilai_kiri ?? data.kiri ?? question.nilai_kiri ?? question.kiri);
+  const right = Number(data.nilai_kanan ?? data.kanan ?? question.nilai_kanan ?? question.kanan);
+  const balanced = data.seimbang ?? data.setara ?? question.seimbang ?? question.setara ?? left === right;
+  const tilt = left === right ? 0 : 33 * Math.sign(left - right);
   const leftY = 158 + tilt;
   const rightY = 158 - tilt;
 
   svg.setAttribute("viewBox", "0 0 800 600");
   svg.setAttribute("role", "img");
-  svg.setAttribute("aria-label", `Neraca: ${left} di kiri dan ${right} di kanan${balanced ? ", seimbang" : ", tidak seimbang"}`);
+  svg.setAttribute("aria-label", `Neraca dengan nilai ${left} di kiri dan ${right} di kanan${balanced ? ", seimbang" : ", tidak seimbang"}`);
   svg.setAttribute("focusable", "false");
 
   const add = (tag, attrs = {}, text = "") => {
@@ -287,9 +281,10 @@ function createGeneratedBalanceScale(question) {
     svg.append(node);
     return node;
   };
-  const pan = (x, anchorY, label) => {
+  const pan = (x, anchorY, value) => {
     const bottom = anchorY + 211;
     const spread = anchorY + 73;
+    const center = x;
     add("path", {
       d: `M${x} ${anchorY} L${x - 92} ${spread} V${bottom} M${x} ${anchorY} L${x + 92} ${spread} V${bottom}`,
       fill: "none", stroke: "#18374b", "stroke-width": 7, "stroke-linecap": "round", "stroke-linejoin": "round"
@@ -299,11 +294,9 @@ function createGeneratedBalanceScale(question) {
       fill: "#ffd16a", stroke: "#18374b", "stroke-width": 7, "stroke-linejoin": "round"
     });
     add("text", {
-      x, y: bottom - 23, fill: "#18374b", "text-anchor": "middle",
-      "font-family": "system-ui, sans-serif",
-      "font-size": label.length > 5 ? 44 : label.length > 2 ? 56 : 70,
-      "font-weight": 750
-    }, label);
+      x: center, y: bottom - 23, fill: "#18374b", "text-anchor": "middle",
+      "font-family": "system-ui, sans-serif", "font-size": 70, "font-weight": 750
+    }, String(value));
   };
 
   add("rect", { width: 800, height: 600, fill: "#f5fbff" });
@@ -319,6 +312,7 @@ function createGeneratedBalanceScale(question) {
   add("circle", { cx: 400, cy: 158, r: 18, fill: "#ffd16a", stroke: "#18374b", "stroke-width": 7 });
   return svg;
 }
+
 function createReferenceBalanceScale(question) {
   const svg = els.balanceTemplate.content.firstElementChild.cloneNode(true);
   const data = question.spesifikasi_visual?.data || question;
@@ -383,11 +377,11 @@ function renderRubricAssessment(question, fallback = false) {
 }
 
 function renderAssessment(question) {
-  const category = String(question.kategori_kecakapan || "").toUpperCase();
+  const method = String(question.metode_penilaian || "").trim();
   els.assessmentContent.replaceChildren();
   els.assessmentScore.textContent = "";
 
-  if (category === "I") {
+  if (method === "Otomatis") {
     const choices = question.pilihan;
     const keys = ["a", "b", "c"];
     if (choices && keys.every((key) => Object.prototype.hasOwnProperty.call(choices, key))) {
@@ -410,52 +404,36 @@ function renderAssessment(question) {
         const value = document.createElement("span");
         value.textContent = String(choices[key]);
         radio.addEventListener("change", () => {
+          if (!keys.includes(answer)) {
+            els.assessmentScore.textContent = "Kunci jawaban belum tersedia pada data soal.";
+            return;
+          }
           const correct = key === answer;
-          els.assessmentScore.textContent = `Nilai: ${correct ? 1 : 0} dari 1 (${correct ? 100 : 0}%) · ${correct ? "Benar" : "Belum tepat"}${answer ? ` · Kunci: ${answer.toUpperCase()}` : ""}`;
+          els.assessmentScore.textContent = `Nilai: ${correct ? 1 : 0} dari 1 (${correct ? 100 : 0}%) · ${correct ? "Benar" : "Belum tepat"} · Kunci: ${answer.toUpperCase()}`;
         });
         label.append(radio, letter, value);
         fieldset.append(label);
       }
       els.assessmentContent.append(fieldset);
-      els.assessmentScore.textContent = "Pilih jawaban untuk melihat nilai.";
+      els.assessmentScore.textContent = keys.includes(answer)
+        ? "Pilih jawaban untuk melihat nilai."
+        : "Kunci jawaban belum tersedia pada data soal.";
       return;
     }
-    renderRubricAssessment(question, true);
+    els.assessment.hidden = false;
+    els.assessmentTitle.textContent = "Pilihan jawaban";
+    els.assessmentScore.textContent = "Pilihan a/b/c belum lengkap pada data soal.";
     return;
   }
 
-  if (category === "II" || category === "III") {
+  if (method === "Orang tua") {
     renderRubricAssessment(question);
     return;
   }
 
-  els.assessment.hidden = true;
-}
-
-function parseIllustration(markup) {
-  if (typeof markup !== "string" || !markup) return null;
-  const svg = new DOMParser().parseFromString(markup, "image/svg+xml").documentElement;
-  const namespace = "http://www.w3.org/2000/svg";
-  if (svg.localName !== "svg" || svg.namespaceURI !== namespace) return null;
-
-  // Embedded stimuli use static SVG geometry and text only.
-  const tags = new Set(["svg", "g", "rect", "path", "line", "circle", "text"]);
-  const attributes = new Set([
-    "viewBox", "role", "aria-label", "width", "height", "rx", "x", "y", "d",
-    "x1", "y1", "x2", "y2", "cx", "cy", "r", "stroke-width", "stroke-linecap",
-    "stroke-linejoin", "text-anchor", "font-family", "font-size", "font-weight"
-  ]);
-  for (const node of [svg, ...svg.querySelectorAll("*")]) {
-    if (node.namespaceURI !== namespace || !tags.has(node.localName)) return null;
-    for (const { name, value, namespaceURI } of node.attributes) {
-      if (node === svg && name === "xmlns" && value === namespace) continue;
-      if (namespaceURI) return null;
-      if (name === "fill" || name === "stroke") {
-        if (!/^(?:none|#[0-9a-f]{6})$/i.test(value)) return null;
-      } else if (!attributes.has(name)) return null;
-    }
-  }
-  return document.importNode(svg, true);
+  els.assessment.hidden = false;
+  els.assessmentTitle.textContent = "Penilaian";
+  els.assessmentScore.textContent = "Metode penilaian belum tersedia atau tidak dikenal pada data soal.";
 }
 
 function renderQuestion() {
@@ -473,12 +451,8 @@ function renderQuestion() {
   els.category.textContent = question.kategori_kecakapan ? `Kategori ${question.kategori_kecakapan}` : "";
   els.method.textContent = question.metode_penilaian || "";
 
-  const useKm01BalanceStyle = question.spesifikasi_visual?.indikator_id === "IDR-MTK-A-K1-A.1-KM02-I01";
-  const illustration = useKm01BalanceStyle ? null : parseIllustration(question.ilustrasi_svg);
   els.visual.replaceChildren();
-  if (illustration) {
-    els.visual.append(illustration);
-  } else if (question.spesifikasi_visual?.template === "neraca_seimbang" || useKm01BalanceStyle) {
+  if (question.spesifikasi_visual?.template === "neraca_seimbang") {
     els.visual.append(createGeneratedBalanceScale(question));
   } else if (question.spesifikasi_visual?.template === "neraca_operasi") {
     const referenceId = "SOA-MTK-A-K1-A.1-KM02-I01-DIA-01";
@@ -530,8 +504,6 @@ document.addEventListener("keydown", trapSearchDrawerFocus);
 mobileSearchMedia.addEventListener("change", () => setSearchDrawer(false, false));
 els.guideToggle.addEventListener("click", () => setDisclosure(els.guideToggle, els.guide, els.guide.hidden));
 els.assessmentToggle.addEventListener("click", () => setDisclosure(els.assessmentToggle, els.assessmentBody, els.assessmentBody.hidden));
-els.conceptToggle.addEventListener("click", () => setDisclosure(els.conceptToggle, els.conceptBody, els.conceptBody.hidden));
-els.conceptAfterToggle.addEventListener("click", () => setDisclosure(els.conceptAfterToggle, els.conceptAfterBody, els.conceptAfterBody.hidden));
 mobileDisclosureMedia.addEventListener("change", setDisclosureDefaults);
 setDisclosureDefaults();
 setSearchDrawer(false, false);
@@ -554,3 +526,4 @@ fetch("./bank-manifest.json", { cache: "no-cache" })
     els.error.textContent = `Bank soal tidak dapat dimuat: ${error.message}`;
     els.error.hidden = false;
   });
+
