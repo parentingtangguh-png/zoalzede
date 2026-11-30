@@ -14,6 +14,14 @@ Jumlah indikator tersisa harus dihitung ulang dari `origin/main`; angka 82 hanya
 - Setiap sesi bekerja di worktree dan branch sendiri. Sebutkan branch, SHA basis, file, dan ID indikator yang sedang disentuh sebelum mengubah file.
 - Jangan mengedit sumber soal selama ChatGPT Sites sedang menghasilkan SVG untuk batch yang memakai sumber tersebut. Bekukan SHA sumber sampai audit batch selesai.
 
+
+## Temuan preflight pada baseline 85deba9
+
+- Inventaris berisi 87 indikator dan 3.480 soal. Lima indikator (200 soal) sudah berstatus `DISETUJUI_CHATGPT_SITES`; 82 indikator lainnya (3.280 soal) belum memiliki SVG ChatGPT Sites yang disetujui.
+- Pada 3.280 soal tersebut, `prompt_gambar` tersedia dan cocok dengan prompt yang dibangun dari data, serta `spesifikasi_visual.source_hash` masih cocok.
+- Akan tetapi, semua 3.280 nilai `prompt_gambar_hash` tidak cocok dengan SHA-256 dari teks `prompt_gambar` tersimpan. `periksa.py` dan build dapat tetap lulus karena soal tanpa `status_visual` masih memakai jalur render lama; kelulusan itu tidak menutup temuan hash ini.
+- Sebelum meminta Sites membuat SVG, perbaiki hash turunan untuk ID dalam batch pada commit persiapan terpisah. Jangan ubah isi prompt atau data soal. Verifikasi ulang hash, catat SHA baru, lalu bekukan sumber untuk batch itu. Sites hanya menerima baseline yang sudah bersih dan mengubah tiga field ilustrasi yang diizinkan.
+
 ## Pembagian tanggung jawab
 
 ### Claude Code
