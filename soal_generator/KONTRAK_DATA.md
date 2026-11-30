@@ -63,6 +63,13 @@ penilaian secara diam-diam.
   dengan isi soal dan mengikat hasil melalui `source_hash`; bukan jalur gambar
   produksi baru.
 
+Untuk `soal_type: sortir_atribut`, konfigurasi `atribut: mixed` berarti dimensi
+berbeda boleh dipakai pada soal yang berbeda. Satu soal tetap memakai tepat satu
+dimensi (`warna`, `bentuk`, atau `ukuran`); label kelompok dalam satu soal tidak
+boleh mencampur dimensi. JSON mencatat dimensi yang benar-benar dipakai pada
+field `atribut`. Untuk soal pengelompokan bentuk, gunakan objek netral `keping`
+agar bentuk benda tidak membatasi atau bertentangan dengan label kelompok.
+
 Status gambar baru bersifat eksplisit:
 
 - `MENUNGGU_CHATGPT_SITES`: generator sudah membuat soal dan prompt; belum ada

@@ -513,13 +513,32 @@ def _tulis_pola(deret, ragam):
 
 def space_sortir(cfg, jenis_p):
     atribut = jenis_p.get('atribut', 'warna')
-    pool    = _ATRIBUT_POOL.get(atribut, _ATRIBUT_POOL['mixed'])
+    # "mixed" means that different questions may sort by different attributes.
+    # It must not mix dimensions inside one question (for example color, shape,
+    # and size labels together), because a marked object can then belong to
+    # more than one group. Store the selected dimension in each combination so
+    # the JSON, visual prompt, and illustration all describe the same task.
+    if atribut == 'mixed':
+        atribut_list = ('warna', 'bentuk', 'ukuran')
+    elif atribut in ('warna', 'bentuk', 'ukuran'):
+        atribut_list = (atribut,)
+    else:
+        raise ValueError(f"atribut sortir tidak didukung: {atribut!r}")
+
     # Minimal tiga kelompok agar soal selalu punya tiga pilihan (a/b/c).
     jk = max(jenis_p.get('jumlah_kategori', 2), 3)
     from itertools import combinations
-    kategori = [tuple(c) for c in combinations(pool, min(jk, len(pool)))]
     benda_konteks = ['bola', 'blok', 'kartu', 'kancing', 'manik']
-    return [(k, b, atribut) for k in kategori for b in benda_konteks]
+    combos = []
+    for dimensi in atribut_list:
+        pool = _ATRIBUT_POOL[dimensi]
+        kategori = combinations(pool, min(jk, len(pool)))
+        # A generic shape tile can take every shape label. Named objects such
+        # as a ball cannot truthfully be square or triangular.
+        benda_list = ['keping'] if dimensi == 'bentuk' else benda_konteks
+        combos.extend((tuple(k), benda, dimensi)
+                      for k in kategori for benda in benda_list)
+    return combos
 
 def space_neraca_seimbang(cfg, jenis_p):
     n_min, n_max = jenis_p['n_min'], jenis_p['n_max']
@@ -1778,7 +1797,12 @@ def terapkan_kategori_dan_penilaian(soal, kategori, metode_dasar, soal_type=None
         if not isinstance(rubrik, list):
             rubrik = []
             soal['rubrik'] = rubrik
-        if (minta_alasan and not any(
+        sudah_ada_kriteria_bukti = any(
+            'menyebutkan informasi yang relevan pada stimulus' in str(r).lower()
+            and 'menghubungkannya dengan jawaban' in str(r).lower()
+            for r in rubrik
+        )
+        if (minta_alasan and not sudah_ada_kriteria_bukti and not any(
                 any(k in str(r).lower() for k in
                     ('alasan', 'langkah', 'menjelaskan'))
                 for r in rubrik)):

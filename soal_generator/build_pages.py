@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "dist"
 sys.path.insert(0, str(ROOT / "soal_generator"))
 from renderer_svg import render_svg, validate_generated_svg, validate_svg  # noqa: E402
-from visual_spec import image_prompt_hash, source_hash  # noqa: E402
+from visual_spec import build_image_prompt, image_prompt_hash, source_hash  # noqa: E402
 
 
 def clean_output() -> None:
@@ -64,13 +64,10 @@ def build() -> tuple[int, int]:
             illustration_source_hash = question.get("ilustrasi_svg_source_hash")
 
             if status is not None:
-                try:
-                    prompt_hash = image_prompt_hash(question)
-                except ValueError as exc:
-                    problems.append(f"{question_id}: {exc}")
-                else:
-                    if question.get("prompt_gambar_hash") != prompt_hash:
-                        problems.append(f"{question_id}: prompt_gambar_hash tidak sesuai dengan teks prompt tersimpan")
+                if question.get("prompt_gambar_hash") != image_prompt_hash(question):
+                    problems.append(f"{question_id}: prompt_gambar_hash tidak sesuai dengan prompt kanonis")
+                if question.get("prompt_gambar") != build_image_prompt(question):
+                    problems.append(f"{question_id}: prompt_gambar tidak sesuai dengan deskripsi sumber")
                 if spec.get("source_hash") != source_hash(question, indicator_id):
                     problems.append(f"{question_id}: spesifikasi visual kedaluwarsa terhadap data soal")
 
