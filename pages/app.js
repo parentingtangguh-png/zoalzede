@@ -262,16 +262,20 @@ function createBalanceScale(question) {
 function createGeneratedBalanceScale(question) {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   const data = question.spesifikasi_visual?.data || question;
-  const left = Number(data.nilai_kiri ?? data.kiri ?? question.nilai_kiri ?? question.kiri);
-  const right = Number(data.nilai_kanan ?? data.kanan ?? question.nilai_kanan ?? question.kanan);
-  const balanced = data.seimbang ?? data.setara ?? question.seimbang ?? question.setara ?? left === right;
-  const tilt = left === right ? 0 : 33 * Math.sign(left - right);
+  const left = String(data.kiri ?? question.kiri ?? data.nilai_kiri ?? question.nilai_kiri ?? "");
+  const right = String(data.kanan ?? question.kanan ?? data.nilai_kanan ?? question.nilai_kanan ?? "");
+  const leftValue = Number(data.nilai_kiri ?? question.nilai_kiri ?? data.hasil ?? question.hasil ?? data.kiri ?? question.kiri);
+  const rightValue = Number(data.nilai_kanan ?? question.nilai_kanan ?? data.kanan ?? question.kanan);
+  const balanced = data.seimbang ?? data.setara ?? question.seimbang ?? question.setara ?? leftValue === rightValue;
+  const weightDifference = Number.isFinite(leftValue) && Number.isFinite(rightValue)
+    ? Math.sign(leftValue - rightValue) : 1;
+  const tilt = balanced ? 0 : 33 * (weightDifference || 1);
   const leftY = 158 + tilt;
   const rightY = 158 - tilt;
 
   svg.setAttribute("viewBox", "0 0 800 600");
   svg.setAttribute("role", "img");
-  svg.setAttribute("aria-label", `Neraca dengan nilai ${left} di kiri dan ${right} di kanan${balanced ? ", seimbang" : ", tidak seimbang"}`);
+  svg.setAttribute("aria-label", `Neraca: ${left} di kiri dan ${right} di kanan${balanced ? ", seimbang" : ", tidak seimbang"}`);
   svg.setAttribute("focusable", "false");
 
   const add = (tag, attrs = {}, text = "") => {
@@ -281,10 +285,9 @@ function createGeneratedBalanceScale(question) {
     svg.append(node);
     return node;
   };
-  const pan = (x, anchorY, value) => {
+  const pan = (x, anchorY, label) => {
     const bottom = anchorY + 211;
     const spread = anchorY + 73;
-    const center = x;
     add("path", {
       d: `M${x} ${anchorY} L${x - 92} ${spread} V${bottom} M${x} ${anchorY} L${x + 92} ${spread} V${bottom}`,
       fill: "none", stroke: "#18374b", "stroke-width": 7, "stroke-linecap": "round", "stroke-linejoin": "round"
@@ -294,9 +297,11 @@ function createGeneratedBalanceScale(question) {
       fill: "#ffd16a", stroke: "#18374b", "stroke-width": 7, "stroke-linejoin": "round"
     });
     add("text", {
-      x: center, y: bottom - 23, fill: "#18374b", "text-anchor": "middle",
-      "font-family": "system-ui, sans-serif", "font-size": 70, "font-weight": 750
-    }, String(value));
+      x, y: bottom - 23, fill: "#18374b", "text-anchor": "middle",
+      "font-family": "system-ui, sans-serif",
+      "font-size": label.length > 5 ? 44 : label.length > 2 ? 56 : 70,
+      "font-weight": 750
+    }, label);
   };
 
   add("rect", { width: 800, height: 600, fill: "#f5fbff" });
@@ -312,7 +317,6 @@ function createGeneratedBalanceScale(question) {
   add("circle", { cx: 400, cy: 158, r: 18, fill: "#ffd16a", stroke: "#18374b", "stroke-width": 7 });
   return svg;
 }
-
 function createReferenceBalanceScale(question) {
   const svg = els.balanceTemplate.content.firstElementChild.cloneNode(true);
   const data = question.spesifikasi_visual?.data || question;
@@ -467,11 +471,12 @@ function renderQuestion() {
   els.category.textContent = question.kategori_kecakapan ? `Kategori ${question.kategori_kecakapan}` : "";
   els.method.textContent = question.metode_penilaian || "";
 
-  const illustration = parseIllustration(question.ilustrasi_svg);
+  const useKm01BalanceStyle = question.spesifikasi_visual?.indikator_id === "IDR-MTK-A-K1-A.1-KM02-I01";
+  const illustration = useKm01BalanceStyle ? null : parseIllustration(question.ilustrasi_svg);
   els.visual.replaceChildren();
   if (illustration) {
     els.visual.append(illustration);
-  } else if (question.spesifikasi_visual?.template === "neraca_seimbang") {
+  } else if (question.spesifikasi_visual?.template === "neraca_seimbang" || useKm01BalanceStyle) {
     els.visual.append(createGeneratedBalanceScale(question));
   } else if (question.spesifikasi_visual?.template === "neraca_operasi") {
     const referenceId = "SOA-MTK-A-K1-A.1-KM02-I01-DIA-01";
