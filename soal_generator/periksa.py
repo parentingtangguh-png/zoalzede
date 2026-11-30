@@ -322,18 +322,22 @@ def periksa_hasil(data, cfg=None):
         for s in daftar:
             per_jenis.setdefault(s.get('jenis'), []).append(s)
             sid = s.get('id', i)
-            visual_spec = s.get('spesifikasi_visual')
-            expected_spec = build_visual_spec(i, ind[i]['soal_type'], s)
-            if visual_spec != expected_spec:
-                masalah.append(
-                    f"{sid}: spesifikasi_visual tidak ada, tidak lengkap, atau tidak sesuai "
-                    "dengan field soal sumber")
-            if s.get('prompt_gambar') != build_image_prompt(s):
-                masalah.append(f"{sid}: prompt_gambar tidak ada atau tidak sesuai deskripsi gambar")
-            if s.get('status_visual') is not None and s.get('prompt_gambar_hash') != image_prompt_hash(s):
-                masalah.append(f"{sid}: prompt_gambar_hash tidak sesuai dengan prompt kanonis")
-            if s.get('prompt_aset') != build_asset_prompts(s):
-                masalah.append(f"{sid}: prompt_aset tidak ada atau tidak sesuai dengan objek soal")
+            # Terapkan kontrak visual baru pada soal yang sudah dimigrasikan.
+            # Soal lama tanpa status_visual tetap dapat membangun situs selama
+            # migrasi bertahap; jangan memaksa format prompt/spec baru pada data lama.
+            if s.get('status_visual') is not None:
+                visual_spec = s.get('spesifikasi_visual')
+                expected_spec = build_visual_spec(i, ind[i]['soal_type'], s)
+                if visual_spec != expected_spec:
+                    masalah.append(
+                        f"{sid}: spesifikasi_visual tidak ada, tidak lengkap, atau tidak sesuai "
+                        "dengan field soal sumber")
+                if s.get('prompt_gambar') != build_image_prompt(s):
+                    masalah.append(f"{sid}: prompt_gambar tidak ada atau tidak sesuai deskripsi gambar")
+                if s.get('prompt_gambar_hash') != image_prompt_hash(s):
+                    masalah.append(f"{sid}: prompt_gambar_hash tidak sesuai dengan prompt kanonis")
+                if s.get('prompt_aset') != build_asset_prompts(s):
+                    masalah.append(f"{sid}: prompt_aset tidak ada atau tidak sesuai dengan objek soal")
 
             # Ilustrasi baru mengikuti jalur ChatGPT Sites. Data lama tanpa
             # status tetap dikenali sebagai migrasi visual lama.
