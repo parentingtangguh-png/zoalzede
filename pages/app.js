@@ -9,7 +9,7 @@ const els = {
   progress: $("progress-fill"), prev: $("previous-button"), next: $("next-button"), typeNav: $("type-navigation"),
   concept: $("concept-card"), conceptText: $("concept-text"), conceptAfter: $("concept-after"), conceptAfterText: $("concept-after-text"),
   parent: $("parent-card"), guide: $("guide-text"), rubricDetails: $("rubric-details"), rubric: $("rubric-list"),
-  visual: $("visual-frame"), stimulusKind: $("stimulus-kind"), question: $("question-text"), category: $("category-label"), method: $("method-label"),
+  visual: $("visual-frame"), balanceTemplate: $("balance-scale-template"), stimulusKind: $("stimulus-kind"), question: $("question-text"), category: $("category-label"), method: $("method-label"),
   activeId: $("active-indicator"), summaryTypes: $("summary-types"), summaryTotal: $("summary-total"), summaryMethods: $("summary-methods"), error: $("load-error")
 };
 
@@ -195,6 +195,17 @@ function createBalanceScale(question) {
   return svg;
 }
 
+function createReferenceBalanceScale(question) {
+  const svg = els.balanceTemplate.content.firstElementChild.cloneNode(true);
+  const data = question.spesifikasi_visual?.data || question;
+  const left = String(data.kiri ?? question.kiri ?? "");
+  const right = String(data.kanan ?? question.kanan ?? "");
+  svg.setAttribute("aria-label", `Neraca berlengan horizontal, ${left} di kiri dan ${right} di kanan`);
+  svg.querySelector("[data-balance-left]").textContent = left;
+  svg.querySelector("[data-balance-right]").textContent = right;
+  return svg;
+}
+
 function changeType(type) {
   if (!state.questions.length) return;
   const current = state.visibleQuestions[state.index];
@@ -222,7 +233,9 @@ function renderQuestion() {
 
   els.visual.replaceChildren();
   if (question.spesifikasi_visual?.template === "neraca_operasi") {
-    els.visual.append(createBalanceScale(question));
+    const referenceId = "SOA-MTK-A-K1-A.1-KM02-I01-DIA-01";
+    const svg = question.id === referenceId ? createReferenceBalanceScale(question) : createBalanceScale(question);
+    els.visual.append(svg);
   } else {
     const image = document.createElement("img");
     image.alt = `Stimulus ${question.jenis || "soal"} ${question.no || position}`;
