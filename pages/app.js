@@ -131,6 +131,70 @@ function updateTypeButtons(types = []) {
   });
 }
 
+function createBalanceScale(question) {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  const spec = question.spesifikasi_visual?.data || question;
+  const left = String(spec.kiri ?? question.kiri ?? "");
+  const right = String(spec.kanan ?? question.kanan ?? "");
+  const balanced = spec.setara ?? question.setara ?? true;
+  const beamAngle = balanced ? 0 : 7;
+  svg.setAttribute("viewBox", "0 0 800 600");
+  svg.setAttribute("role", "img");
+  svg.setAttribute("aria-label", `Ilustrasi neraca: ${left} di kiri dan ${right} di kanan${balanced ? ", seimbang" : ", tidak seimbang"}.`);
+  svg.setAttribute("focusable", "false");
+
+  const add = (tag, attrs = {}, text = "") => {
+    const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (const [name, value] of Object.entries(attrs)) node.setAttribute(name, String(value));
+    if (text) node.textContent = text;
+    svg.append(node);
+    return node;
+  };
+  const line = (x1, y1, x2, y2, stroke, width, extra = {}) => add("line", {
+    x1, y1, x2, y2, stroke, "stroke-width": width, "stroke-linecap": "round", ...extra
+  });
+
+  add("rect", { width: 800, height: 600, rx: 28, fill: "#e8f5f0" });
+  add("circle", { cx: 115, cy: 100, r: 30, fill: "#fff2c9" });
+  add("circle", { cx: 680, cy: 135, r: 18, fill: "#c7e9df" });
+  line(95, 535, 705, 535, "#b9d9ce", 4);
+
+  // Stand, rounded base, and bright central pivot.
+  add("path", { d: "M376 204 L424 204 L458 510 L342 510 Z", fill: "#43a997", stroke: "#153f49", "stroke-width": 10, "stroke-linejoin": "round" });
+  add("rect", { x: 300, y: 502, width: 200, height: 48, rx: 24, fill: "#15947e", stroke: "#153f49", "stroke-width": 10 });
+
+  const beamY = 190;
+  const rightY = beamY + beamAngle;
+  line(160, beamY, 640, rightY, "#153f49", 28);
+  line(160, beamY - 7, 640, rightY - 7, "#62c7e8", 12);
+  add("circle", { cx: 400, cy: beamY + beamAngle / 2, r: 27, fill: "#153f49" });
+  add("circle", { cx: 400, cy: beamY + beamAngle / 2, r: 14, fill: "#ffd166" });
+
+  const pan = (leftSide, label) => {
+    const shift = leftSide ? 0 : beamAngle;
+    const a = leftSide ? 190 : 490;
+    const b = leftSide ? 310 : 610;
+    const center = leftSide ? 250 : 550;
+    const y = beamY + shift;
+    line(a, y + 9, a, 390, "#287f78", 8);
+    line(b, y + 9, b, 390, "#287f78", 8);
+    line(a, 390, leftSide ? 145 : 445, 425, "#287f78", 8);
+    line(b, 390, leftSide ? 355 : 655, 425, "#287f78", 8);
+    add("path", {
+      d: `M${leftSide ? 120 : 420} 425 Q${center} 505 ${leftSide ? 380 : 680} 425 Z`,
+      fill: "#ffd166", stroke: "#b57b1f", "stroke-width": 8, "stroke-linejoin": "round"
+    });
+    add("text", {
+      x: center, y: 414, fill: "#153f49", "font-family": "system-ui, sans-serif",
+      "font-size": label.length > 8 ? 34 : 44, "font-weight": 800,
+      "text-anchor": "middle", "dominant-baseline": "middle"
+    }, label);
+  };
+  pan(true, left);
+  pan(false, right);
+  return svg;
+}
+
 function changeType(type) {
   if (!state.questions.length) return;
   const current = state.visibleQuestions[state.index];
@@ -157,17 +221,21 @@ function renderQuestion() {
   els.method.textContent = question.metode_penilaian || "";
 
   els.visual.replaceChildren();
-  const image = document.createElement("img");
-  image.alt = `Stimulus ${question.jenis || "soal"} ${question.no || position}`;
-  image.loading = "lazy";
-  image.src = `./visuals/${encodeURIComponent(question.id)}.svg`;
-  image.addEventListener("error", () => {
-    const fallback = document.createElement("p");
-    fallback.className = "empty-state";
-    fallback.textContent = question.stimulus === "Teks cerita" ? (question.teks || question.spesifikasi_visual?.data?.teks || "Stimulus teks belum tersedia.") : "Pratinjau gambar stimulus belum tersedia.";
-    els.visual.replaceChildren(fallback);
-  }, { once: true });
-  els.visual.append(image);
+  if (question.spesifikasi_visual?.template === "neraca_operasi") {
+    els.visual.append(createBalanceScale(question));
+  } else {
+    const image = document.createElement("img");
+    image.alt = `Stimulus ${question.jenis || "soal"} ${question.no || position}`;
+    image.loading = "lazy";
+    image.src = `./visuals/${encodeURIComponent(question.id)}.svg`;
+    image.addEventListener("error", () => {
+      const fallback = document.createElement("p");
+      fallback.className = "empty-state";
+      fallback.textContent = question.stimulus === "Teks cerita" ? (question.teks || question.spesifikasi_visual?.data?.teks || "Stimulus teks belum tersedia.") : "Pratinjau gambar stimulus belum tersedia.";
+      els.visual.replaceChildren(fallback);
+    }, { once: true });
+    els.visual.append(image);
+  }
 
   const hasConcept = Boolean(question.penjelasan_konsep);
   const conceptBefore = hasConcept && question.jenis === "PGT";
@@ -213,4 +281,3 @@ fetch("./bank-manifest.json", { cache: "no-cache" })
     els.error.textContent = `Bank soal tidak dapat dimuat: ${error.message}`;
     els.error.hidden = false;
   });
-

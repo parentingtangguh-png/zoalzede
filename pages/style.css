@@ -268,7 +268,8 @@ button, select { touch-action: manipulation; }
   background: #eef5f2;
 }
 
-.visual-frame img {
+.visual-frame img,
+.visual-frame svg {
   display: block;
   width: 100%;
   max-height: 58vh;
@@ -391,4 +392,3 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
-
