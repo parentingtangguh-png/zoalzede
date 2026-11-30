@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pratinjau Neraca · KM01-I01</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eaf3f5;color:#18374b;font:1rem/1.5 system-ui,sans-serif}
+main{width:min(56rem,100%);margin:auto;padding:clamp(1rem,4vw,2.5rem)}
+h1{margin:0;font-size:clamp(1.7rem,5vw,2.7rem);letter-spacing:-.04em}
+header p{margin:.3rem 0 1.2rem;color:#365867}
+.controls{display:grid;grid-template-columns:2fr 1fr;gap:1rem}
+label{display:grid;gap:.3rem;font-weight:700}
+select{min-height:2.8rem;padding:.4rem .65rem;border:1px solid #7999a4;border-radius:.6rem;background:#fff;color:inherit;font:inherit;width:100%}
+select:focus-visible{outline:3px solid #007c6a;outline-offset:2px}
+article{margin-top:1rem;background:#fff;border:1px solid #bfd3da;border-radius:1rem;padding:clamp(.7rem,3vw,1.25rem)}
+svg{display:block;width:100%;height:auto;border-radius:.65rem}
+#id{margin:.85rem 0 .25rem;font-weight:700;overflow-wrap:anywhere}
+dl{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin:.5rem 0 0}
+dt{color:#365867}dd{margin:0;font-weight:750}
+</style>
+<main>
+<header><h1>Pratinjau Neraca</h1><p>Matematika Kelas 1 · KM01-I01 · 40 soal</p></header>
+<div class="controls">
+<label>Jenis soal<select id="kind">
+<option value="DIA">DIA · Diagnostik</option><option value="PGT">PGT · Penguatan</option>
+<option value="PYN">PYN · Pengayaan</option><option value="CU">CU · Cek ulang</option>
+</select></label>
+<label>Nomor soal<select id="number"></select></label>
+</div>
+<article>
+<div id="diagram"></div>
+<div aria-live="polite">
+<p id="id"></p>
+<dl><div><dt>Nilai kiri</dt><dd id="left"></dd></div>
+<div><dt>Nilai kanan</dt><dd id="right"></dd></div>
+<div><dt>Seimbang</dt><dd id="balanced"></dd></div></dl>
+</div>
+</article>
+</main>
+<script>
+// Snapshot spesifikasi_visual.data dari main; blob 1f7b7380463f85bd1f87a17a86bc5d79879cec8f.
+const rows = [{"id":"SOA-MTK-A-K1-A.1-KM01-I01-DIA-01","jenis":"DIA","no":1,"nilai_kiri":10,"nilai_kanan":9,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-DIA-02","jenis":"DIA","no":2,"nilai_kiri":7,"nilai_kanan":7,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-DIA-03","jenis":"DIA","no":3,"nilai_kiri":9,"nilai_kanan":9,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-DIA-04","jenis":"DIA","no":4,"nilai_kiri":6,"nilai_kanan":7,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-DIA-05","jenis":"DIA","no":5,"nilai_kiri":6,"nilai_kanan":6,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-DIA-06","jenis":"DIA","no":6,"nilai_kiri":1,"nilai_kanan":2,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-DIA-07","jenis":"DIA","no":7,"nilai_kiri":8,"nilai_kanan":8,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-DIA-08","jenis":"DIA","no":8,"nilai_kiri":8,"nilai_kanan":9,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-DIA-09","jenis":"DIA","no":9,"nilai_kiri":1,"nilai_kanan":1,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-DIA-10","jenis":"DIA","no":10,"nilai_kiri":7,"nilai_kanan":8,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PGT-01","jenis":"PGT","no":1,"nilai_kiri":12,"nilai_kanan":12,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PGT-02","jenis":"PGT","no":2,"nilai_kiri":15,"nilai_kanan":14,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PGT-03","jenis":"PGT","no":3,"nilai_kiri":15,"nilai_kanan":15,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PGT-04","jenis":"PGT","no":4,"nilai_kiri":2,"nilai_kanan":2,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PGT-05","jenis":"PGT","no":5,"nilai_kiri":3,"nilai_kanan":4,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PGT-06","jenis":"PGT","no":6,"nilai_kiri":4,"nilai_kanan":4,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PGT-07","jenis":"PGT","no":7,"nilai_kiri":2,"nilai_kanan":3,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PGT-08","jenis":"PGT","no":8,"nilai_kiri":11,"nilai_kanan":11,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PGT-09","jenis":"PGT","no":9,"nilai_kiri":5,"nilai_kanan":5,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PGT-10","jenis":"PGT","no":10,"nilai_kiri":14,"nilai_kanan":15,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PYN-01","jenis":"PYN","no":1,"nilai_kiri":20,"nilai_kanan":20,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PYN-02","jenis":"PYN","no":2,"nilai_kiri":13,"nilai_kanan":13,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PYN-03","jenis":"PYN","no":3,"nilai_kiri":12,"nilai_kanan":13,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PYN-04","jenis":"PYN","no":4,"nilai_kiri":10,"nilai_kanan":11,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PYN-05","jenis":"PYN","no":5,"nilai_kiri":18,"nilai_kanan":18,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PYN-06","jenis":"PYN","no":6,"nilai_kiri":17,"nilai_kanan":18,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PYN-07","jenis":"PYN","no":7,"nilai_kiri":14,"nilai_kanan":14,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PYN-08","jenis":"PYN","no":8,"nilai_kiri":17,"nilai_kanan":17,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PYN-09","jenis":"PYN","no":9,"nilai_kiri":11,"nilai_kanan":12,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-PYN-10","jenis":"PYN","no":10,"nilai_kiri":19,"nilai_kanan":20,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-CU-01","jenis":"CU","no":1,"nilai_kiri":18,"nilai_kanan":19,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-CU-02","jenis":"CU","no":2,"nilai_kiri":9,"nilai_kanan":10,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-CU-03","jenis":"CU","no":3,"nilai_kiri":5,"nilai_kanan":6,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-CU-04","jenis":"CU","no":4,"nilai_kiri":10,"nilai_kanan":10,"seimbang":true},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-CU-05","jenis":"CU","no":5,"nilai_kiri":16,"nilai_kanan":17,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-CU-06","jenis":"CU","no":6,"nilai_kiri":20,"nilai_kanan":19,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-CU-07","jenis":"CU","no":7,"nilai_kiri":13,"nilai_kanan":14,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-CU-08","jenis":"CU","no":8,"nilai_kiri":15,"nilai_kanan":16,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-CU-09","jenis":"CU","no":9,"nilai_kiri":4,"nilai_kanan":5,"seimbang":false},{"id":"SOA-MTK-A-K1-A.1-KM01-I01-CU-10","jenis":"CU","no":10,"nilai_kiri":3,"nilai_kanan":3,"seimbang":true}];
+
+function renderScale({nilai_kiri: left, nilai_kanan: right, seimbang: balanced}) {
+  const tilt = balanced && left === right ? 0 : 33 * Math.sign(left - right);
+  const leftY = 158 + tilt;
+  const rightY = 158 - tilt;
+
+  function pan(x, anchorY, value) {
+    const bottom = anchorY + 211;
+    const spread = anchorY + 73;
+    return `
+      <path d="M${x} ${anchorY} L${x-92} ${spread} V${bottom}
+               M${x} ${anchorY} L${x+92} ${spread} V${bottom}" fill="none"/>
+      <path d="M${x-106} ${bottom} h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z" fill="#ffd16a"/>
+      <text x="${x}" y="${bottom-23}" stroke="none" fill="#18374b" text-anchor="middle"
+            font-family="system-ui,sans-serif" font-size="70" font-weight="750">${value}</text>`;
+  }
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600"
+               role="img" aria-label="Neraca dengan nilai ${left} di kiri dan ${right} di kanan">
+    <rect width="800" height="600" fill="#f5fbff"/>
+    <g stroke="#18374b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M377 500 L386 177 Q400 156 414 177 L423 500Z" fill="#68d5c0"/>
+      <rect x="300" y="499" width="200" height="40" rx="18" fill="#30ac99"/>
+      ${pan(180, leftY, left)}
+      ${pan(620, rightY, right)}
+      <line x1="180" y1="${leftY}" x2="620" y2="${rightY}" stroke-width="28"/>
+      <line x1="180" y1="${leftY}" x2="620" y2="${rightY}" stroke="#65c5f5" stroke-width="15"/>
+      <circle cx="400" cy="158" r="18" fill="#ffd16a"/>
+    </g>
+  </svg>`;
+}
+
+const get = id => document.getElementById(id);
+const kind = get('kind');
+const number = get('number');
+let group;
+
+function showQuestion() {
+  const item = group[number.selectedIndex];
+  get('diagram').innerHTML = renderScale(item);
+  get('id').textContent = item.id;
+  get('left').textContent = item.nilai_kiri;
+  get('right').textContent = item.nilai_kanan;
+  get('balanced').textContent = String(item.seimbang);
+}
+
+function selectKind() {
+  group = rows.filter(item => item.jenis === kind.value);
+  number.replaceChildren(...group.map(item => new Option(String(item.no).padStart(2, '0'), item.no)));
+  number.selectedIndex = 0;
+  showQuestion();
+}
+
+kind.addEventListener('change', selectKind);
+number.addEventListener('change', showQuestion);
+selectKind();
+</script>
+</html>
