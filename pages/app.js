@@ -195,6 +195,60 @@ function createBalanceScale(question) {
   return svg;
 }
 
+function createGeneratedBalanceScale(question) {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  const data = question.spesifikasi_visual?.data || question;
+  const left = Number(data.nilai_kiri ?? data.kiri ?? question.nilai_kiri ?? question.kiri);
+  const right = Number(data.nilai_kanan ?? data.kanan ?? question.nilai_kanan ?? question.kanan);
+  const balanced = data.seimbang ?? data.setara ?? question.seimbang ?? question.setara ?? left === right;
+  const tilt = left === right ? 0 : 33 * Math.sign(left - right);
+  const leftY = 158 + tilt;
+  const rightY = 158 - tilt;
+
+  svg.setAttribute("viewBox", "0 0 800 600");
+  svg.setAttribute("role", "img");
+  svg.setAttribute("aria-label", `Neraca dengan nilai ${left} di kiri dan ${right} di kanan${balanced ? ", seimbang" : ", tidak seimbang"}`);
+  svg.setAttribute("focusable", "false");
+
+  const add = (tag, attrs = {}, text = "") => {
+    const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (const [name, value] of Object.entries(attrs)) node.setAttribute(name, String(value));
+    if (text) node.textContent = text;
+    svg.append(node);
+    return node;
+  };
+  const pan = (x, anchorY, value) => {
+    const bottom = anchorY + 211;
+    const spread = anchorY + 73;
+    const center = x;
+    add("path", {
+      d: `M${x} ${anchorY} L${x - 92} ${spread} V${bottom} M${x} ${anchorY} L${x + 92} ${spread} V${bottom}`,
+      fill: "none", stroke: "#18374b", "stroke-width": 7, "stroke-linecap": "round", "stroke-linejoin": "round"
+    });
+    add("path", {
+      d: `M${x - 106} ${bottom} h212 q-13 42 -54 42 h-104 q-41 0 -54 -42Z`,
+      fill: "#ffd16a", stroke: "#18374b", "stroke-width": 7, "stroke-linejoin": "round"
+    });
+    add("text", {
+      x: center, y: bottom - 23, fill: "#18374b", "text-anchor": "middle",
+      "font-family": "system-ui, sans-serif", "font-size": 70, "font-weight": 750
+    }, String(value));
+  };
+
+  add("rect", { width: 800, height: 600, fill: "#f5fbff" });
+  add("path", {
+    d: "M377 500 L386 177 Q400 156 414 177 L423 500Z",
+    fill: "#68d5c0", stroke: "#18374b", "stroke-width": 7, "stroke-linejoin": "round"
+  });
+  add("rect", { x: 300, y: 499, width: 200, height: 40, rx: 18, fill: "#30ac99", stroke: "#18374b", "stroke-width": 7 });
+  pan(180, leftY, left);
+  pan(620, rightY, right);
+  add("line", { x1: 180, y1: leftY, x2: 620, y2: rightY, stroke: "#18374b", "stroke-width": 28, "stroke-linecap": "round" });
+  add("line", { x1: 180, y1: leftY, x2: 620, y2: rightY, stroke: "#65c5f5", "stroke-width": 15, "stroke-linecap": "round" });
+  add("circle", { cx: 400, cy: 158, r: 18, fill: "#ffd16a", stroke: "#18374b", "stroke-width": 7 });
+  return svg;
+}
+
 function createReferenceBalanceScale(question) {
   const svg = els.balanceTemplate.content.firstElementChild.cloneNode(true);
   const data = question.spesifikasi_visual?.data || question;
@@ -232,7 +286,9 @@ function renderQuestion() {
   els.method.textContent = question.metode_penilaian || "";
 
   els.visual.replaceChildren();
-  if (question.spesifikasi_visual?.template === "neraca_operasi") {
+  if (question.spesifikasi_visual?.template === "neraca_seimbang") {
+    els.visual.append(createGeneratedBalanceScale(question));
+  } else if (question.spesifikasi_visual?.template === "neraca_operasi") {
     const referenceId = "SOA-MTK-A-K1-A.1-KM02-I01-DIA-01";
     const svg = question.id === referenceId ? createReferenceBalanceScale(question) : createBalanceScale(question);
     els.visual.append(svg);
@@ -294,3 +350,4 @@ fetch("./bank-manifest.json", { cache: "no-cache" })
     els.error.textContent = `Bank soal tidak dapat dimuat: ${error.message}`;
     els.error.hidden = false;
   });
+
