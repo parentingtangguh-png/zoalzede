@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "dist"
 sys.path.insert(0, str(ROOT / "soal_generator"))
 from renderer_svg import render_svg, validate_generated_svg, validate_svg  # noqa: E402
+from visual_spec import build_image_prompt, image_prompt_hash, source_hash  # noqa: E402
 
 
 def clean_output() -> None:
@@ -60,16 +61,24 @@ def build() -> tuple[int, int]:
             question_id = question.get("id", "(tanpa ID)")
             status = question.get("status_visual")
             generated_svg = question.get("ilustrasi_svg")
-            source_hash = question.get("ilustrasi_svg_source_hash")
+            illustration_source_hash = question.get("ilustrasi_svg_source_hash")
+
+            if status is not None:
+                if question.get("prompt_gambar_hash") != image_prompt_hash(question):
+                    problems.append(f"{question_id}: prompt_gambar_hash tidak sesuai dengan prompt kanonis")
+                if question.get("prompt_gambar") != build_image_prompt(question):
+                    problems.append(f"{question_id}: prompt_gambar tidak sesuai dengan deskripsi sumber")
+                if spec.get("source_hash") != source_hash(question, indicator_id):
+                    problems.append(f"{question_id}: spesifikasi visual kedaluwarsa terhadap data soal")
 
             if status in {"MENUNGGU_CHATGPT_SITES", "PERLU_DITINJAU"}:
-                if status == "MENUNGGU_CHATGPT_SITES" and (generated_svg or source_hash):
+                if status == "MENUNGGU_CHATGPT_SITES" and (generated_svg or illustration_source_hash):
                     problems.append(f"{question_id}: status menunggu tetapi data SVG sudah terisi")
                 if status == "PERLU_DITINJAU":
                     if not generated_svg:
                         problems.append(f"{question_id}: status perlu ditinjau tetapi ilustrasi_svg kosong")
-                    if source_hash != spec.get("source_hash"):
-                        problems.append(f"{question_id}: hash sumber SVG tidak sesuai dengan spesifikasi visual")
+                    if illustration_source_hash != question.get("prompt_gambar_hash"):
+                        problems.append(f"{question_id}: hash sumber SVG tidak sesuai dengan prompt")
                     problems.extend(f"{question_id}: {problem}" for problem in validate_generated_svg(generated_svg))
                 continue
 
@@ -77,8 +86,8 @@ def build() -> tuple[int, int]:
                 if not generated_svg:
                     problems.append(f"{question_id}: SVG berstatus disetujui tetapi ilustrasi_svg kosong")
                     continue
-                if source_hash != spec.get("source_hash"):
-                    problems.append(f"{question_id}: hash sumber SVG tidak sesuai dengan spesifikasi visual")
+                if illustration_source_hash != question.get("prompt_gambar_hash"):
+                    problems.append(f"{question_id}: hash sumber SVG tidak sesuai dengan prompt")
                     continue
                 problems.extend(f"{question_id}: {problem}" for problem in validate_generated_svg(generated_svg))
                 (visual_out / f"{question_id}.svg").write_text(generated_svg, encoding="utf-8")

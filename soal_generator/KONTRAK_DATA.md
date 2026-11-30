@@ -55,6 +55,8 @@ penilaian secara diam-diam.
 - `deskripsi_gambar` → acuan isi gambar yang dimaksud.
 - `prompt_gambar` → instruksi turunan dari deskripsi dan aturan gaya; ChatGPT
   Sites menggunakannya untuk membuat gambar, bukan browser.
+- `prompt_gambar_hash` → hash SHA-256 prompt kanonis agar hasil gambar dapat
+  diikat ke teks prompt yang tepat.
 - `ilustrasi_svg` → SVG hasil ChatGPT Sites yang telah disetujui dan menjadi
   gambar persis yang dimuat browser.
 - `spesifikasi_visual` → data terstruktur untuk memeriksa hubungan gambar
@@ -66,7 +68,7 @@ Status gambar baru bersifat eksplisit:
 - `MENUNGGU_CHATGPT_SITES`: generator sudah membuat soal dan prompt; belum ada
   SVG. Browser menyatakan gambar belum dibuat.
 - `PERLU_DITINJAU`: JSON memuat `ilustrasi_svg` serta
-  `ilustrasi_svg_source_hash` yang cocok dengan `spesifikasi_visual.source_hash`,
+  `ilustrasi_svg_source_hash` yang cocok dengan `prompt_gambar_hash`,
   tetapi gambar belum disetujui. Browser tidak menampilkannya.
 - `DISETUJUI_CHATGPT_SITES`: SVG lolos validasi teknis dan tinjauan visual.
   Builder menerbitkan file visual berdasarkan persis pada `ilustrasi_svg`, lalu
@@ -108,9 +110,9 @@ ke JSON.
    pertanyaan, panduan, stimulus/deskripsi/prompt, spesifikasi visual, status
    visual, dan tepat satu bentuk penilaian yang diwajibkan metode.
 5. Serahkan prompt soal kepada ChatGPT Sites. Simpan keluaran SVG per soal di
-   `ilustrasi_svg`, ikat dengan `ilustrasi_svg_source_hash`, lalu tandai
-   `PERLU_DITINJAU`. Setelah memeriksa gambar terhadap deskripsi dan stimulus,
-   tandai `DISETUJUI_CHATGPT_SITES`.
+   `ilustrasi_svg`, salin `prompt_gambar_hash` ke
+   `ilustrasi_svg_source_hash`, lalu tandai `PERLU_DITINJAU`. Setelah memeriksa
+   gambar terhadap deskripsi dan stimulus, tandai `DISETUJUI_CHATGPT_SITES`.
 6. Bangun Pages dengan `python soal_generator/build_pages.py`. Builder
    memvalidasi SVG yang disetujui dan menyalin persis isi `ilustrasi_svg` ke
    aset produksi. SVG yang menunggu atau belum disetujui tidak diterbitkan.

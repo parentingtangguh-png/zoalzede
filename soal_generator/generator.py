@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 56505)
-Total output lines: 4608
+Warning: truncated output (original token count: 56524)
+Total output lines: 4609
 
 """
 Generator soal untuk Bank Soal Zoalzede
@@ -8,7 +8,7 @@ seluruh bank soal: lihat alokasi_kombinasi() dan keluarga_isi().
 """
 import json, random, hashlib, re
 from pathlib import Path
-from visual_spec import build_asset_prompts, build_image_prompt, build_visual_spec
+from visual_spec import build_asset_prompts, build_image_prompt, build_visual_spec, image_prompt_hash
 
 BASE_DIR = Path(__file__).parent.parent
 SOAL_DIR = BASE_DIR / "soal"
@@ -554,205 +554,7 @@ def space_bangun_datar(cfg, jenis_p):
     catatan anti-duplikasi.
     """
     susunan = jenis_p.get('susunan', '2x2')
-    jml = jenis_p.get('jumlah_bangun', 4)
-    bangun = ['segitiga', 'persegi', 'persegi panjang', 'lingkaran']
-    from itertools import permutations
-    return [(p, susunan, ditanya)
-            for p in permutations(bangun, min(jml, 4))
-            for ditanya in p]
-
-def space_benda_bangun(cfg, jenis_p):
-    bangun = jenis_p.get('bangun', 'persegi')
-    benda_map = {
-        'persegi': ['ubin', 'kotak tisu', 'roti tawar', 'papan catur', 'bantal', 'cermin', 'stempel', 'kertas origami', 'kue kotak', 'lantai'],
-        'persegi panjang': ['buku', 'pintu', 'penggaris', 'kartu nama', 'layar TV', 'bendera', 'amplop', 'kertas HVS', 'papan tulis', 'bantal sofa'],
-        'lingkaran': ['roda', 'piring', 'koin', 'jam dinding', 'tutup botol', 'balon', 'gelang', 'pizza', 'stiker bundar', 'cermin bundar'],
-        'segitiga': ['atap rumah', 'layar perahu', 'tanda jalan', 'pizza sepotong', 'topi ulang tahun', 'tanda peringatan', 'hiasan pohon natal', 'potongan semangka', 'nasi tumpeng', 'bendera segitiga']
-    }
-    benda = benda_map.get(bangun, ['benda'])
-    return [(bangun, b) for b in benda]
-
-# Ciri bangun datar yang boleh ditanyakan. Dua indikator memakai daftar yang
-# berbeda karena rumusannya berbeda: Kelas 1 (G.1-KM03) menyebut "bentuk, jumlah
-# atau karakteristik sisi, maupun jumlah atau karakteristik sudut"; Kelas 2
-# (G.2-KM02) menyebut "bentuk batas, jumlah atau karakteristik sisi, jumlah titik
-# sudut, atau hubungan panjang sisi". Daftar yang terpisah sekaligus membuat soal
-# kedua indikator tidak mungkin bertabrakan meski bangunnya sama.
-_CIRI_BANGUN = {
-    'k1': ['bentuk', 'sisi', 'sudut'],
-    'k2': ['batas', 'sisi', 'titik sudut', 'panjang sisi'],
-}
-
-# Bentuk bangun datar beserta jumlah sisinya dan hubungan panjang sisi yang
-# dapat diamati anak. Dipakai untuk menyusun rubrik per ciri.
-_SISI_BANGUN = {
-    'segitiga':        (3, 'tiga sisi, panjangnya bergantung jenis segitiga'),
-    'persegi':         (4, 'keempat sisinya sama panjang'),
-    'persegi panjang': (4, 'sisi yang berhadapan sama panjang'),
-    'lingkaran':       (0, 'tidak punya sisi lurus'),
-    'jajar genjang':   (4, 'sisi yang berhadapan sama panjang dan sejajar'),
-    'trapesium':       (4, 'hanya satu pasang sisi yang sejajar'),
-    'layang-layang':   (4, 'dua pasang sisi berdampingan sama panjang'),
-    'belah ketupat':   (4, 'keempat sisinya sama panjang'),
-    'segi lima':       (5, 'kelima sisinya sama panjang bila beraturan'),
-    'segi enam':       (6, 'keenam sisinya sama panjang bila beraturan'),
-    'segi tujuh':      (7, 'ketujuh sisinya sama panjang bila beraturan'),
-    'segi delapan':    (8, 'kedelapan sisinya sama panjang bila beraturan'),
-}
-
-_VARIAN_BANGUN = {
-    'mixed': [
-        ('segitiga', 'sama sisi'), ('segitiga', 'sama kaki'), ('segitiga', 'siku-siku'),
-        ('persegi', 'kecil'), ('persegi', 'besar'), ('persegi', 'sedang'),
-        ('persegi panjang', 'horizontal'), ('persegi panjang', 'vertikal'),
-        ('lingkaran', 'kecil'), ('lingkaran', 'besar'),
-    ],
-    'segitiga': [('segitiga', v) for v in
-        ['sama sisi', 'sama kaki', 'siku-siku', 'sembarang', 'lancip',
-         'tumpul', 'kecil', 'besar', 'miring kiri', 'miring kanan']],
-    'persegi': [('persegi', v) for v in
-        ['kecil', 'sedang', 'besar', 'sangat kecil', 'sangat besar',
-         'warna biru', 'warna merah', 'warna hijau', 'warna kuning', 'warna ungu']],
-    'persegi panjang': [('persegi panjang', v) for v in
-        ['horizontal lebar', 'horizontal sempit', 'vertikal tinggi', 'vertikal pendek',
-         'hampir persegi', 'sangat lebar', 'sangat tinggi', 'kecil', 'sedang', 'besar']],
-    # Kelas 2: empat bangun yang sudah dikenal, tetapi divariasikan pada warna,
-    # ukuran, orientasi, dan proporsi seperti yang diminta rumusan G.2-KM02.
-    'dasar_k2': [
-        ('segitiga', 'miring'), ('segitiga', 'terbalik'),
-        ('persegi', 'miring 45 derajat'), ('persegi', 'berwarna berbeda'),
-        ('persegi panjang', 'miring'), ('persegi panjang', 'proporsi memanjang'),
-        ('persegi panjang', 'proporsi hampir persegi'),
-        ('lingkaran', 'proporsi normal'), ('lingkaran', 'berwarna berbeda'),
-        ('lingkaran', 'sangat besar'),
-    ],
-    # Kelas 2: keluarga segiempat di luar persegi dan persegi panjang.
-    'segiempat': [
-        ('persegi', 'tegak'), ('persegi panjang', 'tegak'),
-        ('jajar genjang', 'miring kanan'), ('jajar genjang', 'miring kiri'),
-        ('jajar genjang', 'rendah'),
-        ('trapesium', 'siku-siku'), ('trapesium', 'sama kaki'), ('trapesium', 'sembarang'),
-        ('layang-layang', 'tinggi'), ('layang-layang', 'lebar'),
-        ('belah ketupat', 'tegak'), ('belah ketupat', 'miring'),
-    ],
-    # Kelas 2: segi banyak sederhana.
-    'segi_banyak': [
-        ('segi lima', 'beraturan'), ('segi lima', 'tidak beraturan'), ('segi lima', 'tegak'),
-        ('segi enam', 'beraturan'), ('segi enam', 'tidak beraturan'), ('segi enam', 'memanjang'),
-        ('segi tujuh', 'beraturan'), ('segi tujuh', 'tidak beraturan'),
-        ('segi delapan', 'beraturan'), ('segi delapan', 'tidak beraturan'),
-    ],
-    # Kelas 2: campuran seluruh keluarga, termasuk pembanding bangun lengkung.
-    'mixed_k2': [
-        ('segitiga', 'siku-siku terbalik'), ('segitiga', 'sembarang condong'),
-        ('persegi', 'miring sedikit'), ('persegi panjang', 'proporsi lebar'),
-        ('lingkaran', 'batas lengkung penuh'),
-        ('jajar genjang', 'tegak lurus alas'), ('trapesium', 'terbalik'),
-        ('belah ketupat', 'lebar'), ('segi lima', 'memanjang'), ('segi enam', 'tegak'),
-    ],
-}
-
-def space_bangun_berlabel(cfg, jenis_p):
-    """(nama_bangun, jumlah_sisi, varian, ciri_yang_ditanyakan)
-
-    Ciri yang ditanyakan adalah bagian dari soal, bukan hiasan: rumusan kedua
-    indikator menutup beberapa ciri sekaligus dan menyebut "sesuai dengan ciri
-    yang ditanyakan", sehingga satu gambar yang sama dengan ciri berbeda adalah
-    soal yang berbeda.
-    """
-    bangun = jenis_p.get('bangun', 'persegi')
-    varian = _VARIAN_BANGUN.get(bangun, [(bangun, 'nor…41505 tokens truncated…l.get('wadah') == 'kumpulan benda':
-            sajian = (f"Kumpulan {pb * 2} {bd} dikelompokkan menjadi {pb} kelompok "
-                      f"sama banyak dalam kotak bersebelahan; satu kelompok "
-                      f"ditandai mencolok")
-        else:
-            sajian = (f"{bd.capitalize()} berbentuk {soal.get('bentuk', '')} dibagi "
-                      f"{pb} bagian sama besar dengan garis pemisah tegas; "
-                      f"satu bagian diarsir mencolok")
-        if soal.get('sumber') == 'nama':
-            return (f"{sajian}; teks nama pecahan "
-                    f"'{soal.get('nama_fraksi', '')}' ditampilkan dengan jelas pada gambar; "
-                    "tersedia ruang jawaban kosong.")
-        return (f"{sajian}; tanpa tulisan nama pecahan; tersedia ruang kosong "
-                f"untuk jawaban.")
-    if st == 'bangun_koleksi':
-        return (f"Koleksi {soal.get('jumlah', 8)} bangun datar beragam jenis, ukuran, dan orientasi "
-                f"tersebar acak dalam satu area; {soal.get('n_target', '')} di antaranya "
-                f"{soal.get('kriteria', '')}.")
-    if st == 'bangun_susun':
-        return (f"{soal.get('jumlah_komponen', 2)} keping {soal.get('bangun_komponen', '')} "
-                f"({soal.get('varian', '')}) berorientasi {soal.get('orientasi', '')}; keping "
-                f"ditampilkan terpisah tetapi dapat disatukan tepat pada sisi-sisinya untuk "
-                f"membentuk {soal.get('bangun_hasil', '')}. Jangan "
-                "menampilkan gabungan, garis bentuk sasaran, atau label nama hasilnya.")
-    if st == 'bangun_bagi':
-        return (f"Satu {soal.get('bangun_awal', '')} ({soal.get('varian', '')}) berukuran besar; "
-                f"garis putus-putus di dalamnya membaginya menjadi "
-                f"{soal.get('jumlah_bagian', 2)} bagian sama besar berbentuk "
-                f"{soal.get('bangun_hasil', '')}.")
-    if st == 'bangun_ruang_grid':
-        posisi = soal.get('posisi', 1)
-        urutan = soal.get('urutan_bangun')
-        if not urutan:
-            bangun = soal.get('bangun', '')
-            lainnya = [b for b in ('kubus', 'balok', 'kerucut', 'bola') if b != bangun]
-            urutan = list(lainnya)
-            urutan.insert(max(0, min(posisi - 1, 3)), bangun)
-        rincian = '; '.join(f"nomor {i}: {b}" for i, b in enumerate(urutan, 1))
-        return (f"{soal.get('jumlah', 4)} bangun ruang dalam susunan {soal.get('susunan', '2x2')}, "
-                f"berperspektif 3D sederhana dan bernomor urut dari kiri ke kanan, lalu baris "
-                f"berikutnya. Urutan bangun: {rincian}.")
-    if st == 'bangun_ruang_benda':
-        return (f"Satu gambar {soal.get('benda', '')} ({soal.get('varian', '')}) dengan bentuk "
-                f"keseluruhan {soal.get('bangun', '')} yang dominan dan jelas; latar bersih.")
-    if st == 'bangun_ruang_berlabel':
-        return (f"Satu {soal.get('bangun', '')} ({soal.get('varian', '')}) dalam "
-                "perspektif 3D yang jelas; permukaan, rusuk, dan titik sudut tampak "
-                "tegas; tanpa label nama bagian atau jumlahnya.")
-    if st == 'bangun_ruang_ciri':
-        pilihan = soal.get('pilihan', {})
-        isi_pilihan = '; '.join(f"{label}: {bentuk}" for label, bentuk in pilihan.items())
-        return (f"Teks ciri '{soal.get('ciri', '')}' ditulis di bagian atas; tiga ilustrasi bangun "
-                f"ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: {isi_pilihan}.")
-    if st == 'bangun_ruang_detail':
-        bangun = soal.get('bangun', '')
-        unsur = soal.get('unsur', '')
-        nilai = soal.get('nilai', 0)
-        if nilai == 0:
-            return (f"Satu {bangun} ({soal.get('varian', '')}) digambar dengan bentuk geometris "
-                    f"yang akurat dan batasnya jelas; bangun ini tidak memiliki {unsur}, jadi "
-                    "jangan menambahkan atau menandai unsur tersebut. Tanpa label atau angka.")
-        rincian_unsur = {
-            'permukaan datar': "permukaan datar yang tampak dipisahkan tegas oleh garis batas",
-            'permukaan lengkung': "permukaan lengkung yang tampak halus dan jelas",
-            'rusuk': "garis pertemuan permukaan digambar jelas",
-            'titik sudut': "titik pertemuan rusuk terlihat jelas",
-            'titik puncak': "puncak bangun terlihat jelas",
-        }.get(unsur, f"bagian {unsur} terlihat jelas")
-        return (f"Satu {bangun} ({soal.get('varian', '')}) digambar dengan bentuk geometris "
-                f"yang akurat; {rincian_unsur}. Jangan menuliskan atau menandai jumlahnya.")
-    if st == 'bangun_ruang_koleksi':
-        return (f"Koleksi {soal.get('jumlah', 6)} bangun ruang berbeda jenis tersebar dalam satu area "
-                f"dengan perspektif 3D sederhana; {soal.get('n_target', '')} di antaranya "
-                f"{soal.get('kriteria', '')}.")
-    if st == 'posisi_relatif':
-        return ("Ilustrasi ruangan dengan pengamat berada di sisi depan/bawah gambar dan arah "
-                "kedalaman ruang terlihat jelas; "
-                f"{soal.get('benda', '')} diletakkan {soal.get('relasi', '')} "
-                f"{soal.get('acuan', '')} sebagai acuan.")
-    if st == 'denah_grid':
-        penanda = soal.get('penanda_lokasi', [])
-        rincian = '; '.join(f"ikon {p['lokasi']} pada petak ke-{p['sel'] + 1}" for p in penanda)
-        return (f"Petak {soal.get('ukuran', '4x4')} tanpa label koordinat baris-kolom; bintang menandai "
-                f"titik mulai pada petak ke-{soal.get('awal_sel', 0) + 1}; {rincian}.")
-    if st == 'durasi_aktivitas':
-        return (f"Dua panel berdampingan: {soal.get('aktivitas_a', '')} dengan bilah waktu "
-                f"{soal.get('durasi_a', '')} menit dan {soal.get('aktivitas_b', '')} dengan bilah "
-                f"waktu {soal.get('durasi_b', '')} menit; panjang bilah sebanding dengan durasinya.")
-    if st == 'turus_piktogram':
-        pas = list(zip(soal.get('kategori', []), soal.get('jumlah', [])))
-        mode = soal.get('mode', 'turus')
-        data = "; ".join(f"{k}: {v}" for k, v in pas)
+    jml = jenis_p.get(…44524 tokens truncated… in pas)
         if mode == 'piktogram':
             return (f"Tabel piktogram dengan {len(pas)} baris berlabel dan data {data}. "
                     "Gunakan satu ikon yang sama untuk satu benda dan tampilkan keterangan "
@@ -1066,6 +868,7 @@ def build_soal(ind_id, ind_cfg, jenis, no, combo, global_cfg):
     soal = pisahkan_pertanyaan_dari_panduan(soal)
     soal = rapikan_panduan(soal)
     soal['prompt_gambar'] = build_image_prompt(soal)
+    soal['prompt_gambar_hash'] = image_prompt_hash(soal)
     soal['prompt_aset'] = build_asset_prompts(soal)
     soal['spesifikasi_visual'] = build_visual_spec(ind_id, st, soal)
     soal['status_visual'] = 'MENUNGGU_CHATGPT_SITES'

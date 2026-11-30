@@ -20,7 +20,7 @@ def _canonical(value):
 def source_hash(item, indicator_id):
     # Field turunan dikecualikan agar hash tidak melingkar dan tetap stabil.
     source_item = {k: v for k, v in item.items()
-                   if k not in ('spesifikasi_visual', 'prompt_gambar', 'prompt_aset',
+                   if k not in ('spesifikasi_visual', 'prompt_gambar', 'prompt_gambar_hash', 'prompt_aset',
                                 'ilustrasi_svg', 'ilustrasi_svg_source_hash',
                                 'status_visual')}
     payload = {'item': source_item, 'indicator_id': indicator_id,
@@ -45,6 +45,12 @@ def build_image_prompt(item):
         'panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. '
         'Rasio gambar 4:3.'
     )
+
+
+def image_prompt_hash(item):
+    """Hash the exact canonical prompt so generated art can be tied to it."""
+    prompt = build_image_prompt(item)
+    return hashlib.sha256(prompt.encode('utf-8')).hexdigest()
 
 
 def build_asset_prompts(item):

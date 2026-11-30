@@ -27,7 +27,7 @@ import json
 import re
 
 import generator as G
-from visual_spec import build_asset_prompts, build_image_prompt, build_visual_spec
+from visual_spec import build_asset_prompts, build_image_prompt, build_visual_spec, image_prompt_hash
 
 # Pola id soal diturunkan dari id indikatornya sendiri, bukan dari kode mapel
 # atau fase tertentu, agar berlaku juga untuk mapel dan fase lain.
@@ -66,7 +66,7 @@ _KATEGORI_PER_VARIAN = {
 # `jenis` ikut diabaikan karena dua soal yang hanya berbeda jenisnya tetap soal
 # yang sama bagi anak yang mengerjakan keduanya.
 _ABAI = ('id', 'no', 'jenis', 'penjelasan_konsep', 'penerapan_nyata',
-         'spesifikasi_visual', 'prompt_gambar', 'prompt_aset', 'status_visual',
+         'spesifikasi_visual', 'prompt_gambar', 'prompt_gambar_hash', 'prompt_aset', 'status_visual',
          'ilustrasi_svg', 'ilustrasi_svg_source_hash')
 
 
@@ -330,6 +330,8 @@ def periksa_hasil(data, cfg=None):
                     "dengan field soal sumber")
             if s.get('prompt_gambar') != build_image_prompt(s):
                 masalah.append(f"{sid}: prompt_gambar tidak ada atau tidak sesuai deskripsi gambar")
+            if s.get('status_visual') is not None and s.get('prompt_gambar_hash') != image_prompt_hash(s):
+                masalah.append(f"{sid}: prompt_gambar_hash tidak sesuai dengan prompt kanonis")
             if s.get('prompt_aset') != build_asset_prompts(s):
                 masalah.append(f"{sid}: prompt_aset tidak ada atau tidak sesuai dengan objek soal")
 
@@ -349,8 +351,8 @@ def periksa_hasil(data, cfg=None):
             elif status_visual in ('PERLU_DITINJAU', 'DISETUJUI_CHATGPT_SITES'):
                 if not isinstance(ilustrasi, str) or not ilustrasi.strip():
                     masalah.append(f"{sid}: status visual memerlukan ilustrasi_svg")
-                if hash_ilustrasi != expected_spec.get('source_hash'):
-                    masalah.append(f"{sid}: ilustrasi_svg tidak terikat ke versi prompt/spec saat ini")
+                if hash_ilustrasi != s.get('prompt_gambar_hash'):
+                    masalah.append(f"{sid}: ilustrasi_svg tidak terikat ke prompt_gambar saat ini")
             pertanyaan = s.get('pertanyaan')
             if not isinstance(pertanyaan, str) or not pertanyaan.strip():
                 masalah.append(f"{sid}: field pertanyaan kosong atau tidak ada")

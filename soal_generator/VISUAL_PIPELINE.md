@@ -93,8 +93,8 @@ field isi soal → deskripsi_gambar → prompt_gambar → ChatGPT Sites → ilus
 `deskripsi_gambar` menetapkan adegan yang dimaksud. `prompt_gambar` adalah
 instruksi turunan dari deskripsi dan aturan gaya; ChatGPT Sites membuat gambar.
 Simpan SVG hasilnya di `ilustrasi_svg`, ikat dengan
-`ilustrasi_svg_source_hash` yang sama dengan `spesifikasi_visual.source_hash`,
-lalu tandai `PERLU_DITINJAU`. Setelah ditinjau, tandai
+`ilustrasi_svg_source_hash` yang sama dengan `prompt_gambar_hash`, lalu tandai
+`PERLU_DITINJAU`. Setelah ditinjau, tandai
 `DISETUJUI_CHATGPT_SITES`.
 
 Builder memvalidasi XML/SVG, rasio 4:3, larangan skrip dan rujukan eksternal,
