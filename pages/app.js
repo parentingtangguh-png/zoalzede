@@ -389,9 +389,7 @@ function renderAssessment(question) {
       els.assessmentTitle.textContent = "Pilihan jawaban";
       const fieldset = document.createElement("fieldset");
       fieldset.className = "assessment-options";
-      const legend = document.createElement("legend");
-      legend.textContent = "Pilih jawaban anak";
-      fieldset.append(legend);
+      fieldset.setAttribute("aria-label", "Pilih jawaban anak");
       const answer = String(question.jawaban || "").trim().toLowerCase();
       for (const key of keys) {
         const label = document.createElement("label");
