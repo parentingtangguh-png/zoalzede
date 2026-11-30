@@ -48,14 +48,13 @@
             </div>
           </section>
 
-          <section class="concept-card panel" id="concept-card" hidden>
-            <p class="card-label">Penjelasan konsep</p><p id="concept-text"></p>
-          </section>
-
           <section class="parent-card panel" id="parent-card" hidden>
             <div class="parent-heading"><div><p class="card-label">PANDUAN ORANG TUA</p><h2>Panduan pendampingan</h2></div><span aria-hidden="true">✦</span></div>
             <p id="guide-text"></p>
-            <details id="rubric-details"><summary>Rubrik penilaian</summary><ul id="rubric-list"></ul></details>
+          </section>
+
+          <section class="concept-card panel" id="concept-card" hidden>
+            <p class="card-label">Penjelasan konsep</p><p id="concept-text"></p>
           </section>
 
           <div class="question-grid">
@@ -87,6 +86,11 @@
             </section>
           </div>
 
+          <section class="assessment-card panel" id="assessment-card" hidden>
+            <p class="card-label" id="assessment-title">Penilaian</p>
+            <div id="assessment-content"></div>
+            <p class="assessment-score" id="assessment-score" aria-live="polite"></p>
+          </section>
           <section class="concept-card panel concept-after" id="concept-after" hidden>
             <p class="card-label">Penjelasan konsep</p><p id="concept-after-text"></p>
           </section>
@@ -109,3 +113,4 @@
     <script src="./app.js?v=__BUILD_VERSION__" defer></script>
   </body>
 </html>
+

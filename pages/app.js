@@ -8,7 +8,8 @@ const els = {
   count: $("data-count"), footer: $("footer-count"), position: $("position-label"), stage: $("stage-label"),
   progress: $("progress-fill"), prev: $("previous-button"), next: $("next-button"), typeNav: $("type-navigation"),
   concept: $("concept-card"), conceptText: $("concept-text"), conceptAfter: $("concept-after"), conceptAfterText: $("concept-after-text"),
-  parent: $("parent-card"), guide: $("guide-text"), rubricDetails: $("rubric-details"), rubric: $("rubric-list"),
+  parent: $("parent-card"), guide: $("guide-text"),
+  assessment: $("assessment-card"), assessmentTitle: $("assessment-title"), assessmentContent: $("assessment-content"), assessmentScore: $("assessment-score"),
   visual: $("visual-frame"), balanceTemplate: $("balance-scale-template"), stimulusKind: $("stimulus-kind"), question: $("question-text"), category: $("category-label"), method: $("method-label"),
   activeId: $("active-indicator"), summaryTypes: $("summary-types"), summaryTotal: $("summary-total"), summaryMethods: $("summary-methods"), error: $("load-error")
 };
@@ -85,6 +86,9 @@ function clearBank() {
   els.concept.hidden = true;
   els.conceptAfter.hidden = true;
   els.parent.hidden = true;
+  els.assessment.hidden = true;
+  els.assessmentContent.replaceChildren();
+  els.assessmentScore.textContent = "";
   els.error.hidden = true;
 }
 
@@ -275,6 +279,98 @@ function changeType(type) {
   renderQuestion();
 }
 
+function renderRubricAssessment(question, fallback = false) {
+  const rubric = Array.isArray(question.rubrik) ? question.rubrik : [];
+  els.assessment.hidden = false;
+  els.assessmentTitle.textContent = fallback ? "Penilaian respons" : "Rubrik penilaian";
+  els.assessmentContent.replaceChildren();
+  if (fallback) {
+    const note = document.createElement("p");
+    note.className = "assessment-note";
+    note.textContent = "Pilihan a/b/c belum tersedia pada data soal ini. Gunakan ceklis kriteria berikut untuk menilai respons.";
+    els.assessmentContent.append(note);
+  }
+  if (!rubric.length) {
+    els.assessmentScore.textContent = "Rubrik belum tersedia pada data soal.";
+    return;
+  }
+
+  const list = document.createElement("ul");
+  list.className = "assessment-list";
+  rubric.forEach((criterion, index) => {
+    const item = document.createElement("li");
+    const label = document.createElement("label");
+    label.className = "assessment-choice";
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.name = `${question.id}-criterion-${index + 1}`;
+    const text = document.createElement("span");
+    text.textContent = criterion;
+    checkbox.addEventListener("change", () => {
+      const score = list.querySelectorAll("input[type=checkbox]:checked").length;
+      const percent = Math.round((score / rubric.length) * 100);
+      els.assessmentScore.textContent = `Nilai: ${score} dari ${rubric.length} (${percent}%)`;
+    });
+    label.append(checkbox, text);
+    item.append(label);
+    list.append(item);
+  });
+  els.assessmentContent.append(list);
+  els.assessmentScore.textContent = `Nilai: 0 dari ${rubric.length} (0%)`;
+}
+
+function renderAssessment(question) {
+  const category = String(question.kategori_kecakapan || "").toUpperCase();
+  els.assessmentContent.replaceChildren();
+  els.assessmentScore.textContent = "";
+
+  if (category === "I") {
+    const choices = question.pilihan;
+    const keys = ["a", "b", "c"];
+    if (choices && keys.every((key) => Object.prototype.hasOwnProperty.call(choices, key))) {
+      els.assessment.hidden = false;
+      els.assessmentTitle.textContent = "Pilihan jawaban";
+      const fieldset = document.createElement("fieldset");
+      fieldset.className = "assessment-options";
+      const legend = document.createElement("legend");
+      legend.textContent = "Pilih jawaban anak";
+      fieldset.append(legend);
+      const answer = String(question.jawaban || "").trim().toLowerCase();
+      for (const key of keys) {
+        const label = document.createElement("label");
+        label.className = "assessment-choice";
+        const radio = document.createElement("input");
+        radio.type = "radio";
+        radio.name = `${question.id}-answer`;
+        radio.value = key;
+        const letter = document.createElement("span");
+        letter.className = "choice-key";
+        letter.textContent = key;
+        const value = document.createElement("span");
+        value.textContent = String(choices[key]);
+        radio.addEventListener("change", () => {
+          const correct = key === answer;
+          els.assessmentScore.textContent = `Nilai: ${correct ? 1 : 0} dari 1 (${correct ? 100 : 0}%) · ${correct ? "Benar" : "Belum tepat"}${answer ? ` · Kunci: ${answer.toUpperCase()}` : ""}`;
+        });
+        label.append(radio, letter, value);
+        fieldset.append(label);
+      }
+      els.assessmentContent.append(fieldset);
+      els.assessmentScore.textContent = "Pilih jawaban untuk melihat nilai.";
+      return;
+    }
+    renderRubricAssessment(question, true);
+    return;
+  }
+
+  if (category === "II" || category === "III") {
+    renderRubricAssessment(question);
+    return;
+  }
+
+  els.assessment.hidden = true;
+}
+
 function renderQuestion() {
   const question = state.visibleQuestions[state.index];
   if (!question) return clearBank();
@@ -321,14 +417,7 @@ function renderQuestion() {
 
   els.parent.hidden = false;
   els.guide.textContent = question.panduan || "Panduan orang tua belum tersedia.";
-  els.rubric.replaceChildren();
-  const rubric = Array.isArray(question.rubrik) ? question.rubrik : [];
-  for (const line of rubric) {
-    const item = document.createElement("li");
-    item.textContent = line;
-    els.rubric.append(item);
-  }
-  els.rubricDetails.hidden = rubric.length === 0;
+  renderAssessment(question);
 }
 
 els.phase.addEventListener("change", () => updateBankChoices(false));
