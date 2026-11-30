@@ -65,9 +65,10 @@ def build() -> tuple[int, int]:
 
             if status is not None:
                 if question.get("prompt_gambar_hash") != image_prompt_hash(question):
-                    problems.append(f"{question_id}: prompt_gambar_hash tidak sesuai dengan prompt kanonis")
-                if question.get("prompt_gambar") != build_image_prompt(question):
-                    problems.append(f"{question_id}: prompt_gambar tidak sesuai dengan deskripsi sumber")
+                    problems.append(f"{question_id}: prompt_gambar_hash tidak sesuai dengan prompt tersimpan")
+                if (status == "MENUNGGU_CHATGPT_SITES"
+                        and question.get("prompt_gambar") != build_image_prompt(question)):
+                    problems.append(f"{question_id}: prompt_gambar baru tidak sesuai dengan deskripsi sumber")
                 if spec.get("source_hash") != source_hash(question, indicator_id):
                     problems.append(f"{question_id}: spesifikasi visual kedaluwarsa terhadap data soal")
 

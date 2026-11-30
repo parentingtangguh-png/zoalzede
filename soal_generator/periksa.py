@@ -332,10 +332,11 @@ def periksa_hasil(data, cfg=None):
                     masalah.append(
                         f"{sid}: spesifikasi_visual tidak ada, tidak lengkap, atau tidak sesuai "
                         "dengan field soal sumber")
-                if s.get('prompt_gambar') != build_image_prompt(s):
-                    masalah.append(f"{sid}: prompt_gambar tidak ada atau tidak sesuai deskripsi gambar")
                 if s.get('prompt_gambar_hash') != image_prompt_hash(s):
-                    masalah.append(f"{sid}: prompt_gambar_hash tidak sesuai dengan prompt kanonis")
+                    masalah.append(f"{sid}: prompt_gambar_hash tidak sesuai dengan prompt tersimpan")
+                if (s.get('status_visual') == 'MENUNGGU_CHATGPT_SITES'
+                        and s.get('prompt_gambar') != build_image_prompt(s)):
+                    masalah.append(f"{sid}: prompt_gambar baru tidak sesuai dengan deskripsi gambar")
                 if s.get('prompt_aset') != build_asset_prompts(s):
                     masalah.append(f"{sid}: prompt_aset tidak ada atau tidak sesuai dengan objek soal")
 

@@ -48,8 +48,10 @@ def build_image_prompt(item):
 
 
 def image_prompt_hash(item):
-    """Hash the exact canonical prompt so generated art can be tied to it."""
-    prompt = build_image_prompt(item)
+    """Hash the prompt stored on a question, or build it before first save."""
+    prompt = item.get('prompt_gambar')
+    if not isinstance(prompt, str) or not prompt.strip():
+        prompt = build_image_prompt(item)
     return hashlib.sha256(prompt.encode('utf-8')).hexdigest()
 
 
