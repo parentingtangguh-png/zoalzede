@@ -41,6 +41,9 @@ button, select { touch-action: manipulation; }
   padding: 23px 16px 25px;
 }
 
+.menu-button, .filter-close { display: none; }
+.filter-heading-actions { display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
+
 .eyebrow {
   margin: 0 0 7px;
   color: #8ebeb0;
@@ -376,6 +379,70 @@ footer {
 
 @media (max-width: 599px) {
   .side-column { display: none; }
+  .masthead-inner { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+  .masthead-inner > div { min-width: 0; }
+  .menu-button {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 7px;
+    min-height: 42px;
+    margin-top: 4px;
+    padding: 8px 10px;
+    border: 1px solid rgba(255,255,255,.34);
+    border-radius: 10px;
+    background: #14504a;
+    color: #fff;
+    font-size: .82rem;
+    font-weight: 750;
+    cursor: pointer;
+  }
+  .menu-button svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+  .filters {
+    position: fixed;
+    z-index: 1001;
+    inset: 0 auto 0 0;
+    width: min(90vw, 380px);
+    max-height: 100vh;
+    max-height: 100dvh;
+    overflow: auto;
+    margin: 0;
+    padding: 20px 16px max(20px, env(safe-area-inset-bottom));
+    border-radius: 0 18px 18px 0;
+    transform: translateX(-102%);
+    visibility: hidden;
+    transition: transform .2s ease, visibility .2s ease;
+  }
+  body.search-open { overflow: hidden; }
+  body.search-open .filters { transform: translateX(0); visibility: visible; }
+  .search-backdrop:not([hidden]) {
+    display: block;
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: rgba(7, 28, 31, .56);
+  }
+  .filter-heading-actions { gap: 8px; }
+  .filter-close {
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #fff;
+    color: var(--ink);
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  body.search-open .filter-close { display: inline-flex; }
 }
 
 @media (min-width: 600px) {

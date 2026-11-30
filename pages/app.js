@@ -4,6 +4,7 @@ const $ = (id) => document.getElementById(id);
 const state = { manifest: [], activeBank: null, questions: [], visibleQuestions: [], index: 0 };
 
 const els = {
+  searchPanel: $("search-panel"), searchToggle: $("search-toggle"), searchClose: $("search-close"), searchBackdrop: $("search-backdrop"),
   phase: $("phase-filter"), grade: $("grade-filter"), subject: $("subject-filter"), indicator: $("indicator-filter"), search: $("search-filter"),
   count: $("data-count"), footer: $("footer-count"), position: $("position-label"), stage: $("stage-label"),
   progress: $("progress-fill"), prev: $("previous-button"), next: $("next-button"), typeNav: $("type-navigation"),
@@ -29,6 +30,50 @@ function optionsFor(select, values, firstLabel) {
     select.add(new Option(label, value));
   }
   if (values.includes(current)) select.value = current;
+}
+
+const mobileSearchMedia = window.matchMedia("(max-width: 599px)");
+
+function setSearchDrawer(open, restoreFocus = true) {
+  const mobile = mobileSearchMedia.matches;
+  const shouldOpen = mobile && open;
+  document.body.classList.toggle("search-open", shouldOpen);
+  els.searchToggle.setAttribute("aria-expanded", String(shouldOpen));
+  els.searchBackdrop.hidden = !shouldOpen;
+  els.searchPanel.inert = mobile && !shouldOpen;
+
+  if (shouldOpen) {
+    els.searchPanel.setAttribute("aria-hidden", "false");
+    els.searchPanel.setAttribute("role", "dialog");
+    els.searchPanel.setAttribute("aria-modal", "true");
+    els.searchClose.focus();
+  } else if (mobile) {
+    els.searchPanel.setAttribute("aria-hidden", "true");
+    els.searchPanel.removeAttribute("role");
+    els.searchPanel.removeAttribute("aria-modal");
+    if (restoreFocus) els.searchToggle.focus();
+  } else {
+    els.searchPanel.inert = false;
+    els.searchPanel.removeAttribute("aria-hidden");
+    els.searchPanel.removeAttribute("role");
+    els.searchPanel.removeAttribute("aria-modal");
+  }
+}
+
+function trapSearchDrawerFocus(event) {
+  if (event.key !== "Tab" || !document.body.classList.contains("search-open")) return;
+  const focusable = [...els.searchPanel.querySelectorAll("button:not([disabled]), input:not([disabled]), select:not([disabled]), [href], [tabindex]:not([tabindex='-1'])")]
+    .filter((element) => element.getClientRects().length > 0);
+  if (!focusable.length) return;
+  const first = focusable[0];
+  const last = focusable[focusable.length - 1];
+  if (event.shiftKey && document.activeElement === first) {
+    event.preventDefault();
+    last.focus();
+  } else if (!event.shiftKey && document.activeElement === last) {
+    event.preventDefault();
+    first.focus();
+  }
 }
 
 function fillBaseFilters() {
@@ -424,7 +469,19 @@ els.phase.addEventListener("change", () => updateBankChoices(false));
 els.grade.addEventListener("change", () => updateBankChoices(false));
 els.subject.addEventListener("change", () => updateBankChoices(false));
 els.search.addEventListener("input", () => updateBankChoices());
-els.indicator.addEventListener("change", () => loadBank(els.indicator.value));
+els.indicator.addEventListener("change", () => {
+  loadBank(els.indicator.value);
+  setSearchDrawer(false);
+});
+els.searchToggle.addEventListener("click", () => setSearchDrawer(true));
+els.searchClose.addEventListener("click", () => setSearchDrawer(false));
+els.searchBackdrop.addEventListener("click", () => setSearchDrawer(false));
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && document.body.classList.contains("search-open")) setSearchDrawer(false);
+});
+document.addEventListener("keydown", trapSearchDrawerFocus);
+mobileSearchMedia.addEventListener("change", () => setSearchDrawer(false, false));
+setSearchDrawer(false, false);
 els.prev.addEventListener("click", () => { if (state.index > 0) { state.index -= 1; renderQuestion(); } });
 els.next.addEventListener("click", () => { if (state.index < state.visibleQuestions.length - 1) { state.index += 1; renderQuestion(); } });
 els.typeNav.addEventListener("click", (event) => {
