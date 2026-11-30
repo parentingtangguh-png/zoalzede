@@ -27,7 +27,7 @@ import json
 import re
 
 import generator as G
-from visual_spec import build_asset_prompts, build_image_prompt, build_visual_spec, image_prompt_hash
+from visual_spec import build_asset_prompts, build_visual_spec, image_prompt_hash
 
 # Pola id soal diturunkan dari id indikatornya sendiri, bukan dari kode mapel
 # atau fase tertentu, agar berlaku juga untuk mapel dan fase lain.
@@ -328,10 +328,13 @@ def periksa_hasil(data, cfg=None):
                 masalah.append(
                     f"{sid}: spesifikasi_visual tidak ada, tidak lengkap, atau tidak sesuai "
                     "dengan field soal sumber")
-            if s.get('prompt_gambar') != build_image_prompt(s):
-                masalah.append(f"{sid}: prompt_gambar tidak ada atau tidak sesuai deskripsi gambar")
-            if s.get('status_visual') is not None and s.get('prompt_gambar_hash') != image_prompt_hash(s):
-                masalah.append(f"{sid}: prompt_gambar_hash tidak sesuai dengan prompt kanonis")
+            try:
+                prompt_hash = image_prompt_hash(s)
+            except ValueError as exc:
+                masalah.append(f"{sid}: {exc}")
+            else:
+                if s.get('status_visual') is not None and s.get('prompt_gambar_hash') != prompt_hash:
+                    masalah.append(f"{sid}: prompt_gambar_hash tidak sesuai dengan teks prompt tersimpan")
             if s.get('prompt_aset') != build_asset_prompts(s):
                 masalah.append(f"{sid}: prompt_aset tidak ada atau tidak sesuai dengan objek soal")
 
