@@ -22,6 +22,7 @@ Jumlah indikator, status, dan kelengkapan harus dihitung ulang dari `origin/main
 - Bekerja pada SHA sumber yang dibekukan dan membuat branch review serta preview dengan ID soal lengkap.
 - Mengubah hanya `ilustrasi_svg`, `ilustrasi_svg_source_hash`, dan `status_visual` untuk ID yang tercantum.
 - Tidak mengubah konten soal, prompt, deskripsi, atau sumber data. Status awal hasil tetap `PERLU_DITINJAU`.
+- Setelah selesai, memberikan handoff siap-salin untuk Claude berisi batch, branch review, commit hasil, SHA sumber, indikator/ID atau manifest, dan tautan preview. Handoff mengarahkan Claude membaca `CLAUDE.md` dari branch `codex/claude-audit-handoff` pada SHA yang diberikan Codex, lalu mengaudit langsung. Sites tidak mengaku bahwa audit Claude sudah dilakukan.
 
 ### Claude Code — auditor langsung hasil Sites
 
@@ -51,7 +52,7 @@ Jumlah indikator, status, dan kelengkapan harus dihitung ulang dari `origin/main
 2. Codex menyiapkan manifest berisi source SHA, file/indikator, semua ID, jenis soal, status SVG, hash prompt, dan pengecualian.
 3. Verifikasi `prompt_gambar` dan `spesifikasi_visual.source_hash`. Jika `prompt_gambar_hash` kosong atau kedaluwarsa, perbaiki hanya hash turunan dalam commit persiapan terpisah. Jangan mengubah prompt atau isi soal. Bekukan SHA sumber setelah persiapan.
 4. Sebelum membuat handoff, periksa remote review branch. Jika hasil Sites untuk ID batch itu sudah ada, jangan mengirim prompt generasi ulang.
-5. Sites membuat SVG untuk manifest saja pada branch review yang berbasis SHA persiapan.
+5. Sites membuat SVG untuk manifest saja pada branch review yang berbasis SHA persiapan. Prompt Codex wajib meminta Sites mengembalikan handoff siap-salin untuk Claude dengan nilai aktual: branch, commit hasil, SHA sumber, indikator/ID atau manifest, dan preview. Handoff tersebut harus memuat instruksi Claude untuk membaca `CLAUDE.md` dari branch/SHA kontrak terbaru, mengaudit semua ID, menjalankan validasi/build, meninjau preview di browser, dan tidak mengubah batch, meminta generasi ulang, merge, atau menerbitkan.
 6. Claude mengaudit branch Sites secara langsung dan mengirim laporan kepada pengguna. Laporan memuat branch/commit/source SHA, cakupan ID, diff, hash, mutu teknis/semantik, validator/build, preview/browser evidence, pengecualian, dan verdict.
 7. Pengguna meninjau preview. Jangan menganggap lulus teknis sebagai persetujuan visual.
 8. Setelah persetujuan eksplisit, Codex mengintegrasikan batch pada `main` terkini, memastikan hanya field ilustrasi yang diizinkan berubah, menjalankan pemeriksaan, menerbitkan, lalu memverifikasi workflow dan tampilan live di browser pane.
