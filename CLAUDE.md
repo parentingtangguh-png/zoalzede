@@ -20,7 +20,7 @@ Jumlah indikator, status, dan kelengkapan harus dihitung ulang dari `origin/main
 
 - Membuat satu SVG unik per ID dengan menggunakan `prompt_gambar` tersimpan persis; gunakan deskripsi dan spesifikasi untuk mengecek kecocokan.
 - Bekerja pada SHA sumber yang dibekukan dan membuat branch review serta preview dengan ID soal lengkap.
-- Preview review wajib berupa URL HTTPS yang dapat dibuka di browser pane. Jangan membuat atau meminta pengguna membuka preview `file://`. Jika SVG sudah selesai tetapi preview HTTPS belum tersedia, buat pembaruan preview saja dari commit review yang ada; jangan regenerasi SVG atau mengubah soal.
+- Preview review wajib berupa halaman Sites HTTPS yang langsung merender kartu SVG di browser pane. Tautan `chatgpt.com/library?file_id=...`, halaman unduhan, galat login/akses, atau preview `file://` tidak memenuhi syarat. Verifikasi URL persisnya terbuka sebelum melaporkan preview siap. Jika SVG sudah selesai tetapi preview langsung-render belum tersedia, buat pembaruan preview saja dari commit review yang ada; jangan regenerasi SVG atau mengubah soal.
 - Mengubah hanya `ilustrasi_svg`, `ilustrasi_svg_source_hash`, dan `status_visual` untuk ID yang tercantum.
 - Tidak mengubah konten soal, prompt, deskripsi, atau sumber data. Status awal hasil tetap `PERLU_DITINJAU`.
 - Setelah selesai, memberikan handoff siap-salin untuk Claude berisi batch, branch review, commit hasil, SHA sumber, indikator/ID atau manifest, dan tautan preview. Handoff mengarahkan Claude membaca `CLAUDE.md` dari branch `codex/claude-audit-handoff` pada SHA yang diberikan Codex, lalu mengaudit langsung. Sites tidak mengaku bahwa audit Claude sudah dilakukan.
@@ -34,7 +34,7 @@ Jumlah indikator, status, dan kelengkapan harus dihitung ulang dari `origin/main
 - Bandingkan file sumber batch dengan SHA dan `origin/main` terkini. Jika main bergerak, tentukan apakah JSON target berubah. Laporkan ketidakcocokan atau sumber basi secara eksplisit; jangan memperbaiki sendiri.
 - Jalankan `python soal_generator/periksa.py` dan `python soal_generator/build_pages.py` pada checkout kandidat bila lingkungan memungkinkan. Catat perintah dan exit code sebenarnya.
 - Buka preview di browser pane, tinjau contoh tepi dan ID yang bermasalah, lalu kirim laporan langsung kepada pengguna. Bedakan audit teknis dari persetujuan visual.
-- Gunakan URL HTTPS preview dari Sites. Jika URL itu tidak disertakan atau tidak dapat dibuka, tandai tinjauan visual sebagai terhalang dan minta Sites menyediakan preview HTTPS dari aset yang sudah ada. Jangan membuat preview file lokal atau memakai jalur lain untuk membuka `file://`.
+- Buka halaman HTTPS preview Sites yang diberikan dan pastikan kartu SVG tampil di browser pane. Tautan Library atau galat akses tidak dihitung. Jika render langsung gagal, tandai tinjauan visual sebagai terhalang dan minta Sites menyediakan halaman preview langsung dari aset yang sudah ada. Jangan membuat preview file lokal atau memakai jalur lain untuk membuka `file://`.
 - Jangan mengubah JSON/SVG batch yang diaudit, jangan push ke `main`, jangan menyetujui aset atas nama pengguna, dan jangan menerbitkan.
 
 ### Codex — tindak lanjut setelah laporan Claude
