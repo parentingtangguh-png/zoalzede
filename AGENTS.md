@@ -17,6 +17,20 @@
 - Codex mengatur baseline dan handoff, memeriksa refs/diff/hash/kecocokan isi, menindaklanjuti temuan audit sampai tuntas, menguji build sesuai prosedur repo, serta menerbitkan hanya setelah persetujuan eksplisit pengguna.
 - Jangan mulai atau mengubah batch yang sedang dikerjakan Sites. Jangan mengubah JSON atau field ilustrasi untuk ID batch aktif sampai hasil Sites dan audit diserahkan.
 
+## Resume pekerjaan lintas sesi
+
+- Pada awal sesi baru atau saat pengguna meminta melanjutkan batch, baca `AGENTS.md` terbaru dari `main`. Anggap konteks percakapan, salinan lokal, dan nomor/branch/commit yang pernah disebut sebagai petunjuk awal saja; verifikasi semuanya terhadap GitHub saat ini.
+- Jika pengguna menyebut “lanjutkan batch N”, fokus hanya pada batch N. Periksa SHA `main`, seluruh ref relevan untuk batch itu (preflight, review, publikasi), manifest pada ref terbaru, PR/diff, dan status workflow bila ada. Cocokkan baseline sumber, commit preflight, indikator, jumlah soal, serta status branch. Jangan memilih batch terdekat atau memulai batch berikutnya berdasarkan asumsi.
+- Tetapkan tahap dari bukti terbaru dan ikuti peran:
+  1. Preflight dan manifest valid, belum ada branch hasil Sites: berikan prompt dinamis untuk Sites.
+  2. Branch hasil Sites ada tetapi laporan audit Claude belum diterima: laporkan menunggu audit; jangan mengubah batch aktif.
+  3. Laporan audit sudah diterima: periksa refs/diff terkini dan tindak lanjuti temuan.
+  4. Audit lulus tetapi pengguna belum menyetujui preview: tampilkan hasil/preview dan tunggu persetujuan publikasi.
+  5. Persetujuan eksplisit sudah diberikan: publikasikan lalu verifikasi workflow Pages dan tampilan live.
+  6. Batch sudah ada di `main`: verifikasi hasil live sebelum menandainya selesai atau beralih ke pekerjaan berikutnya.
+- Jika refs, manifest, laporan, atau tahap saling bertentangan/tidak cukup untuk menentukan langkah aman, jangan menebak dan jangan mengubah data. Laporkan bukti yang ditemukan (ref, commit, status audit/publikasi) dan ajukan satu pertanyaan terarah hanya tentang hal yang belum dapat dipastikan.
+- Awali dan akhiri pembaruan status dengan tahap batch, bukti refs/commit yang sudah diverifikasi, siapa yang perlu bertindak berikutnya (Sites, Claude, pengguna, atau Codex), serta apakah persetujuan pengguna masih diperlukan. Ini membuat handoff tetap jelas ketika percakapan dilanjutkan di sesi baru.
+
 ## Ukuran batch dan prompt Sites
 
 - Setiap batch berisi tepat lima indikator. Pilih berdasarkan inventaris terbaru dari `main` setelah fetch. Jika kandidat yang memenuhi syarat kurang dari lima, jangan diam-diam mengecilkan batch; laporkan kondisi dan minta arahan.
