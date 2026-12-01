@@ -14,7 +14,7 @@
 - Pengguna menyetujui preview batch sebelum publikasi dan meneruskan laporan audit Claude kepada Codex.
 - ChatGPT Work membuat SVG per soal dari prompt tersimpan, lalu mengembalikan hasil di branch review dan menyediakan preview dengan ID soal lengkap.
 - Claude mengaudit hasil Work secara langsung dan melaporkan temuan.
-- Codex mengatur baseline dan handoff, memeriksa refs/diff/hash/kecocokan isi, menindaklanjuti temuan audit sampai tuntas, menguji build sesuai prosedur repo, serta menerbitkan hanya setelah persetujuan eksplisit pengguna.
+- Codex menerima handoff dari Work dan laporan audit Claude, memeriksa refs/diff/hash/kecocokan isi, menindaklanjuti temuan audit sampai tuntas, menguji build sesuai prosedur repo, serta menerbitkan hanya setelah persetujuan eksplisit pengguna.
 - Jangan mulai atau mengubah batch yang sedang dikerjakan Work. Jangan mengubah JSON atau field ilustrasi untuk ID batch aktif sampai hasil Work dan audit diserahkan.
 
 ## Resume pekerjaan lintas sesi
@@ -22,19 +22,19 @@
 - Pada awal sesi baru atau saat pengguna meminta melanjutkan batch, baca `AGENTS.md` terbaru dari `main`. Anggap konteks percakapan, salinan lokal, dan nomor/branch/commit yang pernah disebut sebagai petunjuk awal saja; verifikasi semuanya terhadap GitHub saat ini.
 - Jika pengguna menyebut “lanjutkan batch N”, fokus hanya pada batch N. Periksa SHA `main`, seluruh ref relevan untuk batch itu (preflight, review, publikasi), manifest pada ref terbaru, PR/diff, dan status workflow bila ada. Cocokkan baseline sumber, commit preflight, indikator, jumlah soal, serta status branch. Jangan memilih batch terdekat atau memulai batch berikutnya berdasarkan asumsi.
 - Tetapkan tahap dari bukti terbaru dan ikuti peran:
-  1. Preflight dan manifest valid, belum ada branch hasil Work: berikan prompt dinamis untuk Work.
+  1. Preflight dan manifest valid, belum ada branch hasil Work: pengguna dapat memulai batch di ChatGPT Work dengan perintah ringkas “Lanjutkan pekerjaan batch N”; Work mencari atau menyiapkan preflight terbaru sendiri. Codex tidak perlu menyusun prompt batch kecuali pengguna memintanya atau Work membutuhkan handoff khusus.
   2. Branch hasil Work ada tetapi laporan audit Claude belum diterima: laporkan menunggu audit; jangan mengubah batch aktif.
   3. Laporan audit sudah diterima: periksa refs/diff terkini dan tindak lanjuti temuan.
   4. Audit lulus tetapi pengguna belum menyetujui preview: tampilkan hasil/preview dan tunggu persetujuan publikasi.
   5. Persetujuan eksplisit sudah diberikan: publikasikan lalu verifikasi workflow Pages dan tampilan live.
-  6. Batch sudah ada di `main`: verifikasi hasil live sebelum menandainya selesai atau beralih ke pekerjaan berikutnya.
+  6. Batch sudah ada di `main`: verifikasi hasil live sebelum menandainya selesai. Setelah itu, tunggu pengguna memulai batch berikutnya di ChatGPT Work; jangan otomatis menyiapkan prompt batch selanjutnya.
 - Jika refs, manifest, laporan, atau tahap saling bertentangan/tidak cukup untuk menentukan langkah aman, jangan menebak dan jangan mengubah data. Laporkan bukti yang ditemukan (ref, commit, status audit/publikasi) dan ajukan satu pertanyaan terarah hanya tentang hal yang belum dapat dipastikan.
 - Awali dan akhiri pembaruan status dengan tahap batch, bukti refs/commit yang sudah diverifikasi, siapa yang perlu bertindak berikutnya (Work, Claude, pengguna, atau Codex), serta apakah persetujuan pengguna masih diperlukan. Ini membuat handoff tetap jelas ketika percakapan dilanjutkan di sesi baru.
 
-## Ukuran batch dan prompt Work
+## Ukuran batch dan handoff Work
 
 - Setiap batch berisi tepat lima indikator. Work memilih indikator yang memenuhi syarat berdasarkan inventaris terbaru dari `main`; jika kandidat valid kurang dari lima, berhenti dan laporkan.
-- Codex menyiapkan prompt pemicu untuk dua batch berbeda sekaligus, masing-masing berisi lima indikator. Persiapan batch kedua tidak menunggu publikasi batch pertama. Prompt pemicu dapat sesingkat “Lanjutkan pekerjaan batch N”; Work wajib menemukan atau menyiapkan preflight terbaru sendiri, bukan mengandalkan SHA, branch, manifest, atau detail yang diingat dari chat lama.
+- ChatGPT Work bertanggung jawab memulai batch. Pengguna cukup memberi perintah “Lanjutkan pekerjaan batch N”; Work memverifikasi refs terbaru dan menjalankan preflight/produksi sesuai petunjuk proyek. Codex tidak otomatis menyiapkan dua prompt pemicu atau memulai batch berikutnya setelah publikasi. Codex menyiapkan handoff khusus hanya atas permintaan pengguna atau jika Work melaporkan hambatan yang memerlukannya.
 - Untuk batch yang diminta, Work memeriksa state terbaru di GitHub: `main`, preflight/manifest terkini, branch review, PR, dan status kerja yang sudah ada. Jika hasil Work untuk batch itu sudah berjalan, lanjutkan branch tersebut tanpa menduplikasi atau mengubah sumber aktif.
 - Jika belum ada preflight valid, Work boleh menjalankan preflight terbatas secara mandiri: fetch `main` terbaru, memilih lima indikator valid, membuat branch persiapan serta manifest lengkap, dan memperbaiki hash turunan yang hilang/salah. Hash hanya boleh dihitung ulang dari teks tersimpan tanpa mengubah isi sumber. Manifest mencatat SHA sumber, lima indikator, semua ID/jenis, status/hash, jumlah yang diharapkan, dan pengecualian.
 - Work wajib memeriksa semantik seluruh soal di lima indikator sebelum SVG: pertanyaan, jawaban/kunci dan penjelasan, data, deskripsi, spesifikasi, serta prompt harus konsisten. Jika ada konflik isi, Work berhenti, menyebut ID dan bukti pertentangan, lalu menunggu sumber kanonis diperbaiki oleh pengguna atau Codex. Work tidak boleh memperbaiki pertanyaan, kunci, data, deskripsi, spesifikasi, atau prompt atas inisiatif sendiri.
@@ -145,3 +145,11 @@ Jangan mengubah status menjadi disetujui, merge, atau menerbitkan. Menunggu pers
 - Deteksi yang dapat diulang: untuk neraca, bandingkan kedua nilai berat dan relasi/posisi lengan dengan kunci serta kata-kata deskripsi; berat sama harus ditampilkan seimbang dan mendatar. Untuk pola pilihan, cocokkan semua opsi a/b/c—urutan, jumlah, dan warna—dengan data serta kunci. Jangan menganggap aturan yang berlaku pada jawaban benar sebagai aturan universal untuk semua pengecoh. Untuk respons terbuka yang menyimpan opsi dalam prompt/deskripsi, periksa pilihan teks itu secara manual karena pemeriksaan otomatis berbasis dict opsi dapat melewatkannya.
 - Pada koreksi sumber Batch 13 (commit `994bbb8dc02131dc42302570c21b0c8581e311b9`), tiga deskripsi neraca diperbaiki menjadi seimbang/mendatar dan 20 deskripsi/prompt pola diperjelas dengan rincian opsi masing-masing. Nilai berat, data pola, dan kunci dipertahankan; spesifikasi visual serta hash turunan diselaraskan. Preflight terkoreksi `094b54b1e78fbd93f4a9656f248e16f775f7dcdb` memuat 200 ID unik, hash prompt/spec cocok, dan belum ada SVG.
 - Jangan menerapkan koreksi otomatis jika angka berat atau kunci bertentangan, opsi tidak cukup untuk mendukung satu jawaban, atau detail pola tidak tersedia. Hentikan preflight dan minta sumber kanonis; jangan meminta Work menafsirkan atau mengarang koreksi.
+
+## Knowledge capture: inisiasi batch milik ChatGPT Work
+
+- Koreksi proses: Codex sempat menganggap perlu membuat dua prompt pemicu untuk batch berikutnya setelah publikasi, padahal petunjuk statis ChatGPT Work sudah memberi otonomi terbatas dan perintah ringkas “Lanjutkan pekerjaan batch N”.
+- Penyebab: aturan handoff masih membebankan pemicu batch ke Codex, meski Work sudah bertanggung jawab memeriksa refs terbaru dan menjalankan preflight terbatas.
+- Deteksi: setelah batch masuk ke `main` dan live sudah diverifikasi, pastikan pengguna memang meminta Codex memulai pekerjaan berikutnya. Jika tidak, batch berikutnya dipicu pengguna di ChatGPT Work.
+- Solusi: pengguna memulai batch di ChatGPT Work dengan “Lanjutkan pekerjaan batch N”; Work memeriksa GitHub dan mengerjakan preflight/produksi menurut petunjuk statis. Codex melanjutkan setelah menerima laporan audit Claude atau permintaan bantuan khusus.
+- Batas: bila Work tidak memiliki akses/kemampuan yang diperlukan atau menemukan konflik sumber yang butuh koreksi kanonis, laporkan hambatan dan tunggu arahan; jangan menebak sumber atau membuat handoff produksi dari ref lama.
