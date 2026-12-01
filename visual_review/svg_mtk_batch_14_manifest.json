@@ -2,9 +2,9 @@
   "batch": "svg-mtk-batch-14",
   "status": "SEMANTIC_REVIEWED_VALIDATION_PENDING",
   "source_main_sha": "fc8d63e7a0777d77b4a107aa9aa9866c7f21c52d",
-  "source_correction_commit": "08a7d751d8efad46b8c6afd2fd2d4d43f54c8274",
+  "source_correction_commit": "6e07b8c6703d388ba13c965372022c90f79311dd",
   "hash_prep_commit": "08a7d751d8efad46b8c6afd2fd2d4d43f54c8274",
-  "preparation_branch": "codex/svg-mtk-batch-14-preflight-v3",
+  "preparation_branch": "codex/svg-mtk-batch-14-preflight-v4",
   "expected_svg_count": 200,
   "indicators": [
     {
@@ -1683,18 +1683,19 @@
       "reason": "Known source conflict documented in AGENTS.md"
     }
   ],
-  "note": "Baseline diperbarui ke main setelah knowledge capture. Semantik sumber telah ditinjau Codex; validator/build masih harus diverifikasi sebelum produksi. Tidak ada SVG.",
+  "note": "Baseline main fc8d63e7a0777d77b4a107aa9aa9866c7f21c52d. Semantik lima indikator telah ditinjau; tiga soal duplikat G.2-KM01 kini memiliki tugas/kunci berbeda yang diturunkan dari posisi row-major pada data 2x2. Prompt gambar dan spesifikasi visual tidak berubah sehingga hash prompt tetap valid. Validator/build pada ref terkoreksi masih harus lulus sebelum produksi. Tidak ada SVG.",
   "source_review": {
     "reviewed_by": "Codex",
     "reviewed_against_main_sha": "fc8d63e7a0777d77b4a107aa9aa9866c7f21c52d",
-    "disposition": "Koreksi semantik Batch 14 dari kandidat lama diterapkan kembali pada baseline main terbaru; jawaban/kunci tidak berubah.",
+    "disposition": "Koreksi semantik Batch 14 diterapkan pada baseline main terbaru; jawaban inti dipertahankan kecuali tiga soal G.2-KM01 yang dibedakan secara konsisten dari posisi bangun pada data 2x2.",
     "findings": [
       "A.3-KM03: prompt_gambar_hash dihitung dari teks prompt tersimpan tanpa perubahan isi sumber.",
       "A.4-KM01: 10 deskripsi/prompt pola dirinci agar kelompok yang tampak cocok dengan urutan pola pada data; empat kelompok ditampilkan tanpa jawaban berikutnya.",
       "A.4-KM02: 9 deskripsi/prompt dirinci; empat kelompok sumber ditampilkan dan posisi kelompok kelima tetap kosong, tanpa membocorkan jawaban.",
       "G.2-KM01: susunan data yang bertentangan dengan deskripsi grid diselaraskan ke 2x2 pada 30 soal. Sembilan pertanyaan terbuka menargetkan posisi; setiap kunci cocok dengan bangun pada posisi tersebut jika urutan daftar dibaca kiri-ke-kanan, baris demi baris.",
-      "G.2-KM02: PYN-02 ditetapkan sebagai segi lima beraturan dengan semua sisi sama; PYN-05 diberi geometri segi delapan tak beraturan yang eksplisit dan konsisten secara matematis. Rubrik diselaraskan; kunci/data inti tidak diubah."
+      "G.2-KM02: PYN-02 ditetapkan sebagai segi lima beraturan dengan semua sisi sama; PYN-05 diberi geometri segi delapan tak beraturan yang eksplisit dan konsisten secara matematis. Rubrik diselaraskan; kunci/data inti tidak diubah.",
+      "G.2-KM01: validator menemukan tiga pasang soal identik. DIA-02 tetap menanyakan kanan-bawah (segitiga); PYN-06 diubah menjadi kanan-atas (persegi panjang); CU-03 menjadi kiri-bawah (lingkaran). PYN-01 diubah menjadi pertanyaan pilihan ganda posisi kiri-bawah (opsi a=segitiga), membedakannya dari CU-02 yang tetap menanyakan bangun yang ada. Data geometri, deskripsi, prompt SVG, dan hash prompt tidak berubah."
     ],
-    "validation": "Menunggu periksa.py dan build_pages.py pada branch baru; belum boleh produksi SVG sebelum keduanya lulus."
+    "validation": "Semantik pertanyaan/kunci untuk tiga pasangan diperiksa dari data susunan row-major 2x2. Menunggu periksa.py dan build_pages.py pada branch v4; belum boleh produksi SVG sebelum keduanya lulus."
   }
 }
