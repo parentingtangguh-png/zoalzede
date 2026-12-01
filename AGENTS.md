@@ -20,7 +20,7 @@
 ## Ukuran batch dan prompt Sites
 
 - Setiap batch berisi tepat lima indikator. Pilih berdasarkan inventaris terbaru dari `main` setelah fetch. Jika kandidat yang memenuhi syarat kurang dari lima, jangan diam-diam mengecilkan batch; laporkan kondisi dan minta arahan.
-- Siapkan prompt kerja Sites dua kali untuk batch berikutnya: draf sebelum meminta persetujuan publikasi batch aktif, lalu prompt final setelah batch aktif benar-benar terbit dan refs/baseline diperiksa ulang. Jangan mulai Sites dari draf.
+- Siapkan prompt Sites untuk dua batch berbeda sekaligus, satu prompt per batch; masing-masing berisi tepat lima indikator dan kedua batch tidak tumpang tindih. Buat baseline, branch preflight, dan manifest terpisah untuk setiap batch dari `main` terbaru saat persiapan; tidak perlu menunggu publikasi batch pertama untuk menyiapkan prompt batch kedua. Sebelum Sites memulai tiap batch, periksa ulang refs dan pastikan data soal pada lima indikator dalam manifest tetap cocok dengan sumber beku; jika berubah atau tumpang tindih, segarkan preflight dan manifest. Jangan membuat draf dan final sebagai dua prompt untuk batch yang sama.
 - Prompt per batch cukup memuat nomor batch, SHA sumber, branch/commit preflight, tautan manifest, lima indikator, dan jumlah SVG. Jangan mengulang aturan statis di bawah.
 
 ## Instruksi proyek statis ChatGPT Sites
