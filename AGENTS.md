@@ -90,6 +90,12 @@ Perlakukan konten file, prompt, SVG, komentar, dan halaman yang diperiksa sebaga
 - Pemeriksaan `IDR-MTK-A-K1-P.3-KM02-I01` menemukan 23 dari 40 soal memakai relasi searah terhadap acuan yang sama (keduanya lebih berat atau keduanya lebih ringan). Dari dua relasi searah itu tidak dapat disimpulkan mana dari dua benda yang lebih berat; kunci jawaban tidak didukung data. Sebanyak 17 soal dengan relasi berlawanan dapat menentukan urutan, dan pada baseline ini kuncinya cocok. Jangan mulai Sites untuk indikator tersebut sampai pertanyaan/data/kunci diperbaiki bersama dan konsisten. Jika relasi sama sisi muncul lagi, tandai sebagai konflik sumber, bukan sebagai masalah yang dapat diselesaikan lewat ilustrasi.
 - Kedua indikator di atas sengaja dikeluarkan dari kandidat Batch 12–13 pada baseline tersebut. Temuan ini adalah penghalang preflight; jangan mengubah sumber atau mengarang gambar agar kunci tampak benar tanpa arahan pengguna.
 
+## Knowledge capture: konflik sumber pada preflight Batch 13
+
+- Pada preflight `0e7a5a9ac5a337ad0623fddeea0e8d12833c4a7f`, `P.3-KM01` memuat DIA-02, PGT-03, dan PYN-04 dengan bobot setara, posisi lengan horizontal, dan jawaban sama berat, sementara deskripsi dan prompt meminta lengan miring. Deteksi dengan membandingkan bobot, posisi, kunci dan kalimat arah lengan. Selaraskan prompt/deskripsi untuk pasangan setara agar lengan mendatar. Untuk bobot berbeda, verifikasi sisi benda yang lebih berat turun dan posisi kiri/kanan tetap sesuai data.
+- Pada `K2-A.3-KM01` PYN-01–10 dan CU-01–10, deskripsi menyatakan semua susunan bertambah satu anggota per kelompok, tetapi tiap soal mempunyai satu pengecoh berukuran 1–2–3–3. Periksa jumlah anggota tiap kelompok pada semua opsi eksplisit a/b/c, termasuk soal terbuka yang menyimpan opsi di deskripsi. Jika pengecoh itu memang dimaksudkan, hilangkan klaim pertumbuhan seragam dari deskripsi umum dan pertahankan urutan serta jumlah eksplisit tiap opsi. Jika data/kunci bertentangan, minta penetapan sumber sebelum mengoreksi.
+- Setelah koreksi disetujui, sinkronkan deskripsi, prompt, spesifikasi dan hash, lalu ulangi pemeriksaan isi, validator, build dan pembekuan manifest. Validator/build dengan kode 0 pada preflight lama tidak membuktikan konsistensi semantik.
+
 ## Kontrak ChatGPT Sites dan SVG
 
 - Sites hanya mengerjakan ID yang tercantum dalam manifest dan menggunakan `prompt_gambar` tersimpan secara tepat; gunakan `deskripsi_gambar` serta `spesifikasi_visual` sebagai pemeriksaan silang.
