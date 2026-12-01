@@ -1,0 +1,33 @@
+name: Validate Batch 14 preflight v4
+
+on:
+  push:
+    branches:
+      - codex/svg-mtk-batch-14-validation-v4
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the exact branch commit
+        uses: actions/checkout@v6
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+      - name: Run both required checks
+        shell: bash
+        run: |
+          set +e
+          python soal_generator/periksa.py
+          validator_code=$?
+          python soal_generator/build_pages.py
+          build_code=$?
+          echo "periksa.py exit code: $validator_code"
+          echo "build_pages.py exit code: $build_code"
+          if [ "$validator_code" -ne 0 ] || [ "$build_code" -ne 0 ]; then
+            exit 1
+          fi
