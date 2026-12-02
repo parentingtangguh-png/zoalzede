@@ -75,6 +75,13 @@ Dalam alur ini, publikasi berarti perubahan soal dan SVG sudah masuk ke `main` d
 4. Jika semua gerbang lulus, ubah status sesuai kontrak repo, buat commit lokal, push ke branch publikasi, gabungkan/deploy tanpa menunggu perintah tambahan.
 5. Verifikasi SHA `main`, workflow Pages, URL live, dan tampilnya contoh batch. Jangan menyatakan selesai sebelum hasil terverifikasi live.
 
+## Kapan branch perlu digabung
+
+- Sebelum mengakhiri pekerjaan repo, pastikan hasil yang diminta memang ditujukan untuk branch aktif. Perubahan `AGENTS.md`/aturan repo yang diminta berlaku ke depan dan batch yang telah lolos gerbang publikasi harus masuk ke `main`; commit atau push ke branch saja belum menyelesaikan tujuan itu.
+- Jika perubahan perlu aktif, push ke branch/PR, periksa diff, konflik, review, dan pemeriksaan wajib, lalu gabungkan melalui PR segera setelah gerbang lulus. Gunakan wewenang publikasi tetap pengguna; jangan meminta perintah merge tambahan untuk pekerjaan yang sudah diotorisasi.
+- Biarkan hasil di branch saja hanya bila pengguna meminta draft/review, perubahan belum lulus audit, atau aturan proteksi/check/review wajib menghalangi merge. Jangan bypass aturan proteksi; jelaskan gerbang spesifik yang masih tertunda.
+- Setelah merge, verifikasi SHA dan keberadaan perubahan di `main`. Untuk batch yang dipublikasikan, lanjutkan verifikasi workflow Pages dan tampilan live sebelum menyatakan selesai.
+
 ## Pelaporan
 
 - Handoff/publikasi merangkum tahap dan langkah berikutnya, SHA sumber/commit, lima indikator dan jumlah ID/SVG, pengecualian, diff/hash, hasil validator/build, audit Claude, preview/live, workflow, serta bukti cek browser. Jangan ulangi detail yang sudah ada di manifest.
