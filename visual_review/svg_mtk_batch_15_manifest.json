@@ -1,6 +1,6 @@
 {
   "batch": 15,
-  "status": "PREFLIGHT_VALIDATION_PENDING",
+  "status": "PREFLIGHT_VALIDATED",
   "source_main_sha": "c8a5120bb4f468d99988322e6f3d0e0d638493bf",
   "source_correction_commit": "dd968d000fc9d0f718b1dc03a5c0f3e5e4267cc8",
   "hash_prep_commit": null,
@@ -1905,25 +1905,26 @@
   },
   "validation": {
     "runner_branch": "codex/svg-mtk-batch-15-source-corrections",
-    "runner_commit": null,
+    "runner_commit": "2d2837b737f1cf3122117d7b4f06f3599dd221f0",
     "periksa_manifest": {
       "command": "python soal_generator/periksa.py --manifest visual_review/svg_mtk_batch_15_manifest.json",
-      "exit_code": null,
-      "result": "belum dijalankan pada manifest terkoreksi"
+      "exit_code": 0,
+      "result": "config: bersih; data: bersih"
     },
     "periksa_global": {
       "command": "python soal_generator/periksa.py",
-      "exit_code": null,
-      "result": "belum dijalankan pada manifest terkoreksi"
+      "exit_code": 0,
+      "result": "config: bersih; data: bersih"
     },
     "build_pages.py": {
       "command": "python soal_generator/build_pages.py",
-      "exit_code": null,
-      "result": "belum dijalankan pada manifest terkoreksi"
+      "exit_code": 0,
+      "result": "87 indikator, 3480 soal, 3480 SVG dalam keseluruhan build"
     },
     "source_blob_verification": {
       "status": "VERIFIED_ON_GITHUB",
-      "branch_head": "082473e2dc720a609249e0e09d902c0844451ed8",
+      "branch_head": "2d2837b737f1cf3122117d7b4f06f3599dd221f0",
+      "method": "Kelima blob diambil melalui GitHub; masing-masing isi byte teksnya identik dengan file path pada commit yang sama.",
       "blobs": {
         "IDR-MTK-A-K2-G.2-KM03-I01": "0557518dc151dd25731674d77b84e57c609c54b2",
         "IDR-MTK-A-K2-G.3-KM01-I01": "3fc655aa76c6503dda012f58e8d9fe05290e9aeb",
