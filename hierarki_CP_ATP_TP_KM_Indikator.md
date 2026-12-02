@@ -3,11 +3,11 @@
 ## Status
 
 - **Cakupan Bank Soal:** Kelas 1–6, Fase A–C. Fase A mencakup MTK, BI, PAI, dan PPKn; Fase B mencakup seluruh mapel Fase A ditambah Bing dan IPAS; Fase C mencakup mapel yang sama dengan Fase B.
-- **Lingkup operasional dokumen ini:** Matematika Fase A, Kelas 1 dan Kelas 2. Dokumen juga memuat bagian referensi ATP Matematika Fase B dan C dari panduan pemerintah; daftar referensi itu bukan TP operasional Bank Soal dan tidak termasuk jumlah kerja saat ini.
-- **Fokus pengerjaan saat ini:** menyelesaikan mapel Matematika Fase A Kelas 1 dan Kelas 2.
+- **Lingkup operasional dokumen ini:** Matematika Fase A Kelas 1–2 dan fondasi Matematika Fase B Kelas 3–4. Fase B telah memiliki peta CP, satu alur ATP fase berisi 19 TP beridentitas internal, dan status **SIAP DITURUNKAN** menjadi KM, indikator, dan soal. Fase C tetap referensi pemerintah.
+- **Fokus pengerjaan saat ini:** menurunkan TP Matematika Fase B menjadi KM, indikator, dan soal. Pekerjaan tersebut belum tercatat selesai hanya karena CP/ATP/TP siap.
 - **Sifat dokumen:** dokumen induk tunggal yang menggabungkan peta ketertelusuran, audit stimulus dan penilaian, spesifikasi gambar, serta keputusan arsitektur dan desain. Dokumen ini mengacu pada rumusan CP resmi; TP dirumuskan untuk kebutuhan pembelajaran, sedangkan KM dan indikator merupakan penguraian internal Bank Soal.
-- **Catatan status:** Peta awal ditetapkan pada 26 November 2026. Revisi rumusan TP dan KM pada 28 November 2026, penyempurnaan redaksi 35 TP, dan penyusunan satu alur ATP Fase A pada 29 November 2026 berstatus **rumusan kerja yang menunggu ratifikasi pihak berwenang** sesuai bagian 4 aturan 8. CP mengacu pada rumusan resmi; kode seperti `CP-MTK-A-1.1` adalah kode internal Bank Soal untuk penelusuran. Pembaruan dan penggabungan dokumen dicatat pada riwayat revisi.
-- **Jumlah kerja:** 35 TP, 85 KM, 87 indikator, dan 3.480 soal (87 indikator × 40 soal). Kategori kecakapan berpikir dicatat pada setiap soal; sebarannya fleksibel dalam setiap kelompok 10 soal dan alokasi tiap nomor tercantum di konfigurasi (lihat bagian 3.6).
+- **Catatan status:** CP Fase A dan B merujuk pada rumusan resmi pemerintah. TP/ATP Fase A yang ada tetap berstatus rumusan kerja menunggu ratifikasi sesuai bagian 4 aturan 8. Atas arahan pengguna tanggal 3 Desember 2026, 19 contoh ATP Fase B dari panduan pemerintah ditetapkan sebagai rumusan kerja TP internal beridentitas dan **SIAP DITURUNKAN**. Status ini adalah keputusan operasional Bank Soal, bukan ratifikasi pemerintah atau klaim bahwa KM, indikator, dan soal Fase B sudah dibuat atau diaudit. Kode CP/ATP/TP internal adalah identitas ketertelusuran Bank Soal.
+- **Jumlah kerja:** 35 TP, 85 KM, 87 indikator, dan 3.480 soal adalah jumlah operasional Fase A. Fase B saat ini memiliki 5 CP, 1 alur ATP fase, dan 19 TP siap diturunkan; jumlah KM, indikator, dan soal Fase B belum ditetapkan. Kategori kecakapan berpikir dicatat pada setiap soal; sebarannya fleksibel dalam setiap kelompok 10 soal dan alokasi tiap nomor tercantum di konfigurasi (lihat bagian 3.6).
 - **Struktur dokumen:** materi dari tiga dokumen yang sebelumnya terpisah kini disatukan ke dalam Lampiran A–C; dokumen ini menjadi satu-satunya dokumen Markdown induk Bank Soal.
 - **Lampiran dalam dokumen ini:**
   - [Lampiran A — Audit Stimulus Soal](#lampiran-a-audit-stimulus-soal) — jenis stimulus per indikator dan metode dasar untuk soal Kategori I/II.
@@ -18,7 +18,7 @@
 
 Bank Soal adalah sistem soal terstruktur untuk siswa SD Kelas 1–6, Fase A–C, pada mata pelajaran yang ditetapkan untuk setiap fase. Fase A mencakup MTK, BI, PAI, dan PPKn; Fase B mencakup mapel Fase A ditambah Bing dan IPAS; Fase C mencakup mapel yang sama dengan Fase B. Bank Soal diorganisasi dengan ketertelusuran **CP → TP → KM → Indikator → Soal**; ATP menyusun TP secara sistematis dan logis dalam satu fase. Setiap indikator menghasilkan 40 soal yang terdiri atas empat jenis soal masing-masing 10 soal. Setiap soal dirancang untuk mengecek kemampuan siswa sesuai fase dan kelas, dengan lintasan: **Diagnostik** (cek kemampuan awal) → **Penguatan atau Pengayaan** (tergantung hasil Diagnostik) → **Cek Ulang** (mengukur hasil setelah lintasan belajar).
 
-**Fokus pengerjaan saat ini adalah menyelesaikan Matematika Fase A Kelas 1 dan Kelas 2.** Isi dan angka pada dokumen ini—termasuk 35 TP, 85 KM, 87 indikator, dan 3.480 soal—merujuk pada lingkup kerja tersebut, bukan keseluruhan cakupan Bank Soal.
+**Status kerja:** struktur Matematika Fase A Kelas 1–2 tetap terdokumentasi dengan 35 TP, 85 KM, 87 indikator, dan 3.480 soal. Fondasi Matematika Fase B Kelas 3–4 kini siap diturunkan menjadi KM, indikator, dan soal; pekerjaan turunan Fase B belum dilakukan di dalam perubahan ini. Fase C masih berupa referensi.
 
 Setiap soal menggunakan tepat satu metode penilaian:
 
@@ -77,7 +77,7 @@ Hubungan yang berlaku:
 
 > Capaian Pembelajaran (CP) merupakan kompetensi pembelajaran yang harus dicapai peserta didik di akhir setiap fase.
 
-CP ditetapkan menurut fase dan mata pelajaran, bukan dibuat sebagai CP berbeda untuk setiap kelas dalam fase yang sama. Untuk konteks jenjang SD, Fase A mencakup Kelas I–II, Fase B Kelas III–IV, dan Fase C Kelas V–VI. Rumusan CP Matematika Fase A yang menjadi acuan dokumen ini mencakup lima elemen berikut. [Sumber resmi: Pengertian Capaian Pembelajaran (CP), Kemendikdasmen](https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52513313951257-Pengertian-Capaian-Pembelajaran-CP)
+CP ditetapkan menurut fase dan mata pelajaran, bukan dibuat sebagai CP berbeda untuk setiap kelas dalam fase yang sama. Untuk konteks jenjang SD, Fase A mencakup Kelas I–II, Fase B Kelas III–IV, dan Fase C Kelas V–VI. CP Matematika Fase A pada tabel berikut tetap menjadi acuan Fase A. CP Fase B dirujuk pada Keputusan Kepala BSKAP Nomor 046/H/KR/2025 dan diringkas pada tabel setelah pemetaan Fase A. [Sumber resmi: Pengertian Capaian Pembelajaran (CP), Kemendikdasmen](https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52513313951257-Pengertian-Capaian-Pembelajaran-CP)
 
 | Kode internal | Elemen CP | Isi/cakupan |
 |---|---|---|
@@ -97,6 +97,30 @@ CP ditetapkan menurut fase dan mata pelajaran, bukan dibuat sebagai CP berbeda u
 | `CP-MTK-A-1.4` | Geometri | `G` | G.1 | G.2, G.3, G.4, G.5, G.6, G.7 |
 | `CP-MTK-A-1.5` | Analisis Data dan Peluang | `D` | — | D.1, D.2, D.3 |
 
+**CP Matematika Fase B (Kelas III–IV).** Rumusan pemerintah berikut diringkas per elemen untuk memudahkan pemetaan internal; rumusan resmi menjadi sumber kanonis.
+
+| Kode internal | Elemen CP | Ringkasan cakupan resmi |
+|---|---|---|
+| `CP-MTK-B-1.1` | Bilangan | Intuisi, representasi, nilai tempat, komposisi/dekomposisi bilangan cacah sampai 10.000; operasi tambah/kurang sampai 1.000 dan kali/bagi sampai 100; kelipatan/faktor; pecahan, desimal, dan persen sesuai batas fase. |
+| `CP-MTK-B-1.2` | Aljabar | Nilai yang belum diketahui pada penjumlahan/pengurangan bilangan cacah sampai 100; pola gambar/objek serta pola bilangan membesar/mengecil yang melibatkan operasi sampai 100. |
+| `CP-MTK-B-1.3` | Pengukuran | Pengukuran panjang/berat dan hubungan satuan baku cm–m serta g–kg; pengukuran/estimasi luas dan volume dengan satuan tidak baku maupun baku. |
+| `CP-MTK-B-1.4` | Geometri | Ciri bentuk datar segiempat, segitiga, dan segi banyak; komposisi/dekomposisi dengan lebih dari satu cara bila memungkinkan. |
+| `CP-MTK-B-1.5` | Analisis Data dan Peluang | Mengurutkan, membandingkan, menyajikan, menganalisis, dan menginterpretasi data pada tabel, diagram gambar, piktogram, dan diagram batang berskala satu satuan. |
+
+Ringkasan tersebut diturunkan dari Lampiran II, bagian Matematika, Fase B pada [Keputusan Kepala BSKAP Nomor 046/H/KR/2025](https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf). Kode `CP-MTK-B-1.x` adalah kode internal untuk ketertelusuran, bukan kode pemerintah.
+
+Pemetaan CP Fase B ke TP internal siap diturunkan:
+
+| CP internal | ID TP internal | Penempatan |
+|---|---|---|
+| `CP-MTK-B-1.1` Bilangan | `TP-MTK-B-K3-B.1`–`B.6`; `TP-MTK-B-K4-B.7`–`B.10` | Kelas III: bilangan cacah, operasi, kelipatan/faktor, uang; Kelas IV: pecahan dan desimal. |
+| `CP-MTK-B-1.2` Aljabar | `TP-MTK-B-K3-A.1`–`A.2` | Kelas III: nilai belum diketahui dan pola. |
+| `CP-MTK-B-1.3` Pengukuran | `TP-MTK-B-K4-P.1`–`P.3` | Kelas IV: pengukuran panjang/berat, hubungan satuan, luas/volume. |
+| `CP-MTK-B-1.4` Geometri | `TP-MTK-B-K4-G.1`–`G.2` | Kelas IV: ciri, komposisi, dan dekomposisi bangun datar. |
+| `CP-MTK-B-1.5` Analisis Data dan Peluang | `TP-MTK-B-K4-D.1`–`D.2` | Kelas IV: penyajian, analisis, dan interpretasi data. |
+
+Rentang kode pada tabel hanya merangkum kode yang berurutan di dalam kelompok tersebut; daftar identitas lengkap dan rumusan tiap TP ada pada tabel bagian 3.3.1.
+
 **Catatan pemetaan yang masih perlu diverifikasi terhadap rumusan CP resmi:**
 
 1. **Penempatan `B.7` tetap di Fase A Kelas I.** Huruf `B` pada kode internal berarti elemen Bilangan, bukan Fase B. Panduan Mata Pelajaran Matematika 2025 memuat B.7 dalam contoh ATP Fase A Kelas I, sedangkan CP Fase A sendiri tidak merinci pencarian bilangan yang belum diketahui. TP internal ini dibatasi pada representasi soal cerita sederhana tentang penjumlahan dengan hasil sampai 20 atau pengurangan dengan bilangan awal sampai 20 menjadi kalimat matematika yang memuat tepat satu bilangan belum diketahui, lalu menentukan nilainya. Batas tersebut membedakannya dari B.6 (menyelesaikan soal cerita dengan informasi kuantitas tersedia) dan A.1 (memahami makna tanda `=`). Pencarian nilai yang belum diketahui juga muncul pada fase berikutnya dengan operasi dan lingkup bilangan yang lebih luas. [Panduan Mata Pelajaran Matematika 2025](https://repositori.kemendikdasmen.go.id/33608/).
@@ -113,7 +137,7 @@ CP ditetapkan menurut fase dan mata pelajaran, bukan dibuat sebagai CP berbeda u
 
 Pedoman Kemendikdasmen menyatakan ATP perlu menuntaskan satu fase; TP yang telah dirumuskan disusun menjadi satu alur yang sistematis dan logis dari awal hingga akhir fase. Karena itu ATP mencakup satu mata pelajaran dalam satu fase, bukan hanya satu kelas. [Sumber resmi: Perumusan Tujuan Pembelajaran (TP) dan Penyusunan Alur Tujuan Pembelajaran (ATP), Kemendikdasmen](https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52513306767897-Perumusan-Tujuan-Pembelajaran-TP-dan-Penyusunan-Alur-Tujuan-Pembelajaran-ATP)
 
-Untuk kebutuhan kerja saat ini, satu alur ATP Matematika Fase A memuat 35 TP: 14 TP yang dialokasikan ke Kelas 1, lalu 21 TP yang dialokasikan ke Kelas 2. Urutan fase ditampilkan berkesinambungan pada satu tabel; penanda kelas menunjukkan kapan TP direncanakan untuk dipelajari, bukan cabang atau ATP fase yang berdiri sendiri. Susunan ini merupakan rumusan kerja dan perlu ditelaah secara kolaboratif oleh pendidik Kelas 1 dan Kelas 2 sebelum ratifikasi. ID ATP internal yang sudah ada (`ATP-MTK-A-K1` dan `ATP-MTK-A-K2`) dipertahankan sebagai penanda pengelompokan dan penempatan kelas. ID TP, KM, indikator, dan soal tidak digabung atau diubah. Referensi ATP Fase B dan C dari Panduan Mata Pelajaran Matematika 2025 dicantumkan pada bagian 3.3.1; keduanya adalah contoh resmi pemerintah yang dibagi menurut kelas dalam satu fase dan tidak termasuk TP/KM/indikator/soal operasional Bank Soal saat ini. Urutan kode TP tidak harus naik secara numerik.
+Untuk kebutuhan kerja saat ini, satu alur ATP Matematika Fase A memuat 35 TP: 14 TP yang dialokasikan ke Kelas 1, lalu 21 TP yang dialokasikan ke Kelas 2. Satu alur ATP Matematika Fase B memuat 19 TP: 8 TP yang dialokasikan ke Kelas III dan 11 TP ke Kelas IV. Pada kedua fase, urutan ATP mencakup satu fase; penanda kelas menunjukkan penempatan TP, bukan ATP fase yang berdiri sendiri. ID ATP internal berpenanda kelas dipertahankan sebagai penanda pengelompokan dan penempatan. Rumusan Fase A merupakan rumusan kerja yang masih mengikuti ketentuan ratifikasi pada aturan 8; fondasi CP, ATP, dan TP Fase B telah ditetapkan **SIAP DITURUNKAN** menjadi KM, indikator, dan soal. Kesiapan itu membekukan identitas dan cakupan sumber untuk pekerjaan turunan, bukan menyatakan hasil turunannya sudah dibuat atau diaudit. Fase C tetap dicantumkan sebagai referensi pemerintah. Urutan kode TP tidak harus naik secara numerik.
 
 Format identitas internal ATP:
 
@@ -197,33 +221,63 @@ Tabel berikut menyajikan **satu alur ATP Matematika Fase A** dari awal hingga ak
 | 34 | 2 | `ATP-MTK-A-K2` | `D.2` | Murid dapat menyortir dan mengelompokkan data dari kumpulan benda yang disajikan secara acak menjadi paling banyak empat kategori berdasarkan atribut atau kriteria yang relevan. |
 | 35 | 2 | `ATP-MTK-A-K2` | `D.3` | Murid dapat menyajikan data banyak benda dalam bentuk turus dan piktogram untuk paling banyak empat kategori dengan mempertahankan kesesuaian antara kategori dan jumlah benda. |
 
-#### 3.3.1 Referensi ATP Matematika Fase B dan C dari pemerintah
+#### 3.3.1 ATP/TP Matematika Fase B siap diturunkan dan referensi Fase C
 
-Daftar berikut disalin **verbatim** dari bagian “Contoh Rumusan ATP dari CP Matematika Fase B” (hlm. 257–258) dan “Contoh Rumusan ATP dari CP Matematika Fase C” (hlm. 258–260) dalam *Panduan Mata Pelajaran Matematika Fase A–F dan Fase F Tingkat Lanjut* terbitan Pusat Kurikulum dan Pembelajaran, BSKAP, 2025. Penomoran dan kode pada kolom pertama adalah nomor/kode **sumber**; bukan ID TP internal Bank Soal. Penanda “Kelas III/IV/V/VI” mengikuti pembagian dalam contoh sumber. Daftar ini adalah contoh ATP pemerintah yang dapat diadaptasi, bukan ketentuan bahwa setiap sekolah wajib memakai redaksi atau urutan ini. Daftar ini tidak menambah jumlah TP, KM, indikator, atau soal operasional yang tercatat pada status dokumen.
+Sembilan belas baris Fase B berikut menjadi rumusan kerja TP internal dengan identitas dan pemetaan CP Bank Soal. Rumusan contoh pemerintah, nomor sumber, serta pembagian kelas dipertahankan untuk ketertelusuran. Atas arahan pengguna tanggal 3 Desember 2026, kelima CP, satu alur ATP, dan 19 TP Fase B ditetapkan **SIAP DITURUNKAN** menjadi KM, indikator, dan soal. Ini adalah status operasional Bank Soal, bukan pengesahan pemerintah atau klaim bahwa materi turunannya telah dibuat, diverifikasi, atau dipublikasikan. Fase C pada bagian ini tetap berupa referensi contoh pemerintah dan belum ditetapkan siap diturunkan. Referensi bersumber dari *Panduan Mata Pelajaran Matematika Fase A–F dan Fase F Tingkat Lanjut* terbitan Pusat Kurikulum dan Pembelajaran, BSKAP, 2025, halaman cetak 257–260. Contoh pemerintah dapat diadaptasi dan bukan ketentuan bahwa setiap sekolah wajib memakai redaksi atau urutan ini.
 
-**ATP Fase B**
+**ATP Fase B — satu alur fase, siap diturunkan menjadi KM/indikator/soal**
 
-| No. sumber | Kelas dalam contoh | Rumusan ATP (verbatim) |
-|---:|---|---|
-| 1 | III | Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 10.000. |
-| 2 | III | Membaca, menulis, menentukan nilai tempat, membandingkan, mengurutkan, menggunakan nilai tempat, melakukan komposisi dan dekomposisi bilangan cacah sampai 10.000. |
-| 3 | III | Melakukan operasi penjumlahan dan pengurangan bilangan cacah sampai 1.000. |
-| 4 | III | Mengisi nilai yang belum diketahui dalam sebuah kalimat matematika yang berkaitan dengan penjumlahan dan pengurangan pada bilangan cacah sampai 100. |
-| 5 | III | Mengidentifikasi, meniru, dan mengembangkan pola gambar atau objek sederhana dan pola bilangan membesar dan mengecil yang melibatkan penjumlahan dan pengurangan pada bilangan cacah sampai 100. |
-| 6 | III | Melakukan operasi perkalian dan pembagian bilangan cacah sampai 100 menggunakan benda-benda konkret, gambar dan simbol matematika. |
-| 7 | III | Menyelesaikan masalah berkaitan dengan kelipatan dan faktor. |
-| 8 | III | Menyelesaikan masalah berkaitan dengan uang menggunakan ribuan sebagai satuan. |
-| 9 | IV | Mengenali pecahan senilai menggunakan gambar dan simbol matematika. |
-| 10 | IV | Membandingkan dan mengurutkan antar-pecahan dengan pembilang satu dan antar-pecahan dengan penyebut yang sama. |
-| 11 | IV | Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal. |
-| 12 | IV | Menyatakan pecahan desimal persepuluhan dan perseratusan, serta menghubungkan pecahan desimal perseratusan dengan konsep persen. |
-| 13 | IV | Mendeskripsikan ciri berbagai bentuk bangun datar (segiempat, segitiga, segi banyak). |
-| 14 | IV | Menyusun (komposisi) dan menguraikan (dekomposisi) berbagai bangun datar (segiempat, segitiga, segi banyak). |
-| 15 | IV | Mengukur panjang dan berat benda menggunakan satuan baku. |
-| 16 | IV | Menentukan hubungan antar-satuan baku panjang (cm, m). |
-| 17 | IV | Mengukur dan mengestimasi luas dan volume menggunakan satuan tidak baku dan satuan baku berupa bilangan cacah. |
-| 18 | IV | Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan). |
-| 19 | IV | Menganalisis dan menginterpretasi data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan). |
+Sembilan belas contoh pemerintah berikut menjadi basis 19 TP internal. Nomor sumber dan rumusan contoh dipertahankan verbatim; identitas internal dan pemetaan CP ditambahkan untuk menjamin ketertelusuran. Kode `B/A/P/G/D` pada ID TP menyatakan elemen Bilangan/Aljabar/Pengukuran/Geometri/Analisis Data dan Peluang, bukan fase.
+
+| No. sumber | Kelas | ID ATP internal | ID TP internal | CP induk | Contoh ATP pemerintah (verbatim; basis TP) |
+|---:|---:|---|---|---|---|
+| 1 | III | `ATP-MTK-B-K3` | `TP-MTK-B-K3-B.1` | `CP-MTK-B-1.1` | Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 10.000. |
+| 2 | III | `ATP-MTK-B-K3` | `TP-MTK-B-K3-B.2` | `CP-MTK-B-1.1` | Membaca, menulis, menentukan nilai tempat, membandingkan, mengurutkan, menggunakan nilai tempat, melakukan komposisi dan dekomposisi bilangan cacah sampai 10.000. |
+| 3 | III | `ATP-MTK-B-K3` | `TP-MTK-B-K3-B.3` | `CP-MTK-B-1.1` | Melakukan operasi penjumlahan dan pengurangan bilangan cacah sampai 1.000. |
+| 4 | III | `ATP-MTK-B-K3` | `TP-MTK-B-K3-A.1` | `CP-MTK-B-1.2` | Mengisi nilai yang belum diketahui dalam sebuah kalimat matematika yang berkaitan dengan penjumlahan dan pengurangan pada bilangan cacah sampai 100. |
+| 5 | III | `ATP-MTK-B-K3` | `TP-MTK-B-K3-A.2` | `CP-MTK-B-1.2` | Mengidentifikasi, meniru, dan mengembangkan pola gambar atau objek sederhana dan pola bilangan membesar dan mengecil yang melibatkan penjumlahan dan pengurangan pada bilangan cacah sampai 100. |
+| 6 | III | `ATP-MTK-B-K3` | `TP-MTK-B-K3-B.4` | `CP-MTK-B-1.1` | Melakukan operasi perkalian dan pembagian bilangan cacah sampai 100 menggunakan benda-benda konkret, gambar dan simbol matematika. |
+| 7 | III | `ATP-MTK-B-K3` | `TP-MTK-B-K3-B.5` | `CP-MTK-B-1.1` | Menyelesaikan masalah berkaitan dengan kelipatan dan faktor. |
+| 8 | III | `ATP-MTK-B-K3` | `TP-MTK-B-K3-B.6` | `CP-MTK-B-1.1` | Menyelesaikan masalah berkaitan dengan uang menggunakan ribuan sebagai satuan. |
+| 9 | IV | `ATP-MTK-B-K4` | `TP-MTK-B-K4-B.7` | `CP-MTK-B-1.1` | Mengenali pecahan senilai menggunakan gambar dan simbol matematika. |
+| 10 | IV | `ATP-MTK-B-K4` | `TP-MTK-B-K4-B.8` | `CP-MTK-B-1.1` | Membandingkan dan mengurutkan antar-pecahan dengan pembilang satu dan antar-pecahan dengan penyebut yang sama. |
+| 11 | IV | `ATP-MTK-B-K4` | `TP-MTK-B-K4-B.9` | `CP-MTK-B-1.1` | Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan desimal. |
+| 12 | IV | `ATP-MTK-B-K4` | `TP-MTK-B-K4-B.10` | `CP-MTK-B-1.1` | Menyatakan pecahan desimal persepuluhan dan perseratusan, serta menghubungkan pecahan desimal perseratusan dengan konsep persen. |
+| 13 | IV | `ATP-MTK-B-K4` | `TP-MTK-B-K4-G.1` | `CP-MTK-B-1.4` | Mendeskripsikan ciri berbagai bentuk bangun datar (segiempat, segitiga, segi banyak). |
+| 14 | IV | `ATP-MTK-B-K4` | `TP-MTK-B-K4-G.2` | `CP-MTK-B-1.4` | Menyusun (komposisi) dan menguraikan (dekomposisi) berbagai bangun datar (segiempat, segitiga, segi banyak). |
+| 15 | IV | `ATP-MTK-B-K4` | `TP-MTK-B-K4-P.1` | `CP-MTK-B-1.3` | Mengukur panjang dan berat benda menggunakan satuan baku. |
+| 16 | IV | `ATP-MTK-B-K4` | `TP-MTK-B-K4-P.2` | `CP-MTK-B-1.3` | Menentukan hubungan antar-satuan baku panjang (cm, m). |
+| 17 | IV | `ATP-MTK-B-K4` | `TP-MTK-B-K4-P.3` | `CP-MTK-B-1.3` | Mengukur dan mengestimasi luas dan volume menggunakan satuan tidak baku dan satuan baku berupa bilangan cacah. |
+| 18 | IV | `ATP-MTK-B-K4` | `TP-MTK-B-K4-D.1` | `CP-MTK-B-1.5` | Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan). |
+| 19 | IV | `ATP-MTK-B-K4` | `TP-MTK-B-K4-D.2` | `CP-MTK-B-1.5` | Menganalisis dan menginterpretasi data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan). |
+
+**Rumusan TP internal Fase B yang siap diturunkan:**
+
+| ID TP internal | Rumusan TP internal |
+|---|---|
+| `TP-MTK-B-K3-B.1` | Murid dapat menunjukkan pemahaman dan intuisi bilangan cacah sampai 10.000 melalui representasi dan penalaran tentang banyaknya bilangan. |
+| `TP-MTK-B-K3-B.2` | Murid dapat membaca dan menulis bilangan cacah sampai 10.000, menentukan nilai tempat, membandingkan dan mengurutkan bilangan, serta menyusun dan menguraikannya berdasarkan nilai tempat. |
+| `TP-MTK-B-K3-B.3` | Murid dapat menyelesaikan penjumlahan dan pengurangan bilangan cacah dengan bilangan dan hasil dalam batas sampai 1.000. |
+| `TP-MTK-B-K3-A.1` | Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan atau pengurangan bilangan cacah sampai 100. |
+| `TP-MTK-B-K3-A.2` | Murid dapat mengidentifikasi, meniru, dan mengembangkan pola gambar/objek serta pola bilangan membesar atau mengecil yang melibatkan penjumlahan atau pengurangan bilangan cacah sampai 100. |
+| `TP-MTK-B-K3-B.4` | Murid dapat menyelesaikan perkalian dan pembagian bilangan cacah sampai 100 serta mengenali representasinya melalui gambar dan simbol matematika. |
+| `TP-MTK-B-K3-B.5` | Murid dapat menyelesaikan masalah sederhana yang melibatkan kelipatan atau faktor bilangan. |
+| `TP-MTK-B-K3-B.6` | Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan. |
+| `TP-MTK-B-K4-B.7` | Murid dapat mengenali dan menunjukkan pecahan senilai melalui gambar dan simbol matematika. |
+| `TP-MTK-B-K4-B.8` | Murid dapat membandingkan dan mengurutkan pecahan berpembilang satu serta pecahan berpenyebut sama. |
+| `TP-MTK-B-K4-B.9` | Murid dapat menunjukkan intuisi terhadap bilangan desimal melalui representasi dan penalaran nilai bilangan. |
+| `TP-MTK-B-K4-B.10` | Murid dapat menyatakan pecahan desimal persepuluhan dan perseratusan serta menghubungkan perseratusan dengan persen. |
+| `TP-MTK-B-K4-G.1` | Murid dapat mendeskripsikan ciri segitiga, segiempat, dan segi banyak berdasarkan representasi bentuk datar. |
+| `TP-MTK-B-K4-G.2` | Murid dapat menyusun dan menguraikan segitiga, segiempat, serta segi banyak menjadi bentuk datar lain melalui representasi visual. |
+| `TP-MTK-B-K4-P.1` | Murid dapat membaca dan menentukan hasil pengukuran panjang atau berat benda menggunakan satuan baku yang sesuai. |
+| `TP-MTK-B-K4-P.2` | Murid dapat menentukan hubungan dan melakukan konversi sederhana antara satuan panjang cm dan m serta satuan berat g dan kg. |
+| `TP-MTK-B-K4-P.3` | Murid dapat mengukur dan mengestimasi luas serta volume menggunakan satuan tidak baku dan satuan baku berupa bilangan cacah. |
+| `TP-MTK-B-K4-D.1` | Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan. |
+| `TP-MTK-B-K4-D.2` | Murid dapat menganalisis dan menginterpretasi data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan. |
+
+**Cakupan dan kesiapan turunan:** seluruh lima elemen CP Fase B memiliki sedikitnya satu TP induk. TP `TP-MTK-B-K4-P.2` diperluas dari contoh ATP sumber agar juga mencakup hubungan satuan berat baku g–kg, karena hal itu diminta eksplisit oleh CP Fase B; contoh sumber nomor 16 di tabel tetap ditampilkan tanpa perubahan. Untuk soal Bank Soal, benda konkret pada contoh sumber harus direpresentasikan melalui gambar atau teks dan tidak boleh mensyaratkan alat/benda fisik.
+
+**Status:** atas arahan pengguna 3 Desember 2026, 5 CP, 1 alur ATP fase, dan 19 TP internal di atas berstatus **SIAP DITURUNKAN** menjadi KM, indikator, dan soal. Status ini membekukan identitas serta cakupan sumber untuk tahap turunan; status tersebut tidak menyatakan KM/indikator/soal telah dibuat, diverifikasi, atau dipublikasikan. Sebelum membuat soal, pemetaan turunan harus tetap memeriksa batas kelas III/IV, ketercakupan setiap CP, serta ketentuan stimulus teks/gambar.
 
 **ATP Fase C**
 
@@ -1307,6 +1361,10 @@ Enam label jenis stimulus pada [Lampiran A — Audit Stimulus Soal](#lampiran-a-
 Lampiran ini mencatat keputusan yang telah disepakati beserta alasannya. Jika ada keputusan yang diubah, catat keputusan baru sebagai entri pada Lampiran C dengan tanggal dan alasan perubahan — jangan hapus keputusan lama, cukup tandai sebagai "direvisi". Ini penting agar tim pengembangan memahami mengapa suatu pendekatan dipilih dan apa konsekuensinya jika diubah.
 
 ## 7. Riwayat revisi
+
+### 3 Desember 2026 — fondasi Matematika Fase B ditetapkan siap diturunkan
+
+Bagian status dokumen diperbarui untuk membedakan cakupan operasional Fase A, fondasi Fase B yang siap diturunkan, dan referensi Fase C. CP Fase B diberi identitas internal dan ringkasan pemetaan ke lima elemen; 19 contoh ATP pemerintah pada bagian 3.3.1 diberi identitas TP internal, ATP penempatan kelas, dan tautan ke CP induk. Satu alur Fase B memuat 8 TP Kelas III dan 11 TP Kelas IV. Atas arahan pengguna, CP/ATP/TP tersebut berstatus **SIAP DITURUNKAN** menjadi KM, indikator, dan soal. KM, indikator, dan soal Fase B belum dibuat dalam revisi ini; sumber pemerintah dan redaksi 19 contoh ATP dipertahankan agar setiap turunan dapat ditelusuri. Fase C tetap referensi.
 
 ### 28 November 2026 — hasil audit ketertelusuran CP → ATP → TP → KM → Indikator
 
