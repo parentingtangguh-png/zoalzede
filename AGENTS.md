@@ -9,6 +9,12 @@
 - Gunakan bahasa Indonesia untuk pembaruan dan laporan kepada pengguna. Sampaikan tahap batch dan langkah berikutnya secara jelas; bedakan fakta yang sudah diverifikasi dari klaim laporan pihak lain.
 - Baca panduan ini sebelum bekerja. Jangan mengandalkan ingatan, angka inventaris lama, nama branch, commit, workflow, atau URL preview tanpa memeriksa kondisi terbaru.
 
+## Perintah awal sesi baru
+
+- Untuk melanjutkan rencana saat ini, pengguna cukup mengatakan: **“Lanjutkan pekerjaan Matematika Fase B dan C dari status repo terbaru.”** Jika batch tertentu sudah diketahui, pengguna boleh menambahkan nomor batch.
+- Setelah menerima perintah itu, baca `AGENTS.md` terbaru dari `main`, periksa GitHub dan status lokal (branch, PR, manifest, audit, workflow), lalu lanjutkan dari tahap nyata yang ditemukan. Jangan meminta pengguna mengulang konteks yang sudah tercatat atau membuat ulang pekerjaan yang sudah ada.
+- Jika target tidak dapat ditentukan atau bukti saling bertentangan, laporkan bukti dan ajukan satu pertanyaan spesifik. Jika tidak ada blocker, lanjutkan ke langkah berikutnya yang diizinkan oleh gerbang kerja dan wewenang publikasi yang berlaku.
+
 ## Peran
 
 - Pengguna meneruskan laporan audit Claude kepada Codex. Arahan tetap pengguna adalah publikasi berarti hasil live; setelah audit dan pemeriksaan wajib lulus, Codex menerbitkan tanpa menunggu perintah publikasi tambahan.
