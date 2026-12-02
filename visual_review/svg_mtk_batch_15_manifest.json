@@ -1,6 +1,6 @@
 {
   "batch": 15,
-  "status": "SOURCE_CORRECTED_VALIDATION_PENDING",
+  "status": "PREFLIGHT_VALIDATED",
   "source_main_sha": "c8a5120bb4f468d99988322e6f3d0e0d638493bf",
   "source_correction_commit": "de8be4426ea8b2b66a2e6f7b707a67a4936a1e50",
   "hash_prep_commit": "de8be4426ea8b2b66a2e6f7b707a67a4936a1e50",
@@ -1903,7 +1903,8 @@
       "Audit ulang setelah laporan ChatGPT Work: empat item G.3-KM01 diperiksa ulang bersama data, kunci/opsi, panduan, susunan, geometri batas luar, dan kebocoran stem. Konstruksi lama DIA-03 dan PGT-09 tidak dipertahankan; detail geometri baru menyatakan sisi yang disatukan, sisi luar yang segaris (jika ada), dan jumlah sisi batas.",
       "Audit ulang setelah koreksi: seluruh 200 ID dari lima file dicocokkan kembali dengan manifest; seluruh prompt cocok dengan SHA-256 teks tersimpan dan builder kanonis, seluruh spesifikasi cocok dengan helper source_hash, jumlah per jenis 10 DIA/10 PGT/10 PYN/10 CU, dan tidak ada SVG/status visual pada kandidat. Pada G.3-KM01, 196 rekaman tidak berubah dari audit semantik sebelumnya; empat rekaman DIA-03, PGT-09, PGT-08, PYN-09 diperiksa ulang manual terhadap konstruksi geometri, batas luar, kunci/opsi, metode respons, dan kebocoran stem.",
       "PYN-09 diperjelas lagi agar stem menjelaskan secara cukup menentukan posisi empat keping tanpa menyebutkan nama bentuk hasil; source_hash spesifikasi diperbarui.",
-      "Geometri PGT-09 kini juga mencatat sudut 180 derajat secara eksplisit pada titik kolinear di sisi lurus batas luar; spesifikasi visual kanonis dihitung ulang."
+      "Geometri PGT-09 kini juga mencatat sudut 180 derajat secara eksplisit pada titik kolinear di sisi lurus batas luar; spesifikasi visual kanonis dihitung ulang.",
+      "PYN-09 question additionally specifies the four-piece orientation and straight base alignment without naming the resulting shape, so the requested outer-side count is determined by the stimulus description."
     ]
   },
   "corrections_summary": {
@@ -1913,24 +1914,33 @@
   },
   "validation": {
     "runner_branch": "codex/svg-mtk-batch-15-source-corrections",
-    "runner_commit": null,
+    "runner_commit": "46e1a16b55febe806a1fa8d63fec8dfb514bbd28",
     "periksa_manifest": {
       "command": "python soal_generator/periksa.py --manifest visual_review/svg_mtk_batch_15_manifest.json",
-      "exit_code": null,
-      "result": "Menunggu eksekusi ulang setelah koreksi sumber"
+      "exit_code": 0,
+      "result": "config: bersih; data: bersih"
     },
     "periksa_global": {
       "command": "python soal_generator/periksa.py",
-      "exit_code": null,
-      "result": "Menunggu eksekusi ulang setelah koreksi sumber"
+      "exit_code": 0,
+      "result": "config: bersih; data: bersih"
     },
     "build_pages.py": {
       "command": "python soal_generator/build_pages.py",
-      "exit_code": null,
-      "result": "Menunggu eksekusi ulang setelah koreksi sumber"
+      "exit_code": 0,
+      "result": "GitHub Pages output dibuat: 87 indikator, 3480 soal, 3480 SVG."
     },
     "source_blob_verification": {
-      "status": "PENDING_AFTER_SOURCE_CORRECTION"
+      "status": "VERIFIED_ON_GITHUB",
+      "branch_head": "46e1a16b55febe806a1fa8d63fec8dfb514bbd28",
+      "method": "Kelima file sumber diambil melalui GitHub pada ref yang diuji; SHA blob API cocok dengan source_blob_sha pada manifest dan setiap path dapat diakses.",
+      "blobs": {
+        "IDR-MTK-A-K2-G.2-KM03-I01": "0557518dc151dd25731674d77b84e57c609c54b2",
+        "IDR-MTK-A-K2-G.3-KM01-I01": "b3d97830f3b4218f8f6be6451d7908ee6902eb38",
+        "IDR-MTK-A-K2-G.3-KM02-I01": "ab59bff4c432cd3d74572e85a7155e678417f49e",
+        "IDR-MTK-A-K2-G.4-KM01-I01": "c1919fd96667a4f11ee91b47a159b4cdca407c23",
+        "IDR-MTK-A-K2-G.4-KM02-I01": "2582c859c9852d6bf815058bd791d7ec25c30484"
+      }
     }
   }
 }
