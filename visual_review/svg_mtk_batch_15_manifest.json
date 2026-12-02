@@ -414,8 +414,8 @@
         {
           "id": "SOA-MTK-A-K2-G.3-KM01-I01-DIA-03",
           "jenis": "DIA",
-          "prompt_gambar_hash": "e04d2ef6888aa1bc3ae7df874bfc307ef984b31ea2f65d67809ce3dfaeafae78",
-          "spesifikasi_visual_source_hash": "a3f1adefcd292ca87a39863ec078e6d1c32129421b49cb4f15ed86be1e05169e",
+          "prompt_gambar_hash": "c148f28d439b9a1b67e0519b80d900f35e1168903a79be5dd3762cae7b6fd120",
+          "spesifikasi_visual_source_hash": "bf5e2972254a9b1147236a83c99f7055344bcc7b820d9bebae9077f4ba541042",
           "existing_ilustrasi_svg": false,
           "existing_ilustrasi_svg_source_hash": null,
           "existing_status_visual": null
@@ -550,7 +550,7 @@
           "id": "SOA-MTK-A-K2-G.3-KM01-I01-PGT-08",
           "jenis": "PGT",
           "prompt_gambar_hash": "b362d3f84206510cc4c0bc8672fd586892e8b6d148d96fa171020b59c1224a1b",
-          "spesifikasi_visual_source_hash": "9f8027270b724e2ad31bd95c72ea93270d128f731afff976aef7f52f16e3b7f4",
+          "spesifikasi_visual_source_hash": "a8fa530b8f1283af8f7cfbc95a7a0086ef20565ca8f9a42f065f37d98bc4b591",
           "existing_ilustrasi_svg": false,
           "existing_ilustrasi_svg_source_hash": null,
           "existing_status_visual": null
@@ -558,8 +558,8 @@
         {
           "id": "SOA-MTK-A-K2-G.3-KM01-I01-PGT-09",
           "jenis": "PGT",
-          "prompt_gambar_hash": "ac8f9fdc0d3560526bb721a41654f61af19dddea2762b4846a045c8edcdfa533",
-          "spesifikasi_visual_source_hash": "cf11594a5933f509e67c88d96baba50179855a5f43437510fb9f889e5c7ca5ea",
+          "prompt_gambar_hash": "029f5d724369ec1cf52b01bd2a7c2a02506084016f02f96bdcf9acc72eddac76",
+          "spesifikasi_visual_source_hash": "683bfadd91c88331dde8b929c9abee1e9d5012bd255f0a9f3e7fe7eb4185a40c",
           "existing_ilustrasi_svg": false,
           "existing_ilustrasi_svg_source_hash": null,
           "existing_status_visual": null
@@ -649,7 +649,7 @@
           "id": "SOA-MTK-A-K2-G.3-KM01-I01-PYN-09",
           "jenis": "PYN",
           "prompt_gambar_hash": "1ec9e22a82e09c73178e2fe4f8d7b63da04e3b724085913be13a65fb17569f3a",
-          "spesifikasi_visual_source_hash": "98d88a701bfae95047240ed33393338e20894e737831d558aa35731ae60614fe",
+          "spesifikasi_visual_source_hash": "00bd8b81b05cb8ad6e8bc6bfb9ed5a06a25e1d57c1baabb8dcf1fe6d8493b6cb",
           "existing_ilustrasi_svg": false,
           "existing_ilustrasi_svg_source_hash": null,
           "existing_status_visual": null
@@ -1942,5 +1942,62 @@
         "IDR-MTK-A-K2-G.4-KM02-I01": "2582c859c9852d6bf815058bd791d7ec25c30484"
       }
     }
+  },
+  "metadata_reconciliation": {
+    "source_manifest_commit": "e0b45a8e61f7e5407f820a38d021b808c19e9683",
+    "scope": "Only stale per-question hash copies in manifest; all source JSON and prompt texts unchanged.",
+    "canonical_hashes_verified": 200,
+    "corrections": [
+      {
+        "id": "SOA-MTK-A-K2-G.3-KM01-I01-DIA-03",
+        "changed": [
+          {
+            "field": "prompt_gambar_hash",
+            "old": "e04d2ef6888aa1bc3ae7df874bfc307ef984b31ea2f65d67809ce3dfaeafae78",
+            "new": "c148f28d439b9a1b67e0519b80d900f35e1168903a79be5dd3762cae7b6fd120"
+          },
+          {
+            "field": "spesifikasi_visual_source_hash",
+            "old": "a3f1adefcd292ca87a39863ec078e6d1c32129421b49cb4f15ed86be1e05169e",
+            "new": "bf5e2972254a9b1147236a83c99f7055344bcc7b820d9bebae9077f4ba541042"
+          }
+        ]
+      },
+      {
+        "id": "SOA-MTK-A-K2-G.3-KM01-I01-PGT-08",
+        "changed": [
+          {
+            "field": "spesifikasi_visual_source_hash",
+            "old": "9f8027270b724e2ad31bd95c72ea93270d128f731afff976aef7f52f16e3b7f4",
+            "new": "a8fa530b8f1283af8f7cfbc95a7a0086ef20565ca8f9a42f065f37d98bc4b591"
+          }
+        ]
+      },
+      {
+        "id": "SOA-MTK-A-K2-G.3-KM01-I01-PGT-09",
+        "changed": [
+          {
+            "field": "prompt_gambar_hash",
+            "old": "ac8f9fdc0d3560526bb721a41654f61af19dddea2762b4846a045c8edcdfa533",
+            "new": "029f5d724369ec1cf52b01bd2a7c2a02506084016f02f96bdcf9acc72eddac76"
+          },
+          {
+            "field": "spesifikasi_visual_source_hash",
+            "old": "cf11594a5933f509e67c88d96baba50179855a5f43437510fb9f889e5c7ca5ea",
+            "new": "683bfadd91c88331dde8b929c9abee1e9d5012bd255f0a9f3e7fe7eb4185a40c"
+          }
+        ]
+      },
+      {
+        "id": "SOA-MTK-A-K2-G.3-KM01-I01-PYN-09",
+        "changed": [
+          {
+            "field": "spesifikasi_visual_source_hash",
+            "old": "98d88a701bfae95047240ed33393338e20894e737831d558aa35731ae60614fe",
+            "new": "00bd8b81b05cb8ad6e8bc6bfb9ed5a06a25e1d57c1baabb8dcf1fe6d8493b6cb"
+          }
+        ]
+      }
+    ]
   }
 }
