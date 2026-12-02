@@ -117,7 +117,14 @@ def _build_semantics(template_id: str, variant: dict):
         index = {"ribuan": 0, "ratusan": 1, "puluhan": 2, "satuan": 3}[pos]
         digit = int(str(n).zfill(4)[index])
         answer = digit * powers[pos]
-        options, key = _choices(answer, [answer + powers[pos], max(0, answer - powers[pos]), digit], variant["seed"])
+        factor = powers[pos]
+        if digit == 0:
+            # The raw digit duplicates the correct answer. Keep the fallback
+            # in the same place-value scale instead of adding an arbitrary 1.
+            distractors = [factor, 2 * factor]
+        else:
+            distractors = [answer + factor, max(0, answer - factor), digit]
+        options, key = _choices(answer, distractors, variant["seed"])
         question = f"Berapa nilai angka yang disorot pada posisi {pos} dalam bilangan {n:,}?".replace(",", ".")
         explanation = f"Angka {digit} pada posisi {pos} bernilai {digit} × {powers[pos]} = {answer}."
         visual = {"bilangan": n, "posisi": pos, "digit": digit}

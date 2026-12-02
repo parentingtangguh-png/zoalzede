@@ -395,7 +395,12 @@ def _periksa_kunci_semantik_fase_b(soal):
             n, pos = int(data['bilangan']), data['posisi']
             index = {'ribuan': 0, 'ratusan': 1, 'puluhan': 2, 'satuan': 3}[pos]
             power = {'ribuan': 1000, 'ratusan': 100, 'puluhan': 10, 'satuan': 1}[pos]
-            expected = int(str(n).zfill(4)[index]) * power
+            digit = int(str(n).zfill(4)[index])
+            expected = digit * power
+            if digit == 0 and any(
+                    not isinstance(value, int) or value % power != 0
+                    for value in pilihan.values()):
+                return [f"{sid}: pengecoh untuk digit 0 tidak mengikuti skala posisi {pos}"]
         elif template == 'b_add_sub_1000':
             a, b, op = int(data['a']), int(data['b']), data['operator']
             expected = a + b if op == '+' else a - b
