@@ -2,8 +2,8 @@
   "batch": 15,
   "status": "SOURCE_CORRECTED_VALIDATION_PENDING",
   "source_main_sha": "c8a5120bb4f468d99988322e6f3d0e0d638493bf",
-  "source_correction_commit": "d0210a1c2e44fbc3780bd3a2135bcd444249a054",
-  "hash_prep_commit": "d0210a1c2e44fbc3780bd3a2135bcd444249a054",
+  "source_correction_commit": "de8be4426ea8b2b66a2e6f7b707a67a4936a1e50",
+  "hash_prep_commit": "de8be4426ea8b2b66a2e6f7b707a67a4936a1e50",
   "preparation_branch": "codex/svg-mtk-batch-15-source-corrections",
   "expected_svg_count": 200,
   "indicators": [
@@ -384,7 +384,7 @@
     {
       "indikator_id": "IDR-MTK-A-K2-G.3-KM01-I01",
       "file": "soal/IDR-MTK-A-K2-G.3-KM01-I01.json",
-      "source_blob_sha": "4cb8f1bec47ce523437130c0dd9ed462112f7c65",
+      "source_blob_sha": "b3d97830f3b4218f8f6be6451d7908ee6902eb38",
       "question_count": 40,
       "by_type": {
         "DIA": 10,
@@ -1894,7 +1894,7 @@
       "G.3-KM01 PYN-09: pertanyaan tidak lagi menyebut nama bentuk hasil; peserta menghitung sisi batas luar dari empat keping."
     ],
     "excluded_ids": [],
-    "reviewed_source_commit": "d0210a1c2e44fbc3780bd3a2135bcd444249a054",
+    "reviewed_source_commit": "de8be4426ea8b2b66a2e6f7b707a67a4936a1e50",
     "review_notes": [
       "Rechecked all 200 candidate IDs against the five source JSON files and the source_main_sha baseline.",
       "For all 200 questions, verified stored prompt SHA-256, exact prompt builder output, canonical visual-spec source_hash/helper output, unique ID membership, 10 DIA/PGT/PYN/CU each per indicator, and absence of SVG/status fields.",
@@ -1902,7 +1902,8 @@
       "Verified assembly geometry and key correspondence across all 40 G.3-KM01 items; normalized construction families are 40/40 unique. No candidate has an existing SVG.",
       "Audit ulang setelah laporan ChatGPT Work: empat item G.3-KM01 diperiksa ulang bersama data, kunci/opsi, panduan, susunan, geometri batas luar, dan kebocoran stem. Konstruksi lama DIA-03 dan PGT-09 tidak dipertahankan; detail geometri baru menyatakan sisi yang disatukan, sisi luar yang segaris (jika ada), dan jumlah sisi batas.",
       "Audit ulang setelah koreksi: seluruh 200 ID dari lima file dicocokkan kembali dengan manifest; seluruh prompt cocok dengan SHA-256 teks tersimpan dan builder kanonis, seluruh spesifikasi cocok dengan helper source_hash, jumlah per jenis 10 DIA/10 PGT/10 PYN/10 CU, dan tidak ada SVG/status visual pada kandidat. Pada G.3-KM01, 196 rekaman tidak berubah dari audit semantik sebelumnya; empat rekaman DIA-03, PGT-09, PGT-08, PYN-09 diperiksa ulang manual terhadap konstruksi geometri, batas luar, kunci/opsi, metode respons, dan kebocoran stem.",
-      "PYN-09 diperjelas lagi agar stem menjelaskan secara cukup menentukan posisi empat keping tanpa menyebutkan nama bentuk hasil; source_hash spesifikasi diperbarui."
+      "PYN-09 diperjelas lagi agar stem menjelaskan secara cukup menentukan posisi empat keping tanpa menyebutkan nama bentuk hasil; source_hash spesifikasi diperbarui.",
+      "Geometri PGT-09 kini juga mencatat sudut 180 derajat secara eksplisit pada titik kolinear di sisi lurus batas luar; spesifikasi visual kanonis dihitung ulang."
     ]
   },
   "corrections_summary": {
