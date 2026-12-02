@@ -295,6 +295,35 @@ def _periksa_pembangun_tak_bergantung_nomor(cfg, ind, ruang):
 
 # ── tahap 2: data terhadap invarian ──────────────────────────────────────────
 
+def _perlu_periksa_kontrak_visual(soal):
+    """Kontrak visual kanonis tetap diperiksa meski status visual belum diset."""
+    spec = soal.get('spesifikasi_visual')
+    return (
+        soal.get('status_visual') is not None
+        or (isinstance(spec, dict) and isinstance(spec.get('source_hash'), str))
+    )
+
+
+def _periksa_kontrak_visual(indikator_id, soal_type, soal):
+    """Kembalikan temuan untuk seluruh field turunan kontrak visual."""
+    masalah = []
+    sid = soal.get('id', indikator_id)
+    visual_spec = soal.get('spesifikasi_visual')
+    expected_spec = build_visual_spec(indikator_id, soal_type, soal)
+    if visual_spec != expected_spec:
+        masalah.append(
+            f"{sid}: spesifikasi_visual tidak ada, tidak lengkap, atau tidak sesuai "
+            "dengan field soal sumber")
+    if soal.get('prompt_gambar_hash') != image_prompt_hash(soal):
+        masalah.append(f"{sid}: prompt_gambar_hash tidak sesuai dengan prompt tersimpan")
+    if (soal.get('status_visual') == 'MENUNGGU_CHATGPT_SITES'
+            and soal.get('prompt_gambar') != build_image_prompt(soal)):
+        masalah.append(f"{sid}: prompt_gambar baru tidak sesuai dengan deskripsi gambar")
+    if soal.get('prompt_aset') != build_asset_prompts(soal):
+        masalah.append(f"{sid}: prompt_aset tidak ada atau tidak sesuai dengan objek soal")
+    return masalah
+
+
 def periksa_hasil(data, cfg=None):
     """Masalah pada data soal yang sudah terbentuk.
 
@@ -322,23 +351,11 @@ def periksa_hasil(data, cfg=None):
         for s in daftar:
             per_jenis.setdefault(s.get('jenis'), []).append(s)
             sid = s.get('id', i)
-            # Terapkan kontrak visual baru pada soal yang sudah dimigrasikan.
-            # Soal lama tanpa status_visual tetap dapat membangun situs selama
-            # migrasi bertahap; jangan memaksa format prompt/spec baru pada data lama.
-            if s.get('status_visual') is not None:
-                visual_spec = s.get('spesifikasi_visual')
-                expected_spec = build_visual_spec(i, ind[i]['soal_type'], s)
-                if visual_spec != expected_spec:
-                    masalah.append(
-                        f"{sid}: spesifikasi_visual tidak ada, tidak lengkap, atau tidak sesuai "
-                        "dengan field soal sumber")
-                if s.get('prompt_gambar_hash') != image_prompt_hash(s):
-                    masalah.append(f"{sid}: prompt_gambar_hash tidak sesuai dengan prompt tersimpan")
-                if (s.get('status_visual') == 'MENUNGGU_CHATGPT_SITES'
-                        and s.get('prompt_gambar') != build_image_prompt(s)):
-                    masalah.append(f"{sid}: prompt_gambar baru tidak sesuai dengan deskripsi gambar")
-                if s.get('prompt_aset') != build_asset_prompts(s):
-                    masalah.append(f"{sid}: prompt_aset tidak ada atau tidak sesuai dengan objek soal")
+            # Periksa kontrak jika status sudah dimigrasikan atau ada hash source kanonis.
+            # Record lama tanpa kontrak visual tetap melewati jalur migrasi bertahap.
+            if _perlu_periksa_kontrak_visual(s):
+                masalah.extend(_periksa_kontrak_visual(
+                    i, ind[i]['soal_type'], s))
 
             # Ilustrasi baru mengikuti jalur ChatGPT Sites. Data lama tanpa
             # status tetap dikenali sebagai migrasi visual lama.
