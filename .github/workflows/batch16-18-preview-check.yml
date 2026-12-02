@@ -1,0 +1,115 @@
+name: Verify Batch 16-18 HTML rendering (no deployment)
+on:
+  push:
+    branches:
+      - codex/svg-mtk-batch-16-18-production-validation
+    paths:
+      - '.github/workflows/batch16-18-preview-check.yml'
+permissions:
+  contents: write
+jobs:
+  browser-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Set up headless browser
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Check local render and HTTPS preview URLs
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, pathlib, os, subprocess, urllib.parse
+          from playwright.sync_api import sync_playwright
+          refs = {16:'f201eaa5ec301e0d79bc3d0faef8713ba081e2e9',17:'62b33a7937e059a8ba38af80fd0daa21126381b1',18:'e2f2cf165c3e38f1f2d22840836381951b171332'}
+          root=pathlib.Path.cwd()
+          work=pathlib.Path(os.environ['RUNNER_TEMP'])/'preview-check'
+          work.mkdir(exist_ok=True)
+          out={'workflow_run_id':os.environ['GITHUB_RUN_ID'],'deployment':False,'batches':{}}
+          measure="""() => {
+            const cards=[...document.querySelectorAll('article')];
+            const svgs=cards.map(a=>a.querySelector('.art svg')).filter(Boolean);
+            let clipped=[], visible=0;
+            for(const a of cards){
+              const s=a.querySelector('.art svg'); if(!s)continue;
+              const root=s.getBoundingClientRect(), id=a.querySelector('h3')?.textContent;
+              if(root.width>100&&root.height>75&&getComputedStyle(s).display!=='none')visible++;
+              for(const e of s.querySelectorAll('text')){
+                const b=e.getBoundingClientRect();
+                if(b.left<root.left-2||b.right>root.right+2||b.top<root.top-2||b.bottom>root.bottom+2)clipped.push(id);
+              }
+            }
+            return {cards:cards.length,svg_count:svgs.length,visible_svg_count:visible,indicator_count:document.querySelectorAll('main section h2').length,ids:cards.map(a=>a.querySelector('h3')?.textContent),text_clipping_ids:[...new Set(clipped)]};
+          }"""
+          with sync_playwright() as p:
+              browser=p.chromium.launch(headless=True,args=['--no-sandbox'])
+              for b,sha in refs.items():
+                  path=f'visual_review/preview-svg-mtk-batch-{b}.html'
+                  local=work/f'batch-{b}.html'
+                  local.write_bytes(subprocess.check_output(['git','show',f'{sha}:{path}']))
+                  page=browser.new_page(viewport={'width':1440,'height':1000})
+                  page.goto(local.as_uri(),wait_until='load')
+                  page.evaluate('document.fonts.ready')
+                  stat=page.evaluate(measure)
+                  ids=stat.pop('ids')
+                  stat['ids_unique']=len(set(ids))
+                  stat['first_id']=ids[0] if ids else None
+                  stat['last_id']=ids[-1] if ids else None
+                  stat['pass']=stat['cards']==200 and stat['svg_count']==200 and stat['visible_svg_count']==200 and stat['indicator_count']==5 and stat['ids_unique']==200 and not stat['text_clipping_ids']
+                  page.screenshot(path=str(work/f'batch-{b}-desktop.png'))
+                  page.set_viewport_size({'width':390,'height':844})
+                  page.screenshot(path=str(work/f'batch-{b}-mobile.png'))
+                  page.close()
+                  result={'review_sha':sha,'local_browser':stat,'https_attempts':[],'verified_https_url':None}
+                  out['batches'][str(b)]=result
+                  urls=[
+                    f'https://raw.githack.com/parentingtangguh-png/zoalzede/{sha}/{path}',
+                    f'https://rawcdn.githack.com/parentingtangguh-png/zoalzede/{sha}/{path}',
+                    f'https://htmlpreview.github.io/?https://github.com/parentingtangguh-png/zoalzede/blob/{sha}/{path}',
+                  ]
+                  for url in urls:
+                      pg=browser.new_page(viewport={'width':1440,'height':1000})
+                      attempt={'url':url}
+                      try:
+                          response=pg.goto(url,wait_until='domcontentloaded',timeout=30000)
+                          attempt['status']=response.status if response else None
+                          attempt['content_type']=response.headers.get('content-type') if response else None
+                          pg.wait_for_selector('article .art svg',timeout=15000)
+                          data=pg.evaluate(measure)
+                          actual_ids=data.pop('ids')
+                          attempt['measurement']=data
+                          attempt['all_ids_match']=actual_ids==ids
+                          attempt['pass']=bool(response and response.ok and actual_ids==ids and data['cards']==200 and data['visible_svg_count']==200 and data['indicator_count']==5 and not data['text_clipping_ids'])
+                          if attempt['pass']:
+                              pg.screenshot(path=str(work/f'batch-{b}-https.png'))
+                              result['verified_https_url']=url
+                      except Exception as e:
+                          attempt['error']=str(e)[:1000]
+                          attempt['pass']=False
+                      finally: pg.close()
+                      result['https_attempts'].append(attempt)
+                      if attempt['pass']:break
+              browser.close()
+          out['local_render_pass']=all(v['local_browser']['pass'] for v in out['batches'].values())
+          out['https_render_pass']=all(v['verified_https_url'] for v in out['batches'].values())
+          (root/'visual_review'/'batch-16-18-preview-check.json').write_text(json.dumps(out,indent=2,ensure_ascii=False)+'\n')
+          print(json.dumps(out,indent=2,ensure_ascii=False))
+          PY
+          git config user.name "Batch preview checker"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add visual_review/batch-16-18-preview-check.json
+          git commit -m "Record local and HTTPS HTML rendering checks for batches 16-18"
+          git push origin HEAD:codex/svg-mtk-batch-16-18-production-validation
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: batch-16-18-browser-preview-screenshots
+          path: ${{ runner.temp }}/preview-check/*.png
+          retention-days: 7
