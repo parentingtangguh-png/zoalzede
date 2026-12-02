@@ -1,7 +1,7 @@
 # Verifikasi publikasi dan situs live Batch 16–18
 
-Tanggal pemeriksaan: 2 Desember 2026 (Asia/Jakarta)  
-Pemeriksa: Codex  
+Tanggal pemeriksaan: 2 Desember 2026 (Asia/Jakarta)
+Pemeriksa: Codex
 Jenis catatan: verifikasi pascapublikasi; bukan audit ulang isi seluruh batch
 
 ## Bukti GitHub Actions
