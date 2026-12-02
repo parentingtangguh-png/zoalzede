@@ -32,6 +32,7 @@ jobs:
             exit 1
           fi
       - name: Verify exact SVG XML and manifest
+        if: always()
         shell: bash
         run: |
           python - <<'PY'
@@ -55,4 +56,21 @@ jobs:
                       assert not any(k.rsplit('}',1)[-1].lower().startswith('on') or k.rsplit('}',1)[-1] in {'href','src'} for k in node.attrib)
           assert len(seen) == 200
           print('200 SVG XML, hash, unique, status: PASS')
+          import sys
+          sys.path.insert(0, 'soal_generator')
+          from visual_spec import build_visual_spec
+          from renderer_svg import validate_generated_svg
+          stale = []
+          for indicator in manifest['indicators']:
+              questions = json.loads(pathlib.Path(indicator['file']).read_text())['soal']
+              for q in questions:
+                  spec = q['spesifikasi_visual']
+                  canonical = build_visual_spec(indicator['indikator_id'], spec['template'], q)
+                  diff = sorted(k for k in set(spec) | set(canonical) if spec.get(k) != canonical.get(k))
+                  if diff:
+                      stale.append(q['id'])
+                      print('SOURCE SPEC MISMATCH:', q['id'], 'fields:', diff, 'stored:', spec.get('source_hash'), 'expected:', canonical.get('source_hash'))
+                  assert not validate_generated_svg(q['ilustrasi_svg']), q['id']
+          print('200 repo generated-SVG checks: PASS')
+          print('Stale source specs:', len(stale))
           PY
