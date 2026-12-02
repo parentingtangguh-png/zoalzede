@@ -8,8 +8,8 @@
       "jenis": "DIA",
       "no": 1,
       "bangun": "kubus",
-      "unsur": "lengkung",
-      "ciri": "tidak punya permukaan lengkung",
+      "unsur": "permukaan",
+      "ciri": "semua permukaan datar berbentuk persegi",
       "varian": "hijau",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -20,7 +20,7 @@
       "jawaban": "b",
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'tidak punya permukaan lengkung' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kerucut; b: kubus; c: balok.",
+      "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kerucut; b: kubus; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -31,8 +31,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "kubus",
-          "unsur": "lengkung",
-          "ciri": "tidak punya permukaan lengkung",
+          "unsur": "permukaan",
+          "ciri": "semua permukaan datar berbentuk persegi",
           "varian": "hijau",
           "pilihan": {
             "a": "kerucut",
@@ -40,7 +40,7 @@
             "c": "balok"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'tidak punya permukaan lengkung' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kerucut; b: kubus; c: balok.",
+        "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kerucut; b: kubus; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -48,23 +48,24 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1745c76c2ccc5f2b6ea149f758c14527fee9d50f7f225119029273a545ff928a"
+        "source_hash": "263952a5c9d7c1fc4bff9645153965b4b0783810dc69e8577d5b3982d8d9d9a2"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'tidak punya permukaan lengkung' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kerucut; b: kubus; c: balok. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kerucut; b: kubus; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "kubus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kubus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "fe5081a317f382e9aca3e6b3ac10f6e0757f9f82d4c4739db6ed40e2918b679d"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-DIA-02",
       "jenis": "DIA",
       "no": 2,
       "bangun": "kubus",
-      "unsur": "rusuk",
-      "ciri": "punya 12 rusuk",
+      "unsur": "permukaan",
+      "ciri": "semua permukaan datar berbentuk persegi",
       "varian": "hijau",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -75,7 +76,7 @@
       "jawaban": "b",
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 12 rusuk' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kubus; c: kerucut.",
+      "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kubus; c: kerucut. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -86,8 +87,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "kubus",
-          "unsur": "rusuk",
-          "ciri": "punya 12 rusuk",
+          "unsur": "permukaan",
+          "ciri": "semua permukaan datar berbentuk persegi",
           "varian": "hijau",
           "pilihan": {
             "a": "balok",
@@ -95,7 +96,7 @@
             "c": "kerucut"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 12 rusuk' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kubus; c: kerucut.",
+        "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kubus; c: kerucut. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -103,15 +104,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "a492b0d778f106ab3c118d8dfd2d48ebd40b941a702b481304b8812aded6a4a2"
+        "source_hash": "7fe1169536e51978dec4a9480c9916663b24aa104f7f4c4f0a88525fbc79fe4d"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 12 rusuk' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kubus; c: kerucut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kubus; c: kerucut. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "kubus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kubus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "45a73359b2d20f769cfc5ec545c1ea5b6f60998e934564bde8b5f8eebebd9823"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-DIA-03",
@@ -161,15 +163,16 @@
           "aset": "kubus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kubus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "ed4e61477a4b6c7cc479592f662c76cb637d51657103b96048fe8c863bae1c5e"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-DIA-04",
       "jenis": "DIA",
       "no": 4,
       "bangun": "kubus",
-      "unsur": "rusuk",
-      "ciri": "punya 12 rusuk",
+      "unsur": "permukaan",
+      "ciri": "semua permukaan datar berbentuk persegi",
       "varian": "merah",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -180,7 +183,7 @@
       "jawaban": "a",
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 12 rusuk' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: kerucut; c: balok.",
+      "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: kerucut; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -191,8 +194,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "kubus",
-          "unsur": "rusuk",
-          "ciri": "punya 12 rusuk",
+          "unsur": "permukaan",
+          "ciri": "semua permukaan datar berbentuk persegi",
           "varian": "merah",
           "pilihan": {
             "a": "kubus",
@@ -200,7 +203,7 @@
             "c": "balok"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 12 rusuk' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: kerucut; c: balok.",
+        "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: kerucut; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -208,23 +211,24 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "60440b9ebb90df5780da45c1614a4b2661c6f989d15542a520b838b27208b948"
+        "source_hash": "8bfcf2451e84d58e17035ec168065ef68bbe525a8426ecf07e6fac11e29480e9"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 12 rusuk' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: kerucut; c: balok. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: kerucut; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "kubus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kubus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "fa1df71b6504faa4893919112da6d719f9a9aabedcdb224529e8ea7e0e64c5e5"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-DIA-05",
       "jenis": "DIA",
       "no": 5,
       "bangun": "kubus",
-      "unsur": "datar",
-      "ciri": "punya 6 permukaan datar",
+      "unsur": "permukaan",
+      "ciri": "semua permukaan datar berbentuk persegi",
       "varian": "biru",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -235,7 +239,7 @@
       "jawaban": "a",
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: kerucut; c: balok.",
+      "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: kerucut; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -246,8 +250,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "kubus",
-          "unsur": "datar",
-          "ciri": "punya 6 permukaan datar",
+          "unsur": "permukaan",
+          "ciri": "semua permukaan datar berbentuk persegi",
           "varian": "biru",
           "pilihan": {
             "a": "kubus",
@@ -255,7 +259,7 @@
             "c": "balok"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: kerucut; c: balok.",
+        "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: kerucut; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -263,15 +267,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "59d0737d4b60ffd8d38ddb46cabde1804816504cb3e8d89c8c1112bdc69a19c8"
+        "source_hash": "ab19e8dd50560312aa882abddde100ec802761063e5878ad4f7beb734f2befa4"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: kerucut; c: balok. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: kerucut; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "kubus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kubus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "fa1df71b6504faa4893919112da6d719f9a9aabedcdb224529e8ea7e0e64c5e5"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-DIA-06",
@@ -321,15 +326,16 @@
           "aset": "kubus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kubus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "70f03e37954cfde67fedebbeb265f53682cad4ee4df575f5b78cef2cecab6a7e"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-DIA-07",
       "jenis": "DIA",
       "no": 7,
       "bangun": "kubus",
-      "unsur": "datar",
-      "ciri": "punya 6 permukaan datar",
+      "unsur": "permukaan",
+      "ciri": "semua permukaan datar berbentuk persegi",
       "varian": "merah",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -340,7 +346,7 @@
       "jawaban": "a",
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: balok; c: kerucut.",
+      "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: balok; c: kerucut. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -351,8 +357,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "kubus",
-          "unsur": "datar",
-          "ciri": "punya 6 permukaan datar",
+          "unsur": "permukaan",
+          "ciri": "semua permukaan datar berbentuk persegi",
           "varian": "merah",
           "pilihan": {
             "a": "kubus",
@@ -360,7 +366,7 @@
             "c": "kerucut"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: balok; c: kerucut.",
+        "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: balok; c: kerucut. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -368,23 +374,24 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "03f2cf4c3dcd5b7298229db4d92b4b2db9258758bb7b53a898814a819cbf0c51"
+        "source_hash": "9efd42d868588f576f269da9c4483099e2cf65263fe00c19e56b98e5078903c5"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: balok; c: kerucut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: balok; c: kerucut. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "kubus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kubus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "663d2f82eb5f16315cfe26daaa381eeecb442fb4a8e68b46a18eefc29bef68f5"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-DIA-08",
       "jenis": "DIA",
       "no": 8,
       "bangun": "kubus",
-      "unsur": "datar",
-      "ciri": "punya 6 permukaan datar",
+      "unsur": "permukaan",
+      "ciri": "semua permukaan datar berbentuk persegi",
       "varian": "kuning",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -395,7 +402,7 @@
       "jawaban": "a",
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: kerucut; c: balok.",
+      "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: kerucut; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -406,8 +413,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "kubus",
-          "unsur": "datar",
-          "ciri": "punya 6 permukaan datar",
+          "unsur": "permukaan",
+          "ciri": "semua permukaan datar berbentuk persegi",
           "varian": "kuning",
           "pilihan": {
             "a": "kubus",
@@ -415,7 +422,7 @@
             "c": "balok"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: kerucut; c: balok.",
+        "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: kerucut; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -423,23 +430,24 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7f4b5417135697f508d69987f675db6762be86d595c38377a30d14e57105d97e"
+        "source_hash": "bdd796cdf3b660a46735e79d6a766817efda8dd8de75ff0d0d0baa4ad1dde904"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: kerucut; c: balok. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: kerucut; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "kubus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kubus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "fa1df71b6504faa4893919112da6d719f9a9aabedcdb224529e8ea7e0e64c5e5"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-DIA-09",
       "jenis": "DIA",
       "no": 9,
       "bangun": "kubus",
-      "unsur": "sudut",
-      "ciri": "punya 8 titik sudut",
+      "unsur": "permukaan",
+      "ciri": "semua permukaan datar berbentuk persegi",
       "varian": "biru",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -450,7 +458,7 @@
       "jawaban": "b",
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 8 titik sudut' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kerucut; b: kubus; c: balok.",
+      "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kerucut; b: kubus; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -461,8 +469,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "kubus",
-          "unsur": "sudut",
-          "ciri": "punya 8 titik sudut",
+          "unsur": "permukaan",
+          "ciri": "semua permukaan datar berbentuk persegi",
           "varian": "biru",
           "pilihan": {
             "a": "kerucut",
@@ -470,7 +478,7 @@
             "c": "balok"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 8 titik sudut' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kerucut; b: kubus; c: balok.",
+        "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kerucut; b: kubus; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -478,23 +486,24 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5a9bfc28f3d893e9555f50f4548db654bb4c34dd0754ff02cf6ca94cb745e77a"
+        "source_hash": "f830b74d65d40f8c3265c53c3e7a568a6b2cf7c7e5e10e31de7920f8bf6e05b9"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 8 titik sudut' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kerucut; b: kubus; c: balok. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kerucut; b: kubus; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "kubus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kubus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "fe5081a317f382e9aca3e6b3ac10f6e0757f9f82d4c4739db6ed40e2918b679d"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-DIA-10",
       "jenis": "DIA",
       "no": 10,
       "bangun": "kubus",
-      "unsur": "lengkung",
-      "ciri": "tidak punya permukaan lengkung",
+      "unsur": "permukaan",
+      "ciri": "semua permukaan datar berbentuk persegi",
       "varian": "kuning",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -505,7 +514,7 @@
       "jawaban": "c",
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'tidak punya permukaan lengkung' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kerucut; c: kubus.",
+      "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kerucut; c: kubus. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -516,8 +525,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "kubus",
-          "unsur": "lengkung",
-          "ciri": "tidak punya permukaan lengkung",
+          "unsur": "permukaan",
+          "ciri": "semua permukaan datar berbentuk persegi",
           "varian": "kuning",
           "pilihan": {
             "a": "balok",
@@ -525,7 +534,7 @@
             "c": "kubus"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'tidak punya permukaan lengkung' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kerucut; c: kubus.",
+        "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kerucut; c: kubus. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -533,23 +542,24 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "71ccc01d7bdd543a72ad418ec0a8f51ccb1718d0ae661aa8800bfecdc6afa859"
+        "source_hash": "f070879da57ebfe9c601436c2ff10a3752ecdb5383744ddaa99edf699d66b082"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'tidak punya permukaan lengkung' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kerucut; c: kubus. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kerucut; c: kubus. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "kubus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kubus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "4cd53745124fff4dc211f529ee0517b6051aa2d36821b640127b9be6d1d5e284"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PGT-01",
       "jenis": "PGT",
       "no": 1,
       "bangun": "balok",
-      "unsur": "datar",
-      "ciri": "punya 6 permukaan datar",
+      "unsur": "permukaan",
+      "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
       "varian": "hijau",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -561,7 +571,7 @@
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun ruang dikenali dari unsurnya: permukaan datar atau lengkung, rusuk sebagai garis pertemuan dua permukaan, dan titik sudut sebagai pertemuan beberapa rusuk. Kubus punya 6 permukaan datar, 12 rusuk, dan 8 titik sudut; bola tidak punya rusuk maupun titik sudut.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: balok; c: kerucut.",
+      "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: balok; c: kerucut. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -572,8 +582,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "balok",
-          "unsur": "datar",
-          "ciri": "punya 6 permukaan datar",
+          "unsur": "permukaan",
+          "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
           "varian": "hijau",
           "pilihan": {
             "a": "kubus",
@@ -581,7 +591,7 @@
             "c": "kerucut"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: balok; c: kerucut.",
+        "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: balok; c: kerucut. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -589,24 +599,25 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "67bfb5989aefdac19f68dd3f1ce499af8775dc45466f5006f84eaac896fa235b"
+        "source_hash": "a1dcef96f40d255baa095cbc2f6795eb39cae8fc13acd042f06e833b3561f8c7"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: balok; c: kerucut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: balok; c: kerucut. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "balok",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'balok': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "88456b3483d9b34f4219d4a5871bd1db42fbc6c68d70fe727e148fdadf49dace"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PGT-02",
       "jenis": "PGT",
       "no": 2,
       "bangun": "balok",
-      "unsur": "rusuk",
-      "ciri": "punya 12 rusuk",
-      "varian": "hijau",
+      "unsur": "permukaan",
+      "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
+      "varian": "kuning",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
         "a": "kubus",
@@ -617,7 +628,7 @@
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun ruang dikenali dari unsurnya: permukaan datar atau lengkung, rusuk sebagai garis pertemuan dua permukaan, dan titik sudut sebagai pertemuan beberapa rusuk. Kubus punya 6 permukaan datar, 12 rusuk, dan 8 titik sudut; bola tidak punya rusuk maupun titik sudut.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 12 rusuk' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: balok; c: kerucut.",
+      "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: balok; c: kerucut. Gambar balok tampak jelas bukan kubus; variasi warna utama kuning; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -628,16 +639,16 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "balok",
-          "unsur": "rusuk",
-          "ciri": "punya 12 rusuk",
-          "varian": "hijau",
+          "unsur": "permukaan",
+          "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
+          "varian": "kuning",
           "pilihan": {
             "a": "kubus",
             "b": "balok",
             "c": "kerucut"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 12 rusuk' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: balok; c: kerucut.",
+        "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: balok; c: kerucut. Gambar balok tampak jelas bukan kubus; variasi warna utama kuning; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -645,15 +656,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "33770de30ae4e3c2df0a636cb8477b6d8c68fae7deb6625f8d2f08e9c28eb798"
+        "source_hash": "e309c72af96303faaab3ae95173151f2f84661fce8489356b440c56127eeafc4"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 12 rusuk' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: balok; c: kerucut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: balok; c: kerucut. Gambar balok tampak jelas bukan kubus; variasi warna utama kuning; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "balok",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'balok': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "c2ef104861ae2b3f048a59e55189e53e06e83771ee06138ef827ca18c9c396b1"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PGT-03",
@@ -704,15 +716,16 @@
           "aset": "balok",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'balok': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "c6744efd86b4d643438169f9ae4fd9f21bc9f7a12f4ec292ca81271d43778a3d"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PGT-04",
       "jenis": "PGT",
       "no": 4,
       "bangun": "balok",
-      "unsur": "rusuk",
-      "ciri": "punya 12 rusuk",
+      "unsur": "permukaan",
+      "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
       "varian": "merah",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -724,7 +737,7 @@
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun ruang dikenali dari unsurnya: permukaan datar atau lengkung, rusuk sebagai garis pertemuan dua permukaan, dan titik sudut sebagai pertemuan beberapa rusuk. Kubus punya 6 permukaan datar, 12 rusuk, dan 8 titik sudut; bola tidak punya rusuk maupun titik sudut.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 12 rusuk' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kerucut; c: kubus.",
+      "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kerucut; c: kubus. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -735,8 +748,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "balok",
-          "unsur": "rusuk",
-          "ciri": "punya 12 rusuk",
+          "unsur": "permukaan",
+          "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
           "varian": "merah",
           "pilihan": {
             "a": "balok",
@@ -744,7 +757,7 @@
             "c": "kubus"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 12 rusuk' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kerucut; c: kubus.",
+        "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kerucut; c: kubus. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -752,23 +765,24 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7a47426a4f9e91a194079d0cc47ae33260a38c7b1d274657531ccd8af90d8239"
+        "source_hash": "5ebe1a424b3e361bf5e7b7f2288ea582f7c4424ed7a9dbdf76c35b80ce3cbf90"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 12 rusuk' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kerucut; c: kubus. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kerucut; c: kubus. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "balok",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'balok': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "d594b1956be1f55f57a2783e9381f75fe01c7b7cc2904678641f6a60ed2033fd"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PGT-05",
       "jenis": "PGT",
       "no": 5,
       "bangun": "balok",
-      "unsur": "sudut",
-      "ciri": "punya 8 titik sudut",
+      "unsur": "permukaan",
+      "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
       "varian": "kuning",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -780,7 +794,7 @@
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun ruang dikenali dari unsurnya: permukaan datar atau lengkung, rusuk sebagai garis pertemuan dua permukaan, dan titik sudut sebagai pertemuan beberapa rusuk. Kubus punya 6 permukaan datar, 12 rusuk, dan 8 titik sudut; bola tidak punya rusuk maupun titik sudut.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 8 titik sudut' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kerucut; c: kubus.",
+      "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kerucut; c: kubus. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -791,8 +805,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "balok",
-          "unsur": "sudut",
-          "ciri": "punya 8 titik sudut",
+          "unsur": "permukaan",
+          "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
           "varian": "kuning",
           "pilihan": {
             "a": "balok",
@@ -800,7 +814,7 @@
             "c": "kubus"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 8 titik sudut' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kerucut; c: kubus.",
+        "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kerucut; c: kubus. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -808,15 +822,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "cbeb92c13dcae291610236319b98a12d9ee5d35cec4b32f43e815a5b0fa4dbd5"
+        "source_hash": "5dd0163abc5927d2420e42eeefd0bf4e45668aaa75b71acd0dda35e8f5bcf7ca"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 8 titik sudut' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kerucut; c: kubus. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kerucut; c: kubus. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "balok",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'balok': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "d594b1956be1f55f57a2783e9381f75fe01c7b7cc2904678641f6a60ed2033fd"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PGT-06",
@@ -867,15 +882,16 @@
           "aset": "balok",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'balok': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "deafeee6e463e9708278c699668a1ee865878e22e6be5345c2805f5364c3dcf7"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PGT-07",
       "jenis": "PGT",
       "no": 7,
       "bangun": "balok",
-      "unsur": "sudut",
-      "ciri": "punya 8 titik sudut",
+      "unsur": "permukaan",
+      "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
       "varian": "hijau",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -887,7 +903,7 @@
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun ruang dikenali dari unsurnya: permukaan datar atau lengkung, rusuk sebagai garis pertemuan dua permukaan, dan titik sudut sebagai pertemuan beberapa rusuk. Kubus punya 6 permukaan datar, 12 rusuk, dan 8 titik sudut; bola tidak punya rusuk maupun titik sudut.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 8 titik sudut' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: kerucut; c: balok.",
+      "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: kerucut; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -898,8 +914,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "balok",
-          "unsur": "sudut",
-          "ciri": "punya 8 titik sudut",
+          "unsur": "permukaan",
+          "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
           "varian": "hijau",
           "pilihan": {
             "a": "kubus",
@@ -907,7 +923,7 @@
             "c": "balok"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 8 titik sudut' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: kerucut; c: balok.",
+        "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: kerucut; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -915,23 +931,24 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "59d241e2525ab6f678e85356e25d36f530c62c8c83c27a9997ed61c866f6ebf7"
+        "source_hash": "8766751dde1ce7f54a1adb5d6b489508469f13b64867de866582fb911cd0d3a9"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 8 titik sudut' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: kerucut; c: balok. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: kerucut; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "balok",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'balok': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "55a0420eb0ba26fd1337d7920c048360ed1dff7fad03114591f53d02e18155b1"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PGT-08",
       "jenis": "PGT",
       "no": 8,
       "bangun": "balok",
-      "unsur": "datar",
-      "ciri": "punya 6 permukaan datar",
+      "unsur": "permukaan",
+      "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
       "varian": "kuning",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -943,7 +960,7 @@
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun ruang dikenali dari unsurnya: permukaan datar atau lengkung, rusuk sebagai garis pertemuan dua permukaan, dan titik sudut sebagai pertemuan beberapa rusuk. Kubus punya 6 permukaan datar, 12 rusuk, dan 8 titik sudut; bola tidak punya rusuk maupun titik sudut.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kerucut; b: kubus; c: balok.",
+      "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kerucut; b: kubus; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -954,8 +971,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "balok",
-          "unsur": "datar",
-          "ciri": "punya 6 permukaan datar",
+          "unsur": "permukaan",
+          "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
           "varian": "kuning",
           "pilihan": {
             "a": "kerucut",
@@ -963,7 +980,7 @@
             "c": "balok"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kerucut; b: kubus; c: balok.",
+        "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kerucut; b: kubus; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -971,23 +988,24 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8d36c7f217316603e247e3147c35d2bd7a057fb479bb7e61aadadac79da50a06"
+        "source_hash": "99940278c9bce6c44e909eb59abcf4eab0a1ad20343db4eacbcadaf0424abdf8"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kerucut; b: kubus; c: balok. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kerucut; b: kubus; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "balok",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'balok': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "99b74f8e9dccb91b61bf4af0e5def6de09831f4db9464d90e16070073964e574"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PGT-09",
       "jenis": "PGT",
       "no": 9,
       "bangun": "balok",
-      "unsur": "datar",
-      "ciri": "punya 6 permukaan datar",
+      "unsur": "permukaan",
+      "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
       "varian": "merah",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -999,7 +1017,7 @@
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Bangun ruang dikenali dari unsurnya: permukaan datar atau lengkung, rusuk sebagai garis pertemuan dua permukaan, dan titik sudut sebagai pertemuan beberapa rusuk. Kubus punya 6 permukaan datar, 12 rusuk, dan 8 titik sudut; bola tidak punya rusuk maupun titik sudut.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: balok; c: kerucut.",
+      "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: balok; c: kerucut. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1010,8 +1028,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "balok",
-          "unsur": "datar",
-          "ciri": "punya 6 permukaan datar",
+          "unsur": "permukaan",
+          "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
           "varian": "merah",
           "pilihan": {
             "a": "kubus",
@@ -1019,7 +1037,7 @@
             "c": "kerucut"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: balok; c: kerucut.",
+        "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: balok; c: kerucut. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1027,15 +1045,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9b5b5f93c9d1bdc7dc40af9188d55428da7faf74f1fe7d6f1f814cc9978ece0e"
+        "source_hash": "e898dc2d9bdd4783d0fd73ec51fdab047e5a69bbbd78e303d25dbcad8faa4cb7"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kubus; b: balok; c: kerucut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kubus; b: balok; c: kerucut. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "balok",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'balok': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "88456b3483d9b34f4219d4a5871bd1db42fbc6c68d70fe727e148fdadf49dace"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PGT-10",
@@ -1086,7 +1105,8 @@
           "aset": "balok",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'balok': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "a81f48be405caf5ad2e8eb955381244533f999688411b5db27b0799df1266059"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PYN-01",
@@ -1142,7 +1162,8 @@
           "aset": "kerucut",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kerucut': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "1ae059ab4e270ec0f6a0d89099ba47097008627111622f255f636f97bf314f68"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PYN-02",
@@ -1198,7 +1219,8 @@
           "aset": "kerucut",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kerucut': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "008874fab3cc47b4722bfbc032cf05d5dcc428aab3508342971ec784405726e0"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PYN-03",
@@ -1254,7 +1276,8 @@
           "aset": "kerucut",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kerucut': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "3b84505ddb46fb251da69d10a5e13f6ce2ab36947f984716162a24d436bd6a4f"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PYN-04",
@@ -1310,7 +1333,8 @@
           "aset": "kerucut",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kerucut': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "e9befaeef93931956227dbbaf0d5175f07d8ba0c183d5062bdc42cc9d7350b3d"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PYN-05",
@@ -1366,7 +1390,8 @@
           "aset": "kerucut",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kerucut': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "31c459dd2ecbc03a65745fe9e1d912835a10fe90b5bcee72a7d9761a4aec5f52"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PYN-06",
@@ -1422,7 +1447,8 @@
           "aset": "kerucut",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kerucut': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "f7f6165252a7a4234189684ff48b6b6e1936bd58f59d6e4209736a28b5a135ab"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PYN-07",
@@ -1473,7 +1499,8 @@
           "aset": "kerucut",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kerucut': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "83c083c025b53d1c33ada42de2b5ccd140eedf0ec23a9b08d24ec0d2475c03b2"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PYN-08",
@@ -1529,7 +1556,8 @@
           "aset": "kerucut",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kerucut': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "ee7b220b53b3d3988d3b38b1208ed76963687900bc5e00972f188f61c7a826c5"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PYN-09",
@@ -1585,7 +1613,8 @@
           "aset": "kerucut",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kerucut': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "ee7b220b53b3d3988d3b38b1208ed76963687900bc5e00972f188f61c7a826c5"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-PYN-10",
@@ -1641,7 +1670,8 @@
           "aset": "kerucut",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kerucut': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "dbf061bd7f196abc8ebaf6487f59fe602106ab5a278c4c3ff1e701af5c019b77"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-CU-01",
@@ -1696,7 +1726,8 @@
           "aset": "bola",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bola': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "03b71f6b3d86da622a4cb9a914eb730d76948abceffd1efd862f90d27586d776"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-CU-02",
@@ -1751,15 +1782,16 @@
           "aset": "bola",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'bola': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "93e6589d5796c78e58dd18dee2e226c83c503c040eb3ddce915f4ece3722b605"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-CU-03",
       "jenis": "CU",
       "no": 3,
       "bangun": "kubus",
-      "unsur": "sudut",
-      "ciri": "punya 8 titik sudut",
+      "unsur": "permukaan",
+      "ciri": "semua permukaan datar berbentuk persegi",
       "varian": "merah",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -1770,7 +1802,7 @@
       "jawaban": "b",
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 8 titik sudut' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kubus; c: kerucut.",
+      "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kubus; c: kerucut. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1781,8 +1813,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "kubus",
-          "unsur": "sudut",
-          "ciri": "punya 8 titik sudut",
+          "unsur": "permukaan",
+          "ciri": "semua permukaan datar berbentuk persegi",
           "varian": "merah",
           "pilihan": {
             "a": "balok",
@@ -1790,7 +1822,7 @@
             "c": "kerucut"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 8 titik sudut' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kubus; c: kerucut.",
+        "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kubus; c: kerucut. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1798,15 +1830,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c89eea09bc0f86a6ae6b13fa3e870534584fbd97dfdb291a2df7077732c5d44d"
+        "source_hash": "8092e073a488348cbf9b968881fb5ad3e1ebf60b720aae97dcbbe08ab544686d"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 8 titik sudut' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kubus; c: kerucut. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kubus; c: kerucut. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "kubus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kubus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "45a73359b2d20f769cfc5ec545c1ea5b6f60998e934564bde8b5f8eebebd9823"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-CU-04",
@@ -1856,15 +1889,16 @@
           "aset": "balok",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'balok': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "a81f48be405caf5ad2e8eb955381244533f999688411b5db27b0799df1266059"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-CU-05",
       "jenis": "CU",
       "no": 5,
       "bangun": "kubus",
-      "unsur": "datar",
-      "ciri": "punya 6 permukaan datar",
+      "unsur": "permukaan",
+      "ciri": "semua permukaan datar berbentuk persegi",
       "varian": "hijau",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -1875,7 +1909,7 @@
       "jawaban": "c",
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kerucut; b: balok; c: kubus.",
+      "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kerucut; b: balok; c: kubus. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1886,8 +1920,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "kubus",
-          "unsur": "datar",
-          "ciri": "punya 6 permukaan datar",
+          "unsur": "permukaan",
+          "ciri": "semua permukaan datar berbentuk persegi",
           "varian": "hijau",
           "pilihan": {
             "a": "kerucut",
@@ -1895,7 +1929,7 @@
             "c": "kubus"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kerucut; b: balok; c: kubus.",
+        "deskripsi_gambar": "Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kerucut; b: balok; c: kubus. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1903,15 +1937,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6b4fd9bed36030693493c809090cb6c849b7e56e111e069a58148099d0db509b"
+        "source_hash": "0b6c63943f948150791b1d699914ccca0f15162cf7d45155b328cc6f285d716b"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 6 permukaan datar' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kerucut; b: balok; c: kubus. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'semua permukaan datar berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kerucut; b: balok; c: kubus. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "kubus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kubus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "2fc1fa198baa718e3bf8812e5f2acd1f718f0ebcf8ec659b9b6db82b4f899603"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-CU-06",
@@ -1966,7 +2001,8 @@
           "aset": "kerucut",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kerucut': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "e9befaeef93931956227dbbaf0d5175f07d8ba0c183d5062bdc42cc9d7350b3d"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-CU-07",
@@ -2016,7 +2052,8 @@
           "aset": "kubus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kubus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "a81f48be405caf5ad2e8eb955381244533f999688411b5db27b0799df1266059"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-CU-08",
@@ -2071,16 +2108,17 @@
           "aset": "kerucut",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kerucut': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "bc9e55da235c275fcfafee554baff755a016b92e71ee9497910ce1a5c54cf204"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-CU-09",
       "jenis": "CU",
       "no": 9,
       "bangun": "balok",
-      "unsur": "lengkung",
-      "ciri": "tidak punya permukaan lengkung",
-      "varian": "merah",
+      "unsur": "permukaan",
+      "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
+      "varian": "biru",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
         "a": "balok",
@@ -2090,7 +2128,7 @@
       "jawaban": "a",
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'tidak punya permukaan lengkung' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kerucut; c: kubus.",
+      "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kerucut; c: kubus. Gambar balok tampak jelas bukan kubus; variasi warna utama biru; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -2101,16 +2139,16 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "balok",
-          "unsur": "lengkung",
-          "ciri": "tidak punya permukaan lengkung",
-          "varian": "merah",
+          "unsur": "permukaan",
+          "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
+          "varian": "biru",
           "pilihan": {
             "a": "balok",
             "b": "kerucut",
             "c": "kubus"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'tidak punya permukaan lengkung' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kerucut; c: kubus.",
+        "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kerucut; c: kubus. Gambar balok tampak jelas bukan kubus; variasi warna utama biru; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -2118,23 +2156,24 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "2b49a2a1140fa09f3fb1033cdba0a420b163e1e8bfee7c330991ab785c1de9f4"
+        "source_hash": "4ba83ef1b7c04ec0be2d97a7f5f18e85f867d6b80b3be4e1541b904e49883e07"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'tidak punya permukaan lengkung' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: balok; b: kerucut; c: kubus. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: balok; b: kerucut; c: kubus. Gambar balok tampak jelas bukan kubus; variasi warna utama biru; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "balok",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'balok': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "69c0261225e46dd88fdf84b903563a4a4e215bd4c72d33c3e31d70768cb6408e"
     },
     {
       "id": "SOA-MTK-A-K2-G.5-KM01-I01-CU-10",
       "jenis": "CU",
       "no": 10,
       "bangun": "balok",
-      "unsur": "sudut",
-      "ciri": "punya 8 titik sudut",
+      "unsur": "permukaan",
+      "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
       "varian": "merah",
       "pertanyaan": "Bangun ruang mana yang memiliki ciri tertulis pada gambar?",
       "pilihan": {
@@ -2145,7 +2184,7 @@
       "jawaban": "c",
       "panduan": "Tampilkan teks ciri dan ketiga ilustrasi bangun ruang sesuai deskripsi gambar. Sampaikan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
       "stimulus": "Kombinasi",
-      "deskripsi_gambar": "Teks ciri 'punya 8 titik sudut' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kerucut; b: kubus; c: balok.",
+      "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kerucut; b: kubus; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -2156,8 +2195,8 @@
         "stimulus": "Kombinasi",
         "data": {
           "bangun": "balok",
-          "unsur": "sudut",
-          "ciri": "punya 8 titik sudut",
+          "unsur": "permukaan",
+          "ciri": "memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi",
           "varian": "merah",
           "pilihan": {
             "a": "kerucut",
@@ -2165,7 +2204,7 @@
             "c": "balok"
           }
         },
-        "deskripsi_gambar": "Teks ciri 'punya 8 titik sudut' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kerucut; b: kubus; c: balok.",
+        "deskripsi_gambar": "Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kerucut; b: kubus; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -2173,15 +2212,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "16d6e1573b734d49e5e816982ff331b2156757f2826de86e35e5fcf032018dde"
+        "source_hash": "e9fb02895c6eb5c8f5d6efd83e849ab1d1aefde5fd58224f29859f5a64a13351"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'punya 8 titik sudut' ditulis di bagian atas; tiga ilustrasi bangun ruang berperspektif 3D berjajar di bawahnya sebagai pilihan: a: kerucut; b: kubus; c: balok. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Teks ciri 'memiliki permukaan datar berbentuk persegi panjang yang tidak berbentuk persegi' ditulis di bagian atas; tiga bangun ruang 3D berjajar sebagai pilihan berlabel a/b/c: a: kerucut; b: kubus; c: balok. Gambar balok tampak jelas bukan kubus; tanpa tambahan label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "balok",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'balok': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "99b74f8e9dccb91b61bf4af0e5def6de09831f4db9464d90e16070073964e574"
     }
   ]
 }

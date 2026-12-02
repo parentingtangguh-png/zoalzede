@@ -11,12 +11,12 @@
       "jumlah_bagian": 2,
       "bangun_hasil": "persegi",
       "varian": "sedang",
-      "orientasi": "mendatar",
+      "orientasi": "garis tengah tegak lurus sisi panjang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "persegi",
-      "panduan": "Tampilkan satu persegi panjang (sedang) dengan garis potong mendatar yang membaginya menjadi 2 bagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (sedang); persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi.",
+      "deskripsi_gambar": "Satu persegi panjang (sedang) dengan batas utuh jelas; persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -34,9 +34,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 2,
           "varian": "sedang",
-          "orientasi": "mendatar"
+          "orientasi": "garis tengah tegak lurus sisi panjang"
         },
-        "deskripsi_gambar": "Satu persegi panjang (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi.",
+        "deskripsi_gambar": "Satu persegi panjang (sedang) dengan batas utuh jelas; persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -44,15 +44,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "94319087d71873511de930acdc08438cd29a4903f2725407f786750319e9861f"
+        "source_hash": "aa65d19688d1218e83abc01f038e9b539e0a604d4e1cbf37d6545349df5a8167"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (sedang) dengan batas utuh jelas; persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "1ec3fe32e41ae46f68e967985101ab34ecfa21c2d1ea4ce60c4800f80f6c8fec"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-DIA-02",
@@ -62,7 +63,7 @@
       "jumlah_bagian": 2,
       "bangun_hasil": "segitiga",
       "varian": "sedang",
-      "orientasi": "tegak",
+      "orientasi": "diagonal",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "segitiga",
@@ -70,9 +71,9 @@
         "c": "persegi"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan satu persegi panjang (sedang) dengan garis potong tegak yang membaginya menjadi 2 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (sedang); satu garis diagonal menghubungkan dua titik sudut yang berhadapan. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+      "deskripsi_gambar": "Satu persegi panjang (sedang) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -85,9 +86,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 2,
           "varian": "sedang",
-          "orientasi": "tegak"
+          "orientasi": "diagonal"
         },
-        "deskripsi_gambar": "Satu persegi panjang (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+        "deskripsi_gambar": "Satu persegi panjang (sedang) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -95,15 +96,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "33df8c55f84e5a0e3b621b81dbc68bbf7ed9bc44f36456fb3006b38ebc410fa2"
+        "source_hash": "5a7c5578ead39797938ae3710838c2b38a39bcf3d4b7c8a4b650c7d8496305b3"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (sedang) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "704170b0c0bbf5b072f72fca76d338ebb306d449a0c52a5183b95ad2658f3e9b"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-DIA-03",
@@ -113,7 +115,7 @@
       "jumlah_bagian": 2,
       "bangun_hasil": "segitiga",
       "varian": "hijau",
-      "orientasi": "mendatar",
+      "orientasi": "diagonal",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "segitiga",
@@ -121,9 +123,9 @@
         "c": "persegi"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan satu persegi panjang (hijau) dengan garis potong mendatar yang membaginya menjadi 2 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (hijau); satu garis diagonal menghubungkan dua titik sudut yang berhadapan. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+      "deskripsi_gambar": "Satu persegi panjang (hijau) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -136,9 +138,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 2,
           "varian": "hijau",
-          "orientasi": "mendatar"
+          "orientasi": "diagonal"
         },
-        "deskripsi_gambar": "Satu persegi panjang (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+        "deskripsi_gambar": "Satu persegi panjang (hijau) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -146,15 +148,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "14e0edfffe75d38a46ba4c2e8102e1ca963d0d64fa58418d91000f6d4bcebe4f"
+        "source_hash": "d1913af3dcf28d5bdde21a0dd937f3ac7d23d7fdeb6d067a7185fafba6dad72d"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (hijau) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "e9987cbef29bbeb672b529ab79fdeb2c24f19d447b2d59eed2e2c5ae5651f63d"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-DIA-04",
@@ -164,12 +167,12 @@
       "jumlah_bagian": 2,
       "bangun_hasil": "persegi",
       "varian": "biru",
-      "orientasi": "mendatar",
+      "orientasi": "garis tengah tegak lurus sisi panjang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "persegi",
-      "panduan": "Tampilkan satu persegi panjang (biru) dengan garis potong mendatar yang membaginya menjadi 2 bagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (biru); persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi.",
+      "deskripsi_gambar": "Satu persegi panjang (biru) dengan batas utuh jelas; persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -187,9 +190,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 2,
           "varian": "biru",
-          "orientasi": "mendatar"
+          "orientasi": "garis tengah tegak lurus sisi panjang"
         },
-        "deskripsi_gambar": "Satu persegi panjang (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi.",
+        "deskripsi_gambar": "Satu persegi panjang (biru) dengan batas utuh jelas; persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -197,15 +200,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "04fdf05673db39156ef7e5c56a902f0eac8648aa29dc8e47be7672b4d97ba045"
+        "source_hash": "39c1143b44c6b986e3f369875d3b40386edc5f52835c4d1264eb3962ae516dba"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (biru) dengan batas utuh jelas; persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "b92c53840cb3362acad8ad0182fb25d2e8e15e4786ce787ddeaeb4a775110538"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-DIA-05",
@@ -215,7 +219,7 @@
       "jumlah_bagian": 2,
       "bangun_hasil": "persegi panjang",
       "varian": "merah",
-      "orientasi": "tegak",
+      "orientasi": "garis tengah sejajar sisi pendek",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi",
@@ -223,9 +227,9 @@
         "c": "persegi panjang"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan satu persegi panjang (merah) dengan garis potong tegak yang membaginya menjadi 2 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (merah); satu garis lurus tepat melalui titik tengah dan sejajar dengan sisi pendek. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi panjang.",
+      "deskripsi_gambar": "Satu persegi panjang (merah) dengan batas utuh jelas; satu garis lurus tepat melalui titik tengah dan sejajar dengan sisi pendek; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -238,9 +242,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 2,
           "varian": "merah",
-          "orientasi": "tegak"
+          "orientasi": "garis tengah sejajar sisi pendek"
         },
-        "deskripsi_gambar": "Satu persegi panjang (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi panjang.",
+        "deskripsi_gambar": "Satu persegi panjang (merah) dengan batas utuh jelas; satu garis lurus tepat melalui titik tengah dan sejajar dengan sisi pendek; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -248,15 +252,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "bc1c4c131dd13e6d5b0b25d1a97146a82ebffb2433c86fae45bbfa70bac4f4b6"
+        "source_hash": "2190b870576e27844672ded972861380346b48ea15add24e05c1c8a75a7e10ff"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi panjang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (merah) dengan batas utuh jelas; satu garis lurus tepat melalui titik tengah dan sejajar dengan sisi pendek; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "c88da5b250eb6fa9a1a94b4343b1d0777a48c739cb05b014d1129d8a998cdeb5"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-DIA-06",
@@ -266,7 +271,7 @@
       "jumlah_bagian": 2,
       "bangun_hasil": "persegi",
       "varian": "polos",
-      "orientasi": "tegak",
+      "orientasi": "garis tengah tegak lurus sisi panjang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi panjang",
@@ -274,9 +279,9 @@
         "c": "persegi"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan satu persegi panjang (polos) dengan garis potong tegak yang membaginya menjadi 2 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (polos); persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (polos) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi.",
+      "deskripsi_gambar": "Satu persegi panjang (polos) dengan batas utuh jelas; persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -289,9 +294,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 2,
           "varian": "polos",
-          "orientasi": "tegak"
+          "orientasi": "garis tengah tegak lurus sisi panjang"
         },
-        "deskripsi_gambar": "Satu persegi panjang (polos) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi.",
+        "deskripsi_gambar": "Satu persegi panjang (polos) dengan batas utuh jelas; persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -299,15 +304,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "61bbebc20d1ef4de2ee86161d332fe5046ac9abef21bb7f094185e2d36dba458"
+        "source_hash": "ce172c7f8ea12df34388d4a777b97b80a50af95e1fb7705adf6dd57c58318a04"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (polos) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (polos) dengan batas utuh jelas; persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "74334b4af711c2233a9b4868653f9c6baf8cee66ae852e9082e97000266473f7"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-DIA-07",
@@ -317,7 +323,7 @@
       "jumlah_bagian": 2,
       "bangun_hasil": "persegi panjang",
       "varian": "kuning",
-      "orientasi": "mendatar",
+      "orientasi": "garis tengah sejajar sisi pendek",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi panjang",
@@ -325,9 +331,9 @@
         "c": "persegi"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan satu persegi panjang (kuning) dengan garis potong mendatar yang membaginya menjadi 2 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (kuning); satu garis lurus tepat melalui titik tengah dan sejajar dengan sisi pendek. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (kuning) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi panjang.",
+      "deskripsi_gambar": "Satu persegi panjang (kuning) dengan batas utuh jelas; satu garis lurus tepat melalui titik tengah dan sejajar dengan sisi pendek; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -340,9 +346,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 2,
           "varian": "kuning",
-          "orientasi": "mendatar"
+          "orientasi": "garis tengah sejajar sisi pendek"
         },
-        "deskripsi_gambar": "Satu persegi panjang (kuning) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi panjang.",
+        "deskripsi_gambar": "Satu persegi panjang (kuning) dengan batas utuh jelas; satu garis lurus tepat melalui titik tengah dan sejajar dengan sisi pendek; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -350,15 +356,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "fd98898fda5bdda47ed9e6d8c5afae9ffecdb4fc63409677ccd5daaf305b1a46"
+        "source_hash": "0d9bd989c30a704a514008c7465e5ddb508acdb4c46fb8004a6c899783f53316"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (kuning) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi panjang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (kuning) dengan batas utuh jelas; satu garis lurus tepat melalui titik tengah dan sejajar dengan sisi pendek; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "bf581ae03a8183bacf9e9a5e072021d68d770765b59ba754a74797d4d7b744fb"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-DIA-08",
@@ -368,12 +375,12 @@
       "jumlah_bagian": 2,
       "bangun_hasil": "persegi",
       "varian": "hijau",
-      "orientasi": "mendatar",
+      "orientasi": "garis tengah tegak lurus sisi panjang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "persegi",
-      "panduan": "Tampilkan satu persegi panjang (hijau) dengan garis potong mendatar yang membaginya menjadi 2 bagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (hijau); persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi.",
+      "deskripsi_gambar": "Satu persegi panjang (hijau) dengan batas utuh jelas; persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -391,9 +398,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 2,
           "varian": "hijau",
-          "orientasi": "mendatar"
+          "orientasi": "garis tengah tegak lurus sisi panjang"
         },
-        "deskripsi_gambar": "Satu persegi panjang (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi.",
+        "deskripsi_gambar": "Satu persegi panjang (hijau) dengan batas utuh jelas; persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -401,15 +408,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "37bfb6c80bfaf50f32fa71a5b75ed42f90b8e99375980054d7673169c40ae4e7"
+        "source_hash": "3f3d970b7c540a6392d293c2daedfd521a01e7ee7f251d2fe0d544cf183ed761"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk persegi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (hijau) dengan batas utuh jelas; persegi panjang dengan rasio sisi panjang terhadap sisi pendek 2:1 dipotong tepat di tengah dan tegak lurus sisi panjang; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "bff593d59b8beedb98b9b82d8f060c42922a532cf50aefc116a055bdda0ea2b7"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-DIA-09",
@@ -419,7 +427,7 @@
       "jumlah_bagian": 2,
       "bangun_hasil": "segitiga",
       "varian": "kuning",
-      "orientasi": "mendatar",
+      "orientasi": "diagonal",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "segitiga",
@@ -427,9 +435,9 @@
         "c": "persegi"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan satu persegi panjang (kuning) dengan garis potong mendatar yang membaginya menjadi 2 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (kuning); satu garis diagonal menghubungkan dua titik sudut yang berhadapan. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (kuning) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+      "deskripsi_gambar": "Satu persegi panjang (kuning) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -442,9 +450,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 2,
           "varian": "kuning",
-          "orientasi": "mendatar"
+          "orientasi": "diagonal"
         },
-        "deskripsi_gambar": "Satu persegi panjang (kuning) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+        "deskripsi_gambar": "Satu persegi panjang (kuning) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -452,15 +460,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "6c299e6a24217e685d8a97096f2ae28339a64dce9323c820cba9e2f1d7e9404f"
+        "source_hash": "12ab4df233c4d22af5221fc37de3f446ac1962abf356c5de24a66a6a175653fd"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (kuning) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (kuning) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "14767392cc95f28da336882ca0ec96720d511ed324a415f707443e14955e7fb6"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-DIA-10",
@@ -470,7 +479,7 @@
       "jumlah_bagian": 2,
       "bangun_hasil": "segitiga",
       "varian": "kuning",
-      "orientasi": "tegak",
+      "orientasi": "diagonal",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi panjang",
@@ -478,9 +487,9 @@
         "c": "persegi"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan satu persegi panjang (kuning) dengan garis potong tegak yang membaginya menjadi 2 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (kuning); satu garis diagonal menghubungkan dua titik sudut yang berhadapan. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (kuning) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+      "deskripsi_gambar": "Satu persegi panjang (kuning) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -493,9 +502,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 2,
           "varian": "kuning",
-          "orientasi": "tegak"
+          "orientasi": "diagonal"
         },
-        "deskripsi_gambar": "Satu persegi panjang (kuning) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+        "deskripsi_gambar": "Satu persegi panjang (kuning) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -503,15 +512,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "567f0168a68c8af0a8656367403ab68469030be0e8027f3f5518bed8ab89611b"
+        "source_hash": "7f6b7a908a9ec30730c4d04400f62eb94db2e32a43c2958ba36de83f918fb7ab"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (kuning) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (kuning) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "14767392cc95f28da336882ca0ec96720d511ed324a415f707443e14955e7fb6"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PGT-01",
@@ -521,7 +531,7 @@
       "jumlah_bagian": 4,
       "bangun_hasil": "persegi",
       "varian": "sedang",
-      "orientasi": "mendatar",
+      "orientasi": "dua garis tengah tegak lurus",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi",
@@ -529,10 +539,10 @@
         "c": "persegi panjang"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan satu persegi (sedang) dengan garis potong mendatar yang membaginya menjadi 4 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (sedang); dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Satu bangun datar bisa diuraikan menjadi beberapa bangun yang lebih kecil. Seluruh bagian harus menutupi bangun semula tanpa celah dan tanpa tumpang tindih. Perhatikan garis putus-putusnya sebagai tempat memotong.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+      "deskripsi_gambar": "Satu persegi (sedang) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -545,9 +555,9 @@
           "bangun_awal": "persegi",
           "jumlah_bagian": 4,
           "varian": "sedang",
-          "orientasi": "mendatar"
+          "orientasi": "dua garis tengah tegak lurus"
         },
-        "deskripsi_gambar": "Satu persegi (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+        "deskripsi_gambar": "Satu persegi (sedang) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -555,15 +565,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0267e7bb9ea071c10ba978c9d90e8d3aa466c0a76ac87bd5ba7ae6f7f8e0c4d2"
+        "source_hash": "cd5cbadca6f168f9f91fc343fa4892cd05820954eccc2b327a9bdc3e38fd217b"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (sedang) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "171f1e82eafc9065d43bfe9f33760b4ed996bab73e4630eb8e60f70a9a73e75f"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PGT-02",
@@ -573,7 +584,7 @@
       "jumlah_bagian": 4,
       "bangun_hasil": "persegi",
       "varian": "kuning",
-      "orientasi": "tegak",
+      "orientasi": "dua garis tengah tegak lurus",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi",
@@ -581,10 +592,10 @@
         "c": "persegi panjang"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan satu persegi (kuning) dengan garis potong tegak yang membaginya menjadi 4 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (kuning); dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Satu bangun datar bisa diuraikan menjadi beberapa bangun yang lebih kecil. Seluruh bagian harus menutupi bangun semula tanpa celah dan tanpa tumpang tindih. Perhatikan garis putus-putusnya sebagai tempat memotong.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi (kuning) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+      "deskripsi_gambar": "Satu persegi (kuning) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -597,9 +608,9 @@
           "bangun_awal": "persegi",
           "jumlah_bagian": 4,
           "varian": "kuning",
-          "orientasi": "tegak"
+          "orientasi": "dua garis tengah tegak lurus"
         },
-        "deskripsi_gambar": "Satu persegi (kuning) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+        "deskripsi_gambar": "Satu persegi (kuning) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -607,15 +618,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "3bab6fa5a25821e00e71c657f17c5ce1b6f608e599b5dcbaf5eb140e1aed8b76"
+        "source_hash": "aa130fb7e8c208a9bb41e24514d5a55747140e20d65aedfc66572569c0336d4b"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (kuning) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (kuning) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "89bafc5528e8e86d11fc8213424deb4d73b3a597c52d1dd9a027577bdc264525"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PGT-03",
@@ -625,7 +637,7 @@
       "jumlah_bagian": 4,
       "bangun_hasil": "persegi",
       "varian": "polos",
-      "orientasi": "tegak",
+      "orientasi": "dua garis tengah tegak lurus",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "segitiga",
@@ -633,10 +645,10 @@
         "c": "persegi"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan satu persegi (polos) dengan garis potong tegak yang membaginya menjadi 4 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (polos); dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Satu bangun datar bisa diuraikan menjadi beberapa bangun yang lebih kecil. Seluruh bagian harus menutupi bangun semula tanpa celah dan tanpa tumpang tindih. Perhatikan garis putus-putusnya sebagai tempat memotong.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi (polos) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+      "deskripsi_gambar": "Satu persegi (polos) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -649,9 +661,9 @@
           "bangun_awal": "persegi",
           "jumlah_bagian": 4,
           "varian": "polos",
-          "orientasi": "tegak"
+          "orientasi": "dua garis tengah tegak lurus"
         },
-        "deskripsi_gambar": "Satu persegi (polos) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+        "deskripsi_gambar": "Satu persegi (polos) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -659,15 +671,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "9e810cb64e35aa2405642e11420defe35fe9d53920fa8204b1b7f64b9667ea2a"
+        "source_hash": "9fefa9bc558cfa57ef5aa2a09f1b99f192bc389df52da9f326ca931626317b1d"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (polos) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (polos) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "50d6ebfae1cb0960d10ac2ed772d34ec3104bc65373ef54afe670db20caa5530"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PGT-04",
@@ -677,7 +690,7 @@
       "jumlah_bagian": 4,
       "bangun_hasil": "segitiga",
       "varian": "hijau",
-      "orientasi": "mendatar",
+      "orientasi": "dua diagonal bersilang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi panjang",
@@ -685,10 +698,10 @@
         "c": "segitiga"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan satu persegi (hijau) dengan garis potong mendatar yang membaginya menjadi 4 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (hijau); dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Satu bangun datar bisa diuraikan menjadi beberapa bangun yang lebih kecil. Seluruh bagian harus menutupi bangun semula tanpa celah dan tanpa tumpang tindih. Perhatikan garis putus-putusnya sebagai tempat memotong.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk segitiga.",
+      "deskripsi_gambar": "Satu persegi (hijau) dengan batas utuh jelas; dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -701,9 +714,9 @@
           "bangun_awal": "persegi",
           "jumlah_bagian": 4,
           "varian": "hijau",
-          "orientasi": "mendatar"
+          "orientasi": "dua diagonal bersilang"
         },
-        "deskripsi_gambar": "Satu persegi (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk segitiga.",
+        "deskripsi_gambar": "Satu persegi (hijau) dengan batas utuh jelas; dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -711,15 +724,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ea906461ba4cd3813718079c02f45137c8dbe75541c492d80873489ff01d0a31"
+        "source_hash": "6a3515c3a037a4cba214ad394e3ae78e2c9499c3b85ef7f838a8ce9c0c80fb76"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk segitiga. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (hijau) dengan batas utuh jelas; dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "c0982af12c618ed7cdaea92b259079b5d62bd15256a6228dd24dca6528e41936"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PGT-05",
@@ -729,13 +743,13 @@
       "jumlah_bagian": 4,
       "bangun_hasil": "segitiga",
       "varian": "biru",
-      "orientasi": "mendatar",
+      "orientasi": "dua diagonal bersilang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "segitiga",
-      "panduan": "Tampilkan satu persegi (biru) dengan garis potong mendatar yang membaginya menjadi 4 bagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (biru); dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Satu bangun datar bisa diuraikan menjadi beberapa bangun yang lebih kecil. Seluruh bagian harus menutupi bangun semula tanpa celah dan tanpa tumpang tindih. Perhatikan garis putus-putusnya sebagai tempat memotong.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk segitiga.",
+      "deskripsi_gambar": "Satu persegi (biru) dengan batas utuh jelas; dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -753,9 +767,9 @@
           "bangun_awal": "persegi",
           "jumlah_bagian": 4,
           "varian": "biru",
-          "orientasi": "mendatar"
+          "orientasi": "dua diagonal bersilang"
         },
-        "deskripsi_gambar": "Satu persegi (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk segitiga.",
+        "deskripsi_gambar": "Satu persegi (biru) dengan batas utuh jelas; dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -763,15 +777,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b12c97c5728ad224683e0abd58e4ed48e76f7ac04ab062172b1b013893cf201c"
+        "source_hash": "7eebfc4198f47d4c1794202ed45800853ef8b87db79d86e83109289ad79f176d"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk segitiga. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (biru) dengan batas utuh jelas; dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "c7a15958b11bc222e377a59d7eebb440d7ef60e8ad7326759d19d00c2a9d185d"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PGT-06",
@@ -781,7 +796,7 @@
       "jumlah_bagian": 4,
       "bangun_hasil": "persegi",
       "varian": "kecil",
-      "orientasi": "tegak",
+      "orientasi": "dua garis tengah tegak lurus",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi",
@@ -789,10 +804,10 @@
         "c": "persegi panjang"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan satu persegi (kecil) dengan garis potong tegak yang membaginya menjadi 4 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (kecil); dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Satu bangun datar bisa diuraikan menjadi beberapa bangun yang lebih kecil. Seluruh bagian harus menutupi bangun semula tanpa celah dan tanpa tumpang tindih. Perhatikan garis putus-putusnya sebagai tempat memotong.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi (kecil) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+      "deskripsi_gambar": "Satu persegi (kecil) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -805,9 +820,9 @@
           "bangun_awal": "persegi",
           "jumlah_bagian": 4,
           "varian": "kecil",
-          "orientasi": "tegak"
+          "orientasi": "dua garis tengah tegak lurus"
         },
-        "deskripsi_gambar": "Satu persegi (kecil) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+        "deskripsi_gambar": "Satu persegi (kecil) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -815,15 +830,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "dc8da5c8f0e7af462781fdfed818e83c219273f1c41260ddf3694c5cb6080bde"
+        "source_hash": "0c0cc4981529c8763023acbec220c76452bd90e7d6a9c3a77f276066911f9a85"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (kecil) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (kecil) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "8ad4474e17c6d64afbc1f22e10443d66acb2316da9981f4602dd4b26172c3b7c"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PGT-07",
@@ -833,7 +849,7 @@
       "jumlah_bagian": 4,
       "bangun_hasil": "persegi",
       "varian": "besar",
-      "orientasi": "mendatar",
+      "orientasi": "dua garis tengah tegak lurus",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi",
@@ -841,10 +857,10 @@
         "c": "persegi panjang"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan satu persegi (besar) dengan garis potong mendatar yang membaginya menjadi 4 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (besar); dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Satu bangun datar bisa diuraikan menjadi beberapa bangun yang lebih kecil. Seluruh bagian harus menutupi bangun semula tanpa celah dan tanpa tumpang tindih. Perhatikan garis putus-putusnya sebagai tempat memotong.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi (besar) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+      "deskripsi_gambar": "Satu persegi (besar) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -857,9 +873,9 @@
           "bangun_awal": "persegi",
           "jumlah_bagian": 4,
           "varian": "besar",
-          "orientasi": "mendatar"
+          "orientasi": "dua garis tengah tegak lurus"
         },
-        "deskripsi_gambar": "Satu persegi (besar) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+        "deskripsi_gambar": "Satu persegi (besar) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -867,15 +883,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "5a8eea293bbe934d574e81399cd1086b103211d091fb986845d53a19abeeb27d"
+        "source_hash": "2043e9abfe1cc9b138b96db1289fd9128d9a6fddfa9fe3c94b7f2217e1a6c87c"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (besar) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (besar) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "e2125f67e7cfb0be6761f4121b250ed850500c3c77ec2c20d52f8a8d4d3c475e"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PGT-08",
@@ -885,7 +902,7 @@
       "jumlah_bagian": 4,
       "bangun_hasil": "segitiga",
       "varian": "sedang",
-      "orientasi": "mendatar",
+      "orientasi": "dua diagonal bersilang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi panjang",
@@ -893,10 +910,10 @@
         "c": "segitiga"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan satu persegi (sedang) dengan garis potong mendatar yang membaginya menjadi 4 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (sedang); dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Satu bangun datar bisa diuraikan menjadi beberapa bangun yang lebih kecil. Seluruh bagian harus menutupi bangun semula tanpa celah dan tanpa tumpang tindih. Perhatikan garis putus-putusnya sebagai tempat memotong.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk segitiga.",
+      "deskripsi_gambar": "Satu persegi (sedang) dengan batas utuh jelas; dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -909,9 +926,9 @@
           "bangun_awal": "persegi",
           "jumlah_bagian": 4,
           "varian": "sedang",
-          "orientasi": "mendatar"
+          "orientasi": "dua diagonal bersilang"
         },
-        "deskripsi_gambar": "Satu persegi (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk segitiga.",
+        "deskripsi_gambar": "Satu persegi (sedang) dengan batas utuh jelas; dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -919,15 +936,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4a016325bf2341acd92c1c22a96c90b8a710c2df89ce197db9f0a72c886dbd7b"
+        "source_hash": "6221edb5f881fff945af102a6cf8ccf8795e7137469ed3a83b3a9ab79f6793c1"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk segitiga. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (sedang) dengan batas utuh jelas; dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "755a950ee9b9db076556cd3b03521d5cbef3b5173bc0bbb10ad13cb60d6e16de"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PGT-09",
@@ -937,7 +955,7 @@
       "jumlah_bagian": 4,
       "bangun_hasil": "segitiga",
       "varian": "polos",
-      "orientasi": "tegak",
+      "orientasi": "dua diagonal bersilang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi panjang",
@@ -945,10 +963,10 @@
         "c": "persegi"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan satu persegi (polos) dengan garis potong tegak yang membaginya menjadi 4 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (polos); dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Satu bangun datar bisa diuraikan menjadi beberapa bangun yang lebih kecil. Seluruh bagian harus menutupi bangun semula tanpa celah dan tanpa tumpang tindih. Perhatikan garis putus-putusnya sebagai tempat memotong.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi (polos) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk segitiga.",
+      "deskripsi_gambar": "Satu persegi (polos) dengan batas utuh jelas; dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -961,9 +979,9 @@
           "bangun_awal": "persegi",
           "jumlah_bagian": 4,
           "varian": "polos",
-          "orientasi": "tegak"
+          "orientasi": "dua diagonal bersilang"
         },
-        "deskripsi_gambar": "Satu persegi (polos) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk segitiga.",
+        "deskripsi_gambar": "Satu persegi (polos) dengan batas utuh jelas; dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -971,15 +989,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8b216066a64f511e746ac7a003262d8316aec045031d3f2541c42f7c919cd1bc"
+        "source_hash": "9c8496ddb3ce80ee8c189a6b1d8ae7eeef5917b7c97fd5965b51b9f0829b69c4"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (polos) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk segitiga. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (polos) dengan batas utuh jelas; dua garis diagonal menghubungkan pasangan titik sudut berhadapan dan berpotongan di tengah; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "2601a287c9f58c6564ddedd4cba707e07927a02cddb40b826211faa07131ac47"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PGT-10",
@@ -989,7 +1008,7 @@
       "jumlah_bagian": 4,
       "bangun_hasil": "persegi",
       "varian": "merah",
-      "orientasi": "mendatar",
+      "orientasi": "dua garis tengah tegak lurus",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi",
@@ -997,10 +1016,10 @@
         "c": "segitiga"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan satu persegi (merah) dengan garis potong mendatar yang membaginya menjadi 4 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (merah); dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penjelasan_konsep": "Satu bangun datar bisa diuraikan menjadi beberapa bangun yang lebih kecil. Seluruh bagian harus menutupi bangun semula tanpa celah dan tanpa tumpang tindih. Perhatikan garis putus-putusnya sebagai tempat memotong.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+      "deskripsi_gambar": "Satu persegi (merah) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1013,9 +1032,9 @@
           "bangun_awal": "persegi",
           "jumlah_bagian": 4,
           "varian": "merah",
-          "orientasi": "mendatar"
+          "orientasi": "dua garis tengah tegak lurus"
         },
-        "deskripsi_gambar": "Satu persegi (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+        "deskripsi_gambar": "Satu persegi (merah) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1023,15 +1042,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "19abb5cd11f016ec8d582112062e8a98d53b25a73d92862d7ada00b1fc3de62e"
+        "source_hash": "10b66ab8e4694618f797fac19830806331d6ef96702d37540590d2cd4e6e7892"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (merah) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "05c8d4f5ea8e994f9a30d85bfa411d2fb7de6685e2bde4969cc56fd4a8364907"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PYN-01",
@@ -1041,7 +1061,7 @@
       "jumlah_bagian": 3,
       "bangun_hasil": "persegi panjang",
       "varian": "merah",
-      "orientasi": "tegak",
+      "orientasi": "dua garis sejajar tegak lurus sisi panjang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "segitiga",
@@ -1049,10 +1069,10 @@
         "c": "persegi"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan satu persegi panjang (merah) dengan garis potong tegak yang membaginya menjadi 3 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (merah); dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penerapan_nyata": "Menguraikan bangun berguna saat membagi kue, memotong kertas, atau menghitung luas ruangan yang bentuknya tidak biasa—dipecah dulu menjadi bentuk sederhana. Arsitek memakai cara ini setiap hari.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+      "deskripsi_gambar": "Satu persegi panjang (merah) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1065,9 +1085,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 3,
           "varian": "merah",
-          "orientasi": "tegak"
+          "orientasi": "dua garis sejajar tegak lurus sisi panjang"
         },
-        "deskripsi_gambar": "Satu persegi panjang (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+        "deskripsi_gambar": "Satu persegi panjang (merah) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1075,15 +1095,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ca650742b3fc15a0524345cfa788eb22c531ba3735caf852cec56fc1e4752a39"
+        "source_hash": "1ce35bd2d6fdfbb56981902e9929285071527b1ff67114fc5ee382e60763d35e"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (merah) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "90dddf39ec14a59590234bad189f2a4945aa6fa28ca12dbbc89f761a11d64e05"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PYN-02",
@@ -1093,13 +1114,13 @@
       "jumlah_bagian": 3,
       "bangun_hasil": "persegi panjang",
       "varian": "sedang",
-      "orientasi": "tegak",
+      "orientasi": "dua garis sejajar tegak lurus sisi panjang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "persegi panjang",
-      "panduan": "Tampilkan satu persegi panjang (sedang) dengan garis potong tegak yang membaginya menjadi 3 bagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (sedang); dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penerapan_nyata": "Menguraikan bangun berguna saat membagi kue, memotong kertas, atau menghitung luas ruangan yang bentuknya tidak biasa—dipecah dulu menjadi bentuk sederhana. Arsitek memakai cara ini setiap hari.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+      "deskripsi_gambar": "Satu persegi panjang (sedang) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1117,9 +1138,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 3,
           "varian": "sedang",
-          "orientasi": "tegak"
+          "orientasi": "dua garis sejajar tegak lurus sisi panjang"
         },
-        "deskripsi_gambar": "Satu persegi panjang (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+        "deskripsi_gambar": "Satu persegi panjang (sedang) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1127,15 +1148,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7be6d4f7935ac8705d1ff482d2044e4f9285a6dd83715f5d2d7502cef4578c95"
+        "source_hash": "d0c8e92458e875a23d453284ee57355d268c3426fbb22dc2faf0a86652fc29a9"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (sedang) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "9ce9b9e1cc7c6b9c43156747220fb7a8d2e692f4bc6a442316d2bfcccee38023"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PYN-03",
@@ -1145,7 +1167,7 @@
       "jumlah_bagian": 3,
       "bangun_hasil": "persegi panjang",
       "varian": "biru",
-      "orientasi": "tegak",
+      "orientasi": "dua garis sejajar tegak lurus sisi panjang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi panjang",
@@ -1153,10 +1175,10 @@
         "c": "persegi"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan satu persegi panjang (biru) dengan garis potong tegak yang membaginya menjadi 3 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (biru); dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penerapan_nyata": "Menguraikan bangun berguna saat membagi kue, memotong kertas, atau menghitung luas ruangan yang bentuknya tidak biasa—dipecah dulu menjadi bentuk sederhana. Arsitek memakai cara ini setiap hari.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+      "deskripsi_gambar": "Satu persegi panjang (biru) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1169,9 +1191,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 3,
           "varian": "biru",
-          "orientasi": "tegak"
+          "orientasi": "dua garis sejajar tegak lurus sisi panjang"
         },
-        "deskripsi_gambar": "Satu persegi panjang (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+        "deskripsi_gambar": "Satu persegi panjang (biru) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1179,15 +1201,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "95713b14389919bc9ace6b6d457c0be4f88f60ea32d2a12a1119f434c6f1b2e3"
+        "source_hash": "41559c5c6374261956b29879a1feda6634aa630d26b241470976a98c5a5c4a8a"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (biru) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "219b6f12ec5f4f2119fd1abd9ce673c75b61df2adf6ea58ac6531a6bbc060acb"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PYN-04",
@@ -1197,7 +1220,7 @@
       "jumlah_bagian": 3,
       "bangun_hasil": "persegi panjang",
       "varian": "besar",
-      "orientasi": "tegak",
+      "orientasi": "dua garis sejajar tegak lurus sisi panjang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "segitiga",
@@ -1205,10 +1228,10 @@
         "c": "persegi panjang"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan satu persegi panjang (besar) dengan garis potong tegak yang membaginya menjadi 3 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (besar); dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penerapan_nyata": "Menguraikan bangun berguna saat membagi kue, memotong kertas, atau menghitung luas ruangan yang bentuknya tidak biasa—dipecah dulu menjadi bentuk sederhana. Arsitek memakai cara ini setiap hari.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (besar) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+      "deskripsi_gambar": "Satu persegi panjang (besar) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1221,9 +1244,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 3,
           "varian": "besar",
-          "orientasi": "tegak"
+          "orientasi": "dua garis sejajar tegak lurus sisi panjang"
         },
-        "deskripsi_gambar": "Satu persegi panjang (besar) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+        "deskripsi_gambar": "Satu persegi panjang (besar) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1231,15 +1254,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "61747f6077567ad9f4febfbad68956fa841cbb1dc4d0dbfc6f4094ddfbbdd38b"
+        "source_hash": "591d614ef4b79f78c5d86886a52b0cc1e7ceee929db6d49febc42637e53ac5f4"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (besar) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (besar) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "7ef110b76541eff470cd23d28228c319f6200302a18b7a2dbe48b6b349a301d5"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PYN-05",
@@ -1249,13 +1273,13 @@
       "jumlah_bagian": 3,
       "bangun_hasil": "persegi panjang",
       "varian": "biru",
-      "orientasi": "mendatar",
+      "orientasi": "dua garis sejajar tegak lurus sisi panjang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "persegi panjang",
-      "panduan": "Tampilkan satu persegi panjang (biru) dengan garis potong mendatar yang membaginya menjadi 3 bagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (biru); dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penerapan_nyata": "Menguraikan bangun berguna saat membagi kue, memotong kertas, atau menghitung luas ruangan yang bentuknya tidak biasa—dipecah dulu menjadi bentuk sederhana. Arsitek memakai cara ini setiap hari.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+      "deskripsi_gambar": "Satu persegi panjang (biru) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1273,9 +1297,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 3,
           "varian": "biru",
-          "orientasi": "mendatar"
+          "orientasi": "dua garis sejajar tegak lurus sisi panjang"
         },
-        "deskripsi_gambar": "Satu persegi panjang (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+        "deskripsi_gambar": "Satu persegi panjang (biru) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1283,15 +1307,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "1725a43eaa94329a5042bd020e017f243041af993579ab840919488a50ce58ff"
+        "source_hash": "81058dc14aec6f6fd68a0a9e6ff21c0d77b9dcc65aa010c48366af275b03aa32"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (biru) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "219b6f12ec5f4f2119fd1abd9ce673c75b61df2adf6ea58ac6531a6bbc060acb"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PYN-06",
@@ -1301,7 +1326,7 @@
       "jumlah_bagian": 3,
       "bangun_hasil": "persegi panjang",
       "varian": "kuning",
-      "orientasi": "tegak",
+      "orientasi": "dua garis sejajar tegak lurus sisi panjang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi",
@@ -1309,10 +1334,10 @@
         "c": "persegi panjang"
       },
       "jawaban": "c",
-      "panduan": "Tampilkan satu persegi panjang (kuning) dengan garis potong tegak yang membaginya menjadi 3 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (kuning); dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penerapan_nyata": "Menguraikan bangun berguna saat membagi kue, memotong kertas, atau menghitung luas ruangan yang bentuknya tidak biasa—dipecah dulu menjadi bentuk sederhana. Arsitek memakai cara ini setiap hari.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (kuning) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+      "deskripsi_gambar": "Satu persegi panjang (kuning) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1325,9 +1350,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 3,
           "varian": "kuning",
-          "orientasi": "tegak"
+          "orientasi": "dua garis sejajar tegak lurus sisi panjang"
         },
-        "deskripsi_gambar": "Satu persegi panjang (kuning) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+        "deskripsi_gambar": "Satu persegi panjang (kuning) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1335,15 +1360,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ad8a3b5bace0f3799e85ba0ca18692ba7a209d5cb0a90f95888b765e749f1fc9"
+        "source_hash": "ef68e79491c63c45629b02405c8ee25d30632009a8544d93482795bbe5a19ce9"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (kuning) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (kuning) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "09ef9208048beb00adb6cc79f6c4a6c5199d30be99cdb17b3835f3a2f03be697"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PYN-07",
@@ -1353,7 +1379,7 @@
       "jumlah_bagian": 3,
       "bangun_hasil": "persegi panjang",
       "varian": "hijau",
-      "orientasi": "tegak",
+      "orientasi": "dua garis sejajar tegak lurus sisi panjang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi",
@@ -1361,10 +1387,10 @@
         "c": "segitiga"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan satu persegi panjang (hijau) dengan garis potong tegak yang membaginya menjadi 3 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (hijau); dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penerapan_nyata": "Menguraikan bangun berguna saat membagi kue, memotong kertas, atau menghitung luas ruangan yang bentuknya tidak biasa—dipecah dulu menjadi bentuk sederhana. Arsitek memakai cara ini setiap hari.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+      "deskripsi_gambar": "Satu persegi panjang (hijau) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1377,9 +1403,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 3,
           "varian": "hijau",
-          "orientasi": "tegak"
+          "orientasi": "dua garis sejajar tegak lurus sisi panjang"
         },
-        "deskripsi_gambar": "Satu persegi panjang (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+        "deskripsi_gambar": "Satu persegi panjang (hijau) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1387,15 +1413,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "08a98dd7c3bd214fcc0e870f8ad1ded75f37c6aebf5e6759e56afe5c3590b893"
+        "source_hash": "441008e8b4927300782a817fe007fa4df999c23fe4bf260b9434698a932b85f5"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (hijau) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "411a42d3930acd8988ce2eb55ff3d2d460a365ce9af16a9317b7a2df5783e3f0"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PYN-08",
@@ -1405,7 +1432,7 @@
       "jumlah_bagian": 3,
       "bangun_hasil": "persegi panjang",
       "varian": "polos",
-      "orientasi": "mendatar",
+      "orientasi": "dua garis sejajar tegak lurus sisi panjang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "segitiga",
@@ -1413,10 +1440,10 @@
         "c": "persegi"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan satu persegi panjang (polos) dengan garis potong mendatar yang membaginya menjadi 3 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (polos); dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penerapan_nyata": "Menguraikan bangun berguna saat membagi kue, memotong kertas, atau menghitung luas ruangan yang bentuknya tidak biasa—dipecah dulu menjadi bentuk sederhana. Arsitek memakai cara ini setiap hari.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (polos) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+      "deskripsi_gambar": "Satu persegi panjang (polos) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1429,9 +1456,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 3,
           "varian": "polos",
-          "orientasi": "mendatar"
+          "orientasi": "dua garis sejajar tegak lurus sisi panjang"
         },
-        "deskripsi_gambar": "Satu persegi panjang (polos) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+        "deskripsi_gambar": "Satu persegi panjang (polos) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1439,15 +1466,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "b2c47f451c967e73343ebedb1bef2f31602157e2872c86fc99b048ea7b1bd25c"
+        "source_hash": "4db5e50891e2cc20c39f8cc4f743e1275ca4a6902649f42ec9ecbd13813b1da6"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (polos) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (polos) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "fe8823a0ccd623e2f4f15c9d896497a92a247fe6d5954194d387e451e0129448"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PYN-09",
@@ -1457,7 +1485,7 @@
       "jumlah_bagian": 3,
       "bangun_hasil": "persegi panjang",
       "varian": "sedang",
-      "orientasi": "mendatar",
+      "orientasi": "dua garis sejajar tegak lurus sisi panjang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi panjang",
@@ -1465,10 +1493,10 @@
         "c": "persegi"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan satu persegi panjang (sedang) dengan garis potong mendatar yang membaginya menjadi 3 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (sedang); dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penerapan_nyata": "Menguraikan bangun berguna saat membagi kue, memotong kertas, atau menghitung luas ruangan yang bentuknya tidak biasa—dipecah dulu menjadi bentuk sederhana. Arsitek memakai cara ini setiap hari.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+      "deskripsi_gambar": "Satu persegi panjang (sedang) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1481,9 +1509,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 3,
           "varian": "sedang",
-          "orientasi": "mendatar"
+          "orientasi": "dua garis sejajar tegak lurus sisi panjang"
         },
-        "deskripsi_gambar": "Satu persegi panjang (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+        "deskripsi_gambar": "Satu persegi panjang (sedang) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1491,15 +1519,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "66f18701d9b3088e119baa388d97bf05cf9e8cfd80883e786cc73c8dc5c22919"
+        "source_hash": "7e680650924966c8ba8a3df03d53e52619a1db09ff1eb8ba5189855b529f7e45"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (sedang) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (sedang) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "9ce9b9e1cc7c6b9c43156747220fb7a8d2e692f4bc6a442316d2bfcccee38023"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-PYN-10",
@@ -1508,8 +1537,8 @@
       "bangun_awal": "persegi panjang",
       "jumlah_bagian": 3,
       "bangun_hasil": "persegi panjang",
-      "varian": "polos",
-      "orientasi": "tegak",
+      "varian": "biru",
+      "orientasi": "dua garis sejajar tegak lurus sisi panjang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "segitiga",
@@ -1517,10 +1546,10 @@
         "c": "persegi"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan satu persegi panjang (polos) dengan garis potong tegak yang membaginya menjadi 3 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (biru); dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "penerapan_nyata": "Menguraikan bangun berguna saat membagi kue, memotong kertas, atau menghitung luas ruangan yang bentuknya tidak biasa—dipecah dulu menjadi bentuk sederhana. Arsitek memakai cara ini setiap hari.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (polos) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+      "deskripsi_gambar": "Satu persegi panjang (biru) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1532,10 +1561,10 @@
         "data": {
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 3,
-          "varian": "polos",
-          "orientasi": "tegak"
+          "varian": "biru",
+          "orientasi": "dua garis sejajar tegak lurus sisi panjang"
         },
-        "deskripsi_gambar": "Satu persegi panjang (polos) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+        "deskripsi_gambar": "Satu persegi panjang (biru) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1543,15 +1572,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "55ab47a8d43291448bfd09a8d67bf0e2af73ac6a134ebb17b9b564fec1d6c52f"
+        "source_hash": "df6ba2213c91cd7f72b81a2b20c60901881887ae554ddcdea61d3bef9ec02e6e"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (polos) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (biru) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "219b6f12ec5f4f2119fd1abd9ce673c75b61df2adf6ea58ac6531a6bbc060acb"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-CU-01",
@@ -1561,7 +1591,7 @@
       "jumlah_bagian": 2,
       "bangun_hasil": "segitiga",
       "varian": "besar",
-      "orientasi": "tegak",
+      "orientasi": "diagonal",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "segitiga",
@@ -1569,9 +1599,9 @@
         "c": "persegi panjang"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan satu persegi panjang (besar) dengan garis potong tegak yang membaginya menjadi 2 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (besar); satu garis diagonal menghubungkan dua titik sudut yang berhadapan. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (besar) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+      "deskripsi_gambar": "Satu persegi panjang (besar) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1584,9 +1614,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 2,
           "varian": "besar",
-          "orientasi": "tegak"
+          "orientasi": "diagonal"
         },
-        "deskripsi_gambar": "Satu persegi panjang (besar) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+        "deskripsi_gambar": "Satu persegi panjang (besar) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1594,15 +1624,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "690f479592439ec6d54fdbea4643c4df36531149baf63331b9cf2701e6708245"
+        "source_hash": "aa5917df23a38d40932d2e07411bcffeb24ba1da9a8105c4ee25aa7e643e6a4f"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (besar) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (besar) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "9fed729a1bc9a26d9e4859ae33539da162687bde5d92f917763cca5ff1619fe9"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-CU-02",
@@ -1612,12 +1643,12 @@
       "jumlah_bagian": 2,
       "bangun_hasil": "segitiga",
       "varian": "hijau",
-      "orientasi": "mendatar",
+      "orientasi": "diagonal",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "segitiga",
-      "panduan": "Tampilkan satu persegi (hijau) dengan garis potong mendatar yang membaginya menjadi 2 bagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (hijau); satu garis diagonal menghubungkan dua titik sudut yang berhadapan. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+      "deskripsi_gambar": "Satu persegi (hijau) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1635,9 +1666,9 @@
           "bangun_awal": "persegi",
           "jumlah_bagian": 2,
           "varian": "hijau",
-          "orientasi": "mendatar"
+          "orientasi": "diagonal"
         },
-        "deskripsi_gambar": "Satu persegi (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+        "deskripsi_gambar": "Satu persegi (hijau) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1645,15 +1676,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e00aa42156311b0ebdec4cf2eb136c0f457421c4bf5e663ac76bceeca1ab1581"
+        "source_hash": "d2dd55cfa75e7ba148d99b6ebc31a69961f77cb5e8b02dc62abf4e5691f131a3"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (hijau) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "b460cb0d282778b69000099c6871452e08eb64a4423b6a66309b57f468fe10bb"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-CU-03",
@@ -1663,7 +1695,7 @@
       "jumlah_bagian": 2,
       "bangun_hasil": "segitiga",
       "varian": "hijau",
-      "orientasi": "tegak",
+      "orientasi": "median dari puncak",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "segitiga",
@@ -1671,9 +1703,9 @@
         "c": "persegi"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan satu segitiga (hijau) dengan garis potong tegak yang membaginya menjadi 2 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu segitiga (hijau); satu garis dari satu titik sudut ke titik tengah sisi di hadapannya. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu segitiga (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+      "deskripsi_gambar": "Satu segitiga (hijau) dengan batas utuh jelas; satu garis dari satu titik sudut ke titik tengah sisi di hadapannya; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1686,9 +1718,9 @@
           "bangun_awal": "segitiga",
           "jumlah_bagian": 2,
           "varian": "hijau",
-          "orientasi": "tegak"
+          "orientasi": "median dari puncak"
         },
-        "deskripsi_gambar": "Satu segitiga (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+        "deskripsi_gambar": "Satu segitiga (hijau) dengan batas utuh jelas; satu garis dari satu titik sudut ke titik tengah sisi di hadapannya; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1696,15 +1728,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "ee220400b4b9986a0fe3d4484cdb63a1bde1841d0fe46ac62171a082d55a2c82"
+        "source_hash": "378c5a151febd2f5fa6029e36e1ee4a41027e17f164a9fcd33ffaa1852bf6ff5"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu segitiga (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu segitiga (hijau) dengan batas utuh jelas; satu garis dari satu titik sudut ke titik tengah sisi di hadapannya; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "segitiga",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'segitiga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "75775c7e43d014f93801871760191be16696cebd18690929401045eb0c037873"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-CU-04",
@@ -1714,7 +1747,7 @@
       "jumlah_bagian": 4,
       "bangun_hasil": "persegi",
       "varian": "biru",
-      "orientasi": "mendatar",
+      "orientasi": "dua garis tengah tegak lurus",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi panjang",
@@ -1722,9 +1755,9 @@
         "c": "segitiga"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan satu persegi (biru) dengan garis potong mendatar yang membaginya menjadi 4 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (biru); dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+      "deskripsi_gambar": "Satu persegi (biru) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1737,9 +1770,9 @@
           "bangun_awal": "persegi",
           "jumlah_bagian": 4,
           "varian": "biru",
-          "orientasi": "mendatar"
+          "orientasi": "dua garis tengah tegak lurus"
         },
-        "deskripsi_gambar": "Satu persegi (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+        "deskripsi_gambar": "Satu persegi (biru) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1747,15 +1780,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c39e41b35b7db475eba5cb43eb6a834f71e887f7690fd8dc4367ad9315cae80e"
+        "source_hash": "d46e33cd3df4876244931ab41c0655869edf18d365d47f2a73ae64f9d7cce06f"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (biru) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "674caaa631e0295134c98f72a4d5eea37bcc807daf2d28d4d933d81b79c077ee"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-CU-05",
@@ -1765,12 +1799,12 @@
       "jumlah_bagian": 2,
       "bangun_hasil": "segitiga",
       "varian": "merah",
-      "orientasi": "tegak",
+      "orientasi": "diagonal",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "segitiga",
-      "panduan": "Tampilkan satu persegi (merah) dengan garis potong tegak yang membaginya menjadi 2 bagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (merah); satu garis diagonal menghubungkan dua titik sudut yang berhadapan. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+      "deskripsi_gambar": "Satu persegi (merah) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1788,9 +1822,9 @@
           "bangun_awal": "persegi",
           "jumlah_bagian": 2,
           "varian": "merah",
-          "orientasi": "tegak"
+          "orientasi": "diagonal"
         },
-        "deskripsi_gambar": "Satu persegi (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+        "deskripsi_gambar": "Satu persegi (merah) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1798,15 +1832,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "0a580ef348a88588afac52c64f82fc3643bc53e037fd4af6cabbd57716ee5d30"
+        "source_hash": "bd722011ffeb6afbf1ddf383e06031af64bcc52e4840092b481b982c76ec7e16"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (merah) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "98bae403769f351ba17aff4fe1e5a485dd40d045390584c9f939d9e693775cbb"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-CU-06",
@@ -1816,7 +1851,7 @@
       "jumlah_bagian": 4,
       "bangun_hasil": "persegi",
       "varian": "biru",
-      "orientasi": "tegak",
+      "orientasi": "dua garis tengah tegak lurus",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi",
@@ -1824,9 +1859,9 @@
         "c": "persegi panjang"
       },
       "jawaban": "a",
-      "panduan": "Tampilkan satu persegi (biru) dengan garis potong tegak yang membaginya menjadi 4 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (biru); dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+      "deskripsi_gambar": "Satu persegi (biru) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1839,9 +1874,9 @@
           "bangun_awal": "persegi",
           "jumlah_bagian": 4,
           "varian": "biru",
-          "orientasi": "tegak"
+          "orientasi": "dua garis tengah tegak lurus"
         },
-        "deskripsi_gambar": "Satu persegi (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+        "deskripsi_gambar": "Satu persegi (biru) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1849,25 +1884,26 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "f3502461d127fe92aed26475390f24de30c8947e83e67688fd249e8d9dabcd40"
+        "source_hash": "01913bec88d32a67dff7b1d99c877b50ff8cbbef743d591261892317e979bdd1"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (biru) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (biru) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "674caaa631e0295134c98f72a4d5eea37bcc807daf2d28d4d933d81b79c077ee"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-CU-07",
       "jenis": "CU",
       "no": 7,
-      "bangun_awal": "trapesium",
+      "bangun_awal": "persegi",
       "jumlah_bagian": 2,
       "bangun_hasil": "segitiga",
       "varian": "besar",
-      "orientasi": "mendatar",
+      "orientasi": "diagonal",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi",
@@ -1875,9 +1911,9 @@
         "c": "persegi panjang"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan satu trapesium (besar) dengan garis potong mendatar yang membaginya menjadi 2 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (besar); satu garis diagonal menghubungkan dua titik sudut yang berhadapan. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu trapesium (besar) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+      "deskripsi_gambar": "Satu persegi (besar) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1887,12 +1923,12 @@
         "template": "bangun_bagi",
         "stimulus": "Gambar",
         "data": {
-          "bangun_awal": "trapesium",
+          "bangun_awal": "persegi",
           "jumlah_bagian": 2,
           "varian": "besar",
-          "orientasi": "mendatar"
+          "orientasi": "diagonal"
         },
-        "deskripsi_gambar": "Satu trapesium (besar) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga.",
+        "deskripsi_gambar": "Satu persegi (besar) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1900,15 +1936,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "c6a39a55057d50da2332da722cb259f28b6a89c3efdc579deb7ef684d24d76af"
+        "source_hash": "3f451f1b479260d947747d8b5807a306aca411c4087494097a44b12c5deed8a3"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu trapesium (besar) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 2 bagian sama besar berbentuk segitiga. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (besar) dengan batas utuh jelas; satu garis diagonal menghubungkan dua titik sudut yang berhadapan; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
-          "aset": "trapesium",
-          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'trapesium': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+          "aset": "persegi",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "594f13bcb5c860c279a595df4811662781d543c75b11143367314e0b3af0949e"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-CU-08",
@@ -1918,7 +1955,7 @@
       "jumlah_bagian": 4,
       "bangun_hasil": "persegi",
       "varian": "hijau",
-      "orientasi": "tegak",
+      "orientasi": "dua garis tengah tegak lurus",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "segitiga",
@@ -1926,9 +1963,9 @@
         "c": "persegi panjang"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan satu persegi (hijau) dengan garis potong tegak yang membaginya menjadi 4 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi (hijau); dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+      "deskripsi_gambar": "Satu persegi (hijau) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -1941,9 +1978,9 @@
           "bangun_awal": "persegi",
           "jumlah_bagian": 4,
           "varian": "hijau",
-          "orientasi": "tegak"
+          "orientasi": "dua garis tengah tegak lurus"
         },
-        "deskripsi_gambar": "Satu persegi (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi.",
+        "deskripsi_gambar": "Satu persegi (hijau) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1951,30 +1988,31 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "39f7afd8b738bdcf768d11b54883a3eadb3b00fb3d6892475ff68002b720ad8f"
+        "source_hash": "22a039128b7b6001ffcb7736d85b730dd1f821be94e877c51efec740eb825883"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (hijau) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 4 bagian sama besar berbentuk persegi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi (hijau) dengan batas utuh jelas; dua garis melalui titik tengah yang saling tegak lurus, masing-masing sejajar dengan satu pasang sisi; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "dd542e51fab44fa66c7e104009469ca6cfc7785c9eb58a40acb18d0669a2ba34"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-CU-09",
       "jenis": "CU",
       "no": 9,
-      "bangun_awal": "trapesium",
+      "bangun_awal": "segitiga",
       "jumlah_bagian": 3,
       "bangun_hasil": "segitiga",
       "varian": "merah",
-      "orientasi": "mendatar",
+      "orientasi": "dua garis dari puncak ke alas",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
       "jawaban": "segitiga",
-      "panduan": "Tampilkan satu trapesium (merah) dengan garis potong mendatar yang membaginya menjadi 3 bagian. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu segitiga (merah); dua garis dari satu titik sudut menuju titik-titik yang membagi sisi di hadapannya menjadi tiga ruas sama panjang. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu trapesium (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk segitiga.",
+      "deskripsi_gambar": "Satu segitiga (merah) dengan batas utuh jelas; dua garis dari satu titik sudut menuju titik-titik yang membagi sisi di hadapannya menjadi tiga ruas sama panjang; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
@@ -1989,12 +2027,12 @@
         "template": "bangun_bagi",
         "stimulus": "Gambar",
         "data": {
-          "bangun_awal": "trapesium",
+          "bangun_awal": "segitiga",
           "jumlah_bagian": 3,
           "varian": "merah",
-          "orientasi": "mendatar"
+          "orientasi": "dua garis dari puncak ke alas"
         },
-        "deskripsi_gambar": "Satu trapesium (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk segitiga.",
+        "deskripsi_gambar": "Satu segitiga (merah) dengan batas utuh jelas; dua garis dari satu titik sudut menuju titik-titik yang membagi sisi di hadapannya menjadi tiga ruas sama panjang; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -2002,15 +2040,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "4a011e43a15ee21b999b4cd44bdb48261878df8e916389e02f6d7ad0dd53d832"
+        "source_hash": "25c9de198a9813d6ac75074895935724f42098dfe4f8f192f8b9c7dc74a56d4f"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu trapesium (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk segitiga. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu segitiga (merah) dengan batas utuh jelas; dua garis dari satu titik sudut menuju titik-titik yang membagi sisi di hadapannya menjadi tiga ruas sama panjang; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
-          "aset": "trapesium",
-          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'trapesium': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
+          "aset": "segitiga",
+          "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'segitiga': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "b3273b6f1e5da424c8cf5192d8962b0af1d26a71658ec1f7d7d5be7a3cb32c83"
     },
     {
       "id": "SOA-MTK-A-K2-G.3-KM02-I01-CU-10",
@@ -2020,7 +2059,7 @@
       "jumlah_bagian": 3,
       "bangun_hasil": "persegi panjang",
       "varian": "merah",
-      "orientasi": "mendatar",
+      "orientasi": "dua garis sejajar tegak lurus sisi panjang",
       "pertanyaan": "Bangun apa bentuk setiap bagian pada gambar?",
       "pilihan": {
         "a": "persegi",
@@ -2028,9 +2067,9 @@
         "c": "segitiga"
       },
       "jawaban": "b",
-      "panduan": "Tampilkan satu persegi panjang (merah) dengan garis potong mendatar yang membaginya menjadi 3 bagian. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan satu persegi panjang (merah); dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut. Garis potong terlihat jelas tanpa menamai bentuk bagian atau menampilkan jawaban. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Satu persegi panjang (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+      "deskripsi_gambar": "Satu persegi panjang (merah) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
       "kategori_kecakapan": "II",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_II",
@@ -2043,9 +2082,9 @@
           "bangun_awal": "persegi panjang",
           "jumlah_bagian": 3,
           "varian": "merah",
-          "orientasi": "mendatar"
+          "orientasi": "dua garis sejajar tegak lurus sisi panjang"
         },
-        "deskripsi_gambar": "Satu persegi panjang (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang.",
+        "deskripsi_gambar": "Satu persegi panjang (merah) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -2053,15 +2092,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "fd3db8c76c16758cd51bdc06e1403df604f86aa8183bcf44ce236c091aca0df3"
+        "source_hash": "4c205e098d27a40d93ed8e86f9d70243e61696fc760d6753018f72ebdfddb049"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (merah) berukuran besar; garis putus-putus di dalamnya membaginya menjadi 3 bagian sama besar berbentuk persegi panjang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Satu persegi panjang (merah) dengan batas utuh jelas; dua garis lurus sejajar, masing-masing tegak lurus sisi panjang dan melalui titik sepertiga serta dua pertiga sisi tersebut; garis potong tipis putus-putus; tanpa label nama bagian, teks, atau simbol jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "persegi panjang",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'persegi panjang': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "90dddf39ec14a59590234bad189f2a4945aa6fa28ca12dbbc89f761a11d64e05"
     }
   ]
 }

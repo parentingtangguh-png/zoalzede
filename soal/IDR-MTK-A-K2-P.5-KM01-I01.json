@@ -51,7 +51,8 @@
           "aset": "penghapus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "9b29a54468770fff1a643be1e825f3d759f7296425f4c281986f87a7f0de5677"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-DIA-02",
@@ -101,7 +102,8 @@
           "aset": "apel",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "1975ecc83a32846c4e2272d285d8e6deb0567e828a4efcb1cf46fdbdbdf2045a"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-DIA-03",
@@ -151,7 +153,8 @@
           "aset": "kelereng",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "f4c60c0c92c9f452715b232491d98ba4d9cddb9c1e75e3845dfe666509343f85"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-DIA-04",
@@ -159,18 +162,18 @@
       "no": 4,
       "benda": "kelereng",
       "satuan": "kelereng",
-      "n_satuan": 4,
+      "n_satuan": 1,
       "dimensi": "berat",
       "pertanyaan": "Berapa berat kelereng dalam satuan kelereng?",
       "pilihan": {
-        "a": 4,
+        "a": 1,
         "b": 3,
         "c": 6
       },
       "jawaban": "a",
-      "panduan": "Tampilkan neraca seimbang: kelereng di sisi kiri dan 4 kelereng di sisi kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan neraca seimbang dengan satu kelereng dan satu kelereng yang sama; stimulus menunjukkan satu satuan berat. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Neraca dua sisi seimbang: kelereng di sisi kiri dan tumpukan 4 kelereng di sisi kanan; setiap satuan terlihat dapat dihitung dan berukuran konsisten.",
+      "deskripsi_gambar": "Neraca dua sisi seimbang dengan satu kelereng pada satu sisi dan satu kelereng pada sisi lain; keduanya adalah benda satuan yang sama. Tanpa deretan tambahan atau label jawaban.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
@@ -182,10 +185,10 @@
         "data": {
           "benda": "kelereng",
           "satuan": "kelereng",
-          "n_satuan": 4,
+          "n_satuan": 1,
           "dimensi": "berat"
         },
-        "deskripsi_gambar": "Neraca dua sisi seimbang: kelereng di sisi kiri dan tumpukan 4 kelereng di sisi kanan; setiap satuan terlihat dapat dihitung dan berukuran konsisten.",
+        "deskripsi_gambar": "Neraca dua sisi seimbang dengan satu kelereng pada satu sisi dan satu kelereng pada sisi lain; keduanya adalah benda satuan yang sama. Tanpa deretan tambahan atau label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -193,15 +196,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "7e3388f85cca951c23075af2bb7cb680c128be70c78822d52c5da13c61ef0b2c"
+        "source_hash": "34331eb17b2d681438ed28db1bc1f856f0b918f729697b7ec21cf1cfb75b9203"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca dua sisi seimbang: kelereng di sisi kiri dan tumpukan 4 kelereng di sisi kanan; setiap satuan terlihat dapat dihitung dan berukuran konsisten. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca dua sisi seimbang dengan satu kelereng pada satu sisi dan satu kelereng pada sisi lain; keduanya adalah benda satuan yang sama. Tanpa deretan tambahan atau label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "kelereng",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "d77715d451da7bb9749b3d1c79fb3b4c6b7bd0a4268c63504e796c937837992c"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-DIA-05",
@@ -251,7 +255,8 @@
           "aset": "kelereng",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "86e799546cf1b265fe31924049aab72fea5d03718c9e0fc7330929bc3aaab2ed"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-DIA-06",
@@ -301,7 +306,8 @@
           "aset": "penghapus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "abd02e2fde29d44ce3b31f7b4369aee81f288be01f8ee8136b21d66f3d1467c7"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-DIA-07",
@@ -351,7 +357,8 @@
           "aset": "apel",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "706e717609441e4b4cdbab63c98bca07f932bfafc95f1134a064779b1515b0bc"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-DIA-08",
@@ -401,7 +408,8 @@
           "aset": "apel",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "127060fd31efcfa0a4eafa44743a1bf9df26f508803baeb89200756847eeb39d"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-DIA-09",
@@ -409,18 +417,18 @@
       "no": 9,
       "benda": "koin",
       "satuan": "koin",
-      "n_satuan": 2,
+      "n_satuan": 1,
       "dimensi": "berat",
       "pertanyaan": "Berapa berat koin dalam satuan koin?",
       "pilihan": {
-        "a": 1,
-        "b": 2,
+        "a": 2,
+        "b": 1,
         "c": 5
       },
       "jawaban": "b",
-      "panduan": "Tampilkan neraca seimbang: koin di sisi kiri dan 2 koin di sisi kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan neraca seimbang dengan satu koin dan satu koin yang sama; stimulus menunjukkan satu satuan berat. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Neraca dua sisi seimbang: koin di sisi kiri dan tumpukan 2 koin di sisi kanan; setiap satuan terlihat dapat dihitung dan berukuran konsisten.",
+      "deskripsi_gambar": "Neraca dua sisi seimbang dengan satu koin pada satu sisi dan satu koin pada sisi lain; keduanya adalah benda satuan yang sama. Tanpa deretan tambahan atau label jawaban.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
@@ -432,10 +440,10 @@
         "data": {
           "benda": "koin",
           "satuan": "koin",
-          "n_satuan": 2,
+          "n_satuan": 1,
           "dimensi": "berat"
         },
-        "deskripsi_gambar": "Neraca dua sisi seimbang: koin di sisi kiri dan tumpukan 2 koin di sisi kanan; setiap satuan terlihat dapat dihitung dan berukuran konsisten.",
+        "deskripsi_gambar": "Neraca dua sisi seimbang dengan satu koin pada satu sisi dan satu koin pada sisi lain; keduanya adalah benda satuan yang sama. Tanpa deretan tambahan atau label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -443,15 +451,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "865ae9850bb0c986a3084d47703ebd72a932215674a98c04c8f35115ef77cde6"
+        "source_hash": "1b8b6ec23977a4d28159a6fd465891ceba394110046221e6fe2d70ae0b1e9d5b"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca dua sisi seimbang: koin di sisi kiri dan tumpukan 2 koin di sisi kanan; setiap satuan terlihat dapat dihitung dan berukuran konsisten. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca dua sisi seimbang dengan satu koin pada satu sisi dan satu koin pada sisi lain; keduanya adalah benda satuan yang sama. Tanpa deretan tambahan atau label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "koin",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "9209bc409af90cb38bac2fb19e0cd0b597a99c2a712f5dfe9c3b13f7146e8be9"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-DIA-10",
@@ -459,18 +468,18 @@
       "no": 10,
       "benda": "koin",
       "satuan": "koin",
-      "n_satuan": 3,
+      "n_satuan": 1,
       "dimensi": "berat",
       "pertanyaan": "Berapa berat koin dalam satuan koin?",
       "pilihan": {
-        "a": 3,
+        "a": 1,
         "b": 5,
         "c": 4
       },
       "jawaban": "a",
-      "panduan": "Tampilkan neraca seimbang: koin di sisi kiri dan 3 koin di sisi kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan neraca seimbang dengan satu koin dan satu koin yang sama; stimulus menunjukkan satu satuan berat. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Neraca dua sisi seimbang: koin di sisi kiri dan tumpukan 3 koin di sisi kanan; setiap satuan terlihat dapat dihitung dan berukuran konsisten.",
+      "deskripsi_gambar": "Neraca dua sisi seimbang dengan satu koin pada satu sisi dan satu koin pada sisi lain; keduanya adalah benda satuan yang sama. Tanpa deretan tambahan atau label jawaban.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
@@ -482,10 +491,10 @@
         "data": {
           "benda": "koin",
           "satuan": "koin",
-          "n_satuan": 3,
+          "n_satuan": 1,
           "dimensi": "berat"
         },
-        "deskripsi_gambar": "Neraca dua sisi seimbang: koin di sisi kiri dan tumpukan 3 koin di sisi kanan; setiap satuan terlihat dapat dihitung dan berukuran konsisten.",
+        "deskripsi_gambar": "Neraca dua sisi seimbang dengan satu koin pada satu sisi dan satu koin pada sisi lain; keduanya adalah benda satuan yang sama. Tanpa deretan tambahan atau label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -493,15 +502,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8fb5e1d1a06c6124c5fbf3de467a42cb87f2da6d7078daed98a76df2723ef89e"
+        "source_hash": "4c78ea39edb306412aaaf96bb1a71527f9e948f3c52a2f5a4d14ef4f288fd222"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca dua sisi seimbang: koin di sisi kiri dan tumpukan 3 koin di sisi kanan; setiap satuan terlihat dapat dihitung dan berukuran konsisten. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca dua sisi seimbang dengan satu koin pada satu sisi dan satu koin pada sisi lain; keduanya adalah benda satuan yang sama. Tanpa deretan tambahan atau label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "koin",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "9209bc409af90cb38bac2fb19e0cd0b597a99c2a712f5dfe9c3b13f7146e8be9"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PGT-01",
@@ -552,7 +562,8 @@
           "aset": "penghapus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "4fc368c27af1fc1999c43077fded0399d66c1e59aa370e8c8fbcac6b11ea8570"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PGT-02",
@@ -603,7 +614,8 @@
           "aset": "buku",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "81c8b4dfd1e203606428ca23ce50b776a44095131bf0d475c313d4bafbdb07ac"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PGT-03",
@@ -654,7 +666,8 @@
           "aset": "penghapus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "1c35253476292d7131e2a1703b77cc13cbfedac030f4c7610a1a8335482f91fc"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PGT-04",
@@ -705,7 +718,8 @@
           "aset": "apel",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "179ad88392b8c2d39f2a62e26597c8f4e7c8ccd9114092c85ee06a85572fabba"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PGT-05",
@@ -756,7 +770,8 @@
           "aset": "penghapus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "efd3efae8f8984bd74055618dccf43a90fb3ebf5e4de07d09484bc82bef8f5ba"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PGT-06",
@@ -807,7 +822,8 @@
           "aset": "apel",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "ab93b77bd064f8eacf9bd8e94d30ea59e78ba4649edd46b10a06f187c79d43c5"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PGT-07",
@@ -858,7 +874,8 @@
           "aset": "koin",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "31a9911ab26f8f501d9e99433f3306fe4855d82a6d8e66e9bd3fb362fec17f18"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PGT-08",
@@ -909,7 +926,8 @@
           "aset": "batu",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "b33332dc96008e18e65584cf34d5951df994df88b4196e05c237f23412da717f"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PGT-09",
@@ -960,7 +978,8 @@
           "aset": "penghapus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "c421896b6e74707140cac120b94dfe6120f86d7d29ac57f1877fb58e739ca70b"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PGT-10",
@@ -1011,7 +1030,8 @@
           "aset": "koin",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "ed46b04a1f8845743c9c1d6fdedbfd758e801cee3b6b652a79d1f310345c4611"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PYN-01",
@@ -1019,18 +1039,18 @@
       "no": 1,
       "benda": "koin",
       "satuan": "koin",
-      "n_satuan": 7,
+      "n_satuan": 1,
       "dimensi": "berat",
       "pertanyaan": "Berapa berat koin dalam satuan koin? Sampaikan jawabanmu dengan kata-katamu sendiri, lalu sebutkan informasi pada stimulus yang menjadi dasar jawabanmu.",
-      "jawaban": 7,
-      "panduan": "Tampilkan neraca seimbang: koin di sisi kiri dan 7 koin di sisi kanan. Amati apakah anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban. Nilai respons menggunakan seluruh kriteria rubrik. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "jawaban": 1,
+      "panduan": "Tampilkan neraca seimbang dengan satu koin dan satu koin yang sama; stimulus menunjukkan satu satuan berat. Sampaikan tugas yang tercantum pada soal.",
       "penerapan_nyata": "Neraca dua sisi adalah alat timbang tertua di dunia, dipakai pedagang ribuan tahun sebelum ada timbangan digital. Prinsipnya tetap sama sampai hari ini: seimbang berarti sama berat.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Neraca dua sisi seimbang: koin di sisi kiri dan tumpukan 7 koin di sisi kanan; setiap satuan terlihat dapat dihitung dan berukuran konsisten.",
+      "deskripsi_gambar": "Neraca dua sisi seimbang dengan satu koin pada satu sisi dan satu koin pada sisi lain; keduanya adalah benda satuan yang sama. Tanpa deretan tambahan atau label jawaban.",
       "kategori_kecakapan": "III",
       "metode_penilaian": "Orang tua",
       "rubrik": [
-        "Anak menghasilkan jawaban yang sesuai dengan kunci: 7.",
+        "Anak menghasilkan jawaban yang sesuai dengan kunci: 1.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan.",
         "Anak menyebutkan informasi yang relevan pada stimulus dan menghubungkannya dengan jawaban yang diberikan."
       ],
@@ -1043,10 +1063,10 @@
         "data": {
           "benda": "koin",
           "satuan": "koin",
-          "n_satuan": 7,
+          "n_satuan": 1,
           "dimensi": "berat"
         },
-        "deskripsi_gambar": "Neraca dua sisi seimbang: koin di sisi kiri dan tumpukan 7 koin di sisi kanan; setiap satuan terlihat dapat dihitung dan berukuran konsisten.",
+        "deskripsi_gambar": "Neraca dua sisi seimbang dengan satu koin pada satu sisi dan satu koin pada sisi lain; keduanya adalah benda satuan yang sama. Tanpa deretan tambahan atau label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1054,15 +1074,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "e4fd19b458addfe77a2a7cbd975a4406708cb30d024e3a96982196a090d0c616"
+        "source_hash": "aac42a590f1f04bff9519f1d89c75497021a6b7bc83f45c85076c78a5f2d5072"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca dua sisi seimbang: koin di sisi kiri dan tumpukan 7 koin di sisi kanan; setiap satuan terlihat dapat dihitung dan berukuran konsisten. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca dua sisi seimbang dengan satu koin pada satu sisi dan satu koin pada sisi lain; keduanya adalah benda satuan yang sama. Tanpa deretan tambahan atau label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "koin",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "9209bc409af90cb38bac2fb19e0cd0b597a99c2a712f5dfe9c3b13f7146e8be9"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PYN-02",
@@ -1113,7 +1134,8 @@
           "aset": "kelereng",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "549f2e882c7ef48c34efd6821d30eae87cb9c5b98bddd97bda0a3c37657cc18b"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PYN-03",
@@ -1164,7 +1186,8 @@
           "aset": "penghapus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "98effdd9a575997fad2b743af28c1bb8923dd33ae13f1d880461b4e520b34e18"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PYN-04",
@@ -1215,7 +1238,8 @@
           "aset": "apel",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "385379d3b31ae27174532ab134561e2bfda983e66d7b49727b0b5fbe26348358"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PYN-05",
@@ -1266,7 +1290,8 @@
           "aset": "batu",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "4a9d8f3fd55a643c36d395c2d8f26414995c263d90ec0639d936a1f22255ff00"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PYN-06",
@@ -1317,7 +1342,8 @@
           "aset": "apel",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "99d24bd04c3d04ba0605fcf40a7fb3ea0777d0d47c795a4f06d1433e03c22c96"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PYN-07",
@@ -1368,7 +1394,8 @@
           "aset": "penghapus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "733034abe194aac5ff945237a59e5821ce683b84f8948f93a6ee02f151381038"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PYN-08",
@@ -1419,7 +1446,8 @@
           "aset": "buku",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "22af30815f4af6caa756ea32fd1466ee0b9c7593aaac67cb630670038eebe010"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PYN-09",
@@ -1470,7 +1498,8 @@
           "aset": "koin",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "46503497a71c924113ddf9bfef92b8ab2708fda6188689f772579c82e7e69d21"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-PYN-10",
@@ -1521,7 +1550,8 @@
           "aset": "penghapus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "a278cc77dedd97346acc48fb561843f66dee07d121b58b61be8f5185d4bc1fb0"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-CU-01",
@@ -1571,7 +1601,8 @@
           "aset": "kelereng",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "760c8864878465ad704aacc3286aab852dd5778a05763557c4680746303a3cbd"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-CU-02",
@@ -1621,7 +1652,8 @@
           "aset": "apel",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'apel': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "a4d13d4fccd5a4012e2685c69caa19e0c09acf107141c9b3fe201296ee1c1b54"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-CU-03",
@@ -1671,7 +1703,8 @@
           "aset": "batu",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "f34395b0f51897502f6b14a054066a333ce6230a805b31cd0298da697dc06a55"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-CU-04",
@@ -1721,7 +1754,8 @@
           "aset": "buku",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "936c4c53bb3f93d6dae537e212f88ebc588744c0cca56d4b1f74ad385c39e7f5"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-CU-05",
@@ -1729,18 +1763,18 @@
       "no": 5,
       "benda": "koin",
       "satuan": "koin",
-      "n_satuan": 5,
+      "n_satuan": 1,
       "dimensi": "berat",
       "pertanyaan": "Berapa berat koin dalam satuan koin?",
       "pilihan": {
         "a": 3,
         "b": 6,
-        "c": 5
+        "c": 1
       },
       "jawaban": "c",
-      "panduan": "Tampilkan neraca seimbang: koin di sisi kiri dan 5 koin di sisi kanan. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "panduan": "Tampilkan neraca seimbang dengan satu koin dan satu koin yang sama; stimulus menunjukkan satu satuan berat. Sampaikan tugas yang tercantum pada soal.",
       "stimulus": "Gambar",
-      "deskripsi_gambar": "Neraca dua sisi seimbang: koin di sisi kiri dan tumpukan 5 koin di sisi kanan; setiap satuan terlihat dapat dihitung dan berukuran konsisten.",
+      "deskripsi_gambar": "Neraca dua sisi seimbang dengan satu koin pada satu sisi dan satu koin pada sisi lain; keduanya adalah benda satuan yang sama. Tanpa deretan tambahan atau label jawaban.",
       "kategori_kecakapan": "I",
       "metode_penilaian": "Otomatis",
       "varian_tugas": "kategori_I",
@@ -1752,10 +1786,10 @@
         "data": {
           "benda": "koin",
           "satuan": "koin",
-          "n_satuan": 5,
+          "n_satuan": 1,
           "dimensi": "berat"
         },
-        "deskripsi_gambar": "Neraca dua sisi seimbang: koin di sisi kiri dan tumpukan 5 koin di sisi kanan; setiap satuan terlihat dapat dihitung dan berukuran konsisten.",
+        "deskripsi_gambar": "Neraca dua sisi seimbang dengan satu koin pada satu sisi dan satu koin pada sisi lain; keduanya adalah benda satuan yang sama. Tanpa deretan tambahan atau label jawaban.",
         "rasio": "4:3",
         "larangan": [
           "teks tugas",
@@ -1763,15 +1797,16 @@
           "penanda kunci jawaban"
         ],
         "spec_version": "1.0",
-        "source_hash": "8a2cba956fa613e3034cad49761f21f6f8eff66ea4f0a5521d0480a2653af94a"
+        "source_hash": "e3dc76b305c6d488911c405c66db8d4414de92fbe474220d0670bc8d48a83982"
       },
-      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca dua sisi seimbang: koin di sisi kiri dan tumpukan 5 koin di sisi kanan; setiap satuan terlihat dapat dihitung dan berukuran konsisten. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Neraca dua sisi seimbang dengan satu koin pada satu sisi dan satu koin pada sisi lain; keduanya adalah benda satuan yang sama. Tanpa deretan tambahan atau label jawaban. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
       "prompt_aset": [
         {
           "aset": "koin",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'koin': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "9209bc409af90cb38bac2fb19e0cd0b597a99c2a712f5dfe9c3b13f7146e8be9"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-CU-06",
@@ -1821,7 +1856,8 @@
           "aset": "penghapus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "28f7ce2322477c064a52544b8d89c1830947c6fc5b81eef988d9435c0da1bdb1"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-CU-07",
@@ -1871,7 +1907,8 @@
           "aset": "penghapus",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'penghapus': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "9b9c2ad5f3533ae6a06bd408c2dcd0eb0e068207513e568551284f489c456f40"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-CU-08",
@@ -1921,7 +1958,8 @@
           "aset": "buku",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'buku': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "076b2accc3367493d5c2f2a0025a8cd9f988e588c3883b9de63874ea5d72af37"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-CU-09",
@@ -1971,7 +2009,8 @@
           "aset": "kelereng",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'kelereng': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "8af2de327a3f07d7fd94f7c7982820766e83e1bbac23ab56a3dce6fbbb0645ea"
     },
     {
       "id": "SOA-MTK-A-K2-P.5-KM01-I01-CU-10",
@@ -2021,7 +2060,8 @@
           "aset": "batu",
           "prompt": "Buat satu aset ilustrasi pakai ulang untuk 'batu': satu objek utuh, terpusat, gaya vektor bersih, bentuk mudah dikenali anak SD, latar transparan. Jangan tambahkan tulisan, angka, label, objek lain, atau penanda jawaban."
         }
-      ]
+      ],
+      "prompt_gambar_hash": "e41ed2c46dc81cc937b5ccdbbc023fcb67cec0691e674115ec41172e65b9b589"
     }
   ]
 }
