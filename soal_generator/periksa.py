@@ -295,7 +295,36 @@ def _periksa_pembangun_tak_bergantung_nomor(cfg, ind, ruang):
 
 # ── tahap 2: data terhadap invarian ──────────────────────────────────────────
 
-def periksa_hasil(data, cfg=None):
+def _perlu_periksa_kontrak_visual(soal, strict_visual_ids=None):
+    """Periksa visual jika sudah dimigrasikan atau ID dipilih manifest batch."""
+    sid = soal.get('id')
+    return (
+        soal.get('status_visual') is not None
+        or (strict_visual_ids is not None and sid in strict_visual_ids)
+    )
+
+
+def _periksa_kontrak_visual(indikator_id, soal_type, soal):
+    """Kembalikan temuan untuk seluruh field turunan kontrak visual."""
+    masalah = []
+    sid = soal.get('id', indikator_id)
+    visual_spec = soal.get('spesifikasi_visual')
+    expected_spec = build_visual_spec(indikator_id, soal_type, soal)
+    if visual_spec != expected_spec:
+        masalah.append(
+            f"{sid}: spesifikasi_visual tidak ada, tidak lengkap, atau tidak sesuai "
+            "dengan field soal sumber")
+    if soal.get('prompt_gambar_hash') != image_prompt_hash(soal):
+        masalah.append(f"{sid}: prompt_gambar_hash tidak sesuai dengan prompt tersimpan")
+    if (soal.get('status_visual') == 'MENUNGGU_CHATGPT_SITES'
+            and soal.get('prompt_gambar') != build_image_prompt(soal)):
+        masalah.append(f"{sid}: prompt_gambar baru tidak sesuai dengan deskripsi gambar")
+    if soal.get('prompt_aset') != build_asset_prompts(soal):
+        masalah.append(f"{sid}: prompt_aset tidak ada atau tidak sesuai dengan objek soal")
+    return masalah
+
+
+def periksa_hasil(data, cfg=None, *, strict_visual_ids=None):
     """Masalah pada data soal yang sudah terbentuk.
 
     `data` adalah pemetaan id indikator ke daftar soal-nya. Pemeriksaan lintas
@@ -303,6 +332,7 @@ def periksa_hasil(data, cfg=None):
     membentuk sebagian wajib melengkapinya dari berkas yang sudah ada.
     """
     cfg = cfg or G.load_config()
+    strict_visual_ids = set(strict_visual_ids or ())
     ind = cfg['indicators']
     masalah = []
     isi_global = {}
@@ -322,23 +352,11 @@ def periksa_hasil(data, cfg=None):
         for s in daftar:
             per_jenis.setdefault(s.get('jenis'), []).append(s)
             sid = s.get('id', i)
-            # Terapkan kontrak visual baru pada soal yang sudah dimigrasikan.
-            # Soal lama tanpa status_visual tetap dapat membangun situs selama
-            # migrasi bertahap; jangan memaksa format prompt/spec baru pada data lama.
-            if s.get('status_visual') is not None:
-                visual_spec = s.get('spesifikasi_visual')
-                expected_spec = build_visual_spec(i, ind[i]['soal_type'], s)
-                if visual_spec != expected_spec:
-                    masalah.append(
-                        f"{sid}: spesifikasi_visual tidak ada, tidak lengkap, atau tidak sesuai "
-                        "dengan field soal sumber")
-                if s.get('prompt_gambar_hash') != image_prompt_hash(s):
-                    masalah.append(f"{sid}: prompt_gambar_hash tidak sesuai dengan prompt tersimpan")
-                if (s.get('status_visual') == 'MENUNGGU_CHATGPT_SITES'
-                        and s.get('prompt_gambar') != build_image_prompt(s)):
-                    masalah.append(f"{sid}: prompt_gambar baru tidak sesuai dengan deskripsi gambar")
-                if s.get('prompt_aset') != build_asset_prompts(s):
-                    masalah.append(f"{sid}: prompt_aset tidak ada atau tidak sesuai dengan objek soal")
+            # Periksa kontrak untuk status lama yang dimigrasikan atau ID eksplisit dari manifest.
+            # Record lama tanpa kontrak visual tetap melewati jalur migrasi bertahap.
+            if _perlu_periksa_kontrak_visual(s, strict_visual_ids):
+                masalah.extend(_periksa_kontrak_visual(
+                    i, ind[i]['soal_type'], s))
 
             # Ilustrasi baru mengikuti jalur ChatGPT Sites. Data lama tanpa
             # status tetap dikenali sebagai migrasi visual lama.
@@ -516,10 +534,13 @@ def periksa_hasil(data, cfg=None):
         if len(stimulus) > 1:
             masalah.append(f"{i}: jenis stimulus tidak seragam — "
                            f"{sorted(map(str, stimulus))}")
+    ids_found = {s.get('id') for daftar in data.values() for s in daftar}
+    for missing_id in sorted(strict_visual_ids - ids_found):
+        masalah.append(f"{missing_id}: ID kandidat manifest tidak ditemukan pada berkas soal")
     return masalah
 
 
-def periksa_berkas(cfg=None):
+def periksa_berkas(cfg=None, *, strict_visual_ids=None):
     """Periksa invarian pada berkas soal yang sudah tersimpan di cakram."""
     cfg = cfg or G.load_config()
     data, masalah = {}, []
@@ -538,7 +559,7 @@ def periksa_berkas(cfg=None):
             masalah.append(f"{i}: ringkasan metode penilaian berkas tidak cocok "
                            "dengan metode pada setiap soal")
         data[i] = soal_data
-    return masalah + periksa_hasil(data, cfg)
+    return masalah + periksa_hasil(data, cfg, strict_visual_ids=strict_visual_ids)
 
 
 def laporkan(masalah, judul, batas=25):
@@ -554,12 +575,43 @@ def laporkan(masalah, judul, batas=25):
     return False
 
 
+def _muat_id_visual_manifest(path):
+    """Ambil ID kandidat secara eksplisit; manifest rusak harus menghentikan preflight."""
+    from pathlib import Path
+
+    manifest = json.loads(Path(path).read_text(encoding='utf-8'))
+    indicators = manifest.get('indicators')
+    if not isinstance(indicators, list) or not indicators:
+        raise ValueError("manifest harus memiliki daftar indicators")
+    ids = []
+    for indikator in indicators:
+        questions = indikator.get('questions') if isinstance(indikator, dict) else None
+        if not isinstance(questions, list):
+            raise ValueError("setiap indikator manifest harus memiliki daftar questions")
+        ids.extend(q.get('id') for q in questions if isinstance(q, dict))
+    if not ids or any(not isinstance(sid, str) or not sid for sid in ids):
+        raise ValueError("manifest tidak memuat ID soal yang valid")
+    if len(ids) != len(set(ids)):
+        raise ValueError("manifest memuat ID soal duplikat")
+    return set(ids)
+
+
 if __name__ == '__main__':
+    import argparse
     import sys
+
     sys.stdout.reconfigure(encoding='utf-8')
+    parser = argparse.ArgumentParser(description="Validasi konfigurasi dan berkas soal.")
+    parser.add_argument(
+        "--manifest",
+        help=("aktifkan pemeriksaan kontrak visual ketat hanya untuk ID kandidat "
+              "yang tercantum dalam manifest batch"),
+    )
+    args = parser.parse_args()
+    strict_visual_ids = _muat_id_visual_manifest(args.manifest) if args.manifest else None
     print("Periksa config terhadap kode")
     ok1 = laporkan(periksa_config(), "config")
     print("Periksa berkas soal yang tersimpan")
-    ok2 = laporkan(periksa_berkas(), "data")
+    ok2 = laporkan(periksa_berkas(strict_visual_ids=strict_visual_ids), "data")
     sys.exit(0 if (ok1 and ok2) else 1)
 
