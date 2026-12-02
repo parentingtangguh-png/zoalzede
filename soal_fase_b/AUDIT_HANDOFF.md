@@ -1,10 +1,9 @@
 # Handoff Audit Claude — Matematika Fase B
 
-**Status:** `QUESTIONS_AUDITED_PASS_PENDING_SVG`
+**Status:** `DIA08_SOURCE_CORRECTED_PENDING_CLAUDE_REAUDIT`
 **Branch audit:** `codex/phase-b-question-audit`
 **Base branch commit:** `18271b82e48ccec21b3de6ec943bc96f6128fdac`
-**SHA sumber soal yang lulus audit:** `87bdce2b44cdd4d16f300ed219cb5ef13d1544fc`
-**Hasil Claude:** LULUS; koreksi DIA-08 diverifikasi 3 Desember 2026.
+**Audit sebelumnya:** LULUS pada `87bdce2b44cdd4d16f300ed219cb5ef13d1544fc`; DIA-08 telah berubah lagi dan menunggu audit terarah.
 
 ## Cakupan
 
@@ -31,8 +30,8 @@ Audit mencakup seluruh butir terhadap identitas, cakupan KM/indikator, ketepatan
 
 Claude memeriksa seluruh 200 soal pada SHA `07b4a3676cb1c371e8560aa98e102c78f75a27c0` dan menemukan satu masalah pengecoh DIA-08 pada versi koreksi berikutnya; empat indikator lain dan 39 soal B.2 tetap lolos.
 
-Work menemukan delapan varian posisi satuan yang meminta digit jawaban disorot; pada satuan, nilai digit sama dengan digit itu. Work berhenti sebelum SVG dibuat (0/200). Delapan varian diganti ke puluhan dan soal dibuat ulang. Claude kemudian menemukan satu pengecoh tidak masuk akal pada DIA-08: digit puluhan 0 menghasilkan pilihan 0, 10, 1. Penyebab yang dibuktikan pada kode adalah fallback `_choices` yang menambah satu setelah pengecoh duplikat, bukan nilai lama yang tersisa. Builder kini membuat pengecoh 10 dan 20 untuk kasus digit nol di posisi puluhan, dan validator memeriksa skala pilihan tersebut.
+Work menemukan delapan varian posisi satuan yang meminta digit jawaban disorot; pada satuan, nilai digit sama dengan digit itu. Work berhenti sebelum SVG dibuat (0/200). Delapan varian diganti ke puluhan dan soal dibuat ulang. Claude kemudian menemukan pengecoh 1 yang tidak masuk akal untuk posisi puluhan bernilai 0; builder dan validator diperbaiki, lalu Claude menyatakan koreksi kunci/pengecoh lulus pada SHA `87bdce2b44cdd4d16f300ed219cb5ef13d1544fc`.
 
-Sesudah perbaikan, validator config/berkas lulus dan audit hitung independen memeriksa seluruh 200 kunci serta seluruh 40 pilihan nilai tempat B.2. Claude mengaudit ulang DIA-08 pada SHA `87bdce2b44cdd4d16f300ed219cb5ef13d1544fc` dan menyatakan **LULUS**: posisi puluhan digit 0, kunci 0, dan pilihan 0/10/20 konsisten. Claude juga memverifikasi seluruh 40 soal B.2 serta empat file lain identik byte-per-byte dengan versi sebelumnya. Dengan audit penuh sebelumnya dan verifikasi koreksi ini, seluruh 200 soal lulus; 10 catatan ringan tentang teks PGT/PYN yang seragam tidak memerlukan perubahan.
+Work kemudian menahan produksi lagi karena prompt DIA-08 masih meminta digit puluhan 0 disorot; sorotan itu sama persis dengan jawaban 0. Pengecualian tidak diizinkan. Sumber DIA-08 diganti dari bilangan 6.108 ke 6.118 sehingga digit puluhan menjadi 1 dan nilai tempatnya 10. Prompt tetap meminta posisi puluhan disorot, tetapi sorotan kini tidak sama dengan jawaban. Validator clone kini menolak ketika teks soal/deskripsi/prompt meminta penanda dan digit target sama dengan kunci.
 
-ChatGPT Work boleh melanjutkan produksi SVG dari branch ini setelah mencocokkan lima JSON dengan SHA sumber soal yang lulus audit. Status ini belum merupakan persetujuan SVG, merge ke `main`, atau publikasi.
+Regenerasi lima file dan validator lulus. Pilihan DIA-08 saat ini `10`, `20`, `0`, dengan kunci `10`; sumber, deskripsi, prompt, dan hash terkait diperbarui otomatis. Setelah checkpoint koreksi di-push, Claude hanya perlu mengaudit ulang DIA-08 dan memastikan prompt sorotan tidak membocorkan nilai jawaban. Work tidak boleh melanjutkan sampai audit terarah ini lulus. Status ini bukan persetujuan SVG, merge ke `main`, atau publikasi.

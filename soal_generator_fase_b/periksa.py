@@ -401,6 +401,11 @@ def _periksa_kunci_semantik_fase_b(soal):
                     not isinstance(value, int) or value % power != 0
                     for value in pilihan.values()):
                 return [f"{sid}: pengecoh untuk digit 0 tidak mengikuti skala posisi {pos}"]
+            marked_text = ' '.join(str(soal.get(field) or '') for field in
+                                   ('pertanyaan', 'deskripsi_gambar', 'prompt_gambar')).lower()
+            if (expected == digit and re.search(
+                    r'\b(?:disorot|sorot|ditandai|penanda|highlight)\b', marked_text)):
+                return [f"{sid}: penanda visual menunjukkan nilai yang sama persis dengan kunci"]
         elif template == 'b_add_sub_1000':
             a, b, op = int(data['a']), int(data['b']), data['operator']
             expected = a + b if op == '+' else a - b

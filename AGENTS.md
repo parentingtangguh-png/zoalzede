@@ -65,7 +65,7 @@ Selesaikan seluruh ID manifest dalam batch, gunakan checkpoint internal bila per
 - Verifikasi bahwa perubahan hanya memengaruhi clone sasaran, seluruh ID/kelas/CP induk cocok, validator dan build yang relevan lulus, serta tidak ada benturan output dengan generator Fase A sebelum handoff.
 - Untuk template yang menghasilkan kunci hitung, uji kunci secara independen dari rumus yang dipakai builder. Jika memungkinkan, jadikan pemeriksaan itu bagian dari validator hasil agar setiap generate ulang juga memeriksanya.
 - Saat membuat pengecoh nilai tempat, pastikan fallback tetap mengikuti faktor posisi. Digit 0 sering membuat pengecoh duplikat; jangan mengisi slot dengan `jawaban + 1` tanpa menguji apakah angka itu masuk akal pada posisi tersebut.
-- Sebelum menyerahkan prompt gambar ke Work, periksa apakah sorotan, label, susunan, atau penanda visual membuat jawaban sama persis terlihat. Periksa kasus khusus berdasarkan nilai jawaban, misalnya nilai digit satuan sama dengan digitnya; jika visual menandainya sehingga menjadi bocoran, koreksi sumber lalu audit ulang soal sebelum produksi SVG.
+- Sebelum menyerahkan prompt gambar ke Work, periksa apakah sorotan, label, susunan, atau penanda visual membuat jawaban sama persis terlihat. Periksa kasus khusus berdasarkan nilai jawaban: untuk nilai tempat, sorotan membocorkan kunci jika faktornya 1 atau digitnya 0. Jika visual menandainya sehingga menjadi bocoran, koreksi sumber lalu audit ulang soal sebelum produksi SVG.
 
 ## Pemicu wajib knowledge capture
 
