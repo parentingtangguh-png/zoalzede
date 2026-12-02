@@ -1,6 +1,6 @@
 {
   "batch": "svg-mtk-batch-14",
-  "status": "VALIDATED_AWAITING_RENDERED_PREVIEW_AND_CLAUDE_AUDIT",
+  "status": "APPROVED_AWAITING_PUBLICATION",
   "source_main_sha": "fc8d63e7a0777d77b4a107aa9aa9866c7f21c52d",
   "source_correction_commit": "6e07b8c6703d388ba13c965372022c90f79311dd",
   "hash_prep_commit": "08a7d751d8efad46b8c6afd2fd2d4d43f54c8274",
@@ -1683,7 +1683,7 @@
       "reason": "Known source conflict documented in AGENTS.md"
     }
   ],
-  "note": "Manifest tetap mencakup 200 ID unik. Dua SVG pengganti telah tersimpan dan seluruh tes, validator berlingkup manifest, validator global, serta build lulus pada workflow 46801224456. Branch siap untuk tinjauan preview terender; URL HTTPS preview belum terkonfirmasi.",
+  "note": "Manifest mencakup 200 ID unik. Produksi dan audit ulang Claude lulus; pengguna menyetujui publikasi. Semua 200 status visual sudah disetujui pada branch publikasi. Validasi final pascapersetujuan menunggu workflow PR.",
   "source_review": {
     "reviewed_by": "Codex",
     "reviewed_against_main_sha": "fc8d63e7a0777d77b4a107aa9aa9866c7f21c52d",
@@ -1739,7 +1739,7 @@
       }
     ],
     "svg_replacements_pending": [],
-    "status_visual": "PERLU_DITINJAU",
+    "status_visual": "DISETUJUI_CHATGPT_SITES",
     "note": "ChatGPT Work mengganti hanya CU-08 dan CU-09 pada commit e9fc9aabf9e0b035662c4ccea1c9678747b3d8ad. Hasil run 46799850177 mengonfirmasi 200/200 XML/spec/hash/markup/keunikan/status/preview, 198 SVG identik, dan dua pengganti valid; periksa.py lama gagal karena gerbang visual memeriksa metadata soal historis tanpa status. Validasi scoped dan global akan dijalankan ulang setelah perbaikan gerbang.",
     "svg_replacements_commit": "e9fc9aabf9e0b035662c4ccea1c9678747b3d8ad",
     "svg_replacements_status": "COMPLETE",
@@ -1769,7 +1769,8 @@
       }
     },
     "rendered_preview_url": null,
-    "preview_status": "File preview HTML tersedia di branch, tetapi tidak ada URL HTTPS yang terkonfirmasi merendernya; jangan gunakan raw/blob sebagai bukti visual.",
-    "handoff_status": "Menunggu URL preview HTTPS terender sebelum audit ulang Claude."
+    "preview_status": "Preview localhost diberikan pengguna, ter-render dan ditinjau visual di pane oleh Codex; audit visual Claude juga lulus. URL ini bersifat lokal.",
+    "handoff_status": "Audit ulang Claude lulus dan pengguna menyetujui publikasi; menunggu validasi final PR dan merge ke main.",
+    "local_preview_url": "http://127.0.0.1:7421/preview-svg-mtk-batch-14.html"
   }
 }
