@@ -1,0 +1,36 @@
+{
+  "baseline": "c311d4eba93e8fba690a7896405004efd4d73c49",
+  "review_sha": "70d38c12061fda7b903a3dcb141d8e5baab2793e",
+  "workflow_run_id": "46882224995",
+  "deployment": false,
+  "errors": [],
+  "commands": {
+    "strict_manifest": {
+      "command": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python soal_generator/periksa.py --manifest visual_review/svg_mtk_batch_15_manifest.json",
+      "exit_code": 0,
+      "stdout_tail": "Periksa config terhadap kode\n  config: bersih\nPeriksa berkas soal yang tersimpan\n  data: bersih\n",
+      "stderr_tail": ""
+    },
+    "global": {
+      "command": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python soal_generator/periksa.py",
+      "exit_code": 0,
+      "stdout_tail": "Periksa config terhadap kode\n  config: bersih\nPeriksa berkas soal yang tersimpan\n  data: bersih\n",
+      "stderr_tail": ""
+    },
+    "build": {
+      "command": "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python soal_generator/build_pages.py",
+      "exit_code": 0,
+      "stdout_tail": "GitHub Pages output dibuat: 87 indikator, 3280 soal, 3280 SVG.\n",
+      "stderr_tail": ""
+    }
+  },
+  "counts": {
+    "DIA": 50,
+    "PGT": 50,
+    "PYN": 50,
+    "CU": 50
+  },
+  "unique_ids": 200,
+  "unique_svg": 200,
+  "pass": true
+}
