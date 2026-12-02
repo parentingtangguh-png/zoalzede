@@ -57,6 +57,13 @@ Selesaikan seluruh ID manifest dalam batch, gunakan checkpoint internal bila per
 - Audit semua soal kandidat: cocokkan identitas CP→ATP→TP→KM→indikator→soal, pertanyaan/kunci/penjelasan, data, deskripsi, spesifikasi, prompt, serta hash. Konflik sumber menghalangi handoff; selesaikan dan ulangi audit sebelum commit.
 - Catat di manifest SHA sumber, indikator/ID/jenis, status dan hash, jumlah yang diharapkan, serta pengecualian. Setelah audit Claude soal lulus, commit dan push sumber yang sama ke branch review. Bekukan sumber sampai audit SVG selesai.
 
+## Pengembangan generator untuk fase baru
+
+- `soal_generator` yang sudah aktif adalah baseline generator Fase A. Untuk memproduksi fase lain, clone generator itu sebagai salinan kerja terpisah untuk fase sasaran, lalu ubah salinannya sesuai CP/ATP/TP, kelas, identitas, dan kebutuhan soal fase tersebut. Jangan memasukkan konfigurasi atau perilaku Fase B/C ke generator aktif Fase A sebagai cara memperluasnya.
+- Sebelum membuat soal fase sasaran, petakan setiap TP ke kebutuhan KM/indikator/soal dan inventaris handler, ruang parameter, field visual, validator, serta format output yang sudah ada pada clone. Tandai kemampuan yang belum didukung; jangan menganggap kemiripan template cukup untuk menyatakan kompetensi baru dapat digenerate.
+- Isolasi konfigurasi, registry, data keluaran, dan build clone agar tidak menimpa atau mengubah hasil Fase A. Pertahankan keterlacakan sumber clone dan catat perubahan yang khusus untuk fase sasaran.
+- Verifikasi bahwa perubahan hanya memengaruhi clone sasaran, seluruh ID/kelas/CP induk cocok, validator dan build yang relevan lulus, serta tidak ada benturan output dengan generator Fase A sebelum handoff.
+
 ## Pemicu wajib knowledge capture
 
 - Jalankan pemeriksaan knowledge capture setiap kali Codex menyelesaikan atau menerima temuan berupa: preflight tertahan karena konflik sumber; ketidaksesuaian yang lolos ke audit Work/Claude/Codex; koreksi atau arahan pengguna yang memperjelas aturan kerja; workaround manual yang diperlukan untuk membuka hambatan; atau pengulangan kelas masalah yang pernah dicatat.
