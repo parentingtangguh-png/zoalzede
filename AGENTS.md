@@ -20,14 +20,14 @@
 - Pengguna meneruskan laporan audit Claude kepada Codex. Arahan tetap pengguna adalah publikasi berarti hasil live; setelah audit dan pemeriksaan wajib lulus, Codex menerbitkan tanpa menunggu perintah publikasi tambahan.
 - ChatGPT Work mengambil soal terverifikasi dari commit lokal Codex yang sudah didorong ke branch review GitHub, membuat SVG per soal dari prompt tersimpan, lalu menyediakan preview dengan ID soal lengkap. SHA di GitHub harus sama dengan commit lokal sumber.
 - Claude mengaudit hasil Work secara langsung dan melaporkan temuan.
-- Codex bertanggung jawab atas CP, ATP, TP, KM, indikator, dan soal, menjaga konsistensi identitas antar tingkat, menerima laporan audit Claude, menindaklanjuti temuan, melakukan commit lokal setelah tiap tahap soal dan SVG lolos audit, serta menerbitkan ke main/live setelah pemeriksaan wajib lulus.
+- Codex bertanggung jawab atas CP, ATP, TP, KM, indikator, dan soal, menjaga konsistensi identitas antar tingkat, menerima laporan audit Claude, menindaklanjuti temuan, dan menerbitkan ke main/live setelah pemeriksaan wajib lulus. Jika Claude hanya dapat membaca GitHub, Codex boleh membuat commit checkpoint audit dan push ke branch audit sebelum audit dimulai.
 - Jangan mulai atau mengubah batch yang sedang dikerjakan Work. Jangan mengubah JSON atau field ilustrasi untuk ID batch aktif sampai hasil Work dan audit diserahkan.
 
 ## Resume pekerjaan lintas sesi
 
 - Pada awal sesi baru atau saat pengguna meminta melanjutkan batch, baca `AGENTS.md` terbaru dari `main`. Anggap konteks percakapan, salinan lokal, dan nomor/branch/commit yang pernah disebut sebagai petunjuk awal saja; verifikasi semuanya terhadap GitHub saat ini.
 - Untuk “lanjutkan batch N”, fokus hanya pada N. Periksa `main`, manifest, refs preflight/review/publikasi, PR/diff, dan workflow; cocokkan SHA sumber, indikator, jumlah soal, dan status tahap sebelum melanjutkan. Jangan memilih batch berdasarkan asumsi.
-- Ikuti gerbang berurutan: (1) Codex menyiapkan sumber dan identitas, lalu Claude mengaudit soal; (2) setelah lulus, Codex commit lokal dan push SHA yang sama ke branch review; (3) Work membuat seluruh SVG dari SHA itu, Claude mengaudit, Work menyerahkan preview; (4) Codex memeriksa diff, validator/build, dan visual; (5) setelah lulus, Codex commit lokal, push ke branch publikasi, gabungkan/deploy, lalu verifikasi Pages dan live. Publikasi berarti live dan tidak menunggu perintah tambahan.
+- Ikuti gerbang berurutan: (1) Codex menyiapkan sumber dan identitas serta menjalankan validator; (2) bila Claude hanya dapat membaca GitHub, Codex membuat commit checkpoint berstatus draft dan push ke branch audit agar Claude bisa membaca SHA yang tepat; checkpoint ini hanya untuk akses/review, bukan tanda audit lulus atau publikasi; (3) Claude mengaudit soal pada SHA itu. Jika ada temuan, Codex memperbaiki dan mengirim SHA baru untuk audit ulang; jika lulus, Work mengambil sumber terverifikasi yang sama dan membuat seluruh SVG; (4) Claude mengaudit SVG, Work menyerahkan preview, lalu Codex memeriksa diff, validator/build, dan visual; (5) setelah seluruh gerbang lulus, Codex menandai status, commit/push ke branch publikasi, gabungkan/deploy, lalu verifikasi Pages dan live. Publikasi berarti live dan tidak menunggu perintah tambahan.
 - Jika Work sedang mengerjakan batch atau audit belum selesai, jangan mengubah batch aktif. Tuntaskan temuan sebelum publikasi. Setelah batch live terverifikasi, tunggu permintaan pengguna untuk memulai batch berikutnya.
 - Jika refs, manifest, laporan, atau tahap saling bertentangan/tidak cukup untuk menentukan langkah aman, jangan menebak dan jangan mengubah data. Laporkan bukti yang ditemukan (ref, commit, status audit/publikasi) dan ajukan satu pertanyaan terarah hanya tentang hal yang belum dapat dipastikan.
 - Pada handoff/status batch, sebutkan tahap, SHA/ref yang diverifikasi, pihak yang bertindak berikutnya, dan apakah ada gerbang yang belum lulus.
@@ -35,7 +35,7 @@
 ## Ukuran batch dan handoff Work
 
 - Batch berisi tepat lima indikator. Codex memilihnya dari inventaris `main`, memeriksa identitas dan konsistensi sumber, menjalankan generator/validator/build, serta membuat manifest semua ID, jenis soal, hash, dan pengecualian.
-- Pengguna meminta Codex memulai batch. Claude mengaudit soal hasil generator. Setelah lulus, Codex membuat commit lokal dan push ke branch review; Work dan Claude harus membaca SHA yang sama.
+- Pengguna meminta Codex memulai batch. Claude mengaudit soal hasil generator pada berkas lokal bila tersedia; bila Claude terisolasi dan hanya dapat membaca GitHub, Codex membuat commit checkpoint draft dan push ke branch audit terlebih dahulu. Laporan audit harus menyebut SHA yang diperiksa. Work memakai SHA soal yang sama setelah audit lulus.
 - Work hanya membuat SVG untuk seluruh ID manifest. Dilarang mengubah materi soal, manifest, atau hash sumber. Work menyimpan checkpoint internal per indikator bila perlu, lalu menyerahkan satu handoff lengkap berisi SHA, jumlah, diff/field, hasil pemeriksaan, temuan, dan preview HTTPS terender dengan ID lengkap.
 - Jika sumber, identitas, hash, atau akses tidak cocok, berhenti pada ID yang terdampak dan laporkan bukti serta progres; jangan mengulang pekerjaan atau mengubah batch aktif.
 
@@ -55,7 +55,7 @@ Selesaikan seluruh ID manifest dalam batch, gunakan checkpoint internal bila per
 
 - Fetch `main` terbaru dan gunakan branch/worktree bersih pada SHA yang tercatat di manifest. Cocokkan inventaris dan batch aktif sebelum memilih lima indikator; jangan memakai checkout tertinggal atau mengubah batch Work.
 - Audit semua soal kandidat: cocokkan identitas CP→ATP→TP→KM→indikator→soal, pertanyaan/kunci/penjelasan, data, deskripsi, spesifikasi, prompt, serta hash. Konflik sumber menghalangi handoff; selesaikan dan ulangi audit sebelum commit.
-- Catat di manifest SHA sumber, indikator/ID/jenis, status dan hash, jumlah yang diharapkan, serta pengecualian. Setelah audit Claude soal lulus, commit dan push sumber yang sama ke branch review. Bekukan sumber sampai audit SVG selesai.
+- Catat di manifest SHA sumber, indikator/ID/jenis, status dan hash, jumlah yang diharapkan, serta pengecualian. Jika perlu akses GitHub untuk audit Claude, commit dan push checkpoint dengan status draft ke branch audit; Claude mengaudit SHA persis itu. Checkpoint tidak boleh ditandai lolos, digabung ke `main`, atau dipublikasikan sebelum semua gerbang berikutnya selesai. Setelah audit soal lulus, bekukan sumber dan serahkan SHA yang sama ke Work.
 
 ## Pengembangan generator untuk fase baru
 
@@ -63,6 +63,7 @@ Selesaikan seluruh ID manifest dalam batch, gunakan checkpoint internal bila per
 - Sebelum membuat soal fase sasaran, petakan setiap TP ke kebutuhan KM/indikator/soal dan inventaris handler, ruang parameter, field visual, validator, serta format output yang sudah ada pada clone. Tandai kemampuan yang belum didukung; jangan menganggap kemiripan template cukup untuk menyatakan kompetensi baru dapat digenerate.
 - Isolasi konfigurasi, registry, data keluaran, dan build clone agar tidak menimpa atau mengubah hasil Fase A. Pertahankan keterlacakan sumber clone dan catat perubahan yang khusus untuk fase sasaran.
 - Verifikasi bahwa perubahan hanya memengaruhi clone sasaran, seluruh ID/kelas/CP induk cocok, validator dan build yang relevan lulus, serta tidak ada benturan output dengan generator Fase A sebelum handoff.
+- Untuk template yang menghasilkan kunci hitung, uji kunci secara independen dari rumus yang dipakai builder. Jika memungkinkan, jadikan pemeriksaan itu bagian dari validator hasil agar setiap generate ulang juga memeriksanya.
 
 ## Pemicu wajib knowledge capture
 

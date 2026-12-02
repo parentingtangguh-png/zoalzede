@@ -139,8 +139,11 @@ def main():
               "dibuang karena tidak memenuhi invarian.")
         return 1
 
-    # Perbarui registry sekali setelah seluruh soal lolos pemeriksaan.
-    save_registry()
+    # Perbarui registry sekali setelah seluruh soal baru lolos pemeriksaan.
+    # Saat semua berkas sudah ada dan tidak ada ID yang dibentuk, alokasi tidak
+    # dijalankan sehingga registry tidak perlu disimpan ulang.
+    if data:
+        save_registry()
 
     # ── tahap 4: tulis ───────────────────────────────────────────────────────
     print("\nTahap 4 — tulis berkas")

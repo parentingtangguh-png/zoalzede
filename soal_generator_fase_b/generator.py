@@ -4144,9 +4144,9 @@ def tambah_stimulus_gambar(soal, st, ind_cfg):
 
 def tambah_penjelasan(soal, st, jenis, operasi):
     """PGT menerima penjelasan konsep sebelum mengerjakan; PYN menerima perluasan sesudahnya."""
-    if jenis == 'PGT':
+    if jenis == 'PGT' and not (st in phase_b_templates.TEMPLATES and soal.get('penjelasan_konsep')):
         soal['penjelasan_konsep'] = _penjelasan_pgt(soal, st, operasi)
-    elif jenis == 'PYN':
+    elif jenis == 'PYN' and not (st in phase_b_templates.TEMPLATES and soal.get('penerapan_nyata')):
         soal['penerapan_nyata']   = _penerapan_nyata_pyn(soal, st, operasi)
     return soal
 
@@ -4164,7 +4164,7 @@ def get_param_space(ind_id, ind_cfg, jenis, global_cfg):
     pembagi = ind_cfg.get('pembagi', 2)
 
     if st in phase_b_templates.TEMPLATES:
-        return phase_b_templates.get_param_space(ind_id, st, jp)
+        return phase_b_templates.get_param_space(ind_id, st, jp, ind_cfg)
 
     if st == 'kumpulan_benda':
         return space_kumpulan_benda(global_cfg, jp, benda)

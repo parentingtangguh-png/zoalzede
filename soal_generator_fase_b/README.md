@@ -5,12 +5,12 @@ Direktori ini adalah clone terisolasi dari `soal_generator` untuk pengembangan F
 ## Cakupan saat ini
 
 - Katalog template mencakup 19 TP Matematika Fase B pada `tp_fase_b.json`.
-- Tersedia 19 kunci `soal_type` khusus Fase B dan kontrak stimulus `visual_data`.
-- KM dan indikator Fase B belum tersedia di repo. Karena itu `config.json` sengaja memiliki `indicators` kosong dan generator menolak membuat soal sampai konfigurasi indikator yang diturunkan dari sumber resmi ditambahkan.
-- Tidak ada soal, KM, atau indikator yang dibuat dalam clone ini.
+- Tersedia 19 kunci `soal_type` khusus Fase B; lima template pertama memiliki pembangun soal khusus dan sisanya tetap belum aktif.
+- Draft lima KM/indikator kelas III sudah ditautkan pada dokumen hierarki. Mereka mencakup TP `B.1`, `B.2`, `B.3`, `A.1`, dan sebagian numeric dari `A.2`.
+- `config.json` mengonfigurasi 200 soal draft (40 per indikator) untuk lima indikator tersebut. Hasil harus lolos pemeriksaan identitas dan semantik serta audit Claude sebelum commit lokal; soal belum dipublikasikan.
 
-Setiap `jenis_params` untuk generator Fase B kelak harus memuat `template_variants` yang eksplisit, termasuk `pertanyaan_template`, `visual_data`, `pilihan`, `jawaban`, dan `penjelasan`. Generator memvalidasi kelengkapan itu dan tidak mengisi domain soal sendiri.
+Setiap `jenis_params` memuat sepuluh `template_variants` yang eksplisit. Pembangun khusus mengubah varian itu menjadi soal, pilihan, kunci, penjelasan, dan data visual. Identitas TP, KM, CP, serta kelas dipasang dari konfigurasi indikator dan diverifikasi ulang oleh validator.
 
 ## Perintah
 
-Jalankan dari root repo: `python soal_generator_fase_b/generate_all.py`. Saat ini perintah tersebut berhenti dengan pesan bahwa indikator belum dikonfigurasi. `build_pages.py` juga tidak menimpa keluaran bila belum ada data di `soal_fase_b/`.
+Jalankan dari root repo: `python soal_generator_fase_b/generate_all.py`. Generator hanya menulis ke `soal_fase_b/`. Setelah soal lolos audit dan SVG tersedia, `build_pages.py` dapat membangun halaman Fase B.

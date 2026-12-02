@@ -25,8 +25,10 @@ dipatok hanya aturan yang berlaku di seluruh Bank Soal — lihat
 """
 import json
 import re
+from pathlib import Path
 
 import generator as G
+import phase_b_templates
 from visual_spec import build_asset_prompts, build_image_prompt, build_visual_spec, image_prompt_hash
 
 # Pola id soal diturunkan dari id indikatornya sendiri, bukan dari kode mapel
@@ -75,6 +77,53 @@ def _kunci_isi(soal):
                       sort_keys=True, ensure_ascii=False)
 
 
+def _periksa_identitas_katalog(cfg, indicators):
+    """Bind indicator IDs and metadata to the canonical TP/template catalog."""
+    issues = []
+    if cfg.get('phase') != 'B' or cfg.get('kelas_fase') != [3, 4]:
+        issues.append("config Fase B harus menyatakan phase='B' dan kelas_fase [3, 4]")
+    catalog_name = cfg.get('catalog_path')
+    catalog_path = Path(G.GEN_DIR) / str(catalog_name or '')
+    if not catalog_name or not catalog_path.is_file():
+        return issues + [f"katalog TP Fase B tidak ditemukan: {catalog_path}"]
+    try:
+        catalog = json.loads(catalog_path.read_text(encoding='utf-8'))
+        entries = catalog.get('items', [])
+    except (OSError, json.JSONDecodeError, AttributeError) as exc:
+        return issues + [f"katalog TP Fase B tidak dapat dibaca: {exc}"]
+    by_tp = {entry.get('tp_id'): entry for entry in entries if isinstance(entry, dict)}
+    if len(by_tp) != len(entries):
+        issues.append("katalog TP Fase B memiliki ID TP kosong atau duplikat")
+    for indicator_id, entry in sorted(indicators.items()):
+        tp_id = entry.get('tp_id')
+        catalog_entry = by_tp.get(tp_id)
+        if not catalog_entry:
+            issues.append(f"{indicator_id}: tp_id {tp_id!r} tidak ada di katalog")
+            continue
+        for key in ('cp_id', 'kelas', 'soal_type'):
+            if entry.get(key) != catalog_entry.get(key):
+                issues.append(f"{indicator_id}: {key}={entry.get(key)!r} tidak cocok dengan katalog {catalog_entry.get(key)!r}")
+        if entry.get('soal_type') not in phase_b_templates.IMPLEMENTED_TEMPLATES:
+            issues.append(f"{indicator_id}: template {entry.get('soal_type')!r} belum memiliki pembangun soal Fase B")
+        km_id = entry.get('km_id')
+        match = re.fullmatch(r'IDR-(.+)-KM(\d{2})-I(\d{2})', indicator_id)
+        if not match:
+            issues.append(f"{indicator_id}: format ID indikator Fase B tidak valid")
+            continue
+        tp_suffix, km_no, indicator_no = match.groups()
+        expected_suffix = str(tp_id).removeprefix('TP-')
+        expected_km = f"KM-{expected_suffix}-{int(km_no):02d}"
+        if tp_suffix != expected_suffix:
+            issues.append(f"{indicator_id}: ID indikator tidak diturunkan dari TP {tp_id}")
+        if km_id != expected_km:
+            issues.append(f"{indicator_id}: km_id harus {expected_km}, ditemukan {km_id!r}")
+        derivations = catalog_entry.get('derivations', [])
+        if not any(row.get('km_id') == km_id and row.get('indicator_id') == indicator_id
+                   for row in derivations if isinstance(row, dict)):
+            issues.append(f"{indicator_id}: km_id/indicator_id tidak cocok dengan registrasi turunan pada katalog")
+    return issues
+
+
 # ── tahap 1: config terhadap kode ────────────────────────────────────────────
 
 def periksa_config(cfg=None):
@@ -88,6 +137,8 @@ def periksa_config(cfg=None):
 
     if not ind:
         return ["config tidak memuat satu pun indikator pada kunci 'indicators'"]
+
+    masalah += _periksa_identitas_katalog(cfg, ind)
 
     # C1–C3: kelengkapan dan nilai yang sah
     for i in sorted(ind):
@@ -324,6 +375,59 @@ def _periksa_kontrak_visual(indikator_id, soal_type, soal):
     return masalah
 
 
+def _periksa_kunci_semantik_fase_b(soal):
+    """Check computed keys against source data for implemented Phase B templates."""
+    template = soal.get('soal_type')
+    if template not in phase_b_templates.IMPLEMENTED_TEMPLATES:
+        return []
+    sid = soal.get('id', '<ID kosong>')
+    data, pilihan = soal.get('visual_data'), soal.get('pilihan')
+    if not isinstance(data, dict) or not isinstance(pilihan, dict):
+        return [f"{sid}: data/kunci semantik Fase B tidak lengkap"]
+    try:
+        if template == 'b_number_sense':
+            n = int(data['bilangan'])
+            lo = n // 1000 * 1000
+            hi = min(lo + 1000, 10000)
+            fmt = lambda value: f"{value:,}".replace(',', '.')
+            expected = f"{fmt(lo)}–{fmt(hi)}"
+        elif template == 'b_place_value':
+            n, pos = int(data['bilangan']), data['posisi']
+            index = {'ribuan': 0, 'ratusan': 1, 'puluhan': 2, 'satuan': 3}[pos]
+            power = {'ribuan': 1000, 'ratusan': 100, 'puluhan': 10, 'satuan': 1}[pos]
+            expected = int(str(n).zfill(4)[index]) * power
+        elif template == 'b_add_sub_1000':
+            a, b, op = int(data['a']), int(data['b']), data['operator']
+            expected = a + b if op == '+' else a - b
+        elif template == 'b_unknown_add_sub_100':
+            equation = str(data['teks_kalimat'])
+            match = re.fullmatch(
+                r'(?:(?P<a>\d+) \+ □ = (?P<c1>\d+)|'
+                r'□ \+ (?P<b1>\d+) = (?P<c2>\d+)|'
+                r'(?P<d>\d+) − □ = (?P<c3>\d+)|'
+                r'□ − (?P<b2>\d+) = (?P<c4>\d+))', equation)
+            if not match:
+                return [f"{sid}: bentuk persamaan tidak dikenali: {equation!r}"]
+            g = match.groupdict()
+            if g['a'] is not None:
+                expected = int(g['c1']) - int(g['a'])
+            elif g['b1'] is not None:
+                expected = int(g['c2']) - int(g['b1'])
+            elif g['d'] is not None:
+                expected = int(g['d']) - int(g['c3'])
+            else:
+                expected = int(g['b2']) + int(g['c4'])
+        else:  # b_patterns_add_sub_100
+            seq = data['suku']
+            expected = int(seq[-1]) + int(seq[1]) - int(seq[0])
+        actual = pilihan.get(soal.get('jawaban'))
+    except (KeyError, TypeError, ValueError, IndexError) as exc:
+        return [f"{sid}: data tidak cukup untuk memverifikasi kunci Fase B ({exc})"]
+    if actual != expected:
+        return [f"{sid}: kunci {actual!r} tidak cocok dengan hasil hitung {expected!r}"]
+    return []
+
+
 def periksa_hasil(data, cfg=None, *, strict_visual_ids=None):
     """Masalah pada data soal yang sudah terbentuk.
 
@@ -352,6 +456,13 @@ def periksa_hasil(data, cfg=None, *, strict_visual_ids=None):
         for s in daftar:
             per_jenis.setdefault(s.get('jenis'), []).append(s)
             sid = s.get('id', i)
+            for key in ('tp_id', 'km_id', 'cp_id', 'kelas'):
+                if s.get(key) != ind[i].get(key):
+                    masalah.append(f"{sid}: {key} tidak cocok dengan identitas indikator pada config")
+            expected_id = G.soal_id(i, s.get('jenis'), s.get('no', 0))
+            if sid != expected_id:
+                masalah.append(f"{sid}: ID soal tidak cocok dengan indikator, jenis, dan nomor")
+            masalah.extend(_periksa_kunci_semantik_fase_b(s))
             # Periksa kontrak untuk status lama yang dimigrasikan atau ID eksplisit dari manifest.
             # Record lama tanpa kontrak visual tetap melewati jalur migrasi bertahap.
             if _perlu_periksa_kontrak_visual(s, strict_visual_ids):

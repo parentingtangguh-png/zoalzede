@@ -303,6 +303,20 @@ Sembilan belas contoh pemerintah berikut menjadi basis 19 TP internal. Nomor sum
 
 **Status:** atas arahan pengguna 3 Desember 2026, 5 CP, 1 alur ATP fase, dan 19 TP internal di atas berstatus **SIAP DITURUNKAN** menjadi KM, indikator, dan soal. Status ini membekukan identitas serta cakupan sumber untuk tahap turunan; status tersebut tidak menyatakan KM/indikator/soal telah dibuat, diverifikasi, atau dipublikasikan. Sebelum membuat soal, pemetaan turunan harus tetap memeriksa batas kelas III/IV, ketercakupan setiap CP, serta ketentuan stimulus teks/gambar.
 
+### Draft turunan KM dan indikator Fase B — batch awal
+
+Lima baris berikut adalah draft kerja untuk menguji clone generator Fase B. Identitas CP–ATP–TP dipertahankan persis dari hierarki. Setiap KM/indikator masih menunggu audit Claude; batch ini tidak menyatakan TP induk telah tercakup seluruhnya. Khusus `TP-MTK-B-K3-A.2`, cakupan draft ini hanya pola bilangan numerik, belum pola gambar/objek.
+
+| ID CP | ID ATP | ID TP | ID KM | Rumusan KM | ID Indikator | Rumusan indikator | Template generator |
+|---|---|---|---|---|---|---|---|
+| `CP-MTK-B-1.1` | `ATP-MTK-B-K3` | `TP-MTK-B-K3-B.1` | `KM-MTK-B-K3-B.1-01` | Menafsirkan posisi bilangan cacah sampai 10.000 pada garis bilangan dengan menentukan rentang ribuan berurutan yang memuat bilangan itu. | `IDR-MTK-B-K3-B.1-KM01-I01` | Dari suatu bilangan cacah sampai 10.000 yang ditampilkan pada garis bilangan berskala ribuan, murid menentukan dua tanda ribuan berurutan yang mengapit bilangan tersebut. | `b_number_sense` |
+| `CP-MTK-B-1.1` | `ATP-MTK-B-K3` | `TP-MTK-B-K3-B.2` | `KM-MTK-B-K3-B.2-01` | Menentukan nilai suatu angka berdasarkan posisi ribuan, ratusan, puluhan, atau satuan dalam bilangan cacah sampai 10.000. | `IDR-MTK-B-K3-B.2-KM01-I01` | Dari bilangan cacah sampai 10.000 dengan satu posisi angka ditandai, murid menentukan nilai angka pada posisi tersebut. | `b_place_value` |
+| `CP-MTK-B-1.1` | `ATP-MTK-B-K3` | `TP-MTK-B-K3-B.3` | `KM-MTK-B-K3-B.3-01` | Menentukan hasil penjumlahan atau pengurangan bilangan cacah dengan bilangan dan hasil paling besar 1.000. | `IDR-MTK-B-K3-B.3-KM01-I01` | Dari kalimat penjumlahan atau pengurangan bilangan cacah dengan bilangan dan hasil tidak melebihi 1.000, murid menentukan hasil yang benar. | `b_add_sub_1000` |
+| `CP-MTK-B-1.2` | `ATP-MTK-B-K3` | `TP-MTK-B-K3-A.1` | `KM-MTK-B-K3-A.1-01` | Menentukan bilangan yang belum diketahui dalam kalimat penjumlahan atau pengurangan bilangan cacah sampai 100. | `IDR-MTK-B-K3-A.1-KM01-I01` | Dari kalimat matematika penjumlahan atau pengurangan dengan satu kotak kosong, murid menentukan bilangan yang membuat kalimat itu benar. | `b_unknown_add_sub_100` |
+| `CP-MTK-B-1.2` | `ATP-MTK-B-K3` | `TP-MTK-B-K3-A.2` | `KM-MTK-B-K3-A.2-01` | Menentukan suku berikutnya pada pola bilangan cacah sampai 100 dengan perubahan tambah atau kurang yang tetap. | `IDR-MTK-B-K3-A.2-KM01-I01` | Dari empat suku awal pola bilangan yang bertambah atau berkurang dengan langkah tetap, murid menentukan suku berikutnya tanpa mengubah aturannya. | `b_patterns_add_sub_100` |
+
+Status seluruh lima KM/indikator: **DRAFT_GENERATED_PENDING_CLAUDE_AUDIT**. Setiap indikator dikonfigurasi dengan 10 soal DIA, 10 PGT, 10 PYN, dan 10 CU. Rumusan soal dan identitas hasil generator harus diperiksa sebelum commit lokal.
+
 **ATP Fase C — satu alur fase, siap diturunkan menjadi KM/indikator/soal**
 
 | Kode/no. sumber | Kelas | ID ATP internal | ID TP internal | CP induk | Contoh ATP pemerintah (verbatim) |
