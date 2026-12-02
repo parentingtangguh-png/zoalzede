@@ -1,0 +1,58 @@
+name: Validate Batch 14 review
+on:
+  push:
+    branches:
+      - codex/svg-mtk-batch-14-review-validation
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out exact review commit
+        uses: actions/checkout@v6
+        with:
+          ref: 3785b0a439ab7380546d17a3147c1349e90c7030
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+      - name: Run required validator and build
+        shell: bash
+        run: |
+          set +e
+          git rev-parse HEAD
+          python soal_generator/periksa.py
+          validator_code=$?
+          python soal_generator/build_pages.py
+          build_code=$?
+          echo "periksa.py exit code: $validator_code"
+          echo "build_pages.py exit code: $build_code"
+          if [ "$validator_code" -ne 0 ] || [ "$build_code" -ne 0 ]; then
+            exit 1
+          fi
+      - name: Verify exact SVG XML and manifest
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, hashlib, pathlib, xml.etree.ElementTree as ET
+          manifest = json.loads(pathlib.Path('visual_review/svg_mtk_batch_14_manifest.json').read_text())
+          seen = set()
+          for indicator in manifest['indicators']:
+              questions = json.loads(pathlib.Path(indicator['file']).read_text())['soal']
+              expected = {q['id']: q for q in indicator['questions']}
+              assert len(questions) == 40
+              for q in questions:
+                  s = q['ilustrasi_svg']
+                  assert s not in seen
+                  seen.add(s)
+                  assert hashlib.sha256(q['prompt_gambar'].encode()).hexdigest() == q['prompt_gambar_hash'] == q['ilustrasi_svg_source_hash'] == expected[q['id']]['prompt_gambar_hash']
+                  assert q['status_visual'] == 'PERLU_DITINJAU'
+                  root = ET.fromstring(s)
+                  assert root.attrib['viewBox'] == '0 0 1200 900'
+                  for node in root.iter():
+                      assert node.tag.rsplit('}',1)[-1] in {'svg','rect','path','g','text','circle','ellipse','polygon','line'}
+                      assert not any(k.rsplit('}',1)[-1].lower().startswith('on') or k.rsplit('}',1)[-1] in {'href','src'} for k in node.attrib)
+          assert len(seen) == 200
+          print('200 SVG XML, hash, unique, status: PASS')
+          PY
