@@ -1,0 +1,52 @@
+name: Validate Batch 14 audit fixes
+
+on:
+  push:
+    branches:
+      - "codex/svg-mtk-batch-14-audit-fixes"
+    paths:
+      - "soal/**"
+      - "soal_generator/periksa.py"
+      - "soal_generator/visual_spec.py"
+      - "soal_generator/tests/**"
+      - "visual_review/svg_mtk_batch_14_manifest.json"
+      - ".github/workflows/batch14-audit-fix-validation.yml"
+  pull_request:
+    paths:
+      - "soal/**"
+      - "soal_generator/periksa.py"
+      - "soal_generator/visual_spec.py"
+      - "soal_generator/tests/**"
+      - "visual_review/svg_mtk_batch_14_manifest.json"
+      - ".github/workflows/batch14-audit-fix-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+      - name: Run tests and all validators
+        shell: bash
+        run: |
+          set +e
+          python -m unittest discover -s soal_generator/tests -v
+          tests=$?
+          python soal_generator/periksa.py --manifest visual_review/svg_mtk_batch_14_manifest.json
+          candidate=$?
+          python soal_generator/periksa.py
+          global=$?
+          python soal_generator/build_pages.py
+          build=$?
+          echo "regression tests exit code: $tests"
+          echo "manifest-scoped periksa.py exit code: $candidate"
+          echo "global periksa.py exit code: $global"
+          echo "build_pages.py exit code: $build"
+          test "$tests" -eq 0 -a "$candidate" -eq 0 -a "$global" -eq 0 -a "$build" -eq 0
