@@ -1,10 +1,9 @@
 # Handoff Audit Claude — Matematika Fase B
 
-**Status:** `QUESTIONS_AUDITED_PASS_PENDING_SVG`
+**Status:** `REGENERATED_PENDING_CLAUDE_REAUDIT`
 **Branch audit:** `codex/phase-b-question-audit`
 **Base branch commit:** `18271b82e48ccec21b3de6ec943bc96f6128fdac`
-**SHA soal yang diaudit:** `07b4a3676cb1c371e8560aa98e102c78f75a27c0`
-**Hasil Claude:** LULUS, audit penuh 200 soal, 3 Desember 2026.
+**Audit penuh sebelumnya:** LULUS pada `07b4a3676cb1c371e8560aa98e102c78f75a27c0`; hasil tersebut perlu diulang karena perubahan sumber.
 
 ## Cakupan
 
@@ -22,15 +21,15 @@ Identitas dan rumusan KM/indikator tercatat pada `../hierarki_CP_ATP_TP_KM_Indik
 
 - `python soal_generator_fase_b/generate_all.py --force`: exit 0; lima file dibentuk.
 - `python soal_generator_fase_b/generate_all.py --periksa`: exit 0; config dan berkas tersimpan bersih.
-- Audit hitung independen seluruh 200 soal: nol ketidakcocokan kunci atau pilihan duplikat.
+- Audit hitung independen seluruh 200 soal setelah koreksi: nol ketidakcocokan kunci/pilihan dan nol pilihan duplikat; tidak ada lagi varian posisi satuan pada B.2.
 - `git diff --check`: bersih.
 
 Audit mencakup seluruh butir terhadap identitas, cakupan KM/indikator, ketepatan pertanyaan/kunci/penjelasan, pilihan, duplikasi substantif, dan kecocokan `visual_data`/`deskripsi_gambar`/`prompt_gambar`. Belum ada SVG. Claude tidak perlu mencari draft di checkout lain; gunakan berkas pada branch dan SHA audit ini.
 
-## Hasil audit Claude
+## Audit soal dan tindak lanjut Work
 
-Claude memeriksa seluruh 200 soal pada SHA `07b4a3676cb1c371e8560aa98e102c78f75a27c0` dan menyatakan **LULUS**. Tidak ada temuan kritis atau sedang. Sepuluh catatan ringan menyebut `penjelasan_konsep` dan `penerapan_nyata` seragam untuk 10 butir dalam indikator yang sama; Claude menilainya sifat template yang tidak memengaruhi ketepatan atau kelayakan. Tidak ada koreksi soal yang diminta.
+Claude sebelumnya memeriksa seluruh 200 soal pada SHA `07b4a3676cb1c371e8560aa98e102c78f75a27c0` dan menyatakan **LULUS**. Tidak ada temuan kritis atau sedang; ada 10 catatan ringan tentang teks `penjelasan_konsep`/`penerapan_nyata` yang seragam per indikator. Audit itu mendahului temuan Work berikutnya.
 
-Codex mengulang `python soal_generator_fase_b/generate_all.py --periksa` pada checkout dengan SHA audit tersebut; config dan berkas tersimpan bersih.
+Work menemukan delapan varian posisi satuan yang meminta digit jawaban disorot; pada satuan, nilai digit sama dengan digit itu. Work berhenti sebelum SVG dibuat (0/200). Untuk menyingkirkan sorotan yang membocorkan jawaban, konfigurasi delapan varian diganti dari posisi satuan menjadi puluhan. Kelima JSON dibuat ulang; identitas dan jumlah soal tetap. Sumber soal, prompt, dan hash turunannya berubah; karena itu seluruh 200 soal menunggu audit Claude ulang. SHA untuk audit ulang adalah HEAD branch `codex/phase-b-question-audit` setelah checkpoint koreksi di-push.
 
-Soal yang lulus boleh diteruskan ke ChatGPT Work untuk pembuatan SVG dari SHA yang sama. Status ini tidak berarti SVG sudah dibuat, tidak mengizinkan merge ke `main`, dan bukan publikasi. Jika audit SVG menemukan konflik sumber baru, hentikan ID terdampak dan tindak lanjuti sebelum publikasi.
+Jangan minta Work melanjutkan sampai Claude mengaudit ulang dan meluluskan sumber baru. Status ini bukan persetujuan SVG, merge ke `main`, atau publikasi.
