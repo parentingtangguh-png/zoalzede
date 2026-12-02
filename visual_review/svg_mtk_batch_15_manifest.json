@@ -1,9 +1,9 @@
 {
   "batch": 15,
-  "status": "PREFLIGHT_VALIDATED",
+  "status": "SOURCE_CORRECTED_VALIDATION_PENDING",
   "source_main_sha": "c8a5120bb4f468d99988322e6f3d0e0d638493bf",
-  "source_correction_commit": "dd968d000fc9d0f718b1dc03a5c0f3e5e4267cc8",
-  "hash_prep_commit": null,
+  "source_correction_commit": "354f598840e3c0b7fbff5db6ffec8697bb6dedef",
+  "hash_prep_commit": "354f598840e3c0b7fbff5db6ffec8697bb6dedef",
   "preparation_branch": "codex/svg-mtk-batch-15-source-corrections",
   "expected_svg_count": 200,
   "indicators": [
@@ -384,7 +384,7 @@
     {
       "indikator_id": "IDR-MTK-A-K2-G.3-KM01-I01",
       "file": "soal/IDR-MTK-A-K2-G.3-KM01-I01.json",
-      "source_blob_sha": "3fc655aa76c6503dda012f58e8d9fe05290e9aeb",
+      "source_blob_sha": "a809d0811bca90bc31acb64c57eabd609dcf7338",
       "question_count": 40,
       "by_type": {
         "DIA": 10,
@@ -1887,15 +1887,20 @@
       "G.3-KM01: all 40 composition tasks differentiated by component geometry/count/assembly, with response method preserved and answer/key consistency rechecked",
       "G.3-KM02 rectangle ratios",
       "G.4-KM02 assessed ice-cream wafer object",
-      "Other 160 questions checked for key/data consistency, geometry, and visual support"
+      "Other 160 questions checked for key/data consistency, geometry, and visual support",
+      "G.3-KM01 DIA-03: dua segitiga siku-siku kongruen 3-4-5 berbagi hipotenusa; dua pasang kaki bersesuaian menjadi sisi luar berdekatan sama panjang, sehingga batas luar adalah layang-layang bersisi empat.",
+      "G.3-KM01 PGT-09: dua segitiga siku-siku kongruen 3-4-5 berbagi kaki 4; dua kaki 3 segaris dan berlawanan arah. Titik pertemuan kaki 3 membentuk sudut lurus 180 derajat pada satu sisi batas, sehingga batas luar memiliki tiga sisi.",
+      "G.3-KM01 PGT-08: pertanyaan dan opsi diselaraskan dengan enam segitiga sama sisi pada sumber; ditanya jumlah sisi batas luar, bukan bentuk hasil. Berbeda dari DIA-05 yang memakai dua trapesium dan menanyakan nama hasil.",
+      "G.3-KM01 PYN-09: pertanyaan tidak lagi menyebut nama bentuk hasil; peserta menghitung sisi batas luar dari empat keping."
     ],
     "excluded_ids": [],
-    "reviewed_source_commit": "dd968d000fc9d0f718b1dc03a5c0f3e5e4267cc8",
+    "reviewed_source_commit": "354f598840e3c0b7fbff5db6ffec8697bb6dedef",
     "review_notes": [
       "Rechecked all 200 candidate IDs against the five source JSON files and the source_main_sha baseline.",
       "For all 200 questions, verified stored prompt SHA-256, exact prompt builder output, canonical visual-spec source_hash/helper output, unique ID membership, 10 DIA/PGT/PYN/CU each per indicator, and absence of SVG/status fields.",
-      "A second substantive audit found all PGT-01–10 in G.3-KM01 used the same three-square row assembly; the broader 40-item review also found repeated assemblies obscured by color, size label, orientation, response type, or option ordering. Reworked repeated tasks into distinct constrained assemblies and aligned keys/options/rubrics while preserving each item response method and the indicator competency.",
-      "Verified assembly geometry and key correspondence across all 40 G.3-KM01 items; normalized construction families are 40/40 unique. No candidate has an existing SVG."
+      "A second substantive audit found all PGT-01�10 in G.3-KM01 used the same three-square row assembly; the broader 40-item review also found repeated assemblies obscured by color, size label, orientation, response type, or option ordering. Reworked repeated tasks into distinct constrained assemblies and aligned keys/options/rubrics while preserving each item response method and the indicator competency.",
+      "Verified assembly geometry and key correspondence across all 40 G.3-KM01 items; normalized construction families are 40/40 unique. No candidate has an existing SVG.",
+      "Audit ulang setelah laporan ChatGPT Work: empat item G.3-KM01 diperiksa ulang bersama data, kunci/opsi, panduan, susunan, geometri batas luar, dan kebocoran stem. Konstruksi lama DIA-03 dan PGT-09 tidak dipertahankan; detail geometri baru menyatakan sisi yang disatukan, sisi luar yang segaris (jika ada), dan jumlah sisi batas."
     ]
   },
   "corrections_summary": {
@@ -1905,34 +1910,24 @@
   },
   "validation": {
     "runner_branch": "codex/svg-mtk-batch-15-source-corrections",
-    "runner_commit": "2d2837b737f1cf3122117d7b4f06f3599dd221f0",
+    "runner_commit": null,
     "periksa_manifest": {
       "command": "python soal_generator/periksa.py --manifest visual_review/svg_mtk_batch_15_manifest.json",
-      "exit_code": 0,
-      "result": "config: bersih; data: bersih"
+      "exit_code": null,
+      "result": "Menunggu eksekusi ulang setelah koreksi sumber"
     },
     "periksa_global": {
       "command": "python soal_generator/periksa.py",
-      "exit_code": 0,
-      "result": "config: bersih; data: bersih"
+      "exit_code": null,
+      "result": "Menunggu eksekusi ulang setelah koreksi sumber"
     },
     "build_pages.py": {
       "command": "python soal_generator/build_pages.py",
-      "exit_code": 0,
-      "result": "87 indikator, 3480 soal, 3480 SVG dalam keseluruhan build"
+      "exit_code": null,
+      "result": "Menunggu eksekusi ulang setelah koreksi sumber"
     },
     "source_blob_verification": {
-      "status": "VERIFIED_ON_GITHUB",
-      "branch_head": "2d2837b737f1cf3122117d7b4f06f3599dd221f0",
-      "method": "Kelima blob diambil melalui GitHub; masing-masing isi byte teksnya identik dengan file path pada commit yang sama.",
-      "blobs": {
-        "IDR-MTK-A-K2-G.2-KM03-I01": "0557518dc151dd25731674d77b84e57c609c54b2",
-        "IDR-MTK-A-K2-G.3-KM01-I01": "3fc655aa76c6503dda012f58e8d9fe05290e9aeb",
-        "IDR-MTK-A-K2-G.3-KM02-I01": "ab59bff4c432cd3d74572e85a7155e678417f49e",
-        "IDR-MTK-A-K2-G.4-KM01-I01": "c1919fd96667a4f11ee91b47a159b4cdca407c23",
-        "IDR-MTK-A-K2-G.4-KM02-I01": "2582c859c9852d6bf815058bd791d7ec25c30484"
-      }
+      "status": "PENDING_AFTER_SOURCE_CORRECTION"
     }
   }
 }
-
