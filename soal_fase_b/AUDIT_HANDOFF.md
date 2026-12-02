@@ -1,9 +1,9 @@
 # Handoff Audit Claude — Matematika Fase B
 
-**Status:** `DIA08_SOURCE_CORRECTED_PENDING_CLAUDE_REAUDIT`
+**Status:** `QUESTIONS_AUDITED_PASS_PENDING_SVG`
 **Branch audit:** `codex/phase-b-question-audit`
 **Base branch commit:** `18271b82e48ccec21b3de6ec943bc96f6128fdac`
-**Audit sebelumnya:** LULUS pada `87bdce2b44cdd4d16f300ed219cb5ef13d1544fc`; DIA-08 telah berubah lagi dan menunggu audit terarah.
+**Audit terakhir:** LULUS pada `ea0ccc24a1fe0c8d52e6555dcb5f2ebeb10d5268` (audit terarah DIA-08; empat file soal lain identik dengan versi audit sebelumnya).
 
 ## Cakupan
 
@@ -34,4 +34,8 @@ Work menemukan delapan varian posisi satuan yang meminta digit jawaban disorot; 
 
 Work kemudian menahan produksi lagi karena prompt DIA-08 masih meminta digit puluhan 0 disorot; sorotan itu sama persis dengan jawaban 0. Pengecualian tidak diizinkan. Sumber DIA-08 diganti dari bilangan 6.108 ke 6.118 sehingga digit puluhan menjadi 1 dan nilai tempatnya 10. Prompt tetap meminta posisi puluhan disorot, tetapi sorotan kini tidak sama dengan jawaban. Validator clone kini menolak ketika teks soal/deskripsi/prompt meminta penanda dan digit target sama dengan kunci.
 
-Regenerasi lima file dan validator lulus. Pilihan DIA-08 saat ini `10`, `20`, `0`, dengan kunci `10`; sumber, deskripsi, prompt, dan hash terkait diperbarui otomatis. Setelah checkpoint koreksi di-push, Claude hanya perlu mengaudit ulang DIA-08 dan memastikan prompt sorotan tidak membocorkan nilai jawaban. Work tidak boleh melanjutkan sampai audit terarah ini lulus. Status ini bukan persetujuan SVG, merge ke `main`, atau publikasi.
+Regenerasi lima file dan validator lulus. Pilihan DIA-08 saat ini `10`, `20`, `0`, dengan kunci `10`; sumber, deskripsi, prompt, dan hash terkait diperbarui otomatis. Status audit soal bukan persetujuan SVG, merge ke `main`, atau publikasi.
+
+Claude melaporkan audit terarah DIA-08 lulus pada SHA `ea0ccc24a1fe0c8d52e6555dcb5f2ebeb10d5268`: bilangan 6.118, digit puluhan 1, kunci 10, pilihan 10/20/0, dan sorotan digit tidak sama dengan jawaban. Codex mencocokkan `spesifikasi_visual.source_hash` pada seluruh 40 soal B.2 dengan fungsi kanonis `soal_generator_fase_b/visual_spec.py` pada SHA `87bdce2b44cdd4d16f300ed219cb5ef13d1544fc` dan `ea0ccc24a1fe0c8d52e6555dcb5f2ebeb10d5268`: 0 mismatch pada kedua versi. Catatan laporan Claude tentang mismatch pre-existing tidak terkonfirmasi oleh rumus generator repo; tidak ada hash sumber yang perlu diubah.
+
+Langkah berikutnya: ChatGPT Work dapat mengambil sumber yang sudah diaudit dari branch/commit ini untuk memproduksi seluruh 200 SVG dan menyerahkan branch review serta preview. Audit soal yang lulus belum berarti SVG disetujui, branch digabung, atau batch dipublikasikan.
