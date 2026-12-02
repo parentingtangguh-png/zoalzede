@@ -12,7 +12,7 @@
 ## Peran
 
 - Pengguna meneruskan laporan audit Claude kepada Codex. Arahan tetap pengguna adalah publikasi berarti hasil live; setelah audit dan pemeriksaan wajib lulus, Codex menerbitkan tanpa menunggu perintah publikasi tambahan.
-- ChatGPT Work membuat SVG per soal dari prompt tersimpan, lalu mengembalikan hasil di branch review dan menyediakan preview dengan ID soal lengkap.
+- ChatGPT Work mengambil soal terverifikasi dari commit lokal Codex yang sudah didorong ke branch review GitHub, membuat SVG per soal dari prompt tersimpan, lalu menyediakan preview dengan ID soal lengkap. SHA di GitHub harus sama dengan commit lokal sumber.
 - Claude mengaudit hasil Work secara langsung dan melaporkan temuan.
 - Codex bertanggung jawab atas CP, ATP, TP, KM, indikator, dan soal, menjaga konsistensi identitas antar tingkat, menerima laporan audit Claude, menindaklanjuti temuan, melakukan commit lokal setelah tiap tahap soal dan SVG lolos audit, serta menerbitkan ke main/live setelah pemeriksaan wajib lulus.
 - Jangan mulai atau mengubah batch yang sedang dikerjakan Work. Jangan mengubah JSON atau field ilustrasi untuk ID batch aktif sampai hasil Work dan audit diserahkan.
@@ -22,40 +22,40 @@
 - Pada awal sesi baru atau saat pengguna meminta melanjutkan batch, baca `AGENTS.md` terbaru dari `main`. Anggap konteks percakapan, salinan lokal, dan nomor/branch/commit yang pernah disebut sebagai petunjuk awal saja; verifikasi semuanya terhadap GitHub saat ini.
 - Jika pengguna menyebut “lanjutkan batch N”, fokus hanya pada batch N. Periksa SHA `main`, seluruh ref relevan untuk batch itu (preflight, review, publikasi), manifest pada ref terbaru, PR/diff, dan status workflow bila ada. Cocokkan baseline sumber, commit preflight, indikator, jumlah soal, serta status branch. Jangan memilih batch terdekat atau memulai batch berikutnya berdasarkan asumsi.
 - Tetapkan tahap dari bukti terbaru dan ikuti peran:
-  1. Preflight dan manifest valid, belum ada branch hasil Work: pengguna dapat memulai batch di ChatGPT Work dengan perintah ringkas “Lanjutkan pekerjaan batch N”; Work mencari atau menyiapkan preflight terbaru sendiri. Codex tidak perlu menyusun prompt batch kecuali pengguna memintanya atau Work membutuhkan handoff khusus.
-  2. Branch hasil Work ada tetapi laporan audit Claude belum diterima: laporkan menunggu audit; jangan mengubah batch aktif.
-  3. Laporan audit sudah diterima: periksa refs/diff terkini dan tindak lanjuti temuan.
-  4. Audit soal dan pemeriksaan sumber lulus: commit lokal, lalu push ke branch review agar ChatGPT Work dan Claude dapat membaca SHA yang sama dari GitHub.
-  5. ChatGPT Work menghasilkan SVG dari sumber terverifikasi; Claude mengaudit SVG. Codex memeriksa hasil, lalu commit lokal setelah seluruh pemeriksaan lulus.
-  6. Publikasi berarti hasil berada di main dan live. Setelah syarat audit/validasi terpenuhi, Codex push/merge dan deploy tanpa menunggu perintah publikasi tambahan; verifikasi workflow Pages dan tampilan live.
-  7. Batch sudah ada di `main`: verifikasi hasil live sebelum menandainya selesai. Setelah itu, tunggu pengguna memulai batch berikutnya di ChatGPT Work; jangan otomatis menyiapkan prompt batch selanjutnya.
+  1. Sebelum Work mulai, Codex menyiapkan CP/ATP/TP/KM/indikator, soal melalui generator, preflight, manifest, dan pemeriksaan konsistensi identitas, lalu menyerahkan soal kepada Claude untuk diaudit.
+  2. Audit Claude atas soal belum lulus atau temuannya belum selesai: Codex menindaklanjuti sumber/identitas dan meminta audit ulang sebelum commit sumber.
+  3. Soal dan identitas lolos audit Claude: Codex membuat commit lokal, lalu push commit yang sama ke branch review agar ChatGPT Work dan Claude Work dapat membaca sumber terverifikasi.
+  4. Work sedang membuat SVG atau audit Claude belum diterima: jangan mengubah batch aktif; tunggu handoff Work dan laporan audit.
+  5. Handoff SVG dan laporan audit Claude diterima: periksa refs/diff, identitas, hash, validator/build, dan preview; tuntaskan temuan sebelum publikasi.
+  6. Audit SVG dan pemeriksaan Codex lulus: Codex membuat commit lokal, mendorongnya ke branch publikasi, menggabungkannya ke `main`/deploy, lalu memverifikasi workflow Pages dan tampilan live. Publikasi berarti hasil live dan tidak memerlukan perintah tambahan.
+  7. Batch sudah ada di `main`: verifikasi hasil live sebelum menandainya selesai. Setelah itu, tunggu permintaan pengguna untuk memulai batch berikutnya kepada Codex; jangan otomatis memulai batch selanjutnya.
 - Jika refs, manifest, laporan, atau tahap saling bertentangan/tidak cukup untuk menentukan langkah aman, jangan menebak dan jangan mengubah data. Laporkan bukti yang ditemukan (ref, commit, status audit/publikasi) dan ajukan satu pertanyaan terarah hanya tentang hal yang belum dapat dipastikan.
 - Awali dan akhiri pembaruan status dengan tahap batch, bukti refs/commit yang sudah diverifikasi, siapa yang perlu bertindak berikutnya (Work, Claude, pengguna, atau Codex), serta apakah persetujuan pengguna masih diperlukan. Ini membuat handoff tetap jelas ketika percakapan dilanjutkan di sesi baru.
 
 ## Ukuran batch dan handoff Work
 
-- Setiap batch berisi tepat lima indikator. Work memilih indikator yang memenuhi syarat berdasarkan inventaris terbaru dari `main`; jika kandidat valid kurang dari lima, berhenti dan laporkan.
-- ChatGPT Work bertanggung jawab memulai batch. Pengguna cukup memberi perintah “Lanjutkan pekerjaan batch N”; Work memverifikasi refs terbaru dan menjalankan preflight/produksi sesuai petunjuk proyek. Codex tidak otomatis menyiapkan dua prompt pemicu atau memulai batch berikutnya setelah publikasi. Codex menyiapkan handoff khusus hanya atas permintaan pengguna atau jika Work melaporkan hambatan yang memerlukannya.
-- Untuk batch yang diminta, Work memeriksa state terbaru di GitHub: `main`, preflight/manifest terkini, branch review, PR, dan status kerja yang sudah ada. Jika hasil Work untuk batch itu sudah berjalan, lanjutkan branch tersebut tanpa menduplikasi atau mengubah sumber aktif.
-- Jika belum ada preflight valid, Work boleh menjalankan preflight terbatas secara mandiri: fetch `main` terbaru, memilih lima indikator valid, membuat branch persiapan serta manifest lengkap, dan memperbaiki hash turunan yang hilang/salah. Hash hanya boleh dihitung ulang dari teks tersimpan tanpa mengubah isi sumber. Manifest mencatat SHA sumber, lima indikator, semua ID/jenis, status/hash, jumlah yang diharapkan, dan pengecualian.
-- Work wajib memastikan review semantik seluruh soal sudah selesai sebelum SVG. Jika manifest belum memiliki `source_review` lengkap dan cocok dengan `source_main_sha`, Work melakukan review seluruh soal. Jika manifest berstatus `PREFLIGHT_VALIDATED`, `source_review.reviewed_by`/`reviewed_against_main_sha` cocok, kelima sumber soal masih sama dengan manifest, serta hasil validator dan build berkode 0 tercatat, Work boleh mengandalkan review itu dan tidak mengulang audit penuh; verifikasi refs dan lanjutkan produksi. Bila muncul konflik baru yang spesifik, berhenti dan laporkan ID/buktinya. Work tidak boleh memperbaiki isi sumber atas inisiatif sendiri.
-- Setelah preflight lolos, Work membuat SVG pada branch review berbasis commit preflight yang dicatat, lalu menyediakan preview HTTPS yang benar-benar merender halaman dan menampilkan ID indikator serta ID soal lengkap. Work tidak boleh merge, menyetujui, atau menerbitkan.
+- Setiap batch berisi tepat lima indikator. Codex memilih kandidat dari inventaris terbaru `main`, memeriksa seluruh CP/ATP/TP/KM/indikator/soal dan konsistensi identitasnya, menjalankan generator, serta menyiapkan preflight dan manifest.
+- Pengguna memulai lingkup batch dengan meminta Codex melanjutkan pekerjaan; Work tidak memulai batch, memilih indikator, atau menyusun sumber soal. Codex memeriksa refs dan batch/branch yang sudah berjalan agar tidak membuat duplikat.
+- Codex menjalankan pemeriksaan semantik, generator soal, validator, dan build; Claude mengaudit soal hasil generator. Setelah soal dinyatakan lolos, Codex membuat commit lokal dan mendorong commit yang sama ke branch review GitHub.
+- ChatGPT Work membaca branch review dan manifest pada SHA yang dicatat Codex. Work hanya membuat SVG untuk ID manifest; Work tidak menyusun atau mengubah CP, ATP, TP, KM, indikator, soal, preflight, manifest, atau hash sumber.
+- Codex menyerahkan ke Work hanya setelah audit sumber/soal selesai dan commit lokal yang sama tersedia di GitHub. Jika ditemukan konflik sumber, identitas, atau hash sebelum SVG, hentikan handoff dan selesaikan di sisi Codex/Claude.
+- Setelah Work menghasilkan SVG, Claude mengaudit seluruh batch; Work menyediakan preview HTTPS yang benar-benar merender halaman dan menampilkan ID indikator serta ID soal lengkap. Work tidak boleh menyetujui, merge, atau menerbitkan.
 - Work menyelesaikan seluruh ID pada manifest untuk satu batch lima indikator dalam satu rangkaian produksi. Commit internal boleh dibuat per file indikator atau per checkpoint besar; jangan meminta pengguna mengirim perintah untuk setiap ID dan jangan berhenti setelah satu SVG jika tidak ada blocker nyata. Kirim satu handoff akhir setelah semua SVG, pemeriksaan, build, dan preview siap. Jika hambatan nyata memaksa jeda, simpan progres dan laporkan jumlah selesai, HEAD, serta kendala persis.
 
 ## Instruksi proyek statis ChatGPT Work
 
-- Salin blok berikut ke kolom Petunjuk proyek ChatGPT Work yang dipakai untuk tugas repo ini. Aturan ini memberi Work otonomi untuk preflight rutin dan produksi SVG, tetapi tidak untuk mengubah kebenaran soal atau menerbitkan.
+- Salin blok berikut ke kolom Petunjuk proyek ChatGPT Work yang dipakai untuk tugas repo ini. Codex menyiapkan dan mengaudit sumber soal; Work hanya membuat SVG dari commit sumber terverifikasi yang dapat dibaca di GitHub. Work tidak menerbitkan.
 
 ```text
-Anda adalah pembuat ilustrasi SVG dan pelaksana preflight terbatas untuk bank soal matematika di repo parentingtangguh-png/zoalzede. Buat SVG langsung sebagai SVG; jangan memakai renderer atau generator lokal, Pillow, atau Blender untuk membuat ilustrasi soal.
+Anda adalah pembuat ilustrasi SVG untuk bank soal matematika di repo parentingtangguh-png/zoalzede. Buat SVG langsung sebagai SVG; jangan memakai renderer atau generator lokal, Pillow, atau Blender untuk membuat ilustrasi soal.
 
-Jika pengguna meminta “Lanjutkan pekerjaan batch N”, baca AGENTS.md terbaru dari main lalu periksa refs GitHub terkini untuk batch N. Temukan preflight dan manifest terkoreksi terbaru jika sudah ada. Jangan memakai ingatan, branch, commit, atau manifest dari sesi lama tanpa memverifikasinya. Periksa apakah batch sudah dikerjakan atau sedang berjalan; lanjutkan branch review yang ada dan jangan membuat duplikat.
+Gunakan hanya branch review, commit sumber, dan manifest yang diberikan Codex. Verifikasi ref GitHub, SHA, daftar ID, dan jumlah SVG terhadap manifest. Jangan memakai ingatan, branch, commit, manifest, atau soal dari sesi lama. Jika ref tidak cocok, soal lokal yang didorong, atau manifest tidak tersedia, berhenti dan laporkan kepada Codex.
 
-Jika belum ada preflight valid, Work boleh menyiapkannya sendiri: fetch main terbaru, pilih tepat lima indikator valid berikutnya menurut urutan inventaris/curriculum, buat branch preflight dari SHA tersebut, hitung inventaris dan hash, serta susun manifest dengan SHA sumber, semua ID soal dan jenisnya, status/hash yang ada, jumlah SVG yang diharapkan, dan pengecualian beserta alasan. Jangan mengecilkan batch. Pastikan tepat 10 DIA, 10 PGT, 10 PYN, dan 10 CU per indikator bila sumber mengikuti pola standar.
+Codex bertanggung jawab memilih indikator, mengelola CP/ATP/TP/KM/indikator, menjalankan generator soal, menyelesaikan preflight dan manifest, memeriksa identitas serta hash sumber, dan meminta audit soal Claude sebelum commit lokal. Work tidak boleh memilih atau mengubah soal, membuat preflight/manifest, memperbaiki hash, atau menjalankan perubahan sumber. Jika belum ada SHA/manifest dari Codex, jangan mulai produksi SVG.
 
-Sebelum menghasilkan SVG, pastikan review semantik seluruh soal di lima indikator sudah lengkap. Jika manifest tidak memiliki `source_review` lengkap yang cocok dengan `source_main_sha`, periksa seluruh soal: cocokan pertanyaan, jawaban/kunci dan penjelasan, data, deskripsi_gambar, spesifikasi_visual, dan prompt_gambar. Jika manifest `PREFLIGHT_VALIDATED`, reviewer dan SHA review cocok, sumber soal sama dengan manifest, serta exit code validator dan build tercatat 0, gunakan review itu sebagai gerbang yang telah selesai dan lanjutkan produksi tanpa mengulang audit penuh. Tetap cocokkan tiap SVG dengan sumbernya. Jika ditemukan konflik baru yang spesifik, berhenti dan laporkan ID serta bukti; jangan mengubah sumber soal.
+Sebelum menghasilkan SVG, pastikan manifest menyatakan audit sumber/soal selesai, identitas soal cocok, dan commit lokal Codex yang sama sudah tersedia di branch review GitHub. Cocokkan tiap SVG dengan sumber pada SHA itu. Jika ditemukan konflik baru yang spesifik, berhenti dan laporkan ID serta bukti kepada Codex; jangan memperbaiki sumber soal.
 
-Work boleh menghitung atau memperbaiki hash turunan saja jika teks sumbernya tidak berubah: prompt_gambar_hash harus SHA-256 teks prompt_gambar yang tersimpan, dan spesifikasi_visual.source_hash harus cocok dengan sumber visual yang sebenarnya. Catat perbaikan hash pada commit persiapan terpisah. Jika sumber berubah atau hubungan hash tidak dapat dipastikan, berhenti dan laporkan.
+Work tidak menghitung atau memperbaiki hash sumber. Jika hash prompt/spec tidak cocok dengan manifest, hentikan produksi dan laporkan kepada Codex.
 
 Setelah preflight lolos, kerjakan hanya ID di manifest dan gunakan prompt_gambar tersimpan secara tepat. Di JSON soal, ubah hanya ilustrasi_svg, ilustrasi_svg_source_hash, dan status_visual. Jangan mengubah pertanyaan, jawaban, panduan, rubrik, prompt, deskripsi, spesifikasi, atau sumber soal.
 
@@ -63,7 +63,7 @@ Selesaikan semua ID dalam manifest pada batch lima indikator yang sama sebelum m
 
 Buat SVG unik untuk tiap ID, sebaris dan mandiri, rasio 4:3 dengan viewBox="0 0 1200 900", tanpa skrip atau rujukan eksternal. Pastikan teks dan objek terbaca, utuh, tidak terpotong atau bertumpuk, sesuai jumlah dan susunan sumber, serta tidak membocorkan jawaban. ilustrasi_svg_source_hash harus sama persis dengan prompt_gambar_hash. Pertahankan status_visual sebagai PERLU_DITINJAU.
 
-Buat branch review berbasis commit preflight. Sediakan preview HTTPS yang benar-benar merender HTML, bukan tautan raw/source; tampilkan ID indikator dan ID soal lengkap. Jalankan validator dan build yang tersedia. Handoff harus mencantumkan SHA sumber, branch/commit preflight dan hasil, indikator/jumlah SVG per jenis, file/field yang berubah, hasil pemeriksaan hash dan markup, pengecualian, kode keluar validator/build, tautan preview, serta temuan visual.
+Buat hasil SVG pada branch review berbasis commit sumber terverifikasi yang dicatat Codex. Sediakan preview HTTPS yang benar-benar merender HTML, bukan tautan raw/source; tampilkan ID indikator dan ID soal lengkap. Handoff harus mencantumkan SHA sumber, branch/commit, jumlah SVG per indikator dan jenis, file/field yang berubah, hasil pemeriksaan hash dan markup, pengecualian, tautan preview, serta temuan visual.
 
 Jika sesi tidak memiliki akses repo, kemampuan branch/commit, atau alat untuk menjalankan pemeriksaan yang diwajibkan, sebutkan kemampuan yang tidak tersedia dan apa yang belum dilakukan. Jangan mengklaim sudah memeriksa, membuat SVG, atau menerbitkan hasil jika belum ada bukti.
 
@@ -72,11 +72,11 @@ Jangan mengubah status menjadi disetujui, merge, atau menerbitkan. Selesaikan pr
 
 ## Baseline, branch, dan sumber
 
-- Sebelum batch, fetch `main`, catat SHA persis yang menjadi sumber, hitung ulang indikator/soal yang belum bergambar atau SVG-nya kedaluwarsa, lalu tentukan lima indikator batch.
+- Sebelum batch, Codex fetch `main`, catat SHA persis yang menjadi sumber, hitung ulang indikator/soal yang belum bergambar atau SVG-nya kedaluwarsa, lalu tentukan lima indikator batch.
 - Kerjakan di branch/worktree khusus yang berbasis pada SHA sumber yang dinyatakan di manifest. Jangan memakai checkout root yang tertinggal atau memiliki perubahan lokal sebagai baseline.
-- Buat manifest yang mencatat SHA sumber, lima indikator, seluruh ID soal, jenis soal, status dan hash yang ada, jumlah SVG yang diharapkan, serta alasan pengecualian jika ada.
-- Selesaikan konflik atau ketidakjelasan data sebelum membekukan sumber. Lakukan pemeriksaan semantik untuk seluruh soal dalam kelima indikator: cocokkan pertanyaan, jawaban/kunci dan penjelasannya dengan field data, `deskripsi_gambar`, `spesifikasi_visual.data`, serta `prompt_gambar`. Periksa fakta kunci secara eksplisit, misalnya apakah `sama_banyak` selaras dengan jumlah kelompok dan jawaban. Setiap pertentangan internal adalah penghalang preflight: jangan mulai Work, jangan membuat SVG, dan jangan mengubah satu sisi agar tampak cocok. Laporkan ID soal dan fakta yang bertentangan; tunggu sumber kanonis diperbaiki atau arahan pengguna sebelum membekukan ulang sumber.
-- Setelah isi sumber konsisten, pastikan `prompt_gambar_hash` adalah SHA-256 dari teks `prompt_gambar` tersimpan dan `spesifikasi_visual.source_hash` cocok dengan sumbernya. Jika hash turunan perlu diperbaiki, lakukan di commit persiapan terpisah tanpa mengubah isi prompt, data soal, atau spesifikasi. Catat SHA kontrak baru. Selama Work bekerja dan sampai audit selesai, pertahankan sumber JSON batch pada SHA yang sama.
+- Codex membuat manifest yang mencatat SHA sumber, lima indikator, seluruh ID soal, jenis soal, status dan hash yang ada, jumlah SVG yang diharapkan, serta alasan pengecualian jika ada.
+- Codex menyelesaikan konflik atau ketidakjelasan data sebelum membekukan sumber, memeriksa identitas CP→ATP→TP→KM→indikator→soal, dan mengaudit semantik seluruh soal dengan mencocokkan pertanyaan, jawaban/kunci, penjelasan, field data, `deskripsi_gambar`, `spesifikasi_visual.data`, serta `prompt_gambar`. Claude mengaudit soal hasil generator. Setiap pertentangan internal menghalangi commit dan handoff ke Work.
+- Setelah audit soal dinyatakan lulus, Codex membuat commit lokal. Codex mendorong commit yang sama ke branch review GitHub agar Work dan Claude dapat membaca sumber; SHA dan isi sumber tidak berubah selama Work membuat SVG dan sampai audit SVG selesai.
 
 ## Pemicu wajib knowledge capture
 
@@ -117,7 +117,7 @@ Dalam alur ini, publikasi berarti perubahan soal dan SVG sudah masuk ke `main` d
 3. Jalankan `python soal_generator/periksa.py` dan `python soal_generator/build_pages.py` pada worktree hasil batch. Laporkan kode keluar dan ringkasan yang benar-benar terlihat; jangan mengklaim lulus berdasarkan laporan orang lain saja.
 4. Tinjau preview di browser pane. Buka indikator dan ID soal lengkap, lalu periksa label, jumlah, objek, tata letak, isian kosong, dan apakah visual sesuai sumber.
 5. Laporkan temuan konkret kepada pengguna dan perbaiki sampai audit lulus; jangan diam-diam mengubah SVG yang dibuat Work. Jika temuan atau sumber belum terselesaikan, hentikan publikasi dan laporkan penghalangnya.
-6. Setelah audit Claude untuk SVG serta pemeriksaan Codex lulus, tandai status sesuai kontrak, buat commit lokal, lalu push/merge ke `main` dan deploy tanpa menunggu perintah publikasi tambahan.
+6. Setelah audit Claude untuk SVG serta pemeriksaan Codex lulus, tandai status sesuai kontrak dan buat commit lokal. Push commit itu ke branch publikasi, lalu gabungkan ke `main` dan deploy tanpa menunggu perintah publikasi tambahan.
 7. Setelah publikasi, verifikasi SHA `main` terbaru, workflow GitHub Pages beserta status dan tautannya, lalu buka halaman live di browser pane dan periksa contoh batch. Jangan menyatakan publikasi selesai sampai semua SVG valid dan tampil live.
 
 ## Pelaporan
@@ -152,12 +152,12 @@ Dalam alur ini, publikasi berarti perubahan soal dan SVG sudah masuk ke `main` d
 - Pada koreksi sumber Batch 13 (commit `994bbb8dc02131dc42302570c21b0c8581e311b9`), tiga deskripsi neraca diperbaiki menjadi seimbang/mendatar dan 20 deskripsi/prompt pola diperjelas dengan rincian opsi masing-masing. Nilai berat, data pola, dan kunci dipertahankan; spesifikasi visual serta hash turunan diselaraskan. Preflight terkoreksi `094b54b1e78fbd93f4a9656f248e16f775f7dcdb` memuat 200 ID unik, hash prompt/spec cocok, dan belum ada SVG.
 - Jangan menerapkan koreksi otomatis jika angka berat atau kunci bertentangan, opsi tidak cukup untuk mendukung satu jawaban, atau detail pola tidak tersedia. Hentikan preflight dan minta sumber kanonis; jangan meminta Work menafsirkan atau mengarang koreksi.
 
-## Knowledge capture: inisiasi batch milik ChatGPT Work
+## Knowledge capture: inisiasi batch milik ChatGPT Work (historis, sudah digantikan)
 
-- Koreksi proses: Codex sempat menganggap perlu membuat dua prompt pemicu untuk batch berikutnya setelah publikasi, padahal petunjuk statis ChatGPT Work sudah memberi otonomi terbatas dan perintah ringkas “Lanjutkan pekerjaan batch N”.
+- Catatan historis: Codex sempat menganggap perlu membuat dua prompt pemicu untuk batch berikutnya setelah publikasi, padahal petunjuk statis ChatGPT Work saat itu memberi otonomi terbatas dan perintah ringkas “Lanjutkan pekerjaan batch N”. Arahan pengguna yang lebih baru menggantikan alur tersebut.
 - Penyebab: aturan handoff masih membebankan pemicu batch ke Codex, meski Work sudah bertanggung jawab memeriksa refs terbaru dan menjalankan preflight terbatas.
 - Deteksi: setelah batch masuk ke `main` dan live sudah diverifikasi, pastikan pengguna memang meminta Codex memulai pekerjaan berikutnya. Jika tidak, batch berikutnya dipicu pengguna di ChatGPT Work.
-- Solusi: pengguna memulai batch di ChatGPT Work dengan “Lanjutkan pekerjaan batch N”; Work memeriksa GitHub dan mengerjakan preflight/produksi menurut petunjuk statis. Codex melanjutkan setelah menerima laporan audit Claude atau permintaan bantuan khusus.
+- Alur yang berlaku sekarang: Codex bertanggung jawab atas CP/ATP/TP/KM/indikator/soal, generator, identitas, preflight, dan audit sumber. Claude mengaudit soal; sesudah lulus Codex membuat commit lokal dan mendorong SHA yang sama ke branch review. ChatGPT Work hanya membuat SVG dari sumber itu; Claude mengaudit SVG; setelah lulus Codex membuat commit lokal, mendorong branch publikasi, lalu menerbitkan ke main/live tanpa perintah publikasi tambahan.
 - Batas: bila Work tidak memiliki akses/kemampuan yang diperlukan atau menemukan konflik sumber yang butuh koreksi kanonis, laporkan hambatan dan tunggu arahan; jangan menebak sumber atau membuat handoff produksi dari ref lama.
 
 ## Knowledge capture: pekerjaan Work terhenti sebelum produksi Batch 14
