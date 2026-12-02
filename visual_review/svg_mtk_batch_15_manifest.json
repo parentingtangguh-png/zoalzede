@@ -1,9 +1,9 @@
 {
   "batch": 15,
-  "status": "PREFLIGHT_VALIDATED",
+  "status": "SOURCE_CORRECTED_VALIDATION_PENDING",
   "source_main_sha": "c8a5120bb4f468d99988322e6f3d0e0d638493bf",
-  "source_correction_commit": "354f598840e3c0b7fbff5db6ffec8697bb6dedef",
-  "hash_prep_commit": "354f598840e3c0b7fbff5db6ffec8697bb6dedef",
+  "source_correction_commit": "d0210a1c2e44fbc3780bd3a2135bcd444249a054",
+  "hash_prep_commit": "d0210a1c2e44fbc3780bd3a2135bcd444249a054",
   "preparation_branch": "codex/svg-mtk-batch-15-source-corrections",
   "expected_svg_count": 200,
   "indicators": [
@@ -384,7 +384,7 @@
     {
       "indikator_id": "IDR-MTK-A-K2-G.3-KM01-I01",
       "file": "soal/IDR-MTK-A-K2-G.3-KM01-I01.json",
-      "source_blob_sha": "a809d0811bca90bc31acb64c57eabd609dcf7338",
+      "source_blob_sha": "4cb8f1bec47ce523437130c0dd9ed462112f7c65",
       "question_count": 40,
       "by_type": {
         "DIA": 10,
@@ -1894,14 +1894,15 @@
       "G.3-KM01 PYN-09: pertanyaan tidak lagi menyebut nama bentuk hasil; peserta menghitung sisi batas luar dari empat keping."
     ],
     "excluded_ids": [],
-    "reviewed_source_commit": "354f598840e3c0b7fbff5db6ffec8697bb6dedef",
+    "reviewed_source_commit": "d0210a1c2e44fbc3780bd3a2135bcd444249a054",
     "review_notes": [
       "Rechecked all 200 candidate IDs against the five source JSON files and the source_main_sha baseline.",
       "For all 200 questions, verified stored prompt SHA-256, exact prompt builder output, canonical visual-spec source_hash/helper output, unique ID membership, 10 DIA/PGT/PYN/CU each per indicator, and absence of SVG/status fields.",
       "A second substantive audit found all PGT-01�10 in G.3-KM01 used the same three-square row assembly; the broader 40-item review also found repeated assemblies obscured by color, size label, orientation, response type, or option ordering. Reworked repeated tasks into distinct constrained assemblies and aligned keys/options/rubrics while preserving each item response method and the indicator competency.",
       "Verified assembly geometry and key correspondence across all 40 G.3-KM01 items; normalized construction families are 40/40 unique. No candidate has an existing SVG.",
       "Audit ulang setelah laporan ChatGPT Work: empat item G.3-KM01 diperiksa ulang bersama data, kunci/opsi, panduan, susunan, geometri batas luar, dan kebocoran stem. Konstruksi lama DIA-03 dan PGT-09 tidak dipertahankan; detail geometri baru menyatakan sisi yang disatukan, sisi luar yang segaris (jika ada), dan jumlah sisi batas.",
-      "Audit ulang setelah koreksi: seluruh 200 ID dari lima file dicocokkan kembali dengan manifest; seluruh prompt cocok dengan SHA-256 teks tersimpan dan builder kanonis, seluruh spesifikasi cocok dengan helper source_hash, jumlah per jenis 10 DIA/10 PGT/10 PYN/10 CU, dan tidak ada SVG/status visual pada kandidat. Pada G.3-KM01, 196 rekaman tidak berubah dari audit semantik sebelumnya; empat rekaman DIA-03, PGT-09, PGT-08, PYN-09 diperiksa ulang manual terhadap konstruksi geometri, batas luar, kunci/opsi, metode respons, dan kebocoran stem."
+      "Audit ulang setelah koreksi: seluruh 200 ID dari lima file dicocokkan kembali dengan manifest; seluruh prompt cocok dengan SHA-256 teks tersimpan dan builder kanonis, seluruh spesifikasi cocok dengan helper source_hash, jumlah per jenis 10 DIA/10 PGT/10 PYN/10 CU, dan tidak ada SVG/status visual pada kandidat. Pada G.3-KM01, 196 rekaman tidak berubah dari audit semantik sebelumnya; empat rekaman DIA-03, PGT-09, PGT-08, PYN-09 diperiksa ulang manual terhadap konstruksi geometri, batas luar, kunci/opsi, metode respons, dan kebocoran stem.",
+      "PYN-09 diperjelas lagi agar stem menjelaskan secara cukup menentukan posisi empat keping tanpa menyebutkan nama bentuk hasil; source_hash spesifikasi diperbarui."
     ]
   },
   "corrections_summary": {
@@ -1911,33 +1912,24 @@
   },
   "validation": {
     "runner_branch": "codex/svg-mtk-batch-15-source-corrections",
-    "runner_commit": "47639f41b13dc33a297a78cdb0afaf3a0a692145",
+    "runner_commit": null,
     "periksa_manifest": {
       "command": "python soal_generator/periksa.py --manifest visual_review/svg_mtk_batch_15_manifest.json",
-      "exit_code": 0,
-      "result": "config: bersih; data: bersih"
+      "exit_code": null,
+      "result": "Menunggu eksekusi ulang setelah koreksi sumber"
     },
     "periksa_global": {
       "command": "python soal_generator/periksa.py",
-      "exit_code": 0,
-      "result": "config: bersih; data: bersih"
+      "exit_code": null,
+      "result": "Menunggu eksekusi ulang setelah koreksi sumber"
     },
     "build_pages.py": {
       "command": "python soal_generator/build_pages.py",
-      "exit_code": 0,
-      "result": "GitHub Pages output dibuat: 87 indikator, 3480 soal, 3480 SVG."
+      "exit_code": null,
+      "result": "Menunggu eksekusi ulang setelah koreksi sumber"
     },
     "source_blob_verification": {
-      "status": "VERIFIED_ON_GITHUB",
-      "branch_head": "47639f41b13dc33a297a78cdb0afaf3a0a692145",
-      "method": "Kelima file sumber diambil melalui konektor GitHub pada ref berisi sumber+manifest; SHA blob API dibandingkan langsung dengan source_blob_sha pada manifest. Kelima path dapat diakses.",
-      "blobs": {
-        "G.2-KM03-I01": "0557518dc151dd25731674d77b84e57c609c54b2",
-        "G.3-KM01-I01": "a809d0811bca90bc31acb64c57eabd609dcf7338",
-        "G.3-KM02-I01": "ab59bff4c432cd3d74572e85a7155e678417f49e",
-        "G.4-KM01-I01": "c1919fd96667a4f11ee91b47a159b4cdca407c23",
-        "G.4-KM02-I01": "2582c859c9852d6bf815058bd791d7ec25c30484"
-      }
+      "status": "PENDING_AFTER_SOURCE_CORRECTION"
     }
   }
 }
