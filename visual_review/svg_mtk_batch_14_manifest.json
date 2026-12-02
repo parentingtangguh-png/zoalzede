@@ -1,6 +1,6 @@
 {
   "batch": "svg-mtk-batch-14",
-  "status": "PREFLIGHT_VALIDATED",
+  "status": "SOURCE_CORRECTED_AWAITING_SVG_REPLACEMENTS",
   "source_main_sha": "fc8d63e7a0777d77b4a107aa9aa9866c7f21c52d",
   "source_correction_commit": "6e07b8c6703d388ba13c965372022c90f79311dd",
   "hash_prep_commit": "08a7d751d8efad46b8c6afd2fd2d4d43f54c8274",
@@ -1181,7 +1181,7 @@
           "id": "SOA-MTK-A-K2-G.2-KM01-I01-PYN-01",
           "jenis": "PYN",
           "prompt_gambar_hash": "3655fd4cfe42f551d66dac0a94b1f9ceaa591702cc44f69a4985ac65ff07e2e7",
-          "spesifikasi_visual_source_hash": "a2327c70718a6689d5f5d7089901059eb842b9015405a084c1b9daf7b8b10136",
+          "spesifikasi_visual_source_hash": "707841035c42dc350d4b65318c58b78f7ac55ecdeb651a7d88693e939fb2f886",
           "existing_ilustrasi_svg": false,
           "existing_status_visual": null
         },
@@ -1221,7 +1221,7 @@
           "id": "SOA-MTK-A-K2-G.2-KM01-I01-PYN-06",
           "jenis": "PYN",
           "prompt_gambar_hash": "575d523482f65eb6f80c079520190570839cb5c3e74a285afc2d76c6f22c8f81",
-          "spesifikasi_visual_source_hash": "d3cfb4af80242e8171ad001b0381ebe50ba8ee94044e0c2c2936fabeb31d13c8",
+          "spesifikasi_visual_source_hash": "e6ee61ac0c84baa3f01decbaa936c73de1966f91d4304941d9268324abd25e67",
           "existing_ilustrasi_svg": false,
           "existing_status_visual": null
         },
@@ -1277,7 +1277,7 @@
           "id": "SOA-MTK-A-K2-G.2-KM01-I01-CU-03",
           "jenis": "CU",
           "prompt_gambar_hash": "575d523482f65eb6f80c079520190570839cb5c3e74a285afc2d76c6f22c8f81",
-          "spesifikasi_visual_source_hash": "f02b518d20955be43fea15eef515932312d6eff0514e9816a335bc78b68afb08",
+          "spesifikasi_visual_source_hash": "022897d3b640602c37b303a98d131f063b5eead747070a8ab63b342b05e0ba7c",
           "existing_ilustrasi_svg": false,
           "existing_status_visual": null
         },
@@ -1649,16 +1649,16 @@
         {
           "id": "SOA-MTK-A-K2-G.2-KM02-I01-CU-08",
           "jenis": "CU",
-          "prompt_gambar_hash": "c1ac58e8995ea42f0e9a83df215ebcd9c228f5d0c5551896abd703958e28fadf",
-          "spesifikasi_visual_source_hash": "b620e326993b811f4b75c135633a3a9e3255b6f86e6f1fb1c847e3488c9b6ab0",
+          "prompt_gambar_hash": "59cc15ee154935d348c4f92436fb79c71424adfef4012c45b8e4ac27936110ba",
+          "spesifikasi_visual_source_hash": "29d04002f6762242c79b206a54ba362d33842425b95c8a6493d5d3124d44cbd4",
           "existing_ilustrasi_svg": false,
           "existing_status_visual": null
         },
         {
           "id": "SOA-MTK-A-K2-G.2-KM02-I01-CU-09",
           "jenis": "CU",
-          "prompt_gambar_hash": "b3188686af9fc77dc0a72277cb2097f3c7014678662f66f42bdca8ae2ffcff6b",
-          "spesifikasi_visual_source_hash": "3e3d0705624c7c0849609f4d23caefa7e1f6e02bb019f971f7bc32478559ef71",
+          "prompt_gambar_hash": "3501fa6fb44b1c5971824984a789a6af337dd98ea28b7f183a4912e0fd7e4255",
+          "spesifikasi_visual_source_hash": "822a6f25fb63b855db0b4a4447322b6afe886507da86e06ce108daac91e361ad",
           "existing_ilustrasi_svg": false,
           "existing_status_visual": null
         },
@@ -1683,7 +1683,7 @@
       "reason": "Known source conflict documented in AGENTS.md"
     }
   ],
-  "note": "Preflight valid untuk 200 SVG pada baseline main fc8d63e7a0777d77b4a107aa9aa9866c7f21c52d. Seluruh prompt hash cocok; source semantik ditinjau dan koreksi duplikasi G.2-KM01 tervalidasi. Validasi/build lulus pada runner v4. Tidak ada SVG dalam branch preflight.",
+  "note": "Manifest batch tetap mencakup 200 ID. SHA baseline produksi awal dipertahankan pada source_main_sha; lihat audit_repair untuk koreksi sumber, hash terbaru, dan dua SVG pengganti yang menunggu ChatGPT Work.",
   "source_review": {
     "reviewed_by": "Codex",
     "reviewed_against_main_sha": "fc8d63e7a0777d77b4a107aa9aa9866c7f21c52d",
@@ -1712,5 +1712,37 @@
       "result": "87 indikator, 3480 soal, 3480 SVG"
     },
     "note": "Workflow memakai checkout persis dari branch v4 setelah koreksi sumber. Hanya manifest ini diperbarui setelah run; file soal tidak berubah."
+  },
+  "audit_repair": {
+    "based_on_review_head": "3785b0a439ab7380546d17a3147c1349e90c7030",
+    "source_correction_commit": "ec3579b109bff3917e0da05488b3b8746ccd9272",
+    "source_corrections": [
+      {
+        "id": "SOA-MTK-A-K2-G.2-KM01-I01-PYN-01",
+        "changed": "spesifikasi_visual.source_hash only; existing SVG/prompt retained"
+      },
+      {
+        "id": "SOA-MTK-A-K2-G.2-KM01-I01-PYN-06",
+        "changed": "bangun_benar=persegi panjang; canonical source_hash; existing SVG/prompt retained"
+      },
+      {
+        "id": "SOA-MTK-A-K2-G.2-KM01-I01-CU-03",
+        "changed": "bangun_benar=lingkaran; canonical source_hash; existing SVG/prompt retained"
+      },
+      {
+        "id": "SOA-MTK-A-K2-G.2-KM02-I01-CU-08",
+        "changed": "clarified slanted parallelogram orientation; rebuilt spec, prompt and hashes"
+      },
+      {
+        "id": "SOA-MTK-A-K2-G.2-KM02-I01-CU-09",
+        "changed": "clarified slanted parallelogram orientation; rebuilt spec, prompt and hashes"
+      }
+    ],
+    "svg_replacements_pending": [
+      "SOA-MTK-A-K2-G.2-KM02-I01-CU-08",
+      "SOA-MTK-A-K2-G.2-KM02-I01-CU-09"
+    ],
+    "status_visual": "PERLU_DITINJAU",
+    "note": "The two existing G.2-KM02 SVGs are retained as audit evidence but their illustration hash bindings are stale until ChatGPT Work regenerates only those two IDs. Other 198 SVGs are retained."
   }
 }
