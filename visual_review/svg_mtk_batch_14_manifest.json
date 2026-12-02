@@ -1,6 +1,6 @@
 {
   "batch": "svg-mtk-batch-14",
-  "status": "SOURCE_CORRECTED_AWAITING_SVG_REPLACEMENTS",
+  "status": "SVG_REPLACEMENTS_COMPLETE_VALIDATION_PENDING",
   "source_main_sha": "fc8d63e7a0777d77b4a107aa9aa9866c7f21c52d",
   "source_correction_commit": "6e07b8c6703d388ba13c965372022c90f79311dd",
   "hash_prep_commit": "08a7d751d8efad46b8c6afd2fd2d4d43f54c8274",
@@ -1738,11 +1738,16 @@
         "changed": "clarified slanted parallelogram orientation; rebuilt spec, prompt and hashes"
       }
     ],
-    "svg_replacements_pending": [
-      "SOA-MTK-A-K2-G.2-KM02-I01-CU-08",
-      "SOA-MTK-A-K2-G.2-KM02-I01-CU-09"
-    ],
+    "svg_replacements_pending": [],
     "status_visual": "PERLU_DITINJAU",
-    "note": "The two existing G.2-KM02 SVGs are retained as audit evidence but their illustration hash bindings are stale until ChatGPT Work regenerates only those two IDs. Other 198 SVGs are retained."
+    "note": "ChatGPT Work mengganti hanya CU-08 dan CU-09 pada commit e9fc9aabf9e0b035662c4ccea1c9678747b3d8ad. Hasil run 46799850177 mengonfirmasi 200/200 XML/spec/hash/markup/keunikan/status/preview, 198 SVG identik, dan dua pengganti valid; periksa.py lama gagal karena gerbang visual memeriksa metadata soal historis tanpa status. Validasi scoped dan global akan dijalankan ulang setelah perbaikan gerbang.",
+    "svg_replacements_commit": "e9fc9aabf9e0b035662c4ccea1c9678747b3d8ad",
+    "svg_replacements_status": "COMPLETE",
+    "validation_pending": [
+      "python -m unittest discover -s soal_generator/tests -v",
+      "python soal_generator/periksa.py --manifest visual_review/svg_mtk_batch_14_manifest.json",
+      "python soal_generator/periksa.py",
+      "python soal_generator/build_pages.py"
+    ]
   }
 }
