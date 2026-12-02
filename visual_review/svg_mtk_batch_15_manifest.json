@@ -2154,8 +2154,41 @@
     ]
   },
   "validation": {
-    "status": "NOT_RUN",
-    "note": "Source conflicts prevent production; strict manifest validator and inventory will be run on separate diagnostic branch."
+    "status": "FAILED_STRICT_MANIFEST",
+    "tested_commit": "ef1a8c1c6369fdfffd1d8ee68f721055985dd328",
+    "runner_branch": "codex/svg-mtk-batch-15-preflight-validation",
+    "runner_commit": "7078950f381b26253fbb20e0fbe82a1b5e772242",
+    "workflow_run_id": 46806264950,
+    "workflow_url": "https://github.com/parentingtangguh-png/zoalzede/actions/runs/46806264950",
+    "strict_manifest_validator": {
+      "exit_code": 1,
+      "problem_count": 200,
+      "result": "200 missing stored prompt_gambar_hash fields"
+    },
+    "global_validator": {
+      "exit_code": 0,
+      "result": "config: bersih; data: bersih"
+    },
+    "build": {
+      "exit_code": 0,
+      "result": "87 indikator, 3480 soal, 3480 SVG (includes fallback)"
+    },
+    "candidate_contract": {
+      "count": 200,
+      "canonical_specs_valid": 200,
+      "missing_prompt_hashes": 200,
+      "stale_present_prompt_hashes": 0
+    },
+    "note": "Source conflicts remain unresolved. No hash or source edits were applied. Recompute prompt hashes after source correction and rerun all gates."
   },
-  "note": "No source or hash edits, no review branch or SVG production authorized while source conflicts remain. Stored hash fields are recorded exactly, not treated as validated."
+  "note": "No source or hash edits, no review branch or SVG production authorized while source conflicts remain. Stored hash fields are recorded exactly, not treated as validated.",
+  "inventory": {
+    "baseline": "7c91ed210fce0ebeb28c01c2cac6536d0e077b94",
+    "indicator_count": 87,
+    "question_count": 3480,
+    "explicit_svg_count": 1760,
+    "missing_explicit_svg_count": 1720,
+    "stale_existing_svg_count": 0,
+    "note": "Existing fallback output from build_pages.py is not explicit Work SVG production. Candidate scope follows Batch 14; earlier unmigrated indicators still exist; selection eligibility not finalized."
+  }
 }
