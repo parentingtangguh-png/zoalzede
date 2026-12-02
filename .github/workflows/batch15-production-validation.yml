@@ -1,0 +1,167 @@
+name: Batch 15 production validation and browser preview (no deployment)
+on:
+  push:
+    branches:
+      - codex/svg-mtk-batch-15-production-validation
+    paths:
+      - '.github/workflows/batch15-production-validation.yml'
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Validate exact review checkout
+        shell: bash
+        run: |
+          python - <<'PY'
+          import collections, hashlib, json, os, pathlib, re, subprocess, sys, xml.etree.ElementTree as ET
+          base='c311d4eba93e8fba690a7896405004efd4d73c49'
+          sha='70d38c12061fda7b903a3dcb141d8e5baab2793e'
+          root=pathlib.Path.cwd()
+          work=pathlib.Path(os.environ['RUNNER_TEMP'])/'batch15-review'
+          subprocess.run(['git','worktree','add','--detach',str(work),sha],check=True)
+          report={'baseline':base,'review_sha':sha,'workflow_run_id':os.environ['GITHUB_RUN_ID'],'deployment':False,'errors':[],'commands':{}}
+          m=json.loads((work/'visual_review/svg_mtk_batch_15_manifest.json').read_text())
+          sys.path.insert(0,str(work/'soal_generator'))
+          from visual_spec import source_hash,image_prompt_hash
+          cnt=collections.Counter()
+          ids=set(); svgs=set()
+          changed={'ilustrasi_svg','ilustrasi_svg_source_hash','status_visual'}
+          allowed={'svg','g','rect','path','circle','ellipse','defs','radialGradient','linearGradient','stop','text'}
+          preview=(work/'visual_review/preview-svg-mtk-batch-15.html').read_text()
+          def strip(q):return {k:v for k,v in q.items() if k not in changed}
+          for ind in m['indicators']:
+              p=ind['file']; iid=ind['indikator_id']
+              raw=subprocess.check_output(['git','show',f'{base}:{p}'],cwd=root)
+              blob=subprocess.check_output(['git','rev-parse',f'{base}:{p}'],cwd=root,text=True).strip()
+              if blob!=ind['source_blob_sha']:report['errors'].append(iid+' baseline blob mismatch')
+              before=json.loads(raw);after=json.loads((work/p).read_text())
+              if {k:v for k,v in before.items() if k!='soal'}!={k:v for k,v in after.items() if k!='soal'}:report['errors'].append(iid+' outer fields differ')
+              bm={q['id']:q for q in before['soal']};mm={q['id']:q for q in ind['questions']}
+              if set(bm)!=set(mm) or set(bm)!={q['id'] for q in after['soal']}:report['errors'].append(iid+' ID mismatch')
+              if iid not in preview:report['errors'].append(iid+' missing preview')
+              for q in after['soal']:
+                  id=q['id'];s=q.get('ilustrasi_svg','');cnt[q['jenis']]+=1
+                  def err(msg):report['errors'].append(id+' '+msg)
+                  if id in ids or s in svgs or not s:err('duplicate or empty')
+                  ids.add(id);svgs.add(s)
+                  if strip(q)!=strip(bm[id]):err('source fields changed')
+                  ph=image_prompt_hash(q);sh=source_hash(q,iid)
+                  if ph!=hashlib.sha256(q['prompt_gambar'].encode()).hexdigest() or ph!=q['prompt_gambar_hash'] or ph!=q['ilustrasi_svg_source_hash'] or ph!=mm[id]['prompt_gambar_hash']:err('prompt hash mismatch')
+                  if sh!=q['spesifikasi_visual']['source_hash'] or sh!=mm[id]['spesifikasi_visual_source_hash']:err('spec hash mismatch')
+                  if q['status_visual']!='PERLU_DITINJAU':err('status')
+                  if '\n' in s or '\r' in s or '<!' in s:err('multiline or unsafe declaration')
+                  try:
+                      el=ET.fromstring(s);localids=set()
+                      if el.tag!='{http://www.w3.org/2000/svg}svg' or el.get('viewBox')!='0 0 1200 900':err('root/viewBox')
+                      for e in el.iter():
+                          if e.tag.rsplit('}',1)[-1] not in allowed:err('element '+e.tag)
+                          if e.get('id'):
+                              if e.get('id') in localids:err('duplicate SVG ID')
+                              localids.add(e.get('id'))
+                          for a,v in e.attrib.items():
+                              k=a.rsplit('}',1)[-1].lower()
+                              if k.startswith('on') or (k in ('href','src') and not v.startswith('#')) or re.search(r'url\((?!#)',v,re.I) or 'javascript:' in v.lower():err('external/event reference')
+                      for target in re.findall(r'url\(#([^\)]+)\)',s):
+                          if target not in localids:err('unresolved local reference '+target)
+                  except ET.ParseError as e:err('XML '+str(e))
+                  if id not in preview:err('missing preview ID')
+          report['counts']=dict(cnt);report['unique_ids']=len(ids);report['unique_svg']=len(svgs)
+          if len(ids)!=200 or len(svgs)!=200 or cnt!={'DIA':50,'PGT':50,'PYN':50,'CU':50} or preview.count('<article>')!=200:report['errors'].append('counts')
+          for name,args in [('strict_manifest',[sys.executable,'soal_generator/periksa.py','--manifest','visual_review/svg_mtk_batch_15_manifest.json']),('global',[sys.executable,'soal_generator/periksa.py']),('build',[sys.executable,'soal_generator/build_pages.py'])]:
+              p=subprocess.run(args,cwd=work,capture_output=True,text=True)
+              print(name,p.returncode,p.stdout,p.stderr,flush=True)
+              report['commands'][name]={'command':' '.join(args),'exit_code':p.returncode,'stdout_tail':p.stdout[-5000:],'stderr_tail':p.stderr[-5000:]}
+          report['pass']=not report['errors'] and all(c['exit_code']==0 for c in report['commands'].values())
+          (root/'visual_review/batch-15-production-validation.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n')
+          print(json.dumps(report,indent=2,ensure_ascii=False))
+          PY
+          git config user.name "Batch validation runner"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add visual_review/batch-15-production-validation.json
+          git commit -m "Record Batch 15 exact production validation results"
+          git push origin HEAD:codex/svg-mtk-batch-15-production-validation
+      - name: Set up browser
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Render local and HTTPS review HTML
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json,os,pathlib
+          from playwright.sync_api import sync_playwright
+          root=pathlib.Path.cwd()
+          sha='70d38c12061fda7b903a3dcb141d8e5baab2793e'
+          work=pathlib.Path(os.environ['RUNNER_TEMP'])/'batch15-review'
+          pth=work/'visual_review/preview-svg-mtk-batch-15.html'
+          url='https://htmlpreview.github.io/?https://github.com/parentingtangguh-png/zoalzede/blob/'+sha+'/visual_review/preview-svg-mtk-batch-15.html'
+          measure="""() => {
+            let cards=[...document.querySelectorAll('article')], visible=0, clipping=[], overlaps=[];
+            for(const a of cards){
+              const s=a.querySelector('.art svg'), id=a.querySelector('h3')?.textContent;
+              if(!s)continue;
+              const root=s.getBoundingClientRect();
+              if(root.width>100&&root.height>75&&getComputedStyle(s).display!=='none')visible++;
+              for(const e of s.querySelectorAll('text')){
+                const b=e.getBoundingClientRect();
+                if(b.left<root.left-2||b.right>root.right+2||b.top<root.top-2||b.bottom>root.bottom+2)clipping.push(id);
+              }
+              const groups=[...s.children].filter(e=>e.tagName.toLowerCase()==='g');
+              const boxes=groups.map(g=>g.getBoundingClientRect());
+              for(const b of boxes)if(b.left<root.left-2||b.right>root.right+2||b.top<root.top-2||b.bottom>root.bottom+2)clipping.push(id);
+              if(id.includes('G.2-KM03')||id.includes('G.3-KM01')||id.includes('G.4-KM01')) {
+                for(let j=0;j<boxes.length;j++)for(let k=j+1;k<boxes.length;k++){
+                  const b=boxes[j],c=boxes[k];
+                  if(Math.min(b.right,c.right)-Math.max(b.left,c.left)>1&&Math.min(b.bottom,c.bottom)-Math.max(b.top,c.top)>1)overlaps.push(id);
+                }
+              }
+            }
+            return {cards:cards.length,svg_count:document.querySelectorAll('article .art svg').length,visible_svg_count:visible,indicator_count:document.querySelectorAll('main section h2').length,ids:cards.map(a=>a.querySelector('h3')?.textContent),clipping_ids:[...new Set(clipping)],possible_overlap_ids:[...new Set(overlaps)]}
+          }"""
+          result={'review_sha':sha,'workflow_run_id':os.environ['GITHUB_RUN_ID'],'deployment':False,'verified_https_url':None}
+          with sync_playwright() as p:
+              browser=p.chromium.launch(headless=True,args=['--no-sandbox'])
+              page=browser.new_page(viewport={'width':1440,'height':1000})
+              page.goto(pth.as_uri(),wait_until='load');page.evaluate('document.fonts.ready')
+              local=page.evaluate(measure);ids=local.pop('ids');local['ids_unique']=len(set(ids));result['local']=local
+              page.screenshot(path=str(root/'batch15-desktop.png'))
+              page.set_viewport_size({'width':390,'height':844});mobile=page.evaluate(measure);mobile.pop('ids');result['mobile']=mobile
+              page.screenshot(path=str(root/'batch15-mobile.png'))
+              page.close()
+              page=browser.new_page(viewport={'width':1440,'height':1000})
+              result['https_attempt']={'url':url}
+              try:
+                  response=page.goto(url,wait_until='domcontentloaded',timeout=30000)
+                  result['https_attempt']['status']=response.status if response else None
+                  result['https_attempt']['content_type']=response.headers.get('content-type') if response else None
+                  page.wait_for_selector('article .art svg',timeout=30000)
+                  stat=page.evaluate(measure);actual=stat.pop('ids');stat['all_ids_match']=actual==ids;result['https_attempt']['measurement']=stat
+                  if response and response.ok and stat['cards']==200 and stat['visible_svg_count']==200 and stat['indicator_count']==5 and actual==ids:
+                      result['verified_https_url']=url
+                      page.screenshot(path=str(root/'batch15-https.png'))
+              except Exception as e:result['https_attempt']['error']=str(e)
+              browser.close()
+          result['render_pass']=bool(result['verified_https_url']) and local['svg_count']==200 and local['visible_svg_count']==200 and local['indicator_count']==5 and len(set(ids))==200
+          (root/'visual_review/batch-15-preview-check.json').write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n')
+          print(json.dumps(result,indent=2,ensure_ascii=False))
+          PY
+          git add visual_review/batch-15-preview-check.json
+          git commit -m "Record Batch 15 browser and HTTPS preview checks"
+          git push origin HEAD:codex/svg-mtk-batch-15-production-validation
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: batch15-browser-screenshots
+          path: batch15-*.png
+          retention-days: 7
+      - name: Final validation gate
+        run: python -c "import json,sys;sys.exit(not(json.load(open('visual_review/batch-15-production-validation.json'))['pass'] and json.load(open('visual_review/batch-15-preview-check.json'))['render_pass']))"
