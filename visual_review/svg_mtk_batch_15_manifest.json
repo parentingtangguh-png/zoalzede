@@ -1,6 +1,6 @@
 {
   "batch": 15,
-  "status": "SOURCE_CORRECTED_VALIDATION_PENDING",
+  "status": "PREFLIGHT_VALIDATED",
   "source_main_sha": "9341a05d41e7c00d8a424651e20325a969dd18b8",
   "source_correction_commit": "cc24c1543ac8e3b546e6933c68b3e6f906d22acb",
   "hash_prep_commit": "cc24c1543ac8e3b546e6933c68b3e6f906d22acb",
@@ -1880,8 +1880,8 @@
   ],
   "source_review": {
     "baseline": "9341a05d41e7c00d8a424651e20325a969dd18b8",
-    "status": "PENDING_FINAL_SEMANTIC_VALIDATION",
-    "summary": "Koreksi eksplisit susunan 36 soal G.3-KM01 dan rasio data 4 soal G.3-KM02 telah dibuat; validator/build dan pemeriksaan semantik final masih berjalan."
+    "status": "VALIDATED",
+    "summary": "Audit semantik Codex atas lima indikator/200 soal: tidak ditemukan mismatch hitung, bangun hasil, potongan, posisi bangun ruang, atau bentuk benda. 36 susunan G.3-KM01 diperjelas dengan konstruksi yang mempertahankan kunci; empat rasio 2:1 pada G.3-KM02 dimasukkan ke data/spec. Validator manifest/global dan build lulus."
   },
   "corrections_summary": {
     "ids": [
@@ -1940,22 +1940,22 @@
     "exclusion_reason": null
   },
   "validation": {
-    "runner_branch": null,
-    "runner_commit": null,
+    "runner_branch": "codex/batch15-main-source-refresh",
+    "runner_commit": "98f0073a829eef151f1dc3474b44eadc98865be7",
     "periksa_manifest": {
       "command": "python soal_generator/periksa.py --manifest visual_review/svg_mtk_batch_15_manifest.json",
-      "exit_code": null,
-      "result": "Menunggu validasi ulang pada preflight final"
+      "exit_code": 0,
+      "result": "config: bersih; data: bersih"
     },
     "periksa_global": {
       "command": "python soal_generator/periksa.py",
-      "exit_code": null,
-      "result": "Menunggu validasi ulang pada preflight final"
+      "exit_code": 0,
+      "result": "config: bersih; data: bersih"
     },
     "build_pages": {
       "command": "python soal_generator/build_pages.py",
-      "exit_code": null,
-      "result": "Menunggu validasi ulang pada preflight final"
+      "exit_code": 0,
+      "result": "GitHub Pages output dibuat: 87 indikator, 3480 soal, 3480 SVG"
     }
   }
 }
