@@ -32,6 +32,14 @@
 - Jika refs, manifest, laporan, atau tahap saling bertentangan/tidak cukup untuk menentukan langkah aman, jangan menebak dan jangan mengubah data. Laporkan bukti yang ditemukan (ref, commit, status audit/publikasi) dan ajukan satu pertanyaan terarah hanya tentang hal yang belum dapat dipastikan.
 - Pada handoff/status batch, sebutkan tahap, SHA/ref yang diverifikasi, pihak yang bertindak berikutnya, dan apakah ada gerbang yang belum lulus.
 
+## Prompt handoff Claude dan ChatGPT Work
+
+- Setiap kali Codex meminta Claude atau ChatGPT Work mengerjakan tahap berikutnya, Codex wajib menyiapkan prompt siap kirim dalam handoff yang sama. Jangan menunggu pengguna meminta prompt.
+- Prompt harus ringkas tetapi cukup operasional: sebutkan tujuan/tugas, branch dan SHA terverifikasi, file serta ID yang termasuk, pemeriksaan atau perubahan yang diizinkan, larangan, format hasil yang harus dikembalikan, dan gerbang berikutnya.
+- Untuk Claude, sesuaikan prompt dengan tahapnya: audit soal sebelum SVG atau audit SVG setelah Work menyerahkan hasil. Untuk ChatGPT Work, minta produksi SVG hanya setelah sumber soal lulus audit dan SHA-nya dibekukan.
+- Periksa kembali refs dan ID sebelum menulis prompt; jangan memakai SHA, branch, daftar soal, atau tautan dari sesi lama tanpa verifikasi. Jika ada informasi penting yang belum pasti, jangan mengarang prompt seolah-olah siap; nyatakan blocker spesifik.
+- Menyiapkan prompt tidak sama dengan mengirim pesan ke layanan eksternal. Kirim hanya melalui alat yang tersedia dan bila tindakan itu memang diizinkan; jika tidak, tampilkan prompt siap salin kepada pengguna.
+
 ## Ukuran batch dan handoff Work
 
 - Batch berisi tepat lima indikator. Codex memilihnya dari inventaris `main`, memeriksa identitas dan konsistensi sumber, menjalankan generator/validator/build, serta membuat manifest semua ID, jenis soal, hash, dan pengecualian.
