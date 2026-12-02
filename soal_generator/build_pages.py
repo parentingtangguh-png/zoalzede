@@ -105,6 +105,31 @@ def build() -> tuple[int, int]:
             (visual_out / f"{question_id}.svg").write_text(svg, encoding="utf-8")
             question_count += 1
 
+    phase_b_sources = sorted((ROOT / "soal_fase_b").glob("*.json"))
+    if phase_b_sources:
+        phase_b_builder = ROOT / "soal_generator_fase_b" / "build_pages.py"
+        subprocess.run([sys.executable, str(phase_b_builder)], cwd=ROOT, check=True)
+        phase_b_output = ROOT / "dist_fase_b"
+        phase_b_manifest = json.loads(
+            (phase_b_output / "bank-manifest.json").read_text(encoding="utf-8")
+        )
+        existing_indicator_ids = {item["id"] for item in indicators}
+        existing_question_files = {item.name for item in bank_out.iterdir()}
+        if existing_indicator_ids.intersection(item["id"] for item in phase_b_manifest["indicators"]):
+            raise ValueError("ID indikator Fase B bentrok dengan indikator yang sudah dibangun")
+        for indicator in phase_b_manifest["indicators"]:
+            source_name = Path(indicator["file"]).name
+            if source_name in existing_question_files:
+                raise ValueError(f"Nama file bank Fase B bentrok: {source_name}")
+            shutil.copy2(phase_b_output / indicator["file"], bank_out / source_name)
+        for svg_file in (phase_b_output / "visuals").glob("*.svg"):
+            target = visual_out / svg_file.name
+            if target.exists():
+                raise ValueError(f"ID SVG Fase B bentrok dengan aset yang sudah dibangun: {svg_file.name}")
+            shutil.copy2(svg_file, target)
+        indicators.extend(phase_b_manifest["indicators"])
+        question_count += phase_b_manifest["question_count"]
+
     if problems:
         raise ValueError("Pemeriksaan render menemukan masalah:\n" + "\n".join(problems[:25]))
     manifest = {"indicator_count": len(indicators), "question_count": question_count, "indicators": indicators}
