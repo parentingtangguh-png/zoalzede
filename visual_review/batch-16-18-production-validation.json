@@ -1,0 +1,121 @@
+{
+  "baseline": "b62487ed51c4cb96c2988616b8b4efd60aeb9bcc",
+  "workflow_run_id": "46869181264",
+  "batches": {
+    "16": {
+      "review_sha": "f201eaa5ec301e0d79bc3d0faef8713ba081e2e9",
+      "commands": {
+        "strict_manifest": {
+          "command": "/opt/hostedtoolcache/Python/3.15.2/x64/bin/python soal_generator/periksa.py --manifest visual_review/svg_mtk_batch_16_manifest.json",
+          "exit_code": 0,
+          "stdout_tail": "Periksa config terhadap kode\n  config: bersih\nPeriksa berkas soal yang tersimpan\n  data: bersih\n",
+          "stderr_tail": ""
+        },
+        "global": {
+          "command": "/opt/hostedtoolcache/Python/3.15.2/x64/bin/python soal_generator/periksa.py",
+          "exit_code": 0,
+          "stdout_tail": "Periksa config terhadap kode\n  config: bersih\nPeriksa berkas soal yang tersimpan\n  data: bersih\n",
+          "stderr_tail": ""
+        },
+        "build": {
+          "command": "/opt/hostedtoolcache/Python/3.15.2/x64/bin/python soal_generator/build_pages.py",
+          "exit_code": 0,
+          "stdout_tail": "GitHub Pages output dibuat: 87 indikator, 3280 soal, 3280 SVG.\n",
+          "stderr_tail": ""
+        }
+      },
+      "errors": [],
+      "counts": {
+        "DIA": 50,
+        "PGT": 50,
+        "PYN": 50,
+        "CU": 50
+      },
+      "svg_count": 200,
+      "canonical_hashes": {
+        "exit_code": 0,
+        "output": "[]\n",
+        "stderr": ""
+      },
+      "pass": true
+    },
+    "17": {
+      "review_sha": "62b33a7937e059a8ba38af80fd0daa21126381b1",
+      "commands": {
+        "strict_manifest": {
+          "command": "/opt/hostedtoolcache/Python/3.15.2/x64/bin/python soal_generator/periksa.py --manifest visual_review/svg_mtk_batch_17_manifest.json",
+          "exit_code": 0,
+          "stdout_tail": "Periksa config terhadap kode\n  config: bersih\nPeriksa berkas soal yang tersimpan\n  data: bersih\n",
+          "stderr_tail": ""
+        },
+        "global": {
+          "command": "/opt/hostedtoolcache/Python/3.15.2/x64/bin/python soal_generator/periksa.py",
+          "exit_code": 0,
+          "stdout_tail": "Periksa config terhadap kode\n  config: bersih\nPeriksa berkas soal yang tersimpan\n  data: bersih\n",
+          "stderr_tail": ""
+        },
+        "build": {
+          "command": "/opt/hostedtoolcache/Python/3.15.2/x64/bin/python soal_generator/build_pages.py",
+          "exit_code": 0,
+          "stdout_tail": "GitHub Pages output dibuat: 87 indikator, 3280 soal, 3280 SVG.\n",
+          "stderr_tail": ""
+        }
+      },
+      "errors": [],
+      "counts": {
+        "DIA": 50,
+        "PGT": 50,
+        "PYN": 50,
+        "CU": 50
+      },
+      "svg_count": 200,
+      "canonical_hashes": {
+        "exit_code": 0,
+        "output": "[]\n",
+        "stderr": ""
+      },
+      "pass": true
+    },
+    "18": {
+      "review_sha": "e2f2cf165c3e38f1f2d22840836381951b171332",
+      "commands": {
+        "strict_manifest": {
+          "command": "/opt/hostedtoolcache/Python/3.15.2/x64/bin/python soal_generator/periksa.py --manifest visual_review/svg_mtk_batch_18_manifest.json",
+          "exit_code": 0,
+          "stdout_tail": "Periksa config terhadap kode\n  config: bersih\nPeriksa berkas soal yang tersimpan\n  data: bersih\n",
+          "stderr_tail": ""
+        },
+        "global": {
+          "command": "/opt/hostedtoolcache/Python/3.15.2/x64/bin/python soal_generator/periksa.py",
+          "exit_code": 0,
+          "stdout_tail": "Periksa config terhadap kode\n  config: bersih\nPeriksa berkas soal yang tersimpan\n  data: bersih\n",
+          "stderr_tail": ""
+        },
+        "build": {
+          "command": "/opt/hostedtoolcache/Python/3.15.2/x64/bin/python soal_generator/build_pages.py",
+          "exit_code": 0,
+          "stdout_tail": "GitHub Pages output dibuat: 87 indikator, 3280 soal, 3280 SVG.\n",
+          "stderr_tail": ""
+        }
+      },
+      "errors": [],
+      "counts": {
+        "DIA": 50,
+        "PGT": 50,
+        "PYN": 50,
+        "CU": 50
+      },
+      "svg_count": 200,
+      "canonical_hashes": {
+        "exit_code": 0,
+        "output": "[]\n",
+        "stderr": ""
+      },
+      "pass": true
+    }
+  },
+  "deployment": false,
+  "total_unique_ids": 600,
+  "total_unique_svg": 600,
+  "pass": true
+}
