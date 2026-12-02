@@ -352,7 +352,7 @@ def periksa_hasil(data, cfg=None, *, strict_visual_ids=None):
         for s in daftar:
             per_jenis.setdefault(s.get('jenis'), []).append(s)
             sid = s.get('id', i)
-            # Periksa kontrak jika status sudah dimigrasikan atau ada hash source kanonis.
+            # Periksa kontrak untuk status lama yang dimigrasikan atau ID eksplisit dari manifest.
             # Record lama tanpa kontrak visual tetap melewati jalur migrasi bertahap.
             if _perlu_periksa_kontrak_visual(s, strict_visual_ids):
                 masalah.extend(_periksa_kontrak_visual(
