@@ -5,9 +5,11 @@ on:
     branches: [main]
     paths:
       - "soal/**"
+      - "soal_fase_b/**"
       - "soal_generator/renderer_svg.py"
       - "soal_generator/build_pages.py"
       - "soal_generator/periksa.py"
+      - "soal_generator_fase_b/**"
       - "pages/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
@@ -33,6 +35,10 @@ jobs:
           python-version: "3.x"
       - name: Configure Pages
         uses: actions/configure-pages@v5
+      - name: Validate Phase A questions
+        run: python soal_generator/periksa.py
+      - name: Validate Phase B questions
+        run: python soal_generator_fase_b/generate_all.py --periksa
       - name: Build static site
         run: python soal_generator/build_pages.py
       - name: Upload Pages artifact
