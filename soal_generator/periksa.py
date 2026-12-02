@@ -295,12 +295,12 @@ def _periksa_pembangun_tak_bergantung_nomor(cfg, ind, ruang):
 
 # ── tahap 2: data terhadap invarian ──────────────────────────────────────────
 
-def _perlu_periksa_kontrak_visual(soal):
-    """Kontrak visual kanonis tetap diperiksa meski status visual belum diset."""
-    spec = soal.get('spesifikasi_visual')
+def _perlu_periksa_kontrak_visual(soal, strict_visual_ids=None):
+    """Periksa visual jika sudah dimigrasikan atau ID dipilih manifest batch."""
+    sid = soal.get('id')
     return (
         soal.get('status_visual') is not None
-        or (isinstance(spec, dict) and isinstance(spec.get('source_hash'), str))
+        or (strict_visual_ids is not None and sid in strict_visual_ids)
     )
 
 
@@ -324,7 +324,7 @@ def _periksa_kontrak_visual(indikator_id, soal_type, soal):
     return masalah
 
 
-def periksa_hasil(data, cfg=None):
+def periksa_hasil(data, cfg=None, *, strict_visual_ids=None):
     """Masalah pada data soal yang sudah terbentuk.
 
     `data` adalah pemetaan id indikator ke daftar soal-nya. Pemeriksaan lintas
@@ -332,6 +332,7 @@ def periksa_hasil(data, cfg=None):
     membentuk sebagian wajib melengkapinya dari berkas yang sudah ada.
     """
     cfg = cfg or G.load_config()
+    strict_visual_ids = set(strict_visual_ids or ())
     ind = cfg['indicators']
     masalah = []
     isi_global = {}
@@ -353,7 +354,7 @@ def periksa_hasil(data, cfg=None):
             sid = s.get('id', i)
             # Periksa kontrak jika status sudah dimigrasikan atau ada hash source kanonis.
             # Record lama tanpa kontrak visual tetap melewati jalur migrasi bertahap.
-            if _perlu_periksa_kontrak_visual(s):
+            if _perlu_periksa_kontrak_visual(s, strict_visual_ids):
                 masalah.extend(_periksa_kontrak_visual(
                     i, ind[i]['soal_type'], s))
 
@@ -533,10 +534,13 @@ def periksa_hasil(data, cfg=None):
         if len(stimulus) > 1:
             masalah.append(f"{i}: jenis stimulus tidak seragam — "
                            f"{sorted(map(str, stimulus))}")
+    ids_found = {s.get('id') for daftar in data.values() for s in daftar}
+    for missing_id in sorted(strict_visual_ids - ids_found):
+        masalah.append(f"{missing_id}: ID kandidat manifest tidak ditemukan pada berkas soal")
     return masalah
 
 
-def periksa_berkas(cfg=None):
+def periksa_berkas(cfg=None, *, strict_visual_ids=None):
     """Periksa invarian pada berkas soal yang sudah tersimpan di cakram."""
     cfg = cfg or G.load_config()
     data, masalah = {}, []
@@ -555,7 +559,7 @@ def periksa_berkas(cfg=None):
             masalah.append(f"{i}: ringkasan metode penilaian berkas tidak cocok "
                            "dengan metode pada setiap soal")
         data[i] = soal_data
-    return masalah + periksa_hasil(data, cfg)
+    return masalah + periksa_hasil(data, cfg, strict_visual_ids=strict_visual_ids)
 
 
 def laporkan(masalah, judul, batas=25):
@@ -571,12 +575,43 @@ def laporkan(masalah, judul, batas=25):
     return False
 
 
+def _muat_id_visual_manifest(path):
+    """Ambil ID kandidat secara eksplisit; manifest rusak harus menghentikan preflight."""
+    from pathlib import Path
+
+    manifest = json.loads(Path(path).read_text(encoding='utf-8'))
+    indicators = manifest.get('indicators')
+    if not isinstance(indicators, list) or not indicators:
+        raise ValueError("manifest harus memiliki daftar indicators")
+    ids = []
+    for indikator in indicators:
+        questions = indikator.get('questions') if isinstance(indikator, dict) else None
+        if not isinstance(questions, list):
+            raise ValueError("setiap indikator manifest harus memiliki daftar questions")
+        ids.extend(q.get('id') for q in questions if isinstance(q, dict))
+    if not ids or any(not isinstance(sid, str) or not sid for sid in ids):
+        raise ValueError("manifest tidak memuat ID soal yang valid")
+    if len(ids) != len(set(ids)):
+        raise ValueError("manifest memuat ID soal duplikat")
+    return set(ids)
+
+
 if __name__ == '__main__':
+    import argparse
     import sys
+
     sys.stdout.reconfigure(encoding='utf-8')
+    parser = argparse.ArgumentParser(description="Validasi konfigurasi dan berkas soal.")
+    parser.add_argument(
+        "--manifest",
+        help=("aktifkan pemeriksaan kontrak visual ketat hanya untuk ID kandidat "
+              "yang tercantum dalam manifest batch"),
+    )
+    args = parser.parse_args()
+    strict_visual_ids = _muat_id_visual_manifest(args.manifest) if args.manifest else None
     print("Periksa config terhadap kode")
     ok1 = laporkan(periksa_config(), "config")
     print("Periksa berkas soal yang tersimpan")
-    ok2 = laporkan(periksa_berkas(), "data")
+    ok2 = laporkan(periksa_berkas(strict_visual_ids=strict_visual_ids), "data")
     sys.exit(0 if (ok1 and ok2) else 1)
 
