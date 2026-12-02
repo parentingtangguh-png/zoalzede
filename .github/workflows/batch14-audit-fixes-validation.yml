@@ -1,0 +1,104 @@
+name: Validate Batch 14 corrected SVGs
+on:
+  push:
+    branches:
+      - codex/svg-mtk-batch-14-audit-fixes-validation
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out exact correction commit
+        uses: actions/checkout@v6
+        with:
+          ref: 9212a7e4ae13a12036fc61a84deaee765bda379c
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+      - name: Required validator and build
+        shell: bash
+        run: |
+          set +e
+          git rev-parse HEAD
+          python soal_generator/periksa.py
+          validator_code=$?
+          python soal_generator/build_pages.py
+          build_code=$?
+          echo "periksa.py exit code: $validator_code"
+          echo "build_pages.py exit code: $build_code"
+          if [ "$validator_code" -ne 0 ] || [ "$build_code" -ne 0 ]; then
+            exit 1
+          fi
+      - name: Independent full batch and preview checks
+        if: always()
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, subprocess, sys, xml.etree.ElementTree as ET
+          sys.path.insert(0, 'soal_generator')
+          from visual_spec import build_visual_spec
+          from renderer_svg import validate_generated_svg
+          baseline = 'b9f3470040c36af3079f5eb7210743d75f3ed1f0'
+          original_review = '3785b0a439ab7380546d17a3147c1349e90c7030'
+          target_ids = {'SOA-MTK-A-K2-G.2-KM02-I01-CU-08','SOA-MTK-A-K2-G.2-KM02-I01-CU-09'}
+          permitted = {'ilustrasi_svg','ilustrasi_svg_source_hash','status_visual'}
+          m = json.loads(pathlib.Path('visual_review/svg_mtk_batch_14_manifest.json').read_text())
+          html = pathlib.Path('visual_review/preview-svg-mtk-batch-14.html').read_text()
+          seen = set()
+          changed = set()
+          total = 0
+          for i in m['indicators']:
+              f = i['file']
+              current = json.loads(pathlib.Path(f).read_text())
+              before = json.loads(subprocess.check_output(['git','show',baseline+':'+f]))
+              review = json.loads(subprocess.check_output(['git','show',original_review+':'+f]))
+              expected = {q['id']:q for q in i['questions']}
+              assert len(current['soal']) == 40
+              assert all(current[k]==before[k] for k in current if k!='soal')
+              for q, b, r in zip(current['soal'],before['soal'],review['soal']):
+                  sid=q['id']
+                  assert sid == b['id'] == r['id']
+                  diff = {k for k in q.keys() | b.keys() if q.get(k)!=b.get(k)}
+                  if sid in target_ids:
+                      assert diff == {'ilustrasi_svg','ilustrasi_svg_source_hash'}
+                      changed.add(sid)
+                  else:
+                      assert not diff
+                      assert q['ilustrasi_svg']==r['ilustrasi_svg']
+                  s=q['ilustrasi_svg']
+                  assert q['status_visual']=='PERLU_DITINJAU'
+                  assert hashlib.sha256(q['prompt_gambar'].encode()).hexdigest()==q['prompt_gambar_hash']==q['ilustrasi_svg_source_hash']==expected[sid]['prompt_gambar_hash']
+                  spec=q['spesifikasi_visual']
+                  assert spec == build_visual_spec(i['indikator_id'],spec['template'],q)
+                  assert spec['source_hash']==expected[sid]['spesifikasi_visual_source_hash']
+                  root=ET.fromstring(s)
+                  assert root.attrib['viewBox']=='0 0 1200 900'
+                  assert not validate_generated_svg(s)
+                  assert s not in seen
+                  seen.add(s)
+                  assert '<article id="'+sid+'">' in html
+                  assert s in html
+                  if sid in target_ids:
+                      ns={'s':'http://www.w3.org/2000/svg'}
+                      pts=[tuple(map(float,p.split(','))) for p in root.find('s:polygon',ns).attrib['points'].split()]
+                      a,bp,c,d=pts
+                      assert a[1]==bp[1] and c[1]==d[1] and a[1]<d[1]
+                      assert a[0]>d[0] and bp[0]>c[0] and a[0]-d[0]==bp[0]-c[0]
+                      assert bp[0]-a[0]==c[0]-d[0]
+                      if sid.endswith('08'):
+                          assert [t.text for t in root.findall('.//s:text',ns)]==['A','B','C','D']
+                      else:
+                          assert len(root.findall('.//s:line',ns))==6
+                          assert not root.findall('.//s:text',ns)
+                  total+=1
+          assert total==200 and len(seen)==200 and changed==target_ids
+          print('200/200 XML, prompt hashes, canonical specs, repo SVG validation, uniqueness, status, preview SVG presence: PASS')
+          print('198/198 retained SVGs identical; exactly two permitted illustration replacements: PASS')
+          print('Right-slanted geometry and labels/tick count: PASS')
+          PY
+      - name: Visual source hash regression tests
+        if: always()
+        run: python -m unittest discover -s soal_generator/tests -v
