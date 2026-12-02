@@ -1,0 +1,62 @@
+name: Batch 15 diagnostic preflight
+on:
+  push:
+    branches:
+      - codex/svg-mtk-batch-15-preflight-validation
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ef1a8c1c6369fdfffd1d8ee68f721055985dd328
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+      - name: Inventory and candidate contract audit
+        run: |
+          python - <<'PY'
+          import json, pathlib, hashlib, sys, collections
+          sys.path.insert(0,'soal_generator')
+          from visual_spec import build_visual_spec
+          cfg=json.loads(pathlib.Path('soal_generator/config.json').read_text())
+          m=json.loads(pathlib.Path('visual_review/svg_mtk_batch_15_manifest.json').read_text())
+          ids={x['indikator_id'] for x in m['indicators']}
+          total=0; filled=0; stale=0; candidates=0; missing=0; bad_spec=[]; bad_prompt=[]; counts=collections.Counter()
+          for ind, conf in cfg['indicators'].items():
+              j=json.loads(pathlib.Path('soal',ind+'.json').read_text())
+              qs=j['soal']; total+=len(qs)
+              have=sum(bool(q.get('ilustrasi_svg')) for q in qs)
+              good=sum(bool(q.get('ilustrasi_svg')) and q.get('ilustrasi_svg_source_hash')==hashlib.sha256(q.get('prompt_gambar','').encode()).hexdigest() for q in qs)
+              filled+=have; stale+=have-good
+              if have<len(qs) or have!=good:
+                  print('INVENTORY',ind, 'SVG',have,'/',len(qs),'stale',have-good,'stimulus',sorted({q.get('stimulus','') for q in qs}))
+              if ind not in ids: continue
+              for q in qs:
+                  candidates+=1; counts[q['jenis']]+=1
+                  spec=build_visual_spec(ind,conf['soal_type'],q)
+                  if spec!=q.get('spesifikasi_visual'): bad_spec.append(q['id'])
+                  actual=hashlib.sha256(q['prompt_gambar'].encode()).hexdigest()
+                  if not q.get('prompt_gambar_hash'): missing+=1
+                  elif q['prompt_gambar_hash']!=actual: bad_prompt.append(q['id'])
+          print('INVENTORY TOTAL',len(cfg['indicators']),'indicators',total,'questions',filled,'explicit SVGs',total-filled,'missing SVGs',stale,'stale SVGs')
+          print('CANDIDATES',candidates,dict(counts),'missing prompt hashes',missing,'stale prompt hashes',len(bad_prompt),'stale specs',len(bad_spec))
+          print('STALE SPECS',bad_spec)
+          print('STALE PROMPTS',bad_prompt)
+          PY
+      - name: Run exact validators and build
+        run: |
+          set +e
+          git rev-parse HEAD
+          python soal_generator/periksa.py --manifest visual_review/svg_mtk_batch_15_manifest.json
+          strict=$?
+          python soal_generator/periksa.py
+          global=$?
+          python soal_generator/build_pages.py
+          build=$?
+          echo "Strict manifest validator exit code: $strict"
+          echo "Global validator exit code: $global"
+          echo "Build exit code: $build"
+          if [ "$strict" -ne 0 ] || [ "$global" -ne 0 ] || [ "$build" -ne 0 ]; then exit 1; fi
