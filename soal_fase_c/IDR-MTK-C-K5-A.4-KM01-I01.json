@@ -1,0 +1,2787 @@
+{
+  "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+  "metode_penilaian": "Otomatis",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 23, 69, 207, 621. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          23,
+          69,
+          207,
+          621
+        ],
+        "faktor": 3,
+        "_deskripsi": "Deret bilangan 23, 69, 207, 621 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 10,
+        "b": 4,
+        "c": 7
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 3; suku yang diminta adalah 7.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 23, 69, 207, 621 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 23, 69, 207, 621 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "42b876485f87228ec82f086d3cde3d8fc55f5c157daf662a9cda5b1ece25165a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-01",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              23,
+              69,
+              207,
+              621
+            ],
+            "faktor": 3,
+            "_deskripsi": "Deret bilangan 23, 69, 207, 621 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 23, 69, 207, 621 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "54495ac8d47802fe67bcaad82055cd9d8b339f593dcba2c22d39ec99f05da517"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 24, 96, 384, 1536, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          24,
+          96,
+          384,
+          1536
+        ],
+        "faktor": 4,
+        "_deskripsi": "Deret bilangan 24, 96, 384, 1536 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 6140,
+        "b": 6144,
+        "c": 6148
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 4; suku yang diminta adalah 6144.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 24, 96, 384, 1536 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 24, 96, 384, 1536 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "330a51d1845793b607ec9866ef8e978de14e24cc76f01258f49fc47025f13336",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-02",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              24,
+              96,
+              384,
+              1536
+            ],
+            "faktor": 4,
+            "_deskripsi": "Deret bilangan 24, 96, 384, 1536 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 24, 96, 384, 1536 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f572aeb9ddb25e9a4efbe846c5d6f8f4d63c9f12870dd286f47516ae87353013"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 25, 125, 625, 3125. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          25,
+          125,
+          625,
+          3125
+        ],
+        "faktor": 5,
+        "_deskripsi": "Deret bilangan 25, 125, 625, 3125 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 5,
+        "b": 10,
+        "c": 0
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 5; suku yang diminta adalah 5.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 25, 125, 625, 3125 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 25, 125, 625, 3125 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3c2a3b28944144a78d7ce99d773f857caf8051f7371fff98577ca7a15d1af671",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-03",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              25,
+              125,
+              625,
+              3125
+            ],
+            "faktor": 5,
+            "_deskripsi": "Deret bilangan 25, 125, 625, 3125 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 25, 125, 625, 3125 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6517dc1eacd3ec45c1bffc1c69e458831a59ab27ea29c2b2a8f5436ba554636c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 28, 112, 448, 1792, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          28,
+          112,
+          448,
+          1792
+        ],
+        "faktor": 4,
+        "_deskripsi": "Deret bilangan 28, 112, 448, 1792 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 7168,
+        "b": 7172,
+        "c": 7164
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 4; suku yang diminta adalah 7168.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 28, 112, 448, 1792 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 28, 112, 448, 1792 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2ada7f2542466f3cc7ae876b1dde571c14d6e177ff347388d4bfc576126557d7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-04",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              28,
+              112,
+              448,
+              1792
+            ],
+            "faktor": 4,
+            "_deskripsi": "Deret bilangan 28, 112, 448, 1792 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 28, 112, 448, 1792 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "79f60d7fa12660065a0422d8b40aaa007b9800225c037e330709bf59b91db64d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 20, 80, 320, 1280, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          20,
+          80,
+          320,
+          1280
+        ],
+        "faktor": 4,
+        "_deskripsi": "Deret bilangan 20, 80, 320, 1280 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 5124,
+        "b": 5116,
+        "c": 5120
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 4; suku yang diminta adalah 5120.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 20, 80, 320, 1280 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 20, 80, 320, 1280 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7529ccfac728685b5bf8b145bb38e7f4e2c9af929b43f6366be2b896978332d4",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-05",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              20,
+              80,
+              320,
+              1280
+            ],
+            "faktor": 4,
+            "_deskripsi": "Deret bilangan 20, 80, 320, 1280 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 20, 80, 320, 1280 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cec7679842c3558992426ce437b88efaf2293f7c761e31be699031b960c12920"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 21, 105, 525, 2625. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          21,
+          105,
+          525,
+          2625
+        ],
+        "faktor": 5,
+        "_deskripsi": "Deret bilangan 21, 105, 525, 2625 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 0,
+        "b": 4,
+        "c": 9
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 5; suku yang diminta adalah 4.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 21, 105, 525, 2625 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 21, 105, 525, 2625 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ca770a2c49beb472ced39d49249e62c6a6e80aa95b4cfb50d29c2b6574962179",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-06",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              21,
+              105,
+              525,
+              2625
+            ],
+            "faktor": 5,
+            "_deskripsi": "Deret bilangan 21, 105, 525, 2625 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 21, 105, 525, 2625 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0f79e2c0730ea327fb94f4989c233580ce5082c633b967b6726b2fb5b2506c32"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 27, 81, 243, 729. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          27,
+          81,
+          243,
+          729
+        ],
+        "faktor": 3,
+        "_deskripsi": "Deret bilangan 27, 81, 243, 729 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 6,
+        "b": 9,
+        "c": 12
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 3; suku yang diminta adalah 9.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 27, 81, 243, 729 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 27, 81, 243, 729 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b9c47d91dbfbcbfe7bb460ce8398f91c6371c99a551f3e22e6d09a78739df128",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-07",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              27,
+              81,
+              243,
+              729
+            ],
+            "faktor": 3,
+            "_deskripsi": "Deret bilangan 27, 81, 243, 729 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 27, 81, 243, 729 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f5e83740801f517696d7fba28e5a9173b7a2770fa59b3e24162d199d98d3c59f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 19, 57, 171, 513. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          19,
+          57,
+          171,
+          513
+        ],
+        "faktor": 3,
+        "_deskripsi": "Deret bilangan 19, 57, 171, 513 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 6,
+        "b": 9,
+        "c": 3
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 3; suku yang diminta adalah 6.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 19, 57, 171, 513 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 19, 57, 171, 513 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c43b5366aa7fa32eff17e9c7eeed8ebd78cf2df2878c12b7f1286edb910368ae",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-08",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              19,
+              57,
+              171,
+              513
+            ],
+            "faktor": 3,
+            "_deskripsi": "Deret bilangan 19, 57, 171, 513 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 19, 57, 171, 513 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d89ef1bdac9a3a2761ecb5a6a2bb20fe3eb09e906f80be09323b064d1866e6cf"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 22, 44, 88, 176, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          22,
+          44,
+          88,
+          176
+        ],
+        "faktor": 2,
+        "_deskripsi": "Deret bilangan 22, 44, 88, 176 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 352,
+        "b": 354,
+        "c": 350
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 2; suku yang diminta adalah 352.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 22, 44, 88, 176 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 22, 44, 88, 176 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ecb0a0585e519f99016c907e7c83be4c17fcbbd440719e53b2b244f733f70327",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-09",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              22,
+              44,
+              88,
+              176
+            ],
+            "faktor": 2,
+            "_deskripsi": "Deret bilangan 22, 44, 88, 176 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 22, 44, 88, 176 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1e9cf2d85a15031b03a9f25083d8f7d1a66cc5a4c3626bc020e6c6439709c825"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 26, 52, 104, 208, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          26,
+          52,
+          104,
+          208
+        ],
+        "faktor": 2,
+        "_deskripsi": "Deret bilangan 26, 52, 104, 208 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 418,
+        "b": 414,
+        "c": 416
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 2; suku yang diminta adalah 416.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 26, 52, 104, 208 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 26, 52, 104, 208 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0ece424d8831dd6d6ea0f5369833ff634779e5d663d973b05f4b7166521cd224",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-DIA-10",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              26,
+              52,
+              104,
+              208
+            ],
+            "faktor": 2,
+            "_deskripsi": "Deret bilangan 26, 52, 104, 208 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 26, 52, 104, 208 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3754cbff9fc3d4e0670a0b0783da911881f3acc252bd5ae0e70478706d44768d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 32, 128, 512, 2048, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          32,
+          128,
+          512,
+          2048
+        ],
+        "faktor": 4,
+        "_deskripsi": "Deret bilangan 32, 128, 512, 2048 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 8196,
+        "b": 8188,
+        "c": 8192
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 4; suku yang diminta adalah 8192.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 32, 128, 512, 2048 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 32, 128, 512, 2048 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "caa49e7b8d606187d73a2f8371a5d2bd1f2c75a9b7d545e9e4d0c0e4b7761475",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-01",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              32,
+              128,
+              512,
+              2048
+            ],
+            "faktor": 4,
+            "_deskripsi": "Deret bilangan 32, 128, 512, 2048 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 32, 128, 512, 2048 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f472a367fb201b31fad08b4b6442d14c0606206110094414ccad120d89876e11"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 29, 145, 725, 3625. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          29,
+          145,
+          725,
+          3625
+        ],
+        "faktor": 5,
+        "_deskripsi": "Deret bilangan 29, 145, 725, 3625 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 10,
+        "b": 0,
+        "c": 5
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 5; suku yang diminta adalah 5.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 29, 145, 725, 3625 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 29, 145, 725, 3625 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "27cd344414ca4c029c29a59ad8c929eb8a7bf3e8ec3ce4410cc704a281896cb3",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-02",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              29,
+              145,
+              725,
+              3625
+            ],
+            "faktor": 5,
+            "_deskripsi": "Deret bilangan 29, 145, 725, 3625 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 29, 145, 725, 3625 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "986196f29fc628e020bcae875af5f2a8384fecadf00fb3af51460fcf4dd7efe1"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 33, 165, 825, 4125. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          33,
+          165,
+          825,
+          4125
+        ],
+        "faktor": 5,
+        "_deskripsi": "Deret bilangan 33, 165, 825, 4125 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 1,
+        "b": 6,
+        "c": 11
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 5; suku yang diminta adalah 6.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 33, 165, 825, 4125 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 33, 165, 825, 4125 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1c8cf144b10e88b12152da9f20e64da86c78ff4b1150f54a39fd51b6a39226d1",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-03",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              33,
+              165,
+              825,
+              4125
+            ],
+            "faktor": 5,
+            "_deskripsi": "Deret bilangan 33, 165, 825, 4125 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 33, 165, 825, 4125 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "448958dee839fb5232c7b7f1f500a6a0c392db41d904a4c37e6041a2fd0f0200"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 31, 93, 279, 837. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          31,
+          93,
+          279,
+          837
+        ],
+        "faktor": 3,
+        "_deskripsi": "Deret bilangan 31, 93, 279, 837 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 10,
+        "b": 13,
+        "c": 7
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 3; suku yang diminta adalah 10.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 31, 93, 279, 837 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 31, 93, 279, 837 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e3341c305d09aa13b472eae573eece8072b5928a354c00408613797df723ddcb",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-04",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              31,
+              93,
+              279,
+              837
+            ],
+            "faktor": 3,
+            "_deskripsi": "Deret bilangan 31, 93, 279, 837 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 31, 93, 279, 837 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "69687a9d4915df9f1f191292295306db3b45388a83437e7942067ba79b4b7665"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 38, 76, 152, 304, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          38,
+          76,
+          152,
+          304
+        ],
+        "faktor": 2,
+        "_deskripsi": "Deret bilangan 38, 76, 152, 304 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 610,
+        "b": 606,
+        "c": 608
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 2; suku yang diminta adalah 608.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 38, 76, 152, 304 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 38, 76, 152, 304 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2e5186830a3e4d09be378681c24d5b342fb707cfce56fca002e870fa3187c22c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-05",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              38,
+              76,
+              152,
+              304
+            ],
+            "faktor": 2,
+            "_deskripsi": "Deret bilangan 38, 76, 152, 304 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 38, 76, 152, 304 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a789d87d7f2ecf9b2229ad8ce202752aae2c3f9e7ae26e0fa1d23a12b8db7998"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 37, 185, 925, 4625. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          37,
+          185,
+          925,
+          4625
+        ],
+        "faktor": 5,
+        "_deskripsi": "Deret bilangan 37, 185, 925, 4625 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 7,
+        "b": 12,
+        "c": 2
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 5; suku yang diminta adalah 7.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 37, 185, 925, 4625 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 37, 185, 925, 4625 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a685c76606782afaaa43b3635a78e5ac69ddf09eedd49984c0201429a5ef24ec",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-06",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              37,
+              185,
+              925,
+              4625
+            ],
+            "faktor": 5,
+            "_deskripsi": "Deret bilangan 37, 185, 925, 4625 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 37, 185, 925, 4625 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1a425eb268feec18981866fad8efd2710104dbd35a88e09fe4089480e8a3bcfd"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 35, 105, 315, 945. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          35,
+          105,
+          315,
+          945
+        ],
+        "faktor": 3,
+        "_deskripsi": "Deret bilangan 35, 105, 315, 945 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 14,
+        "b": 8,
+        "c": 11
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 3; suku yang diminta adalah 11.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 35, 105, 315, 945 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 35, 105, 315, 945 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d8c29c299910089f9874be7d36c04ea9e655b222a067cb61216180a1b15d9a31",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-07",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              35,
+              105,
+              315,
+              945
+            ],
+            "faktor": 3,
+            "_deskripsi": "Deret bilangan 35, 105, 315, 945 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 35, 105, 315, 945 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9f104cccde78d65f2b6af99dafc3da373de3b4490b49cbfaa1eee074a8c829f8"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 34, 68, 136, 272, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          34,
+          68,
+          136,
+          272
+        ],
+        "faktor": 2,
+        "_deskripsi": "Deret bilangan 34, 68, 136, 272 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 544,
+        "b": 546,
+        "c": 542
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 2; suku yang diminta adalah 544.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 34, 68, 136, 272 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 34, 68, 136, 272 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3c3e6e94d4ff6c872388fe895b19fe24bc5fccad917585bad2d6340ab47527e4",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-08",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              34,
+              68,
+              136,
+              272
+            ],
+            "faktor": 2,
+            "_deskripsi": "Deret bilangan 34, 68, 136, 272 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 34, 68, 136, 272 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4377e3b1166b69d50d1e8683bfbe8ae2fcea5c22ddd1f729c5cfd03bf4ce5b73"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 30, 60, 120, 240, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          30,
+          60,
+          120,
+          240
+        ],
+        "faktor": 2,
+        "_deskripsi": "Deret bilangan 30, 60, 120, 240 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 478,
+        "b": 480,
+        "c": 482
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 2; suku yang diminta adalah 480.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 30, 60, 120, 240 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 30, 60, 120, 240 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "235bc6fdae9c391941f50045b92327e9192e941cd7a8acdf9792e461fe9e68e8",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-09",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              30,
+              60,
+              120,
+              240
+            ],
+            "faktor": 2,
+            "_deskripsi": "Deret bilangan 30, 60, 120, 240 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 30, 60, 120, 240 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "435ea6364d477e28ebdac8660c734e3b6398375475b18d4c69b50978a74b19a4"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 36, 144, 576, 2304, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          36,
+          144,
+          576,
+          2304
+        ],
+        "faktor": 4,
+        "_deskripsi": "Deret bilangan 36, 144, 576, 2304 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 9212,
+        "b": 9216,
+        "c": 9220
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 4; suku yang diminta adalah 9216.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 36, 144, 576, 2304 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 36, 144, 576, 2304 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9202ffcb85e84dbf89f556aa2ba9e75040034a39f87a9fa18442e6536773b195",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PGT-10",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              36,
+              144,
+              576,
+              2304
+            ],
+            "faktor": 4,
+            "_deskripsi": "Deret bilangan 36, 144, 576, 2304 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 36, 144, 576, 2304 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e681be6056df1863df96f7c965d0a1adbc90bd521b47e213b5182f791fbf3df9"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 7, 21, 63, 189. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          7,
+          21,
+          63,
+          189
+        ],
+        "faktor": 3,
+        "_deskripsi": "Deret bilangan 7, 21, 63, 189 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 5,
+        "b": 0,
+        "c": 2
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 3; suku yang diminta adalah 2.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 7, 21, 63, 189 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 7, 21, 63, 189 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d8899253ff95477524b8be2026de101bd525f49b9fa3c040f1903f854cb575c2",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-01",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              7,
+              21,
+              63,
+              189
+            ],
+            "faktor": 3,
+            "_deskripsi": "Deret bilangan 7, 21, 63, 189 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 7, 21, 63, 189 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bd2ff9de594b099453a460e314a0cee16e688d1b040537b3afce04a74db37514"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 6, 12, 24, 48, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          6,
+          12,
+          24,
+          48
+        ],
+        "faktor": 2,
+        "_deskripsi": "Deret bilangan 6, 12, 24, 48 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 96,
+        "b": 98,
+        "c": 94
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 2; suku yang diminta adalah 96.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 6, 12, 24, 48 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 6, 12, 24, 48 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "77179c0b6b324911565def0ec3703b1706e62a3130a9b6f08127879e1348bb98",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-02",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              6,
+              12,
+              24,
+              48
+            ],
+            "faktor": 2,
+            "_deskripsi": "Deret bilangan 6, 12, 24, 48 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 6, 12, 24, 48 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "673a53d7e47cd48108767cbc6d9974476dcc5f559ca555819db80acf9e87bd4f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 2, 4, 8, 16, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          2,
+          4,
+          8,
+          16
+        ],
+        "faktor": 2,
+        "_deskripsi": "Deret bilangan 2, 4, 8, 16 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 30,
+        "b": 32,
+        "c": 34
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 2; suku yang diminta adalah 32.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 2, 4, 8, 16 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 2, 4, 8, 16 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2860f4766c720612c9426ee2358832782ba0d3b13bcf666bb467e26539f1a8a7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-03",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              2,
+              4,
+              8,
+              16
+            ],
+            "faktor": 2,
+            "_deskripsi": "Deret bilangan 2, 4, 8, 16 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 2, 4, 8, 16 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c99c8323a13974f0ee7d5b9dc3d9a0eb1d9246e1758f36be7dcdd358510011c1"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 4, 16, 64, 256, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          4,
+          16,
+          64,
+          256
+        ],
+        "faktor": 4,
+        "_deskripsi": "Deret bilangan 4, 16, 64, 256 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 1028,
+        "b": 1020,
+        "c": 1024
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 4; suku yang diminta adalah 1024.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 4, 16, 64, 256 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 4, 16, 64, 256 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "568d00dbe5e9d3ea6adbad58f0b7dfc2680aebe038e6c48cd6ce5f7c95e26813",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-04",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              4,
+              16,
+              64,
+              256
+            ],
+            "faktor": 4,
+            "_deskripsi": "Deret bilangan 4, 16, 64, 256 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 4, 16, 64, 256 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5580e2492082d4ee23f3ba501346d4b97e429d3e6c0ff0c918f8394db7f0363c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 5, 25, 125, 625. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          5,
+          25,
+          125,
+          625
+        ],
+        "faktor": 5,
+        "_deskripsi": "Deret bilangan 5, 25, 125, 625 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 0,
+        "b": 1,
+        "c": 6
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 5; suku yang diminta adalah 1.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 5, 25, 125, 625 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 5, 25, 125, 625 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8e8126dd973764535dc573ddcd56b1fddd0d4229facf2fa45619dfaf72adeb29",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-05",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              5,
+              25,
+              125,
+              625
+            ],
+            "faktor": 5,
+            "_deskripsi": "Deret bilangan 5, 25, 125, 625 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 5, 25, 125, 625 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "be4c4cc535c64f07cb4177a1fb3813093f2ce12e341d2ccb9a4e3d2c9cc48cb7"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 3, 9, 27, 81. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          3,
+          9,
+          27,
+          81
+        ],
+        "faktor": 3,
+        "_deskripsi": "Deret bilangan 3, 9, 27, 81 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 1,
+        "b": 4,
+        "c": 0
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 3; suku yang diminta adalah 1.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 3, 9, 27, 81 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 3, 9, 27, 81 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "db83b918d47332456f131516e9a5e1405d2b302e7a85fbacc8543ea3248b8f16",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-06",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              3,
+              9,
+              27,
+              81
+            ],
+            "faktor": 3,
+            "_deskripsi": "Deret bilangan 3, 9, 27, 81 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 3, 9, 27, 81 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8407d6ec3e0015164ab6767f94b9e6063a4bedec5b2f666d16d9595d4ae74472"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 41, 205, 1025, 5125. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          41,
+          205,
+          1025,
+          5125
+        ],
+        "faktor": 5,
+        "_deskripsi": "Deret bilangan 41, 205, 1025, 5125 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 13,
+        "b": 3,
+        "c": 8
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 5; suku yang diminta adalah 8.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 41, 205, 1025, 5125 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 41, 205, 1025, 5125 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f15209b63db636af05bc0f76fcccc981dc735744da037af2037f39e90422ee52",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-07",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              41,
+              205,
+              1025,
+              5125
+            ],
+            "faktor": 5,
+            "_deskripsi": "Deret bilangan 41, 205, 1025, 5125 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 41, 205, 1025, 5125 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e51b0573bca4af9b3e8bb09e8b9d6b2199e024949e4742918a4747427728e4dc"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 40, 160, 640, 2560, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          40,
+          160,
+          640,
+          2560
+        ],
+        "faktor": 4,
+        "_deskripsi": "Deret bilangan 40, 160, 640, 2560 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 10240,
+        "b": 10244,
+        "c": 10236
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 4; suku yang diminta adalah 10240.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 40, 160, 640, 2560 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 40, 160, 640, 2560 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "096e7f970dc9ba58297e1e074e619e4e249fa929a1de9cb422a3aed295dd9cf0",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-08",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              40,
+              160,
+              640,
+              2560
+            ],
+            "faktor": 4,
+            "_deskripsi": "Deret bilangan 40, 160, 640, 2560 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 40, 160, 640, 2560 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "928a25be971636c9f07b0486eb60f659fca28ff26d130fc0b336c1995dad8d77"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 8, 32, 128, 512, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          8,
+          32,
+          128,
+          512
+        ],
+        "faktor": 4,
+        "_deskripsi": "Deret bilangan 8, 32, 128, 512 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 2044,
+        "b": 2048,
+        "c": 2052
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 4; suku yang diminta adalah 2048.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 8, 32, 128, 512 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 8, 32, 128, 512 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a3ed4ee38fd166cdff48532760df41d192d7f95f4248c38424ccd64d4dd7c614",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-09",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              8,
+              32,
+              128,
+              512
+            ],
+            "faktor": 4,
+            "_deskripsi": "Deret bilangan 8, 32, 128, 512 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 8, 32, 128, 512 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5baa7cd7a8083427af5e4d6c0049f9666dbb02dced5f904a1527e51506bef6a2"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 39, 117, 351, 1053. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          39,
+          117,
+          351,
+          1053
+        ],
+        "faktor": 3,
+        "_deskripsi": "Deret bilangan 39, 117, 351, 1053 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 10,
+        "b": 13,
+        "c": 16
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 3; suku yang diminta adalah 13.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 39, 117, 351, 1053 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 39, 117, 351, 1053 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a5a1ead02fab62f2c3c8b4ea87c788d054d44998f0b862b0d61897341e0401da",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-PYN-10",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              39,
+              117,
+              351,
+              1053
+            ],
+            "faktor": 3,
+            "_deskripsi": "Deret bilangan 39, 117, 351, 1053 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 39, 117, 351, 1053 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a0a2f9fd04a0e04d44640239224d312e4636f5eb7db4f5eb6803d9af5a432d7c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 11, 33, 99, 297. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          11,
+          33,
+          99,
+          297
+        ],
+        "faktor": 3,
+        "_deskripsi": "Deret bilangan 11, 33, 99, 297 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 0,
+        "b": 3,
+        "c": 6
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 3; suku yang diminta adalah 3.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 11, 33, 99, 297 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 11, 33, 99, 297 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3df0653aa7179d8a8c13906adaf800a4afda63633d9ac2d0b734a7955194d4dc",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-01",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              11,
+              33,
+              99,
+              297
+            ],
+            "faktor": 3,
+            "_deskripsi": "Deret bilangan 11, 33, 99, 297 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 11, 33, 99, 297 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bc5a6edd3cfd1d72f3c22b5d936ab94dca54ccbc977f6eb7f36134ab5219da11"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 12, 48, 192, 768, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          12,
+          48,
+          192,
+          768
+        ],
+        "faktor": 4,
+        "_deskripsi": "Deret bilangan 12, 48, 192, 768 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 3072,
+        "b": 3076,
+        "c": 3068
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 4; suku yang diminta adalah 3072.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 12, 48, 192, 768 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 12, 48, 192, 768 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b82136269e635d5552b3bf323afad254c3dc80f07c15ebdd88f66a409ac7f067",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-02",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              12,
+              48,
+              192,
+              768
+            ],
+            "faktor": 4,
+            "_deskripsi": "Deret bilangan 12, 48, 192, 768 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 12, 48, 192, 768 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ca64299f61d840ec881f80bb423e9b112833f0a5efe97f97e2d283d25874b2a9"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 14, 28, 56, 112, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          14,
+          28,
+          56,
+          112
+        ],
+        "faktor": 2,
+        "_deskripsi": "Deret bilangan 14, 28, 56, 112 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 222,
+        "b": 224,
+        "c": 226
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 2; suku yang diminta adalah 224.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 14, 28, 56, 112 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 14, 28, 56, 112 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bb74f8b32f03786ad5778cef0c9d66b5c253444079be80a3c64f18b7baeab520",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-03",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              14,
+              28,
+              56,
+              112
+            ],
+            "faktor": 2,
+            "_deskripsi": "Deret bilangan 14, 28, 56, 112 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 14, 28, 56, 112 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7a8f9379d4cffa2996af175735aaa2b9c9bb44489fa20bbe7824caa54439d889"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 15, 45, 135, 405. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          15,
+          45,
+          135,
+          405
+        ],
+        "faktor": 3,
+        "_deskripsi": "Deret bilangan 15, 45, 135, 405 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 5,
+        "b": 8,
+        "c": 2
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 3; suku yang diminta adalah 5.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 15, 45, 135, 405 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 15, 45, 135, 405 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "acc745f4297289cf7e4f53bfc01b6835e89c8a409ffd4c7e2ed86ac011b1b351",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-04",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              15,
+              45,
+              135,
+              405
+            ],
+            "faktor": 3,
+            "_deskripsi": "Deret bilangan 15, 45, 135, 405 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 15, 45, 135, 405 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3f3a70edfdc7f083ef365d43613ed4170a3060d0296f67d163868b51ea99f398"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 9, 45, 225, 1125. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          9,
+          45,
+          225,
+          1125
+        ],
+        "faktor": 5,
+        "_deskripsi": "Deret bilangan 9, 45, 225, 1125 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 1,
+        "b": 6,
+        "c": 0
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 5; suku yang diminta adalah 1.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 9, 45, 225, 1125 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 9, 45, 225, 1125 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c379997eb1726afd9ea6c62b32ff7e75bb9af3f90eb41f4ceeca680c1dda35fa",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-05",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              9,
+              45,
+              225,
+              1125
+            ],
+            "faktor": 5,
+            "_deskripsi": "Deret bilangan 9, 45, 225, 1125 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 9, 45, 225, 1125 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e245210f2137c3f87b8733b9eb0c979fd0f0dc67dafb1a69fd259851d07a8d51"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 13, 65, 325, 1625. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          13,
+          65,
+          325,
+          1625
+        ],
+        "faktor": 5,
+        "_deskripsi": "Deret bilangan 13, 65, 325, 1625 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 7,
+        "b": 0,
+        "c": 2
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 5; suku yang diminta adalah 2.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 13, 65, 325, 1625 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 13, 65, 325, 1625 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "dfa2d5c5d34f5d0ff3c18db9c99aa705a0f6bd120428f173bf93cab67d6f6f7f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-06",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              13,
+              65,
+              325,
+              1625
+            ],
+            "faktor": 5,
+            "_deskripsi": "Deret bilangan 13, 65, 325, 1625 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 13, 65, 325, 1625 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0ce967e1bfcedc05bb94b709756107b17fe567716838474e9165a57d7c0d4a2e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 17, 85, 425, 2125. Bilangan sebelum suku pertama adalah?",
+      "visual_data": {
+        "suku": [
+          17,
+          85,
+          425,
+          2125
+        ],
+        "faktor": 5,
+        "_deskripsi": "Deret bilangan 17, 85, 425, 2125 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 0,
+        "b": 3,
+        "c": 8
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 5; suku yang diminta adalah 3.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 17, 85, 425, 2125 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 17, 85, 425, 2125 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "57a1a7da5ae71340ad7a12b0c7b9949cc85e742281824245efea55d9c13d6b38",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-07",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              17,
+              85,
+              425,
+              2125
+            ],
+            "faktor": 5,
+            "_deskripsi": "Deret bilangan 17, 85, 425, 2125 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 17, 85, 425, 2125 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5027492fd1e5d04adf39e26521847c43b2e21eb99fbc3d349b99ec1ff30c09e3"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 16, 64, 256, 1024, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          16,
+          64,
+          256,
+          1024
+        ],
+        "faktor": 4,
+        "_deskripsi": "Deret bilangan 16, 64, 256, 1024 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 4100,
+        "b": 4092,
+        "c": 4096
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 4; suku yang diminta adalah 4096.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 16, 64, 256, 1024 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 16, 64, 256, 1024 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "179955d8311826fa3d126e4539da83e92a5d83aab0df21bac31051ff710cc5c8",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-08",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              16,
+              64,
+              256,
+              1024
+            ],
+            "faktor": 4,
+            "_deskripsi": "Deret bilangan 16, 64, 256, 1024 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 16, 64, 256, 1024 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "613b1fe4f2e9fd1293c5f60e83f3d24c00bf2998fc2dce8730beb06072f19618"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 18, 36, 72, 144, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          18,
+          36,
+          72,
+          144
+        ],
+        "faktor": 2,
+        "_deskripsi": "Deret bilangan 18, 36, 72, 144 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 288,
+        "b": 290,
+        "c": 286
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 2; suku yang diminta adalah 288.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 18, 36, 72, 144 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 18, 36, 72, 144 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "12ab88c5ca07a2f2776de6c4ad3f0f5f2e91649bdbf2c0e632df38b8857c35a6",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-09",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              18,
+              36,
+              72,
+              144
+            ],
+            "faktor": 2,
+            "_deskripsi": "Deret bilangan 18, 36, 72, 144 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 18, 36, 72, 144 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f4f417a4b781bcc508cd2084b364044829115e1d9fd0cf584e5e83a31f4c0865"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sebelum atau sesudah pada pola sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menentukan suku sebelum atau sesudah pada pola dengan tepat.",
+      "pertanyaan": "Pola 10, 20, 40, 80, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",
+      "visual_data": {
+        "suku": [
+          10,
+          20,
+          40,
+          80
+        ],
+        "faktor": 2,
+        "_deskripsi": "Deret bilangan 10, 20, 40, 80 dengan aturan perkalian berulang."
+      },
+      "pilihan": {
+        "a": 162,
+        "b": 158,
+        "c": 160
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola mengalikan atau membagi setiap suku dengan 2; suku yang diminta adalah 160.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Deret bilangan 10, 20, 40, 80 dengan aturan perkalian berulang.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Deret bilangan 10, 20, 40, 80 dengan aturan perkalian berulang. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8878ea2b7a9cbf5f54624edd888075f0b0067d5d0c6dfcf0ebb52c81ddea69ba",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM01-I01-CU-10",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM01-I01",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "suku": [
+              10,
+              20,
+              40,
+              80
+            ],
+            "faktor": 2,
+            "_deskripsi": "Deret bilangan 10, 20, 40, 80 dengan aturan perkalian berulang."
+          }
+        },
+        "deskripsi_gambar": "Deret bilangan 10, 20, 40, 80 dengan aturan perkalian berulang.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bec58be974504b2a959071f5622c330464e0fa2fa807b3914b1ec874983a9786"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    }
+  ]
+}

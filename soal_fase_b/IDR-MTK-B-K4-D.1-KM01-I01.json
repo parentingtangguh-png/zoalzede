@@ -1,0 +1,3027 @@
+{
+  "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+  "metode_penilaian": "Otomatis",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          17,
+          41,
+          69
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 17, sains 41, atlas 69."
+      },
+      "pilihan": {
+        "a": "piktogram",
+        "b": "tabel frekuensi",
+        "c": "diagram batang"
+      },
+      "jawaban": "c",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 17, sains 41, atlas 69.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 17, sains 41, atlas 69. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "08d94f66af534c4fe31c11f50a4e991a33b8bccf9b91a0bae7707c751ebeda08",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-01",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              17,
+              41,
+              69
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 17, sains 41, atlas 69."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 17, sains 41, atlas 69.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1fbf0f871a3539b3183649ea4b458ec486673f46315845ccf9119cfafedfa86b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          16,
+          38,
+          62
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 16, sains 38, atlas 62."
+      },
+      "pilihan": {
+        "a": "piktogram",
+        "b": "diagram batang",
+        "c": "tabel frekuensi"
+      },
+      "jawaban": "a",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 16, sains 38, atlas 62.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 16, sains 38, atlas 62. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c200b16c8c88863a757e22bc7a5577782f617fe56635b8470e26eec52cea34bc",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-02",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              16,
+              38,
+              62
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 16, sains 38, atlas 62."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 16, sains 38, atlas 62.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3aead72185a91d7c7fa61e9b4aa6fabc27db7ae19de26cf2d3f245e27666b100"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          10,
+          20,
+          49
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 10, sains 20, atlas 49."
+      },
+      "pilihan": {
+        "a": "piktogram",
+        "b": "diagram batang",
+        "c": "tabel frekuensi"
+      },
+      "jawaban": "a",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 10, sains 20, atlas 49.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 10, sains 20, atlas 49. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3543eecab07dea1e84c5decb5790b47add7b012de3245ab6f24ba993c6340259",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-03",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              10,
+              20,
+              49
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 10, sains 20, atlas 49."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 10, sains 20, atlas 49.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a7eddb011babdb85347f7c4859d14f4f49ad4f4da54fe87086a8d232ef8f924d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          11,
+          23,
+          56
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 11, sains 23, atlas 56."
+      },
+      "pilihan": {
+        "a": "piktogram",
+        "b": "tabel frekuensi",
+        "c": "diagram batang"
+      },
+      "jawaban": "c",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 11, sains 23, atlas 56.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 11, sains 23, atlas 56. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b95076f77136d18ed68fdac9b3865277996d1f54f627af6fb35755678bcb84bf",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-04",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              11,
+              23,
+              56
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 11, sains 23, atlas 56."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 11, sains 23, atlas 56.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fddde3840e652bafdc119eb96699eae6c01229889253a723669eb17157a30132"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          15,
+          35,
+          55
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 15, sains 35, atlas 55."
+      },
+      "pilihan": {
+        "a": "tabel frekuensi",
+        "b": "diagram batang",
+        "c": "piktogram"
+      },
+      "jawaban": "b",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 15, sains 35, atlas 55.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 15, sains 35, atlas 55. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8e548e4d31312ed3ae756bc034b47619f3532b205ebff312f9ff23fb9cbcf38c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-05",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              15,
+              35,
+              55
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 15, sains 35, atlas 55."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 15, sains 35, atlas 55.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6112a1d057a117663eef07cb6ee68821e8bb2649439eda18b478e3580510dd26"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          14,
+          32,
+          48
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 14, sains 32, atlas 48."
+      },
+      "pilihan": {
+        "a": "diagram batang",
+        "b": "tabel frekuensi",
+        "c": "piktogram"
+      },
+      "jawaban": "c",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 14, sains 32, atlas 48.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 14, sains 32, atlas 48. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3f47e117d37d94c8d127a114507cc305cb5f6ea785574c188426c501ac57d805",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-06",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              14,
+              32,
+              48
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 14, sains 32, atlas 48."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 14, sains 32, atlas 48.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9af473f8b12a1db2aaf7656e31c4d5dbc5a08b77576355d94a5672e7c94278e6"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          2,
+          24,
+          54
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 2, sains 24, atlas 54."
+      },
+      "pilihan": {
+        "a": "diagram batang",
+        "b": "piktogram",
+        "c": "tabel frekuensi"
+      },
+      "jawaban": "a",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 2, sains 24, atlas 54.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 2, sains 24, atlas 54. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a9dfed20f3655de5d0592c196425f248bfcbcf24d78a38d76ec12b2aca28ede8",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-07",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              2,
+              24,
+              54
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 2, sains 24, atlas 54."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 2, sains 24, atlas 54.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9fcf3b944698a5e57422da109bb1f934d726de5e834231fd9edf8b48ce9fa9b6"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          18,
+          21,
+          47
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 18, sains 21, atlas 47."
+      },
+      "pilihan": {
+        "a": "tabel frekuensi",
+        "b": "piktogram",
+        "c": "diagram batang"
+      },
+      "jawaban": "b",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 18, sains 21, atlas 47.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 18, sains 21, atlas 47. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3f0686cdf9e7b6e3af88e3a763f25c70507096cc0c864dfded28fd028cfaaf7a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-08",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              18,
+              21,
+              47
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 18, sains 21, atlas 47."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 18, sains 21, atlas 47.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "992e85eacfdb216a4d346c4f69757d96b93ca2fc232d022e6f176cd0f67f6e74"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          13,
+          29,
+          70
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 13, sains 29, atlas 70."
+      },
+      "pilihan": {
+        "a": "diagram batang",
+        "b": "piktogram",
+        "c": "tabel frekuensi"
+      },
+      "jawaban": "a",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 13, sains 29, atlas 70.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 13, sains 29, atlas 70. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9b1182bcf4e076d977a485c572771430bdef731a4c6af858824cfe7891b3c5e2",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-09",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              13,
+              29,
+              70
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 13, sains 29, atlas 70."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 13, sains 29, atlas 70.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "28ddf50ccc7bd58fd8fb201a11085ab04315a7fa6e3aedb8519380b4887c7f86"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          12,
+          26,
+          63
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 12, sains 26, atlas 63."
+      },
+      "pilihan": {
+        "a": "tabel frekuensi",
+        "b": "piktogram",
+        "c": "diagram batang"
+      },
+      "jawaban": "b",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 12, sains 26, atlas 63.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 12, sains 26, atlas 63. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bcf26799c4e70f1831a958ac845dba38d67f3f9c7d264ffd20eadc75ae92482f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-DIA-10",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              12,
+              26,
+              63
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 12, sains 26, atlas 63."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 12, sains 26, atlas 63.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c9786cb0b651face3845424041cf00f54d4ebd8d99bad55c34556bd10b83cd5b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          7,
+          39,
+          60
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 7, sains 39, atlas 60."
+      },
+      "pilihan": {
+        "a": "tabel frekuensi",
+        "b": "piktogram",
+        "c": "diagram batang"
+      },
+      "jawaban": "b",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 7, sains 39, atlas 60.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 7, sains 39, atlas 60. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "62e4a44e28cce5f682cf4a6a56f1e8b1de10c79bb10fdac63637c6b01349b939",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-01",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              7,
+              39,
+              60
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 7, sains 39, atlas 60."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 7, sains 39, atlas 60.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6cd8ea150464dfde2e7766aaeaebb8ac70fb57f66749bd04d26014e803deaa2e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          11,
+          28,
+          59
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 11, sains 28, atlas 59."
+      },
+      "pilihan": {
+        "a": "piktogram",
+        "b": "diagram batang",
+        "c": "tabel frekuensi"
+      },
+      "jawaban": "a",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 11, sains 28, atlas 59.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 11, sains 28, atlas 59. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9a075a12d95652ff0f36a3666d7c4eb6f8c733daf97dd841be9a134b38cbc621",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-02",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              11,
+              28,
+              59
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 11, sains 28, atlas 59."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 11, sains 28, atlas 59.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5170d480e36098b58b8ff4c8e23fc5cc7fd6e226c604bf2f910944124c5fc40a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          4,
+          30,
+          68
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 4, sains 30, atlas 68."
+      },
+      "pilihan": {
+        "a": "tabel frekuensi",
+        "b": "diagram batang",
+        "c": "piktogram"
+      },
+      "jawaban": "b",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 4, sains 30, atlas 68.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 4, sains 30, atlas 68. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "03a324260547542604221f2ddac9ceeb97172742b24a5eb5484a28328d103c96",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-03",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              4,
+              30,
+              68
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 4, sains 30, atlas 68."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 4, sains 30, atlas 68.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "38072e7f7b7ed7be80f5048eda77d4ad21a714e8cc5d39bd6c66eff3a1834b1a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          5,
+          33,
+          46
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 5, sains 33, atlas 46."
+      },
+      "pilihan": {
+        "a": "piktogram",
+        "b": "diagram batang",
+        "c": "tabel frekuensi"
+      },
+      "jawaban": "a",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 5, sains 33, atlas 46.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 5, sains 33, atlas 46. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fd702c549dc879ee3f960a18412001edddc07dea61297f82a5d6325394bb2f6a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-04",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              5,
+              33,
+              46
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 5, sains 33, atlas 46."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 5, sains 33, atlas 46.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ca6852ca3d6e172a029e2488530ae24971849f1bc533af637a0fa93ce8638b37"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          3,
+          27,
+          61
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 3, sains 27, atlas 61."
+      },
+      "pilihan": {
+        "a": "diagram batang",
+        "b": "tabel frekuensi",
+        "c": "piktogram"
+      },
+      "jawaban": "c",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 3, sains 27, atlas 61.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 3, sains 27, atlas 61. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "824be27af68a4ac210c12896e586f5f5e5f68653b1fd50289c3065c1ef01f9a2",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-05",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              3,
+              27,
+              61
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 3, sains 27, atlas 61."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 3, sains 27, atlas 61.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7f553480b4d86748d81c3dbba94b0c348b94d29dc7f76eefb2f23972c7112151"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          9,
+          22,
+          45
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 9, sains 22, atlas 45."
+      },
+      "pilihan": {
+        "a": "diagram batang",
+        "b": "tabel frekuensi",
+        "c": "piktogram"
+      },
+      "jawaban": "c",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 9, sains 22, atlas 45.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 9, sains 22, atlas 45. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c3c22156bc83d8ba376b47f6cd09a79c81b316026942a12b561b3e8d9ce075c0",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-06",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              9,
+              22,
+              45
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 9, sains 22, atlas 45."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 9, sains 22, atlas 45.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c6cce4af43034d3c8d8188c49319918c47a78d8ceeb7c1e98c787d8bb247e7f6"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          8,
+          42,
+          67
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 8, sains 42, atlas 67."
+      },
+      "pilihan": {
+        "a": "diagram batang",
+        "b": "piktogram",
+        "c": "tabel frekuensi"
+      },
+      "jawaban": "a",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 8, sains 42, atlas 67.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 8, sains 42, atlas 67. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bf675a69d494737c76b9ca6d92f0f8b45c0d5693d6fdf4398dc480163e55efae",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-07",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              8,
+              42,
+              67
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 8, sains 42, atlas 67."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 8, sains 42, atlas 67.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a4948acf15a3fdda0b03c6f5aab5c3639e6e7d3642aad8898f753baa9f77b3d7"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          6,
+          36,
+          53
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 6, sains 36, atlas 53."
+      },
+      "pilihan": {
+        "a": "piktogram",
+        "b": "tabel frekuensi",
+        "c": "diagram batang"
+      },
+      "jawaban": "c",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 6, sains 36, atlas 53.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 6, sains 36, atlas 53. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6460a5d57e9679e162da2ed0244ee679100ee5677f5f7bb6a9cd2b7429be954e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-08",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              6,
+              36,
+              53
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 6, sains 36, atlas 53."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 6, sains 36, atlas 53.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1139c3e3c45faedd11a940294e483ad20803cd413a9da02a6646d84278c51cb3"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          12,
+          31,
+          66
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 12, sains 31, atlas 66."
+      },
+      "pilihan": {
+        "a": "piktogram",
+        "b": "tabel frekuensi",
+        "c": "diagram batang"
+      },
+      "jawaban": "c",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 12, sains 31, atlas 66.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 12, sains 31, atlas 66. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "278ec76eb4f25f70ce777c194b0291b1821344a1d30c6dc63c86dbfd70d0da21",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-09",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              12,
+              31,
+              66
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 12, sains 31, atlas 66."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 12, sains 31, atlas 66.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c80033ef3cb3340f266b8e9b0121bb618082a886fb9bdaa08e002fcde08bdfcf"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          10,
+          25,
+          52
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 10, sains 25, atlas 52."
+      },
+      "pilihan": {
+        "a": "tabel frekuensi",
+        "b": "diagram batang",
+        "c": "piktogram"
+      },
+      "jawaban": "b",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 10, sains 25, atlas 52.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 10, sains 25, atlas 52. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7962decec2bb956a389a48c4d152afd3ef54c28862b8d363c9d0092c0ca575eb",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PGT-10",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              10,
+              25,
+              52
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 10, sains 25, atlas 52."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 10, sains 25, atlas 52.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f8563300430f73ef9aefcf445ab28c0d9cef374bc60db08e77247515b82841bf"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          4,
+          35,
+          71
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 4, sains 35, atlas 71."
+      },
+      "pilihan": {
+        "a": "diagram batang",
+        "b": "tabel frekuensi",
+        "c": "piktogram"
+      },
+      "jawaban": "c",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 4, sains 35, atlas 71.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 4, sains 35, atlas 71. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bf8392bc75d5e194e6dfccf9b8f4e88a4de516527568743492eed5b28498d0bb",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-01",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              4,
+              35,
+              71
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 4, sains 35, atlas 71."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 4, sains 35, atlas 71.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ac47d59035b9be7be30afb5a893ffae417dce0e4469c20a84bb45a09cfd6536c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          13,
+          34,
+          73
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 13, sains 34, atlas 73."
+      },
+      "pilihan": {
+        "a": "tabel frekuensi",
+        "b": "piktogram",
+        "c": "diagram batang"
+      },
+      "jawaban": "b",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 13, sains 34, atlas 73.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 13, sains 34, atlas 73. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "99ebce06e6bf0df908d7fe00daf1aaa18da31c0de3b2f8f78a8cd1fb66a9b1c8",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-02",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              13,
+              34,
+              73
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 13, sains 34, atlas 73."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 13, sains 34, atlas 73.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4f5a663b0b2606aba464da6017ff1e7f7a665cc0d5e7fd305aece5823184931b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          5,
+          38,
+          49
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 5, sains 38, atlas 49."
+      },
+      "pilihan": {
+        "a": "tabel frekuensi",
+        "b": "diagram batang",
+        "c": "piktogram"
+      },
+      "jawaban": "b",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 5, sains 38, atlas 49.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 5, sains 38, atlas 49. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a33c0a90d0ed6976f963be5bc84bfd1f085ad80432725e9fe2236a9c97ebde06",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-03",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              5,
+              38,
+              49
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 5, sains 38, atlas 49."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 5, sains 38, atlas 49.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b78d0e5540d6445ecb4650abd9d39332eafe8a6a848bb1234ec8a0741ffee004"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          3,
+          32,
+          64
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 3, sains 32, atlas 64."
+      },
+      "pilihan": {
+        "a": "diagram batang",
+        "b": "piktogram",
+        "c": "tabel frekuensi"
+      },
+      "jawaban": "a",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 3, sains 32, atlas 64.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 3, sains 32, atlas 64. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "683daf82d43252b91586c84ddb79afed95bbef471e139130438fc300723c8f24",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-04",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              3,
+              32,
+              64
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 3, sains 32, atlas 64."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 3, sains 32, atlas 64.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d37cc68ea7ff0aed7523c1a78cb58115fbf10297516fff70b82eb00099b5ef9d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          16,
+          20,
+          65
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 16, sains 20, atlas 65."
+      },
+      "pilihan": {
+        "a": "tabel frekuensi",
+        "b": "diagram batang",
+        "c": "piktogram"
+      },
+      "jawaban": "b",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 16, sains 20, atlas 65.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 16, sains 20, atlas 65. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "80f4504addf61a0d339a7f8875cd6d6943d1aa815f1c40e51bbff0d457f1f63d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-05",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              16,
+              20,
+              65
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 16, sains 20, atlas 65."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 16, sains 20, atlas 65.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ba8cb7ce8182fdc75f137d07e147b543e87a9c6a47adf3504f4ddbdfb763cb56"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          2,
+          29,
+          57
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 2, sains 29, atlas 57."
+      },
+      "pilihan": {
+        "a": "tabel frekuensi",
+        "b": "piktogram",
+        "c": "diagram batang"
+      },
+      "jawaban": "b",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 2, sains 29, atlas 57.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 2, sains 29, atlas 57. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "796fe07ff8c744258b24a561d019a196d0a19778dc8570eac03f4788011a046c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-06",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              2,
+              29,
+              57
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 2, sains 29, atlas 57."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 2, sains 29, atlas 57.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ad4d266f5efd98d089b6655f7b1169c2cd3f0a423aea064ca976ae62e27a8de0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          15,
+          40,
+          58
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 15, sains 40, atlas 58."
+      },
+      "pilihan": {
+        "a": "diagram batang",
+        "b": "tabel frekuensi",
+        "c": "piktogram"
+      },
+      "jawaban": "c",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 15, sains 40, atlas 58.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 15, sains 40, atlas 58. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3667883086c36fd5c46d53f13ab4a605b8d581dd3c7dfef70b4d656eb3e1df56",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-07",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              15,
+              40,
+              58
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 15, sains 40, atlas 58."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 15, sains 40, atlas 58.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "550b5565f12104b52ea95569adfffdecc4c20580e2ae29b38423f86606eb4e64"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          14,
+          37,
+          51
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 14, sains 37, atlas 51."
+      },
+      "pilihan": {
+        "a": "diagram batang",
+        "b": "piktogram",
+        "c": "tabel frekuensi"
+      },
+      "jawaban": "a",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 14, sains 37, atlas 51.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 14, sains 37, atlas 51. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f3218f4f49b530514137cb1ad0e680bfb54c6b71714a637db21ae722a6da3f0c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-08",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              14,
+              37,
+              51
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 14, sains 37, atlas 51."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 14, sains 37, atlas 51.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "df7224097b61ce0ecc4e424690f83878b82d028b215113930e0ddb550fc48ae3"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          18,
+          26,
+          50
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 18, sains 26, atlas 50."
+      },
+      "pilihan": {
+        "a": "piktogram",
+        "b": "tabel frekuensi",
+        "c": "diagram batang"
+      },
+      "jawaban": "c",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 18, sains 26, atlas 50.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 18, sains 26, atlas 50. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7aaaced4089fcd400c239e6856610e331b04e762722cfa87813934214a8e280e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-09",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              18,
+              26,
+              50
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 18, sains 26, atlas 50."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 18, sains 26, atlas 50.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "28bbc893111816c0b184032dff7e3f0b07afd415a36248e0ae585271201c2bb3"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          17,
+          23,
+          72
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 17, sains 23, atlas 72."
+      },
+      "pilihan": {
+        "a": "piktogram",
+        "b": "diagram batang",
+        "c": "tabel frekuensi"
+      },
+      "jawaban": "a",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 17, sains 23, atlas 72.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 17, sains 23, atlas 72. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f4c4e2381e436ba9a10b35e0fb64e1050442164ca93b7f8e78eb85270e1fd668",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-PYN-10",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              17,
+              23,
+              72
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 17, sains 23, atlas 72."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 17, sains 23, atlas 72.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "082ecd9efeba326351357928321820bd86db86ce4d191ea3985d0397c1796082"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          7,
+          21,
+          63
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 7, sains 21, atlas 63."
+      },
+      "pilihan": {
+        "a": "piktogram",
+        "b": "tabel frekuensi",
+        "c": "diagram batang"
+      },
+      "jawaban": "c",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 7, sains 21, atlas 63.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 7, sains 21, atlas 63. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "062be2e52a6953594a81971e62d8975ab04ba4fb70ea79822edeaaf60bbc05de",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-01",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              7,
+              21,
+              63
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 7, sains 21, atlas 63."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 7, sains 21, atlas 63.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1511713c71aead3be550cfe6394e113bfb10f57e17a617d5ff9ad4ace602bdc9"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          11,
+          33,
+          62
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 11, sains 33, atlas 62."
+      },
+      "pilihan": {
+        "a": "tabel frekuensi",
+        "b": "diagram batang",
+        "c": "piktogram"
+      },
+      "jawaban": "b",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 11, sains 33, atlas 62.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 11, sains 33, atlas 62. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cff2e0b7ba0988f4e5b6b66fb3908da66fab0dd11f553c02f4c4e082e36faeb5",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-02",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              11,
+              33,
+              62
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 11, sains 33, atlas 62."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 11, sains 33, atlas 62.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "135aff327c7e0f88a1660ffc788381edb95aa6c0c28232f45c65f697229accb9"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          10,
+          30,
+          55
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 10, sains 30, atlas 55."
+      },
+      "pilihan": {
+        "a": "diagram batang",
+        "b": "tabel frekuensi",
+        "c": "piktogram"
+      },
+      "jawaban": "c",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 10, sains 30, atlas 55.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 10, sains 30, atlas 55. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "edbdac366659fce829a61e23e850b1751c99fb6a90422ec88769fb3a7299d454",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-03",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              10,
+              30,
+              55
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 10, sains 30, atlas 55."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 10, sains 30, atlas 55.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e5330c8f580e714a9db60e70ca05209f12f9d5ce9ab9b4790be17b20130ad231"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          15,
+          22,
+          61
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 15, sains 22, atlas 61."
+      },
+      "pilihan": {
+        "a": "diagram batang",
+        "b": "piktogram",
+        "c": "tabel frekuensi"
+      },
+      "jawaban": "a",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 15, sains 22, atlas 61.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 15, sains 22, atlas 61. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b68867a9e88de1037d06bd3e32b1b85590de708b7ba5128b9a78450a54215124",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-04",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              15,
+              22,
+              61
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 15, sains 22, atlas 61."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 15, sains 22, atlas 61.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ec4eafc5d6e1f2c4cbd5a6133309a1dfc536880ddbd81579f18b49b999bb4f4e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          6,
+          41,
+          56
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 6, sains 41, atlas 56."
+      },
+      "pilihan": {
+        "a": "piktogram",
+        "b": "diagram batang",
+        "c": "tabel frekuensi"
+      },
+      "jawaban": "a",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 6, sains 41, atlas 56.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 6, sains 41, atlas 56. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fbca18c9d6f24e6c4e3b5b7eb07de15caa3410f1c70f99efeb0ee014eab03716",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-05",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              6,
+              41,
+              56
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 6, sains 41, atlas 56."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 6, sains 41, atlas 56.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3ceb6bdc7cc296310d60f04ada1ceb9dbeb9c64e17b1818690200f11d1593d8c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          12,
+          36,
+          69
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 12, sains 36, atlas 69."
+      },
+      "pilihan": {
+        "a": "piktogram",
+        "b": "diagram batang",
+        "c": "tabel frekuensi"
+      },
+      "jawaban": "a",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 12, sains 36, atlas 69.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 12, sains 36, atlas 69. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "36faa657f9119c1167f738e307f8f67312a1b28c29027d39a94edbfab138d2fe",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-06",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              12,
+              36,
+              69
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 12, sains 36, atlas 69."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 12, sains 36, atlas 69.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d5c5ec46ee58751b4ac39451496d3d5ad62791485200a72e045a4337d9c42cd1"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          8,
+          24,
+          70
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 8, sains 24, atlas 70."
+      },
+      "pilihan": {
+        "a": "tabel frekuensi",
+        "b": "piktogram",
+        "c": "diagram batang"
+      },
+      "jawaban": "b",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 8, sains 24, atlas 70.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 8, sains 24, atlas 70. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "45e3632ace06533666697cfa84fd092a67db21740de7a4eed3dba4652012da96",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-07",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              8,
+              24,
+              70
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 8, sains 24, atlas 70."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 8, sains 24, atlas 70.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "387600e9675155c8e3d6eab7c6a82378d0c347b5108e0f0c4a32b91fb5ed807a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan satu ikon untuk tiap benda disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          14,
+          42,
+          54
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 14, sains 42, atlas 54."
+      },
+      "pilihan": {
+        "a": "tabel frekuensi",
+        "b": "piktogram",
+        "c": "diagram batang"
+      },
+      "jawaban": "b",
+      "penjelasan": "Bentuk penyajian dengan satu ikon untuk tiap benda adalah piktogram.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 14, sains 42, atlas 54.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 14, sains 42, atlas 54. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5e5e67635c070f97294bc2d747a43e02112e36905befdfe9c40d6729fe831bc3",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-08",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              14,
+              42,
+              54
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 14, sains 42, atlas 54."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 14, sains 42, atlas 54.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9233b12f9a957b6a10dbb6fa7c7b3057b332261fa85b9c2c63ccc1f3c70b1f54"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          9,
+          27,
+          48
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 9, sains 27, atlas 48."
+      },
+      "pilihan": {
+        "a": "diagram batang",
+        "b": "piktogram",
+        "c": "tabel frekuensi"
+      },
+      "jawaban": "a",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 9, sains 27, atlas 48.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 9, sains 27, atlas 48. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ee5ba559d3ef576b8966e0d501b14303ea6bed17826b3668b770b893fe94888f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-09",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              9,
+              27,
+              48
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 9, sains 27, atlas 48."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 9, sains 27, atlas 48.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fd9d66e80ebac8ce14f885eb93a3e074b929233c6d34de98005795fc6ccd4481"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "soal_type": "b_data_present",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-01",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu tabel, piktogram, dan diagram batang skala satu sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid tabel, piktogram, dan diagram batang skala satu dengan tepat.",
+      "pertanyaan": "Penyajian data jumlah buku yang menggunakan batang terpisah untuk membandingkan kategori disebut apa?",
+      "visual_data": {
+        "kategori": [
+          "cerita",
+          "sains",
+          "atlas"
+        ],
+        "jumlah": [
+          13,
+          39,
+          47
+        ],
+        "_deskripsi": "Data tiga kategori buku: cerita 13, sains 39, atlas 47."
+      },
+      "pilihan": {
+        "a": "piktogram",
+        "b": "tabel frekuensi",
+        "c": "diagram batang"
+      },
+      "jawaban": "c",
+      "penjelasan": "Bentuk penyajian dengan batang terpisah untuk membandingkan kategori adalah diagram batang.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Data tiga kategori buku: cerita 13, sains 39, atlas 47.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Data tiga kategori buku: cerita 13, sains 39, atlas 47. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ddd2382cb7242ddd61d2ede00c13e379c4ffa84ab062261eed53aaff230d1498",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM01-I01-CU-10",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
+        "template": "b_data_present",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "cerita",
+              "sains",
+              "atlas"
+            ],
+            "jumlah": [
+              13,
+              39,
+              47
+            ],
+            "_deskripsi": "Data tiga kategori buku: cerita 13, sains 39, atlas 47."
+          }
+        },
+        "deskripsi_gambar": "Data tiga kategori buku: cerita 13, sains 39, atlas 47.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e1409fb6c1b7704c80793f480c9452d7d933fd5c1e4cc5b803002bd870cb0b48"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    }
+  ]
+}
