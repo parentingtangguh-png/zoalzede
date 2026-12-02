@@ -1,0 +1,123 @@
+name: Batch 16-18 production validation (no deployment)
+on:
+  push:
+    branches:
+      - codex/svg-mtk-batch-16-18-production-validation
+    paths:
+      - '.github/workflows/batch16-18-production-validation.yml'
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.x'
+      - name: Validate exact review commits and save report
+        shell: bash
+        run: |
+          python - <<'PY'
+          import collections, hashlib, json, os, pathlib, re, subprocess, sys, tempfile, xml.etree.ElementTree as ET
+          baseline = 'b62487ed51c4cb96c2988616b8b4efd60aeb9bcc'
+          refs = {
+              16: 'f201eaa5ec301e0d79bc3d0faef8713ba081e2e9',
+              17: '62b33a7937e059a8ba38af80fd0daa21126381b1',
+              18: 'e2f2cf165c3e38f1f2d22840836381951b171332',
+          }
+          root = pathlib.Path.cwd()
+          report = {'baseline': baseline, 'workflow_run_id': os.environ['GITHUB_RUN_ID'], 'batches': {}, 'deployment': False}
+          all_svg = set()
+          all_ids = set()
+          changed = {'ilustrasi_svg', 'ilustrasi_svg_source_hash', 'status_visual'}
+          allowed_svg = {'svg','g','rect','path','circle','ellipse','defs','radialGradient','linearGradient','stop','text'}
+          for batch, sha in refs.items():
+              work = pathlib.Path(os.environ['RUNNER_TEMP']) / f'batch-{batch}'
+              subprocess.run(['git','worktree','add','--detach',str(work),sha],check=True)
+              res = {'review_sha': sha, 'commands': {}, 'errors': [], 'counts': {}, 'svg_count': 0}
+              report['batches'][str(batch)] = res
+              manifest = json.loads((work/'visual_review'/f'svg_mtk_batch_{batch}_manifest.json').read_text())
+              cfg = json.loads((work/'soal_generator'/'config.json').read_text())
+              cnt = collections.Counter()
+              # Import the actual canonical helper from each exact checkout in its own process.
+              check = subprocess.run([sys.executable, '-c', """import hashlib,json,pathlib,sys
+          sys.path.insert(0,'soal_generator')
+          from visual_spec import source_hash,image_prompt_hash
+          m=json.loads(pathlib.Path(sys.argv[1]).read_text())
+          bad=[]
+          for i in m['indicators']:
+              d=json.loads(pathlib.Path(i['file']).read_text())
+              for q in d['soal']:
+                  if image_prompt_hash(q)!=q.get('prompt_gambar_hash') or source_hash(q,i['indikator_id'])!=q['spesifikasi_visual']['source_hash']:
+                      bad.append(q['id'])
+          print(json.dumps(bad))
+          sys.exit(bool(bad))""", f'visual_review/svg_mtk_batch_{batch}_manifest.json'],cwd=work,capture_output=True,text=True)
+              res['canonical_hashes']={'exit_code':check.returncode,'output':check.stdout[-5000:],'stderr':check.stderr[-5000:]}
+              if check.returncode: res['errors'].append('canonical hash verification failed')
+              def stripped(q): return {k:v for k,v in q.items() if k not in changed}
+              preview=(work/'visual_review'/f'preview-svg-mtk-batch-{batch}.html').read_text()
+              for ind in manifest['indicators']:
+                  p=ind['file']
+                  before=json.loads(subprocess.check_output(['git','show',f'{baseline}:{p}'],cwd=root))
+                  after=json.loads((work/p).read_text())
+                  if {k:v for k,v in before.items() if k!='soal'} != {k:v for k,v in after.items() if k!='soal'}: res['errors'].append(p+' outer fields differ')
+                  bmap={q['id']:q for q in before['soal']}
+                  ids={q['id'] for q in ind['questions']}
+                  if ids != set(bmap) or ids!={q['id'] for q in after['soal']}: res['errors'].append(p+' ID mismatch')
+                  if ind['indikator_id'] not in preview: res['errors'].append(p+' missing indicator preview')
+                  for q in after['soal']:
+                      qid=q['id']; cnt[q['jenis']]+=1
+                      if qid in all_ids: res['errors'].append(qid+' duplicate ID')
+                      all_ids.add(qid)
+                      if stripped(q)!=stripped(bmap[qid]): res['errors'].append(qid+' non-SVG field changed')
+                      s=q.get('ilustrasi_svg','')
+                      if not s or s in all_svg: res['errors'].append(qid+' missing or duplicate SVG')
+                      all_svg.add(s)
+                      if s: res['svg_count']+=1
+                      if q.get('status_visual')!='PERLU_DITINJAU' or q.get('ilustrasi_svg_source_hash')!=q.get('prompt_gambar_hash') or hashlib.sha256(q['prompt_gambar'].encode()).hexdigest()!=q.get('prompt_gambar_hash'): res['errors'].append(qid+' SVG hash/status mismatch')
+                      if '\n' in s or '\r' in s or '<!DOCTYPE' in s or '<!ENTITY' in s: res['errors'].append(qid+' multiline or unsafe declaration')
+                      try:
+                          el=ET.fromstring(s)
+                          if el.tag!='{http://www.w3.org/2000/svg}svg' or el.get('viewBox')!='0 0 1200 900': res['errors'].append(qid+' invalid SVG root/viewBox')
+                          ids_in_svg=set()
+                          for e in el.iter():
+                              if e.tag.rsplit('}',1)[-1] not in allowed_svg: res['errors'].append(qid+' unexpected SVG element '+e.tag)
+                              if e.get('id'):
+                                  if e.get('id') in ids_in_svg: res['errors'].append(qid+' duplicate SVG ID')
+                                  ids_in_svg.add(e.get('id'))
+                              for attr,val in e.attrib.items():
+                                  key=attr.rsplit('}',1)[-1].lower()
+                                  if key.startswith('on') or (key in ('href','src') and not val.startswith('#')) or re.search(r'url\((?!#)',val,re.I) or 'javascript:' in val.lower(): res['errors'].append(qid+' external/event reference')
+                          for target in re.findall(r'url\(#([^\)]+)\)',s):
+                              if target not in ids_in_svg: res['errors'].append(qid+' unresolved SVG reference '+target)
+                      except ET.ParseError as exc: res['errors'].append(qid+' XML parse '+str(exc))
+                      if qid not in preview: res['errors'].append(qid+' missing preview')
+              res['counts']=dict(cnt)
+              if cnt != {'DIA':50,'PGT':50,'PYN':50,'CU':50} or res['svg_count']!=200 or preview.count('<article>')!=200 or preview.count('<svg ')!=200: res['errors'].append('count mismatch')
+              for name, args in [
+                  ('strict_manifest', [sys.executable,'soal_generator/periksa.py','--manifest',f'visual_review/svg_mtk_batch_{batch}_manifest.json']),
+                  ('global', [sys.executable,'soal_generator/periksa.py']),
+                  ('build', [sys.executable,'soal_generator/build_pages.py']),
+              ]:
+                  print('BATCH',batch,sha,name,flush=True)
+                  p=subprocess.run(args,cwd=work,capture_output=True,text=True)
+                  print(p.stdout,p.stderr,flush=True)
+                  res['commands'][name]={'command':' '.join(args),'exit_code':p.returncode,'stdout_tail':p.stdout[-7000:],'stderr_tail':p.stderr[-7000:]}
+              res['pass']=not res['errors'] and all(c['exit_code']==0 for c in res['commands'].values())
+          report['total_unique_ids']=len(all_ids)
+          report['total_unique_svg']=len(all_svg)
+          report['pass']=len(all_ids)==600 and len(all_svg)==600 and all(v['pass'] for v in report['batches'].values())
+          out=root/'visual_review'/'batch-16-18-production-validation.json'
+          out.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+          git config user.name "Batch validation runner"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add visual_review/batch-16-18-production-validation.json
+          git commit -m "Record exact review validation results for batches 16-18"
+          git push origin HEAD:codex/svg-mtk-batch-16-18-production-validation
+          python -c "import json,sys;sys.exit(not json.load(open('visual_review/batch-16-18-production-validation.json'))['pass'])"
