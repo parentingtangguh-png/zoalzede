@@ -1,6 +1,6 @@
 {
   "batch": "svg-mtk-batch-14",
-  "status": "SVG_REPLACEMENTS_COMPLETE_VALIDATION_PENDING",
+  "status": "VALIDATED_AWAITING_RENDERED_PREVIEW_AND_CLAUDE_AUDIT",
   "source_main_sha": "fc8d63e7a0777d77b4a107aa9aa9866c7f21c52d",
   "source_correction_commit": "6e07b8c6703d388ba13c965372022c90f79311dd",
   "hash_prep_commit": "08a7d751d8efad46b8c6afd2fd2d4d43f54c8274",
@@ -1683,7 +1683,7 @@
       "reason": "Known source conflict documented in AGENTS.md"
     }
   ],
-  "note": "Manifest batch tetap mencakup 200 ID. SHA baseline produksi awal dipertahankan pada source_main_sha; lihat audit_repair untuk koreksi sumber, hash terbaru, dan dua SVG pengganti yang menunggu ChatGPT Work.",
+  "note": "Manifest tetap mencakup 200 ID unik. Dua SVG pengganti telah tersimpan dan seluruh tes, validator berlingkup manifest, validator global, serta build lulus pada workflow 46801224456. Branch siap untuk tinjauan preview terender; URL HTTPS preview belum terkonfirmasi.",
   "source_review": {
     "reviewed_by": "Codex",
     "reviewed_against_main_sha": "fc8d63e7a0777d77b4a107aa9aa9866c7f21c52d",
@@ -1743,11 +1743,33 @@
     "note": "ChatGPT Work mengganti hanya CU-08 dan CU-09 pada commit e9fc9aabf9e0b035662c4ccea1c9678747b3d8ad. Hasil run 46799850177 mengonfirmasi 200/200 XML/spec/hash/markup/keunikan/status/preview, 198 SVG identik, dan dua pengganti valid; periksa.py lama gagal karena gerbang visual memeriksa metadata soal historis tanpa status. Validasi scoped dan global akan dijalankan ulang setelah perbaikan gerbang.",
     "svg_replacements_commit": "e9fc9aabf9e0b035662c4ccea1c9678747b3d8ad",
     "svg_replacements_status": "COMPLETE",
-    "validation_pending": [
-      "python -m unittest discover -s soal_generator/tests -v",
-      "python soal_generator/periksa.py --manifest visual_review/svg_mtk_batch_14_manifest.json",
-      "python soal_generator/periksa.py",
-      "python soal_generator/build_pages.py"
-    ]
+    "validation_pending": [],
+    "post_repair_validation": {
+      "runner_branch": "codex/svg-mtk-batch-14-audit-fixes",
+      "runner_commit": "feb9eeea27fdb13c0e2d24886c8d26db5f7c32b7",
+      "workflow_run_id": 46801224456,
+      "workflow_url": "https://github.com/parentingtangguh-png/zoalzede/actions/runs/46801224456",
+      "regression_tests": {
+        "exit_code": 0,
+        "result": "4 tests passed"
+      },
+      "periksa_manifest": {
+        "command": "python soal_generator/periksa.py --manifest visual_review/svg_mtk_batch_14_manifest.json",
+        "exit_code": 0,
+        "result": "config: bersih; data: bersih"
+      },
+      "periksa_global": {
+        "command": "python soal_generator/periksa.py",
+        "exit_code": 0,
+        "result": "config: bersih; data: bersih"
+      },
+      "build_pages.py": {
+        "exit_code": 0,
+        "result": "87 indikator, 3280 soal, 3280 SVG"
+      }
+    },
+    "rendered_preview_url": null,
+    "preview_status": "File preview HTML tersedia di branch, tetapi tidak ada URL HTTPS yang terkonfirmasi merendernya; jangan gunakan raw/blob sebagai bukti visual.",
+    "handoff_status": "Menunggu URL preview HTTPS terender sebelum audit ulang Claude."
   }
 }
