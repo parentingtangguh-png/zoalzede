@@ -1,0 +1,33 @@
+name: Visual source hash regression tests
+
+on:
+  push:
+    paths:
+      - "soal_generator/periksa.py"
+      - "soal_generator/visual_spec.py"
+      - "soal_generator/visual_fields.json"
+      - "soal_generator/tests/**"
+      - ".github/workflows/visual-source-hash-tests.yml"
+  pull_request:
+    paths:
+      - "soal_generator/periksa.py"
+      - "soal_generator/visual_spec.py"
+      - "soal_generator/visual_fields.json"
+      - "soal_generator/tests/**"
+      - ".github/workflows/visual-source-hash-tests.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+      - name: Run visual source hash regression tests
+        run: python -m unittest discover -s soal_generator/tests -v
