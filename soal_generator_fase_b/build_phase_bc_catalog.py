@@ -96,6 +96,18 @@ def clean_choice(answer, candidates):
     return values[:2]
 
 
+def bounded_number_distractors(value, low, high):
+    """Return two nearby, distinct integers inside an indicator's domain."""
+    result = []
+    for offset in (1000, -1000, 2000, -2000, 100, -100, 10, -10, 1, -1):
+        candidate = value + offset
+        if low <= candidate <= high and candidate != value and candidate not in result:
+            result.append(candidate)
+        if len(result) == 2:
+            return result
+    raise ValueError(f"Tidak cukup pengecoh dalam domain {low}–{high} untuk {value}")
+
+
 def number_words(n):
     small = ["nol","satu","dua","tiga","empat","lima","enam","tujuh","delapan","sembilan",
              "sepuluh","sebelas","dua belas","tiga belas","empat belas","lima belas","enam belas",
@@ -136,7 +148,16 @@ def spec_for(template, seed, mode=None):
             while len(nums)<3: nums.append(nums[-1]+101)
             ans = nums[-1] if s%2 else nums[0]
             return pack(f"Manakah bilangan {'terbesar' if s%2 else 'terkecil'} pada kartu?", ans, [nums[1], nums[0] if s%2 else nums[-1]], {"bilangan":nums}, f"Tiga kartu bilangan: {nums[0]}, {nums[1]}, dan {nums[2]}.", f"Urutan bilangan adalah {', '.join(map(str,nums))}; jawabannya {ans}.")
-        if mode == "read_write" or template == "c_read_write_1000000":
+        if mode == "read_write" and template == "b_place_value":
+            # Fase B B.2-KM02 dibatasi TP sampai 10.000. Jangan memakai ruang
+            # parameter sejuta yang hanya sesuai untuk template Fase C.
+            low, high = 1, 10_000
+            n=low+(s*7919)%(high-low+1); words=number_words(n)
+            distractor_values=bounded_number_distractors(n, low, high)
+            if s%2:
+                return pack(f"Bagaimana menulis bilangan {n:,} dengan kata-kata?".replace(",","."),words,[number_words(x) for x in distractor_values],{"bilangan":n,"nama":words},f"Kartu angka {n:,} untuk ditulis dengan kata-kata.".replace(",","."),f"Bilangan {n:,} dibaca '{words}'.".replace(",","."))
+            return pack(f"Bagaimana lambang bilangan dari '{words}'?", n, distractor_values, {"bilangan":n,"nama":words}, f"Kartu nama bilangan '{words}'.", f"Nama bilangan '{words}' menyatakan {n:,}.")
+        if template == "c_read_write_1000000":
             n=12000+(s*7919)%987000; words=number_words(n)
             if s%2:
                 return pack(f"Bagaimana menulis bilangan {n:,} dengan kata-kata?".replace(",","."),words,[number_words(max(0,n-1000)),number_words(n+1000)],{"bilangan":n,"nama":words},f"Kartu angka {n:,} untuk ditulis dengan kata-kata.".replace(",","."),f"Bilangan {n:,} dibaca '{words}'.".replace(",","."))
@@ -204,6 +225,9 @@ def spec_for(template, seed, mode=None):
             if template=="b_fraction_compare":
                 if s%2==0: n=1; n2=1; d2=d+1
                 else: d2=d; n2=1+(s*5)%(d2-1)
+                if d2==d and n2==n:
+                    if d>2: n2=1+(n2%(d-1))
+                    else: d2=d+1; n2=1
             else: d2=d+1; n2=1+(s*5)%(d2-1)
             if template=="c_fraction_compare" and s%2:
                 n=d+(1+s%(d-1))
@@ -320,19 +344,21 @@ def spec_for(template, seed, mode=None):
     if "angle" in template or "shape" in template or "spatial" in template or "grid_map" in template or "compose_decompose" in template or "characteristics" in template:
         if "angle" in template:
             angle=20+s%140
+            if template=="c_angle_types": angle=(tuple(range(20,90,3))+(90,)+tuple(range(95,140,3)))[s%40]
             if template=="c_angle_types": ans="lancip" if angle<90 else "siku-siku" if angle==90 else "tumpul"
             elif template=="c_unknown_angles": other=180-angle; ans=other
             else: ans=angle
             wrong=(['tumpul','siku-siku'] if ans=='lancip' else ['lancip','tumpul'] if ans=='siku-siku' else ['lancip','siku-siku']) if isinstance(ans,str) else [ans+10,max(0,ans-10)]
             if template=="c_angle_concept":
                 ans="bukaan antara dua sinar yang bertemu pada satu titik"
-                return pack("Apa yang dimaksud dengan besar sudut?",ans,["panjang salah satu sinar","jarak antara dua titik pada satu garis"],{"besar_sudut":angle,"definisi":ans},f"Dua sinar berpangkal sama membentuk bukaan {angle}°.","Besar sudut menyatakan ukuran bukaan antara dua sinar yang bertemu pada satu titik.")
+                return pack(f"Pada gambar, ukuran sudut {angle}° menyatakan bukaan apa?",ans,["panjang salah satu sinar","jarak antara dua titik pada satu garis"],{"besar_sudut":angle,"definisi":ans},f"Dua sinar berpangkal sama membentuk bukaan {angle}°.","Besar sudut menyatakan ukuran bukaan antara dua sinar yang bertemu pada satu titik.")
             if template=="c_measure_angles":
                 ans=angle
                 return pack("Berapa besar sudut yang ditunjukkan pada busur derajat?",ans,wrong,{"besar_sudut":angle,"skala_busur":list(range(0,181,10))},f"Busur derajat menampilkan dua sinar dengan tanda skala tepat pada {angle}°.",f"Sinar kedua sejajar dengan tanda {angle}° pada busur derajat.")
             if template=="c_unknown_angles":
                 return pack(f"Pada garis lurus, satu sudut berukuran {angle}°. Berapa besar sudut yang berdampingan dengannya?",ans,wrong,{"sudut_diketahui":angle,"sudut_dicari":ans,"jumlah_sudut_lurus":180},f"Dua sudut berdampingan membentuk garis lurus; satu sudut {angle}° dan satu sudut kosong.",f"Sudut pada garis lurus berjumlah 180°; sudut yang dicari 180° − {angle}° = {ans}°.")
-            return pack(f"{('Jenis' if template=='c_angle_types' else 'Besar')} sudut apakah/berapa derajat pada gambar?",ans,wrong,{"besar_sudut":angle},f"Dua sinar membentuk sudut {angle}°.",f"Besar sudut pada gambar adalah {angle}°; jenisnya {'lancip' if angle<90 else 'siku-siku' if angle==90 else 'tumpul'}.")
+            question=f"Sudut sebesar {angle}° pada gambar termasuk jenis apa?" if template=="c_angle_types" else "Besar sudut yang ditunjukkan pada gambar adalah berapa derajat?"
+            return pack(question,ans,wrong,{"besar_sudut":angle},f"Dua sinar membentuk sudut {angle}°.",f"Besar sudut pada gambar adalah {angle}°; jenisnya {'lancip' if angle<90 else 'siku-siku' if angle==90 else 'tumpul'}.")
         if "grid_map" in template:
             x=1+s%10; y=1+(s//10)%10; ans=f"({x},{y})"; wrong=[f"({y},{x})",f"({x%10+1},{y})"]
             if wrong[0]==ans: wrong[0]=f"({x},{y%8+1})"
@@ -364,7 +390,7 @@ def spec_for(template, seed, mode=None):
             ans="piktogram" if s%2 else "diagram batang"
             wrong=["diagram batang","tabel frekuensi"] if ans=="piktogram" else ["piktogram","tabel frekuensi"]
             clue="satu ikon untuk tiap benda" if ans=="piktogram" else "batang terpisah untuk membandingkan kategori"
-            return pack(f"Penyajian data jumlah buku yang menggunakan {clue} disebut apa?",ans,wrong,{"kategori":["cerita","sains","atlas"],"jumlah":values},f"Data tiga kategori buku: cerita {values[0]}, sains {values[1]}, atlas {values[2]}.",f"Bentuk penyajian dengan {clue} adalah {ans}.")
+            return pack(f"Data buku cerita {values[0]}, sains {values[1]}, dan atlas {values[2]} ditampilkan dengan {clue}. Disebut apa bentuk penyajiannya?",ans,wrong,{"kategori":["cerita","sains","atlas"],"jumlah":values},f"Data tiga kategori buku: cerita {values[0]}, sains {values[1]}, atlas {values[2]}.",f"Bentuk penyajian dengan {clue} adalah {ans}.")
         if "probability" in template:
             total=sum(values); best=max(values); ans=labels[values.index(best)] if template=="c_probability_compare" else f"{best}/{total}"
             if template=="c_probability_scale":
@@ -378,6 +404,7 @@ def spec_for(template, seed, mode=None):
         elif task==1: answer=labels[values.index(min(values))]; q="Kategori mana memiliki jumlah terkecil?"; wrong=[x for x in labels if x!=answer]
         elif task==2: answer=sum(values); q="Berapa jumlah seluruh data?"; wrong=[answer+1,answer-1]
         else: answer=max(values)-min(values); q="Berapa selisih jumlah terbesar dan terkecil?"; wrong=[answer+1,max(0,answer-1)]
+        q=f"{q} Data: apel {values[0]}, jeruk {values[1]}, mangga {values[2]}."
         return pack(q,answer,wrong,{"kategori":labels,"jumlah":values,"tugas":task},f"Diagram batang tiga kategori: {labels[0]} {values[0]}, {labels[1]} {values[1]}, {labels[2]} {values[2]}.",f"Data pada stimulus menunjukkan jawaban yang diminta adalah {answer}.")
     # Kelipatan, faktor, KPK/FPB, dan pola bilangan.
     if "lcm_gcf" in template or "multiples_factors" in template:

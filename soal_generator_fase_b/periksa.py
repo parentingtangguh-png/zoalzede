@@ -386,6 +386,11 @@ def _periksa_kunci_semantik_fase_b(soal):
     data, pilihan = soal.get('visual_data'), soal.get('pilihan')
     if not isinstance(data, dict) or not isinstance(pilihan, dict):
         return [f"{sid}: data/kunci semantik Fase B tidak lengkap"]
+    if template == 'b_place_value' and 'bilangan' in data:
+        raw = data['bilangan']
+        numbers = raw if isinstance(raw, list) else [raw]
+        if any(type(value) is not int or not 0 <= value <= 10_000 for value in numbers):
+            return [f"{sid}: bilangan harus berada dalam batas TP 0–10.000"]
     # New indicators may use the same broad template family with a different,
     # explicitly authored task form. Those forms are checked by the production
     # manifest audit; retain these legacy calculations only when their schema fits.
@@ -462,6 +467,7 @@ def periksa_hasil(data, cfg=None, *, strict_visual_ids=None):
     ind = cfg['indicators']
     masalah = []
     isi_global = {}
+    cangkang_soal_global = {}
     id_global  = {}
 
     for i in sorted(data):
@@ -649,6 +655,15 @@ def periksa_hasil(data, cfg=None, *, strict_visual_ids=None):
                         f"teks dan gambar")
 
             stimulus.add(s.get('stimulus'))
+
+            # Stem dan susunan opsi identik tetap merupakan pengulangan item,
+            # meskipun ilustrasi atau data yang menyertainya berbeda.
+            cangkang = (i, s.get('jenis'), s.get('pertanyaan'),
+                        json.dumps(s.get('pilihan'), ensure_ascii=False, separators=(',', ':')))
+            if cangkang in cangkang_soal_global:
+                masalah.append(f"stem dan pilihan identik: {cangkang_soal_global[cangkang]} dan {sid}")
+            else:
+                cangkang_soal_global[cangkang] = sid
 
             # D7: keunikan isi di seluruh bank soal
             k = _kunci_isi(s)

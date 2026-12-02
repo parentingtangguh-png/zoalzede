@@ -39,6 +39,15 @@ def get_param_space(indicator_id: str, soal_type: str, jenis_params: dict,
     for n, variant in enumerate(variants):
         if not isinstance(variant, dict):
             raise ValueError(f"{indicator_id}/{soal_type}: varian ke-{n + 1} harus berupa objek")
+        if soal_type == "b_place_value":
+            visual = variant.get("visual_data")
+            number = visual.get("bilangan") if isinstance(visual, dict) else None
+            if number is not None:
+                values = number if isinstance(number, list) else [number]
+                if any(type(value) is not int or not 0 <= value <= 10_000 for value in values):
+                    raise ValueError(
+                        f"{indicator_id}/{soal_type}: bilangan varian ke-{n + 1} harus dalam 0–10.000"
+                    )
         result.append({**variant, **{k: identity[k] for k in ("atp_id", "tp_id", "km_id", "cp_id", "kelas", "tp_rumusan", "km_rumusan", "indikator_rumusan") if identity and k in identity},
                        "template_id": soal_type, "seed": n, "indicator_scope": indicator_id})
     return result

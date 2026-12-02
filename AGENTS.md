@@ -63,7 +63,7 @@ Selesaikan seluruh ID manifest dalam batch, gunakan checkpoint internal bila per
 ## Baseline, branch, dan sumber
 
 - Fetch `main` terbaru dan gunakan branch/worktree bersih pada SHA yang tercatat di manifest. Cocokkan inventaris dan batch aktif sebelum memilih lima indikator; jangan memakai checkout tertinggal atau mengubah batch Work.
-- Audit semua soal kandidat: cocokkan identitas CP→ATP→TP→KM→indikator→soal, pertanyaan/kunci/penjelasan, data, deskripsi, spesifikasi, prompt, serta hash. Konflik sumber menghalangi handoff; selesaikan dan ulangi audit sebelum commit.
+- Audit semua soal kandidat: cocokkan identitas CP→ATP→TP→KM→indikator→soal, pertanyaan/kunci/penjelasan, data, deskripsi, spesifikasi, prompt, serta hash. Cocokkan juga setiap parameter dan nilai soal dengan batas bilangan, satuan, dan kompetensi yang dinyatakan TP/KM/indikator; jawaban yang benar tetap salah cakupan bila datanya melewati batas. Validator harus menolak pelanggaran domain, bukan hanya memeriksa struktur, identitas, atau kunci. Untuk keunikan asesmen, bandingkan jenis soal, stem lengkap, dan susunan pilihan tanpa mengandalkan perbedaan `visual_data`; stimulus berbeda tidak membuat stem dan pilihan yang identik menjadi item berbeda. Konflik sumber menghalangi handoff; selesaikan dan ulangi audit sebelum commit.
 - Catat di manifest SHA sumber, indikator/ID/jenis, status dan hash, jumlah yang diharapkan, serta pengecualian. Setelah audit Claude soal lulus, commit dan push sumber yang sama ke branch review. Bekukan sumber sampai audit SVG selesai.
 
 ## Pengembangan generator untuk fase baru

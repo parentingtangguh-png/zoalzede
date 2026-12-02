@@ -440,6 +440,29 @@ def _periksa_kunci_semantik_fase_b(soal):
     return []
 
 
+def _periksa_batas_c_unknown_operations(soal):
+    """Pastikan bilangan pada kalimat operasi dan pilihannya menaati batas TP."""
+    if soal.get('soal_type') != 'c_unknown_operations':
+        return []
+    rumusan = soal.get('tp_rumusan', '')
+    limit_match = re.search(r'\bsampai\s+([\d.]+)', rumusan, re.I)
+    if not limit_match:
+        return []
+    limit = int(limit_match.group(1).replace('.', ''))
+    equation = soal.get('visual_data', {}).get('kalimat', '')
+    match = re.fullmatch(r'\s*□\s*([+−×÷])\s*([\d.]+)\s*=\s*([\d.]+)\s*', equation)
+    if not match:
+        return [f"{soal.get('id')}: kalimat operasi belum diketahui tidak dapat diuji batas TP"]
+    operator, raw_operand, raw_result = match.groups()
+    operand, result = (int(value.replace('.', '')) for value in (raw_operand, raw_result))
+    unknown = {'+': result - operand, '−': result + operand,
+               '×': result // operand if operand else -1, '÷': result * operand}[operator]
+    values = [operand, result, unknown, *soal.get('pilihan', {}).values()]
+    if any(type(value) is not int or value < 0 or value > limit for value in values):
+        return [f"{soal.get('id')}: bilangan/opsi kalimat operasi di luar batas TP 0–{limit}"]
+    return []
+
+
 def periksa_hasil(data, cfg=None, *, strict_visual_ids=None):
     """Masalah pada data soal yang sudah terbentuk.
 
@@ -452,6 +475,7 @@ def periksa_hasil(data, cfg=None, *, strict_visual_ids=None):
     ind = cfg['indicators']
     masalah = []
     isi_global = {}
+    cangkang_soal_global = {}
     id_global  = {}
 
     for i in sorted(data):
@@ -475,6 +499,7 @@ def periksa_hasil(data, cfg=None, *, strict_visual_ids=None):
             if sid != expected_id:
                 masalah.append(f"{sid}: ID soal tidak cocok dengan indikator, jenis, dan nomor")
             masalah.extend(_periksa_kunci_semantik_fase_b(s))
+            masalah.extend(_periksa_batas_c_unknown_operations(s))
             # Periksa kontrak untuk status lama yang dimigrasikan atau ID eksplisit dari manifest.
             # Record lama tanpa kontrak visual tetap melewati jalur migrasi bertahap.
             if _perlu_periksa_kontrak_visual(s, strict_visual_ids):
@@ -639,6 +664,15 @@ def periksa_hasil(data, cfg=None, *, strict_visual_ids=None):
                         f"teks dan gambar")
 
             stimulus.add(s.get('stimulus'))
+
+            # Stem dan susunan opsi identik tetap merupakan pengulangan item,
+            # meskipun ilustrasi atau data yang menyertainya berbeda.
+            cangkang = (i, s.get('jenis'), s.get('pertanyaan'),
+                        json.dumps(s.get('pilihan'), ensure_ascii=False, separators=(',', ':')))
+            if cangkang in cangkang_soal_global:
+                masalah.append(f"stem dan pilihan identik: {cangkang_soal_global[cangkang]} dan {sid}")
+            else:
+                cangkang_soal_global[cangkang] = sid
 
             # D7: keunikan isi di seluruh bank soal
             k = _kunci_isi(s)

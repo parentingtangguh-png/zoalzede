@@ -203,7 +203,7 @@ def source_hash(item, indicator_id):
 
 
 def main():
-    problems=[]; counts={"B":0,"C":0}; seen=set()
+    problems=[]; counts={"B":0,"C":0}; seen=set(); assessment_signatures={}
     for row in MANIFEST["indicators"]:
         phase=row["fase"]; indicator=row["indicator_id"]; counts[phase]+=1
         folder=ROOT/f"soal_fase_{phase}"; path=folder/f"{indicator}.json"
@@ -214,6 +214,24 @@ def main():
             sid=item.get("id",indicator); data=item.get("visual_data",{}); spec=item.get("spesifikasi_visual",{})
             for field,value in (("atp_id",row["atp_id"]),("tp_id",row["tp_id"]),("tp_rumusan",row["tp_rumusan"]),("km_id",row["km_id"]),("km_rumusan",row["km_rumusan"]),("indikator_rumusan",row["indicator_rumusan"]),("cp_id",row["cp_id"]),("kelas",row["kelas"]),("soal_type",row["soal_type"])):
                 if item.get(field)!=value: problems.append(f"{sid}: {field} mismatch")
+            if phase=="B" and row["tp_id"]=="TP-MTK-B-K3-B.2" and item.get("soal_type")=="b_place_value" and "bilangan" in data:
+                raw=data["bilangan"]; numbers=raw if isinstance(raw,list) else [raw]
+                if any(type(value) is not int or not 0 <= value <= 10_000 for value in numbers):
+                    problems.append(f"{sid}: bilangan di luar batas TP sampai 10.000")
+            if phase=="C" and item.get("soal_type")=="c_unknown_operations":
+                limit_match=re.search(r"\bsampai\s+([\d.]+)",row["tp_rumusan"],re.I)
+                equation=data.get("kalimat","")
+                equation_match=re.fullmatch(r"\s*□\s*([+−×÷])\s*([\d.]+)\s*=\s*([\d.]+)\s*",equation)
+                if limit_match and equation_match:
+                    limit=int(limit_match.group(1).replace(".",""))
+                    operator,raw_operand,raw_result=equation_match.groups()
+                    operand,result=(int(value.replace(".","")) for value in (raw_operand,raw_result))
+                    unknown={"+":result-operand,"−":result+operand,"×":result//operand if operand else -1,"÷":result*operand}[operator]
+                    values=[operand,result,unknown,*item.get("pilihan",{}).values()]
+                    if any(type(value) is not int or not 0 <= value <= limit for value in values):
+                        problems.append(f"{sid}: bilangan/opsi kalimat operasi di luar batas TP sampai {limit}")
+                elif limit_match:
+                    problems.append(f"{sid}: kalimat operasi tidak dapat diuji terhadap batas TP")
             if not re.fullmatch(re.escape(indicator.replace("IDR-","SOA-",1))+r"-(DIA|PGT|PYN|CU)-(0[1-9]|10)",sid): problems.append(f"{sid}: ID pattern")
             options=item.get("pilihan",{}); key=item.get("jawaban")
             if len(options)!=3 or len(set(map(json.dumps,options.values())))!=3 or key not in options: problems.append(f"{sid}: pilihan/kunci duplicate or invalid")
@@ -230,6 +248,12 @@ def main():
             signature=(phase,indicator,item.get("pertanyaan"),json.dumps(data,ensure_ascii=False,sort_keys=True))
             if signature in seen: problems.append(f"{sid}: duplicate question/data")
             seen.add(signature)
+            assessment=(indicator,item.get("jenis"),item.get("pertanyaan"),
+                        json.dumps(options,ensure_ascii=False,separators=(",",":")))
+            if assessment in assessment_signatures:
+                problems.append(f"{sid}: stem/options duplicate with {assessment_signatures[assessment]}")
+            else:
+                assessment_signatures[assessment]=sid
     print(f"Indicators audited: B={counts['B']}, C={counts['C']}; questions expected=2280")
     print(f"Independent identity/key/hash/visual checks: {'PASS' if not problems else 'FAIL'}; issues={len(problems)}")
     counts_by_id=Counter(issue.split(":",1)[0].rsplit("-",2)[0] for issue in problems)

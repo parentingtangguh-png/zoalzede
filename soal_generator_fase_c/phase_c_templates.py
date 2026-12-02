@@ -1,6 +1,8 @@
 """Identity-bound question templates for Matematika Fase C."""
 from __future__ import annotations
 
+import re
+
 TEMPLATES = {
     "c_read_write_1000000": ("Bilangan sampai 1.000.000", "membaca dan menulis bilangan cacah"),
     "c_place_value_1000000": ("Nilai tempat sampai 1.000.000", "membandingkan, mengurutkan, menyusun, dan menguraikan bilangan"),
@@ -70,6 +72,18 @@ def get_param_space(indicator_id: str, soal_type: str, jenis_params: dict,
     for n, variant in enumerate(variants):
         if not isinstance(variant, dict) or variant.get("_prebuilt") is not True:
             raise ValueError(f"{indicator_id}/{soal_type}: varian {n + 1} harus memuat soal tersusun eksplisit")
+        if soal_type == "c_unknown_operations" and identity:
+            limit_match = re.search(r"\bsampai\s+([\d.]+)", identity.get("tp_rumusan", ""), re.I)
+            equation = variant.get("visual_data", {}).get("kalimat", "")
+            equation_numbers = [int(value.replace(".", "")) for value in re.findall(r"\d[\d.]*", equation)]
+            choice_values = [variant.get("answer"), *variant.get("distractors", [])]
+            if limit_match:
+                limit = int(limit_match.group(1).replace(".", ""))
+                values = equation_numbers + [value for value in choice_values if type(value) is int]
+                if any(value < 0 or value > limit for value in values):
+                    raise ValueError(
+                        f"{indicator_id}/{soal_type}: varian {n + 1} memuat nilai di luar batas TP 0–{limit}"
+                    )
         result.append({**variant, **{k: identity[k] for k in ("atp_id", "tp_id", "km_id", "cp_id", "kelas", "tp_rumusan", "km_rumusan", "indikator_rumusan") if identity and k in identity},
                        "template_id": soal_type, "seed": n, "indicator_scope": indicator_id})
     return result
