@@ -20,10 +20,12 @@ TEMPLATES = {
     "b_unit_conversion": ("Konversi satuan", "cm dan m serta g dan kg"),
     "b_area_volume": ("Luas dan volume", "pengukuran luas dan volume dengan satuan yang sesuai"),
     "b_data_present": ("Penyajian data", "tabel, piktogram, dan diagram batang skala satu"),
+    "b_data_construct": ("Produksi representasi data", "membuat atau melengkapi tabel, piktogram, atau diagram batang dari data"),
     "b_data_analyze": ("Analisis data", "membaca, membandingkan, dan menafsirkan data"),
 }
 
 IMPLEMENTED_TEMPLATES = set(TEMPLATES)
+PRODUCTION_TEMPLATES = {"b_data_construct"}
 
 
 def get_param_space(indicator_id: str, soal_type: str, jenis_params: dict,
@@ -39,6 +41,12 @@ def get_param_space(indicator_id: str, soal_type: str, jenis_params: dict,
     for n, variant in enumerate(variants):
         if not isinstance(variant, dict):
             raise ValueError(f"{indicator_id}/{soal_type}: varian ke-{n + 1} harus berupa objek")
+        if soal_type in PRODUCTION_TEMPLATES:
+            required = ("_production", "question", "model_answer", "rubrik", "visual_data")
+            if variant.get("_production") is not True or any(k not in variant for k in required[1:]):
+                raise ValueError(f"{indicator_id}/{soal_type}: varian produksi ke-{n + 1} tidak lengkap")
+            if not isinstance(variant.get("rubrik"), list) or len(variant["rubrik"]) < 2:
+                raise ValueError(f"{indicator_id}/{soal_type}: rubrik produksi ke-{n + 1} harus memuat sedikitnya dua kriteria")
         if soal_type == "b_place_value":
             visual = variant.get("visual_data")
             number = visual.get("bilangan") if isinstance(visual, dict) else None
@@ -193,6 +201,20 @@ def build_question(indicator_id: str, jenis: str, no: int, combo: dict) -> dict:
     template_id = combo.get("template_id")
     if template_id not in IMPLEMENTED_TEMPLATES:
         raise ValueError(f"Belum ada pembangun soal khusus untuk template Fase B {template_id!r}")
+    if template_id in PRODUCTION_TEMPLATES:
+        return {
+            "id": f"{indicator_id.replace('IDR-', 'SOA-', 1)}-{jenis}-{no:02d}",
+            "jenis": jenis, "no": no, "soal_type": template_id,
+            "atp_id": combo.get("atp_id"), "tp_id": combo["tp_id"], "km_id": combo["km_id"], "cp_id": combo["cp_id"], "kelas": combo["kelas"],
+            "tp_rumusan": combo.get("tp_rumusan"), "km_rumusan": combo.get("km_rumusan"), "indikator_rumusan": combo.get("indikator_rumusan"),
+            "pertanyaan": combo["question"], "visual_data": dict(combo["visual_data"]),
+            "jawaban": combo["model_answer"], "rubrik": list(combo["rubrik"]),
+            "penjelasan": combo.get("explanation", "Representasi disusun dengan menjaga kesesuaian setiap data dan kategori."),
+            "penjelasan_konsep": combo.get("concept") if jenis == "PGT" else None,
+            "penerapan_nyata": combo.get("transfer") if jenis == "PYN" else None,
+            "panduan": "Minta murid membuat atau melengkapi representasi berdasarkan data pada stimulus. Amati hasil representasinya dan nilai dengan seluruh kriteria rubrik.",
+            "varian_tugas": "produksi_representasi",
+        }
     question, answer, options, key, explanation, visual, concept, transfer = _build_semantics(template_id, combo)
     question_type = jenis
     item = {

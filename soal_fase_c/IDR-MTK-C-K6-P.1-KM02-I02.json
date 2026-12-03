@@ -1,0 +1,2667 @@
+{
+  "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+  "metode_penilaian": "Otomatis",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun gabungan terdiri dari dua persegi panjang berukuran 25 × 8 cm dan 7 × 6 cm. Berapa luas seluruhnya?",
+      "visual_data": {
+        "ukuran_bagian": [
+          [
+            25,
+            8
+          ],
+          [
+            7,
+            6
+          ]
+        ],
+        "yang_dicari": "luas gabungan",
+        "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 25 × 8 petak dan 7 × 6 petak."
+      },
+      "pilihan": {
+        "a": 249,
+        "b": 242,
+        "c": 267
+      },
+      "jawaban": "b",
+      "penjelasan": "Luas gabungan adalah 25 × 8 + 7 × 6 = 242 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 25 × 8 petak dan 7 × 6 petak.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua persegi panjang yang digabungkan memiliki ukuran 25 × 8 petak dan 7 × 6 petak. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bcf56de833ddad96b1d0215b6d0f6714783ff7ee9f6bdd4404cb2c3d9632895c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-01",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "ukuran_bagian": [
+              [
+                25,
+                8
+              ],
+              [
+                7,
+                6
+              ]
+            ],
+            "yang_dicari": "luas gabungan",
+            "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 25 × 8 petak dan 7 × 6 petak."
+          }
+        },
+        "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 25 × 8 petak dan 7 × 6 petak.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ef328db4712372f94c7ffd911a79ce5a6ede0202fa6f805657312e6f58b9f477"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Segitiga memiliki sisi 26 cm, 5 cm, dan 30 cm. Berapa kelilingnya?",
+      "visual_data": {
+        "sisi_cm": [
+          26,
+          5,
+          30
+        ],
+        "yang_dicari": "keliling",
+        "_deskripsi": "Segitiga dengan panjang sisi 26 cm, 5 cm, dan 30 cm."
+      },
+      "pilihan": {
+        "a": 63,
+        "b": 59,
+        "c": 61
+      },
+      "jawaban": "c",
+      "penjelasan": "Keliling segitiga adalah 26 + 5 + 30 = 61 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Segitiga dengan panjang sisi 26 cm, 5 cm, dan 30 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Segitiga dengan panjang sisi 26 cm, 5 cm, dan 30 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f6b32312d1b3e645d2030629bade60a449623e1b860215b29deb197cb84c7424",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-02",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": [
+              26,
+              5,
+              30
+            ],
+            "yang_dicari": "keliling",
+            "_deskripsi": "Segitiga dengan panjang sisi 26 cm, 5 cm, dan 30 cm."
+          }
+        },
+        "deskripsi_gambar": "Segitiga dengan panjang sisi 26 cm, 5 cm, dan 30 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "14da9d16b024dace8a4299940682a323fc54a904032be75c553b90618a0b0377"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun persegi panjang memiliki panjang 29 cm dan lebar 10 cm. Berapa keliling-nya?",
+      "visual_data": {
+        "panjang_cm": 29,
+        "lebar_cm": 10,
+        "yang_dicari": "keliling",
+        "_deskripsi": "Persegi panjang pada petak memiliki panjang 29 cm dan lebar 10 cm."
+      },
+      "pilihan": {
+        "a": 80,
+        "b": 76,
+        "c": 78
+      },
+      "jawaban": "c",
+      "penjelasan": "Keliling persegi panjang adalah 78 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 29 cm dan lebar 10 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi panjang pada petak memiliki panjang 29 cm dan lebar 10 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3c717004e9823abfcbe0abcf759b783fb57db1ffb73ed02a5cbfd62183b37851",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-03",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "panjang_cm": 29,
+            "lebar_cm": 10,
+            "yang_dicari": "keliling",
+            "_deskripsi": "Persegi panjang pada petak memiliki panjang 29 cm dan lebar 10 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 29 cm dan lebar 10 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6e54ed71ba7d465f12fc54d6dddf0c923fae92542487f7b151d84cf3486e4939"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun gabungan terdiri dari dua persegi panjang berukuran 26 × 9 cm dan 2 × 4 cm. Berapa luas seluruhnya?",
+      "visual_data": {
+        "ukuran_bagian": [
+          [
+            26,
+            9
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "yang_dicari": "luas gabungan",
+        "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 26 × 9 petak dan 2 × 4 petak."
+      },
+      "pilihan": {
+        "a": 242,
+        "b": 268,
+        "c": 244
+      },
+      "jawaban": "a",
+      "penjelasan": "Luas gabungan adalah 26 × 9 + 2 × 4 = 242 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 26 × 9 petak dan 2 × 4 petak.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua persegi panjang yang digabungkan memiliki ukuran 26 × 9 petak dan 2 × 4 petak. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "dc2bb872be65a41a33ec956698a9347707511c3d2e7c778a15dbd790d3970170",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-04",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "ukuran_bagian": [
+              [
+                26,
+                9
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "yang_dicari": "luas gabungan",
+            "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 26 × 9 petak dan 2 × 4 petak."
+          }
+        },
+        "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 26 × 9 petak dan 2 × 4 petak.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "678e58abe79aae8679f5fa64fe5524720ce720ee9506a568ce9fe3ada2c2cad3"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Persegi memiliki sisi 26 cm. Berapa keliling-nya?",
+      "visual_data": {
+        "sisi_cm": 26,
+        "yang_dicari": "keliling",
+        "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 26 cm."
+      },
+      "pilihan": {
+        "a": 104,
+        "b": 130,
+        "c": 78
+      },
+      "jawaban": "a",
+      "penjelasan": "Keliling persegi adalah 104 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 26 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi pada petak memiliki panjang setiap sisi 26 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "64d2f4d63390aa33550eed70c26b7e065e90a443207b77d337a5442651509210",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-05",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": 26,
+            "yang_dicari": "keliling",
+            "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 26 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 26 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fee2d307883a5853393e0982f1bdc6ec95928dbb7cea9561cc392c85479bd432"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun persegi panjang memiliki panjang 27 cm dan lebar 4 cm. Berapa keliling-nya?",
+      "visual_data": {
+        "panjang_cm": 27,
+        "lebar_cm": 4,
+        "yang_dicari": "keliling",
+        "_deskripsi": "Persegi panjang pada petak memiliki panjang 27 cm dan lebar 4 cm."
+      },
+      "pilihan": {
+        "a": 60,
+        "b": 62,
+        "c": 64
+      },
+      "jawaban": "b",
+      "penjelasan": "Keliling persegi panjang adalah 62 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 27 cm dan lebar 4 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi panjang pada petak memiliki panjang 27 cm dan lebar 4 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cb816e238e77c66c7c3e51f9c274631bd71f3537dbc5071127eaf62f4f8a75cc",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-06",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "panjang_cm": 27,
+            "lebar_cm": 4,
+            "yang_dicari": "keliling",
+            "_deskripsi": "Persegi panjang pada petak memiliki panjang 27 cm dan lebar 4 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 27 cm dan lebar 4 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6c822be897780bb32e27d6d29e1627dce9c04f9778873683ea99e04b78d90da4"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Persegi memiliki sisi 27 cm. Berapa luas-nya?",
+      "visual_data": {
+        "sisi_cm": 27,
+        "yang_dicari": "luas",
+        "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 27 cm."
+      },
+      "pilihan": {
+        "a": 756,
+        "b": 702,
+        "c": 729
+      },
+      "jawaban": "c",
+      "penjelasan": "Luas persegi adalah 729 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 27 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi pada petak memiliki panjang setiap sisi 27 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0f6caf51f31d689ec9894f2e36dbc01c493aa6b6941f4279d67e965bfab57fef",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-07",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": 27,
+            "yang_dicari": "luas",
+            "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 27 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 27 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7bf05468ff360aa2b82c4387a101702ce90e8568a2d4782649da7ff3aba16410"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Persegi memiliki sisi 28 cm. Berapa keliling-nya?",
+      "visual_data": {
+        "sisi_cm": 28,
+        "yang_dicari": "keliling",
+        "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 28 cm."
+      },
+      "pilihan": {
+        "a": 84,
+        "b": 112,
+        "c": 140
+      },
+      "jawaban": "b",
+      "penjelasan": "Keliling persegi adalah 112 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 28 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi pada petak memiliki panjang setiap sisi 28 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fa3118cd82c7e30d6034a1c2091d6647130f13dbe26b12f387dd68a5a870490a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-08",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": 28,
+            "yang_dicari": "keliling",
+            "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 28 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 28 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0958c464056def67e5ebcdbede01b5e174a861c9cfe5e472948059c73e6ddfce"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Segitiga memiliki sisi 27 cm, 6 cm, dan 32 cm. Berapa kelilingnya?",
+      "visual_data": {
+        "sisi_cm": [
+          27,
+          6,
+          32
+        ],
+        "yang_dicari": "keliling",
+        "_deskripsi": "Segitiga dengan panjang sisi 27 cm, 6 cm, dan 32 cm."
+      },
+      "pilihan": {
+        "a": 63,
+        "b": 65,
+        "c": 67
+      },
+      "jawaban": "b",
+      "penjelasan": "Keliling segitiga adalah 27 + 6 + 32 = 65 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Segitiga dengan panjang sisi 27 cm, 6 cm, dan 32 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Segitiga dengan panjang sisi 27 cm, 6 cm, dan 32 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d0f361ff449491009316c13426f837bbabd76a3601043410a683c7a28c1b36bb",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-09",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": [
+              27,
+              6,
+              32
+            ],
+            "yang_dicari": "keliling",
+            "_deskripsi": "Segitiga dengan panjang sisi 27 cm, 6 cm, dan 32 cm."
+          }
+        },
+        "deskripsi_gambar": "Segitiga dengan panjang sisi 27 cm, 6 cm, dan 32 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "dee7ad4fe64c8c514431f3e18b6747982d78b3715b17bd44cdae48b0badfb1c3"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun persegi panjang memiliki panjang 28 cm dan lebar 7 cm. Berapa luas-nya?",
+      "visual_data": {
+        "panjang_cm": 28,
+        "lebar_cm": 7,
+        "yang_dicari": "luas",
+        "_deskripsi": "Persegi panjang pada petak memiliki panjang 28 cm dan lebar 7 cm."
+      },
+      "pilihan": {
+        "a": 196,
+        "b": 198,
+        "c": 194
+      },
+      "jawaban": "a",
+      "penjelasan": "Luas persegi panjang adalah 196 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 28 cm dan lebar 7 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi panjang pada petak memiliki panjang 28 cm dan lebar 7 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "959ad6390a4fb7aefd52a917cdb8a68ccd08c4823292f8d2911fc7f24a40e2ab",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-DIA-10",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "panjang_cm": 28,
+            "lebar_cm": 7,
+            "yang_dicari": "luas",
+            "_deskripsi": "Persegi panjang pada petak memiliki panjang 28 cm dan lebar 7 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 28 cm dan lebar 7 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9cb750cf88e7ce4cebb6c63f1c9727e1c76259b6251160da4b93397920c00fa3"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Segitiga memiliki sisi 28 cm, 7 cm, dan 34 cm. Berapa kelilingnya?",
+      "visual_data": {
+        "sisi_cm": [
+          28,
+          7,
+          34
+        ],
+        "yang_dicari": "keliling",
+        "_deskripsi": "Segitiga dengan panjang sisi 28 cm, 7 cm, dan 34 cm."
+      },
+      "pilihan": {
+        "a": 69,
+        "b": 71,
+        "c": 67
+      },
+      "jawaban": "a",
+      "penjelasan": "Keliling segitiga adalah 28 + 7 + 34 = 69 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Segitiga dengan panjang sisi 28 cm, 7 cm, dan 34 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Segitiga dengan panjang sisi 28 cm, 7 cm, dan 34 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "307f3188b08a3fddc20496dee1b1f8fb7922f66ac00add8f6d72781d48ae35ca",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-01",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": [
+              28,
+              7,
+              34
+            ],
+            "yang_dicari": "keliling",
+            "_deskripsi": "Segitiga dengan panjang sisi 28 cm, 7 cm, dan 34 cm."
+          }
+        },
+        "deskripsi_gambar": "Segitiga dengan panjang sisi 28 cm, 7 cm, dan 34 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "14189fd66f0413856b81098e200001b50758f91a9e12c795ddf622a8d2a67361"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Persegi memiliki sisi 29 cm. Berapa luas-nya?",
+      "visual_data": {
+        "sisi_cm": 29,
+        "yang_dicari": "luas",
+        "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 29 cm."
+      },
+      "pilihan": {
+        "a": 841,
+        "b": 870,
+        "c": 812
+      },
+      "jawaban": "a",
+      "penjelasan": "Luas persegi adalah 841 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 29 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi pada petak memiliki panjang setiap sisi 29 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0d1cb56029cc41ae0134b54a5019676d11cfdb28bcfaf60eaa3ba8341af28b73",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-02",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": 29,
+            "yang_dicari": "luas",
+            "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 29 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 29 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "29ae6b7380d588d870083c32e2311ce8718f59fda45fadee68c1aed55e6b2100"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun gabungan terdiri dari dua persegi panjang berukuran 28 × 11 cm dan 8 × 7 cm. Berapa luas seluruhnya?",
+      "visual_data": {
+        "ukuran_bagian": [
+          [
+            28,
+            11
+          ],
+          [
+            8,
+            7
+          ]
+        ],
+        "yang_dicari": "luas gabungan",
+        "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 28 × 11 petak dan 8 × 7 petak."
+      },
+      "pilihan": {
+        "a": 372,
+        "b": 364,
+        "c": 392
+      },
+      "jawaban": "b",
+      "penjelasan": "Luas gabungan adalah 28 × 11 + 8 × 7 = 364 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 28 × 11 petak dan 8 × 7 petak.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua persegi panjang yang digabungkan memiliki ukuran 28 × 11 petak dan 8 × 7 petak. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cb6f6ae9ec5c3f9de9a82d4ca9d8df0999408ea03979bfd7c001b7117bcd4754",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-03",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "ukuran_bagian": [
+              [
+                28,
+                11
+              ],
+              [
+                8,
+                7
+              ]
+            ],
+            "yang_dicari": "luas gabungan",
+            "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 28 × 11 petak dan 8 × 7 petak."
+          }
+        },
+        "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 28 × 11 petak dan 8 × 7 petak.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "deb4aa255c1ff5932444157f550439be9bfee0942f01a916979b34d8316dc809"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun persegi panjang memiliki panjang 31 cm dan lebar 16 cm. Berapa keliling-nya?",
+      "visual_data": {
+        "panjang_cm": 31,
+        "lebar_cm": 16,
+        "yang_dicari": "keliling",
+        "_deskripsi": "Persegi panjang pada petak memiliki panjang 31 cm dan lebar 16 cm."
+      },
+      "pilihan": {
+        "a": 94,
+        "b": 96,
+        "c": 92
+      },
+      "jawaban": "a",
+      "penjelasan": "Keliling persegi panjang adalah 94 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 31 cm dan lebar 16 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi panjang pada petak memiliki panjang 31 cm dan lebar 16 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b3d59d08179c57637b13821c3a65617bb3ded12414d0494da2fbf464406b05e3",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-04",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "panjang_cm": 31,
+            "lebar_cm": 16,
+            "yang_dicari": "keliling",
+            "_deskripsi": "Persegi panjang pada petak memiliki panjang 31 cm dan lebar 16 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 31 cm dan lebar 16 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7fc8b7ebbfce493fbee11800f24525d54caeefa416f2648b899a2d24691d89c2"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Persegi memiliki sisi 30 cm. Berapa keliling-nya?",
+      "visual_data": {
+        "sisi_cm": 30,
+        "yang_dicari": "keliling",
+        "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 30 cm."
+      },
+      "pilihan": {
+        "a": 150,
+        "b": 90,
+        "c": 120
+      },
+      "jawaban": "c",
+      "penjelasan": "Keliling persegi adalah 120 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 30 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi pada petak memiliki panjang setiap sisi 30 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a5e08f22130df9ca2d0b14a4fd565033a8f0844aac5483b569a1ce644d6a5233",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-05",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": 30,
+            "yang_dicari": "keliling",
+            "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 30 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 30 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3aadc22b2d5c3c02b8e29b8dd2e17b374ba488c5c7c0fbc4424a4eddccdc64f5"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun gabungan terdiri dari dua persegi panjang berukuran 29 × 3 cm dan 3 × 5 cm. Berapa luas seluruhnya?",
+      "visual_data": {
+        "ukuran_bagian": [
+          [
+            29,
+            3
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "yang_dicari": "luas gabungan",
+        "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 29 × 3 petak dan 3 × 5 petak."
+      },
+      "pilihan": {
+        "a": 102,
+        "b": 131,
+        "c": 105
+      },
+      "jawaban": "a",
+      "penjelasan": "Luas gabungan adalah 29 × 3 + 3 × 5 = 102 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 29 × 3 petak dan 3 × 5 petak.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua persegi panjang yang digabungkan memiliki ukuran 29 × 3 petak dan 3 × 5 petak. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "99ac2a2c075b574d7d4419f5f7b68f8499756a6aba87806bab854d34ceae4b6e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-06",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "ukuran_bagian": [
+              [
+                29,
+                3
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "yang_dicari": "luas gabungan",
+            "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 29 × 3 petak dan 3 × 5 petak."
+          }
+        },
+        "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 29 × 3 petak dan 3 × 5 petak.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "86dbcef351442bec2af3fc8191239d09f160cb2f5f5efa81c5a64ba7ab4920b8"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun gabungan terdiri dari dua persegi panjang berukuran 27 × 10 cm dan 5 × 9 cm. Berapa luas seluruhnya?",
+      "visual_data": {
+        "ukuran_bagian": [
+          [
+            27,
+            10
+          ],
+          [
+            5,
+            9
+          ]
+        ],
+        "yang_dicari": "luas gabungan",
+        "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 27 × 10 petak dan 5 × 9 petak."
+      },
+      "pilihan": {
+        "a": 342,
+        "b": 320,
+        "c": 315
+      },
+      "jawaban": "c",
+      "penjelasan": "Luas gabungan adalah 27 × 10 + 5 × 9 = 315 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 27 × 10 petak dan 5 × 9 petak.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua persegi panjang yang digabungkan memiliki ukuran 27 × 10 petak dan 5 × 9 petak. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0dce466e5ba7a3261b31bd973fee9bee3cf1e87b67deb02407dd5f69f9bcc115",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-07",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "ukuran_bagian": [
+              [
+                27,
+                10
+              ],
+              [
+                5,
+                9
+              ]
+            ],
+            "yang_dicari": "luas gabungan",
+            "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 27 × 10 petak dan 5 × 9 petak."
+          }
+        },
+        "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 27 × 10 petak dan 5 × 9 petak.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a6767ee5e318ca815c5f797301be7d7af9839c7b76640a7eb109ebbc0a320a7e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun persegi panjang memiliki panjang 30 cm dan lebar 13 cm. Berapa luas-nya?",
+      "visual_data": {
+        "panjang_cm": 30,
+        "lebar_cm": 13,
+        "yang_dicari": "luas",
+        "_deskripsi": "Persegi panjang pada petak memiliki panjang 30 cm dan lebar 13 cm."
+      },
+      "pilihan": {
+        "a": 388,
+        "b": 390,
+        "c": 392
+      },
+      "jawaban": "b",
+      "penjelasan": "Luas persegi panjang adalah 390 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 30 cm dan lebar 13 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi panjang pada petak memiliki panjang 30 cm dan lebar 13 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d2f3a9df02000872c26639aac29862f9a2831b6662a168df013af14874c02167",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-08",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "panjang_cm": 30,
+            "lebar_cm": 13,
+            "yang_dicari": "luas",
+            "_deskripsi": "Persegi panjang pada petak memiliki panjang 30 cm dan lebar 13 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 30 cm dan lebar 13 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "71f1ba3d82f1d834abbf98669065f00687ad2cafec1ecad4774000d3cc75170b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Segitiga memiliki sisi 29 cm, 8 cm, dan 36 cm. Berapa kelilingnya?",
+      "visual_data": {
+        "sisi_cm": [
+          29,
+          8,
+          36
+        ],
+        "yang_dicari": "keliling",
+        "_deskripsi": "Segitiga dengan panjang sisi 29 cm, 8 cm, dan 36 cm."
+      },
+      "pilihan": {
+        "a": 75,
+        "b": 71,
+        "c": 73
+      },
+      "jawaban": "c",
+      "penjelasan": "Keliling segitiga adalah 29 + 8 + 36 = 73 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Segitiga dengan panjang sisi 29 cm, 8 cm, dan 36 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Segitiga dengan panjang sisi 29 cm, 8 cm, dan 36 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7809ff27ba04aecebfc3b09cc06dde758ba911bdfbe069699e46da1cff46e047",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-09",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": [
+              29,
+              8,
+              36
+            ],
+            "yang_dicari": "keliling",
+            "_deskripsi": "Segitiga dengan panjang sisi 29 cm, 8 cm, dan 36 cm."
+          }
+        },
+        "deskripsi_gambar": "Segitiga dengan panjang sisi 29 cm, 8 cm, dan 36 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e6c593e9eb83273bbd888e85a19777c6919810fbbf9be91c793f582e9974c5c7"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Segitiga memiliki sisi 30 cm, 9 cm, dan 38 cm. Berapa kelilingnya?",
+      "visual_data": {
+        "sisi_cm": [
+          30,
+          9,
+          38
+        ],
+        "yang_dicari": "keliling",
+        "_deskripsi": "Segitiga dengan panjang sisi 30 cm, 9 cm, dan 38 cm."
+      },
+      "pilihan": {
+        "a": 75,
+        "b": 77,
+        "c": 79
+      },
+      "jawaban": "b",
+      "penjelasan": "Keliling segitiga adalah 30 + 9 + 38 = 77 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Segitiga dengan panjang sisi 30 cm, 9 cm, dan 38 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Segitiga dengan panjang sisi 30 cm, 9 cm, dan 38 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3eb88877e67ebd5fa5dd25d777f0df3177cef9255a554f194fd19b834021a3b2",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PGT-10",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": [
+              30,
+              9,
+              38
+            ],
+            "yang_dicari": "keliling",
+            "_deskripsi": "Segitiga dengan panjang sisi 30 cm, 9 cm, dan 38 cm."
+          }
+        },
+        "deskripsi_gambar": "Segitiga dengan panjang sisi 30 cm, 9 cm, dan 38 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f85a11f5d10cb7139347936f61252dff9df68f72c6132c79ce1768e72e153277"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Persegi memiliki sisi 32 cm. Berapa keliling-nya?",
+      "visual_data": {
+        "sisi_cm": 32,
+        "yang_dicari": "keliling",
+        "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 32 cm."
+      },
+      "pilihan": {
+        "a": 128,
+        "b": 160,
+        "c": 96
+      },
+      "jawaban": "a",
+      "penjelasan": "Keliling persegi adalah 128 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 32 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi pada petak memiliki panjang setiap sisi 32 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "94b19c1aca3d12b6ca4388877e012c5cde36ea5a34e05b59439b522a028ec663",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-01",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": 32,
+            "yang_dicari": "keliling",
+            "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 32 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 32 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e16a09dea368f3a1245672d6d40559d18f6c22bdcc9285590c08e900734225a1"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun persegi panjang memiliki panjang 34 cm dan lebar 8 cm. Berapa luas-nya?",
+      "visual_data": {
+        "panjang_cm": 34,
+        "lebar_cm": 8,
+        "yang_dicari": "luas",
+        "_deskripsi": "Persegi panjang pada petak memiliki panjang 34 cm dan lebar 8 cm."
+      },
+      "pilihan": {
+        "a": 272,
+        "b": 274,
+        "c": 270
+      },
+      "jawaban": "a",
+      "penjelasan": "Luas persegi panjang adalah 272 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 34 cm dan lebar 8 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi panjang pada petak memiliki panjang 34 cm dan lebar 8 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5b7b8dcb543a290bca91b55dc80e446a0d467300fc01f5a106acacceb8e70aac",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-02",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "panjang_cm": 34,
+            "lebar_cm": 8,
+            "yang_dicari": "luas",
+            "_deskripsi": "Persegi panjang pada petak memiliki panjang 34 cm dan lebar 8 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 34 cm dan lebar 8 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f9a4ec3c821107b6fdb9793edceab7bbff264fcdc3d0ba54bae33a0efce37715"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Segitiga memiliki sisi 32 cm, 11 cm, dan 42 cm. Berapa kelilingnya?",
+      "visual_data": {
+        "sisi_cm": [
+          32,
+          11,
+          42
+        ],
+        "yang_dicari": "keliling",
+        "_deskripsi": "Segitiga dengan panjang sisi 32 cm, 11 cm, dan 42 cm."
+      },
+      "pilihan": {
+        "a": 87,
+        "b": 83,
+        "c": 85
+      },
+      "jawaban": "c",
+      "penjelasan": "Keliling segitiga adalah 32 + 11 + 42 = 85 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Segitiga dengan panjang sisi 32 cm, 11 cm, dan 42 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Segitiga dengan panjang sisi 32 cm, 11 cm, dan 42 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "db15f70dd20916ba20d9c1afa0635d396544e191606eda1bd2b4542ad9d721e7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-03",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": [
+              32,
+              11,
+              42
+            ],
+            "yang_dicari": "keliling",
+            "_deskripsi": "Segitiga dengan panjang sisi 32 cm, 11 cm, dan 42 cm."
+          }
+        },
+        "deskripsi_gambar": "Segitiga dengan panjang sisi 32 cm, 11 cm, dan 42 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "15ac00a814ff45974834701232591b70a67faf0de237fd0369fd2b3c2f865422"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Segitiga memiliki sisi 31 cm, 10 cm, dan 40 cm. Berapa kelilingnya?",
+      "visual_data": {
+        "sisi_cm": [
+          31,
+          10,
+          40
+        ],
+        "yang_dicari": "keliling",
+        "_deskripsi": "Segitiga dengan panjang sisi 31 cm, 10 cm, dan 40 cm."
+      },
+      "pilihan": {
+        "a": 81,
+        "b": 83,
+        "c": 79
+      },
+      "jawaban": "a",
+      "penjelasan": "Keliling segitiga adalah 31 + 10 + 40 = 81 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Segitiga dengan panjang sisi 31 cm, 10 cm, dan 40 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Segitiga dengan panjang sisi 31 cm, 10 cm, dan 40 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "299993bc690aa0b9c0c93f2693b5077d7d195c0d316a1b165b2c031105b4ff19",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-04",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": [
+              31,
+              10,
+              40
+            ],
+            "yang_dicari": "keliling",
+            "_deskripsi": "Segitiga dengan panjang sisi 31 cm, 10 cm, dan 40 cm."
+          }
+        },
+        "deskripsi_gambar": "Segitiga dengan panjang sisi 31 cm, 10 cm, dan 40 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "477cb77f4a311915a03bf3a3d04ee989985336372f1a7be4866d5976a815d73f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Persegi memiliki sisi 33 cm. Berapa luas-nya?",
+      "visual_data": {
+        "sisi_cm": 33,
+        "yang_dicari": "luas",
+        "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 33 cm."
+      },
+      "pilihan": {
+        "a": 1122,
+        "b": 1056,
+        "c": 1089
+      },
+      "jawaban": "c",
+      "penjelasan": "Luas persegi adalah 1089 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 33 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi pada petak memiliki panjang setiap sisi 33 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ef9ebeaec0a51961348b012e08df27387d66b0b98d4c4060bc061da8980c8075",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-05",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": 33,
+            "yang_dicari": "luas",
+            "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 33 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 33 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f25d511b379ad1aa568b78e6fbb79b61842c7b0e7bbbfa5be102521097bd3c3a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun gabungan terdiri dari dua persegi panjang berukuran 30 × 4 cm dan 6 × 3 cm. Berapa luas seluruhnya?",
+      "visual_data": {
+        "ukuran_bagian": [
+          [
+            30,
+            4
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        "yang_dicari": "luas gabungan",
+        "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 30 × 4 petak dan 6 × 3 petak."
+      },
+      "pilihan": {
+        "a": 168,
+        "b": 144,
+        "c": 138
+      },
+      "jawaban": "c",
+      "penjelasan": "Luas gabungan adalah 30 × 4 + 6 × 3 = 138 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 30 × 4 petak dan 6 × 3 petak.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua persegi panjang yang digabungkan memiliki ukuran 30 × 4 petak dan 6 × 3 petak. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "36f2d0a272ebbdf378ff891ed2d3bff05b5f7f288f1b96dce8234b5a41d0e671",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-06",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "ukuran_bagian": [
+              [
+                30,
+                4
+              ],
+              [
+                6,
+                3
+              ]
+            ],
+            "yang_dicari": "luas gabungan",
+            "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 30 × 4 petak dan 6 × 3 petak."
+          }
+        },
+        "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 30 × 4 petak dan 6 × 3 petak.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e0d35c147aa21b943f8c9ccb2719b262995e226bc73515c59362bc213ce98b54"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Persegi memiliki sisi 31 cm. Berapa luas-nya?",
+      "visual_data": {
+        "sisi_cm": 31,
+        "yang_dicari": "luas",
+        "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 31 cm."
+      },
+      "pilihan": {
+        "a": 930,
+        "b": 961,
+        "c": 992
+      },
+      "jawaban": "b",
+      "penjelasan": "Luas persegi adalah 961 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 31 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi pada petak memiliki panjang setiap sisi 31 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4c89e0c220381d63999dbd08c08015b0a27ba7d3c351abcaf4d13ac8ed4c691d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-07",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": 31,
+            "yang_dicari": "luas",
+            "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 31 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 31 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1d04f496e4a58fbfab77ea0addc9fbac04fb6e300f452f2635c4f7dfe8448e7e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun persegi panjang memiliki panjang 33 cm dan lebar 5 cm. Berapa keliling-nya?",
+      "visual_data": {
+        "panjang_cm": 33,
+        "lebar_cm": 5,
+        "yang_dicari": "keliling",
+        "_deskripsi": "Persegi panjang pada petak memiliki panjang 33 cm dan lebar 5 cm."
+      },
+      "pilihan": {
+        "a": 74,
+        "b": 76,
+        "c": 78
+      },
+      "jawaban": "b",
+      "penjelasan": "Keliling persegi panjang adalah 76 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 33 cm dan lebar 5 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi panjang pada petak memiliki panjang 33 cm dan lebar 5 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e20b24490ee01b29d3d880d82d3e36d6c5544822ce1fcf2fd19cb787b14e838f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-08",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "panjang_cm": 33,
+            "lebar_cm": 5,
+            "yang_dicari": "keliling",
+            "_deskripsi": "Persegi panjang pada petak memiliki panjang 33 cm dan lebar 5 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 33 cm dan lebar 5 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e5ac7f5310176308fb11145edd432fcc0d02f02276fde63bdff2091ce41f0fed"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun persegi panjang memiliki panjang 32 cm dan lebar 19 cm. Berapa luas-nya?",
+      "visual_data": {
+        "panjang_cm": 32,
+        "lebar_cm": 19,
+        "yang_dicari": "luas",
+        "_deskripsi": "Persegi panjang pada petak memiliki panjang 32 cm dan lebar 19 cm."
+      },
+      "pilihan": {
+        "a": 610,
+        "b": 606,
+        "c": 608
+      },
+      "jawaban": "c",
+      "penjelasan": "Luas persegi panjang adalah 608 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 32 cm dan lebar 19 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi panjang pada petak memiliki panjang 32 cm dan lebar 19 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "257ad59ddefcf6730c5fe0738199b87a3ff88f7b268dfc87928002af7840ae7b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-09",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "panjang_cm": 32,
+            "lebar_cm": 19,
+            "yang_dicari": "luas",
+            "_deskripsi": "Persegi panjang pada petak memiliki panjang 32 cm dan lebar 19 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 32 cm dan lebar 19 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6d41a49c708e1837e90289972acd56b179c72bafeebec3ddc27a36865d924f50"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun gabungan terdiri dari dua persegi panjang berukuran 31 × 5 cm dan 9 × 8 cm. Berapa luas seluruhnya?",
+      "visual_data": {
+        "ukuran_bagian": [
+          [
+            31,
+            5
+          ],
+          [
+            9,
+            8
+          ]
+        ],
+        "yang_dicari": "luas gabungan",
+        "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 31 × 5 petak dan 9 × 8 petak."
+      },
+      "pilihan": {
+        "a": 236,
+        "b": 227,
+        "c": 258
+      },
+      "jawaban": "b",
+      "penjelasan": "Luas gabungan adalah 31 × 5 + 9 × 8 = 227 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 31 × 5 petak dan 9 × 8 petak.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua persegi panjang yang digabungkan memiliki ukuran 31 × 5 petak dan 9 × 8 petak. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0ef021d2f19a8f95ab15f6857ceab65f220b0715da0ef5834c376ecc9a708c38",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-PYN-10",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "ukuran_bagian": [
+              [
+                31,
+                5
+              ],
+              [
+                9,
+                8
+              ]
+            ],
+            "yang_dicari": "luas gabungan",
+            "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 31 × 5 petak dan 9 × 8 petak."
+          }
+        },
+        "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 31 × 5 petak dan 9 × 8 petak.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7e782556d16356254f7ce08ef2365187d059a8fc834d77d9e7620a7e2793b740"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun gabungan terdiri dari dua persegi panjang berukuran 32 × 6 cm dan 4 × 6 cm. Berapa luas seluruhnya?",
+      "visual_data": {
+        "ukuran_bagian": [
+          [
+            32,
+            6
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "yang_dicari": "luas gabungan",
+        "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 32 × 6 petak dan 4 × 6 petak."
+      },
+      "pilihan": {
+        "a": 216,
+        "b": 248,
+        "c": 220
+      },
+      "jawaban": "a",
+      "penjelasan": "Luas gabungan adalah 32 × 6 + 4 × 6 = 216 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 32 × 6 petak dan 4 × 6 petak.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua persegi panjang yang digabungkan memiliki ukuran 32 × 6 petak dan 4 × 6 petak. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bc21cfba39942a19fe9321c2fe247139c92bbae42ebe664054d83a3725d4461d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-01",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "ukuran_bagian": [
+              [
+                32,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            "yang_dicari": "luas gabungan",
+            "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 32 × 6 petak dan 4 × 6 petak."
+          }
+        },
+        "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 32 × 6 petak dan 4 × 6 petak.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8b8d3e1076698c7dd6770b86205350f9011f7e27e1248126baaa2b28fc58c43c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun gabungan terdiri dari dua persegi panjang berukuran 33 × 7 cm dan 7 × 4 cm. Berapa luas seluruhnya?",
+      "visual_data": {
+        "ukuran_bagian": [
+          [
+            33,
+            7
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        "yang_dicari": "luas gabungan",
+        "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 33 × 7 petak dan 7 × 4 petak."
+      },
+      "pilihan": {
+        "a": 292,
+        "b": 266,
+        "c": 259
+      },
+      "jawaban": "c",
+      "penjelasan": "Luas gabungan adalah 33 × 7 + 7 × 4 = 259 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 33 × 7 petak dan 7 × 4 petak.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua persegi panjang yang digabungkan memiliki ukuran 33 × 7 petak dan 7 × 4 petak. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2c640a7f716d64c01bab58440ef1d8a82b9c819a062c9c71701963fd9a72e2c7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-02",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "ukuran_bagian": [
+              [
+                33,
+                7
+              ],
+              [
+                7,
+                4
+              ]
+            ],
+            "yang_dicari": "luas gabungan",
+            "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 33 × 7 petak dan 7 × 4 petak."
+          }
+        },
+        "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 33 × 7 petak dan 7 × 4 petak.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "dcb9c3b6960af4b83ccc87fa17fd3a240cafca879c8db666df55c76d43ac491e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun persegi panjang memiliki panjang 36 cm dan lebar 14 cm. Berapa luas-nya?",
+      "visual_data": {
+        "panjang_cm": 36,
+        "lebar_cm": 14,
+        "yang_dicari": "luas",
+        "_deskripsi": "Persegi panjang pada petak memiliki panjang 36 cm dan lebar 14 cm."
+      },
+      "pilihan": {
+        "a": 502,
+        "b": 504,
+        "c": 506
+      },
+      "jawaban": "b",
+      "penjelasan": "Luas persegi panjang adalah 504 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 36 cm dan lebar 14 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi panjang pada petak memiliki panjang 36 cm dan lebar 14 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e458a87d79e204b3917fb6ea27fb13348f424552765e4553233ee9f7c66bd35d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-03",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "panjang_cm": 36,
+            "lebar_cm": 14,
+            "yang_dicari": "luas",
+            "_deskripsi": "Persegi panjang pada petak memiliki panjang 36 cm dan lebar 14 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 36 cm dan lebar 14 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bf076eab62ff8704f430582987ebf61fffdfbfe217cc32fc11104a7b3e4b3743"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Persegi memiliki sisi 35 cm. Berapa luas-nya?",
+      "visual_data": {
+        "sisi_cm": 35,
+        "yang_dicari": "luas",
+        "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 35 cm."
+      },
+      "pilihan": {
+        "a": 1225,
+        "b": 1260,
+        "c": 1190
+      },
+      "jawaban": "a",
+      "penjelasan": "Luas persegi adalah 1225 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 35 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi pada petak memiliki panjang setiap sisi 35 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a50191b4674e8836527c96085846d301c8d7c31fd26c27a3ffbc9c86ea10a635",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-04",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": 35,
+            "yang_dicari": "luas",
+            "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 35 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 35 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b662209ffba644430f87c4e1b452fd1421e5315e2bee13fce0377ebf4dabbdb5"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Segitiga memiliki sisi 35 cm, 14 cm, dan 48 cm. Berapa kelilingnya?",
+      "visual_data": {
+        "sisi_cm": [
+          35,
+          14,
+          48
+        ],
+        "yang_dicari": "keliling",
+        "_deskripsi": "Segitiga dengan panjang sisi 35 cm, 14 cm, dan 48 cm."
+      },
+      "pilihan": {
+        "a": 99,
+        "b": 95,
+        "c": 97
+      },
+      "jawaban": "c",
+      "penjelasan": "Keliling segitiga adalah 35 + 14 + 48 = 97 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Segitiga dengan panjang sisi 35 cm, 14 cm, dan 48 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Segitiga dengan panjang sisi 35 cm, 14 cm, dan 48 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a4ed19f81196c2a643302af7cd06271fe8f181a8dbd8b18ded9556c3b04d029c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-05",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": [
+              35,
+              14,
+              48
+            ],
+            "yang_dicari": "keliling",
+            "_deskripsi": "Segitiga dengan panjang sisi 35 cm, 14 cm, dan 48 cm."
+          }
+        },
+        "deskripsi_gambar": "Segitiga dengan panjang sisi 35 cm, 14 cm, dan 48 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1266b231dd2b11a268ebb0a6ffd6cfe8046b9c1b2faea7f329035de03c373b57"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Persegi memiliki sisi 34 cm. Berapa keliling-nya?",
+      "visual_data": {
+        "sisi_cm": 34,
+        "yang_dicari": "keliling",
+        "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 34 cm."
+      },
+      "pilihan": {
+        "a": 102,
+        "b": 136,
+        "c": 170
+      },
+      "jawaban": "b",
+      "penjelasan": "Keliling persegi adalah 136 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 34 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi pada petak memiliki panjang setiap sisi 34 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "464fb8d993bb8f0af58dc9ea13bcbb60234107007c204339ef6618cbed8d3dda",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-06",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": 34,
+            "yang_dicari": "keliling",
+            "_deskripsi": "Persegi pada petak memiliki panjang setiap sisi 34 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi pada petak memiliki panjang setiap sisi 34 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9c50ad88dddd00796a625cc5c732b43991c0f0179b058ee5d1b3618fb645eb56"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Segitiga memiliki sisi 33 cm, 12 cm, dan 44 cm. Berapa kelilingnya?",
+      "visual_data": {
+        "sisi_cm": [
+          33,
+          12,
+          44
+        ],
+        "yang_dicari": "keliling",
+        "_deskripsi": "Segitiga dengan panjang sisi 33 cm, 12 cm, dan 44 cm."
+      },
+      "pilihan": {
+        "a": 87,
+        "b": 89,
+        "c": 91
+      },
+      "jawaban": "b",
+      "penjelasan": "Keliling segitiga adalah 33 + 12 + 44 = 89 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Segitiga dengan panjang sisi 33 cm, 12 cm, dan 44 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Segitiga dengan panjang sisi 33 cm, 12 cm, dan 44 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9721e1c85be6dd00a99342d4d2a2c2ff8badc2c7d52dd1b843225fa5f4317e34",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-07",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": [
+              33,
+              12,
+              44
+            ],
+            "yang_dicari": "keliling",
+            "_deskripsi": "Segitiga dengan panjang sisi 33 cm, 12 cm, dan 44 cm."
+          }
+        },
+        "deskripsi_gambar": "Segitiga dengan panjang sisi 33 cm, 12 cm, dan 44 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "204caf8eb7b96f5d07f8288505d3516dc660084504e36522bf8f5d6e574bef37"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Segitiga memiliki sisi 34 cm, 13 cm, dan 46 cm. Berapa kelilingnya?",
+      "visual_data": {
+        "sisi_cm": [
+          34,
+          13,
+          46
+        ],
+        "yang_dicari": "keliling",
+        "_deskripsi": "Segitiga dengan panjang sisi 34 cm, 13 cm, dan 46 cm."
+      },
+      "pilihan": {
+        "a": 93,
+        "b": 95,
+        "c": 91
+      },
+      "jawaban": "a",
+      "penjelasan": "Keliling segitiga adalah 34 + 13 + 46 = 93 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Segitiga dengan panjang sisi 34 cm, 13 cm, dan 46 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Segitiga dengan panjang sisi 34 cm, 13 cm, dan 46 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7d7edca4dcce0324249a99183b4a8406364c7998956acf58a735dbfd56619065",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-08",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_cm": [
+              34,
+              13,
+              46
+            ],
+            "yang_dicari": "keliling",
+            "_deskripsi": "Segitiga dengan panjang sisi 34 cm, 13 cm, dan 46 cm."
+          }
+        },
+        "deskripsi_gambar": "Segitiga dengan panjang sisi 34 cm, 13 cm, dan 46 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "49eb2a7befc49e14d82a2ecf4d480554036a6f71edde104da94f568b02c9076c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun gabungan terdiri dari dua persegi panjang berukuran 34 × 8 cm dan 2 × 9 cm. Berapa luas seluruhnya?",
+      "visual_data": {
+        "ukuran_bagian": [
+          [
+            34,
+            8
+          ],
+          [
+            2,
+            9
+          ]
+        ],
+        "yang_dicari": "luas gabungan",
+        "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 34 × 8 petak dan 2 × 9 petak."
+      },
+      "pilihan": {
+        "a": 292,
+        "b": 290,
+        "c": 324
+      },
+      "jawaban": "b",
+      "penjelasan": "Luas gabungan adalah 34 × 8 + 2 × 9 = 290 cm².",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 34 × 8 petak dan 2 × 9 petak.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua persegi panjang yang digabungkan memiliki ukuran 34 × 8 petak dan 2 × 9 petak. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f3bbff6f150936a05f552581f1256fe0591cabc2d05f59e6925f4b002fa7297f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-09",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "ukuran_bagian": [
+              [
+                34,
+                8
+              ],
+              [
+                2,
+                9
+              ]
+            ],
+            "yang_dicari": "luas gabungan",
+            "_deskripsi": "Dua persegi panjang yang digabungkan memiliki ukuran 34 × 8 petak dan 2 × 9 petak."
+          }
+        },
+        "deskripsi_gambar": "Dua persegi panjang yang digabungkan memiliki ukuran 34 × 8 petak dan 2 × 9 petak.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2dd145e2b454bac599fec05dc58a8efe896c350ed886fa2e2fd6f6c809e262fd"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "soal_type": "c_perimeter_area",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-P.1",
+      "km_id": "KM-MTK-C-K6-P.1-02",
+      "cp_id": "CP-MTK-C-1.3",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan keliling dan luas segitiga, segiempat, segi banyak, serta gabungan bangun datar tersebut.",
+      "km_rumusan": "Murid mampu menentukan keliling bangun datar tunggal atau gabungan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid menentukan keliling bangun gabungan dengan tepat.",
+      "pertanyaan": "Bangun persegi panjang memiliki panjang 35 cm dan lebar 11 cm. Berapa keliling-nya?",
+      "visual_data": {
+        "panjang_cm": 35,
+        "lebar_cm": 11,
+        "yang_dicari": "keliling",
+        "_deskripsi": "Persegi panjang pada petak memiliki panjang 35 cm dan lebar 11 cm."
+      },
+      "pilihan": {
+        "a": 94,
+        "b": 90,
+        "c": 92
+      },
+      "jawaban": "c",
+      "penjelasan": "Keliling persegi panjang adalah 92 cm.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 35 cm dan lebar 11 cm.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Persegi panjang pada petak memiliki panjang 35 cm dan lebar 11 cm. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "50ec530e9ac5fa0e9fe1be6293a0bd5efacf3d4ebb9371135e939b46c2dec1d7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-P.1-KM02-I02-CU-10",
+        "indikator_id": "IDR-MTK-C-K6-P.1-KM02-I02",
+        "template": "c_perimeter_area",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "panjang_cm": 35,
+            "lebar_cm": 11,
+            "yang_dicari": "keliling",
+            "_deskripsi": "Persegi panjang pada petak memiliki panjang 35 cm dan lebar 11 cm."
+          }
+        },
+        "deskripsi_gambar": "Persegi panjang pada petak memiliki panjang 35 cm dan lebar 11 cm.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5dbe1096e4af15019f48d8f5c4f0236ddc367100df2816309cd9940ac8ee8333"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    }
+  ]
+}

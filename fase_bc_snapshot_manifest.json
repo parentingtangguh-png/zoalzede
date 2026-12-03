@@ -1,11 +1,12 @@
 {
-  "algorithm": "SHA-256 of canonical UTF-8 JSON list (sort_keys=true, separators=comma/colon, no trailing newline); entries sorted by UTF-8 bytes of normalized POSIX relative paths; each entry has path,size,sha256 of raw file bytes.",
+  "algorithm": "SHA-256 canonical UTF-8 JSON array: sort_keys=true, separators=comma/colon, no trailing newline; records contain normalized POSIX relative path, raw byte size, and SHA-256; sorted by UTF-8 bytes of path.",
   "included_roots": [
-    "soal_generator_fase_b/",
-    "soal_generator_fase_c/",
-    "soal_fase_b/",
-    "soal_fase_c/",
-    "top-level fase_bc* files except sidecar/handoff"
+    "soal_generator_fase_b",
+    "soal_generator_fase_c",
+    "soal_fase_b",
+    "soal_fase_c",
+    "top-level files matching fase_bc* except handoff/fingerprint manifests",
+    "hierarki_CP_ATP_TP_KM_Indikator.md"
   ],
   "excluded_parts": [
     "__pycache__",
@@ -16,26 +17,42 @@
   ],
   "excluded_files": [
     "fase_bc_snapshot_manifest.json",
-    "top-level AUDIT_HANDOFF*.md"
+    "top-level AUDIT_HANDOFF*.md",
+    "top-level files containing fingerprint_manifest in name"
   ],
-  "file_count": 102,
-  "total_bytes": 14982335,
-  "aggregate_sha256": "0261829b5720dec4170be2554c702bf9e670a6a4bd77bc81aa186ec4d3c81980",
+  "file_count": 252,
+  "total_bytes": 47867338,
+  "aggregate_sha256": "f1d6b107bf444c37b0d933aaa9d5791fb3a06f8bd46eb7f492207d405090c5de",
   "files": [
     {
       "path": "fase_bc_internal_audit.py",
-      "size": 17443,
-      "sha256": "58e1782b1cd73676878784f690d35b4e179c54a228d4ef8a0ceaf44b3e9e4843"
+      "size": 21932,
+      "sha256": "a2ba7f793b619d23fcf58550e5b30caebdc0f1cb405e9e2430a0451af8ebde79"
+    },
+    {
+      "path": "fase_bc_pemetaan_km_indikator.json",
+      "size": 361425,
+      "sha256": "47eeaba836a1b34c7fcd86057aef2c80278aa50aacaf05fa3037f87f8279be5a"
     },
     {
       "path": "fase_bc_peta_cakupan.md",
-      "size": 32533,
-      "sha256": "6b7fb8bc010b799b2506512384583583e5b0c0dff2e509003003d88ea806dce2"
+      "size": 74361,
+      "sha256": "e79c12367a8ec5f81cb29e8b082f6482279a1218b37882e7b4f3bded632951c7"
     },
     {
       "path": "fase_bc_production_manifest.json",
-      "size": 150163,
-      "sha256": "1f5b3b4a279bf3a181baeac6401a303e3824847a58719fac7e792d0429d5ebcd"
+      "size": 734923,
+      "sha256": "848a4afbb19969076a15149a86fe40f4d39f7960e0b793431fdd76592a949ddc"
+    },
+    {
+      "path": "fase_bc_rencana_penguraian_km_indikator.md",
+      "size": 28968,
+      "sha256": "444113a0118893657d1a229fd19678d354de6adb9c55b2776e74fdbe8e395ec8"
+    },
+    {
+      "path": "hierarki_CP_ATP_TP_KM_Indikator.md",
+      "size": 352808,
+      "sha256": "732833b08b3342d67cbc7c5e24ff33388a3d200f1d009ebd1b1bab5708edc03d"
     },
     {
       "path": "soal_fase_b/AUDIT_HANDOFF.md",
@@ -48,14 +65,34 @@
       "sha256": "d786704dfc7ea84a1a8ccd9bfa5196bb74e9ffe91cbb7d918345099dd88bb025"
     },
     {
+      "path": "soal_fase_b/IDR-MTK-B-K3-A.1-KM02-I01.json",
+      "size": 135418,
+      "sha256": "a3ccda9061f2e8643516709abcb765f70e98a18923c4d83225933bd3e6454a69"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-A.1-KM03-I01.json",
+      "size": 136041,
+      "sha256": "b7c9a7f5f7a23c5c0ecffbe7bb3353abf2830b055c83639a49f67c84cb5c69dc"
+    },
+    {
       "path": "soal_fase_b/IDR-MTK-B-K3-A.2-KM01-I01.json",
       "size": 185640,
       "sha256": "0b3bd28af55db11ba4f8ad0f2b8e67785f71352a254609a9b8b6b0a447b1075b"
     },
     {
       "path": "soal_fase_b/IDR-MTK-B-K3-A.2-KM02-I01.json",
-      "size": 178263,
-      "sha256": "efcb2f16088e953bfd99783d6a622934b90d9013e2272227fd8fb0b359c2fc7a"
+      "size": 220936,
+      "sha256": "128bb9d3a2a25d20a679a769a8ab848f4b86bed7086e37b329fe3af3bd1fb88f"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-A.2-KM03-I01.json",
+      "size": 147036,
+      "sha256": "d05b8730dbf3b626408e61609c0afd905bac5e48ce1e9d1f3806a1760d8fa8a5"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-A.2-KM04-I01.json",
+      "size": 191179,
+      "sha256": "15219187505bc5b454cd44b80f48a7ac92ce5b0d827e1f39e852cfbced365a10"
     },
     {
       "path": "soal_fase_b/IDR-MTK-B-K3-B.1-KM01-I01.json",
@@ -64,8 +101,23 @@
     },
     {
       "path": "soal_fase_b/IDR-MTK-B-K3-B.1-KM02-I01.json",
-      "size": 128699,
-      "sha256": "bb00d4f9060b27bee2d6d3ad15a9ba7add229e51aa9a1a34931e4a658e733895"
+      "size": 174141,
+      "sha256": "ab4dad80aa374f4fd0ab509b1a003b679115709e24153792c51e693f933f071e"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.1-KM03-I01.json",
+      "size": 167552,
+      "sha256": "1d15f99a2f9c2d88646bc6e1fb5663b2d59d73d0b32fa3c4474297e8e0874324"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.1-KM04-I01.json",
+      "size": 128339,
+      "sha256": "720e7bb78186d9bd4d57e9b71cf46a9107b570977698cfffd516cbd2715be529"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.1-KM05-I01.json",
+      "size": 130619,
+      "sha256": "a223248100277b437dcd6b538ddb423ae75b5e924a03fbe97c373b7d4c34af78"
     },
     {
       "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM01-I01.json",
@@ -74,18 +126,53 @@
     },
     {
       "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM02-I01.json",
-      "size": 133624,
-      "sha256": "71ee8cf6552e5fe46ef7a130b986767162560b1a5ab6768799c25e076422f2ac"
+      "size": 158533,
+      "sha256": "24dd00d107f23bce969743854c188a52c8bec8ad871220797ddc388750687aba"
     },
     {
       "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM03-I01.json",
-      "size": 129099,
-      "sha256": "5ce6ba850b8e841a6ce10c37186dede871d0ff010aa09a91ebea1f4641a38ac2"
+      "size": 174541,
+      "sha256": "b3f552a971bae5d50c93c8aba80ab8e4ae4dc6dc41238c0e3cd2841f9aab7b33"
     },
     {
       "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM04-I01.json",
-      "size": 131939,
-      "sha256": "5a0eaae2623e9118e3de6cf3237e5af0fce481e6a7927a99a1e63f6994aefa17"
+      "size": 154651,
+      "sha256": "8cf7890515fcd9b54cd3ee51b998b9a15f80c9706e117a084fa90a56b224b725"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM05-I01.json",
+      "size": 138209,
+      "sha256": "c0a646a60940eee9472bc416baa84b9708f8908405975ab33db272fc27bdf2c9"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM06-I01.json",
+      "size": 137768,
+      "sha256": "5b553688fb118ed755459907f86f5fbd9bb9e97ba705778642fd0952fc36960c"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM07-I01.json",
+      "size": 141200,
+      "sha256": "2015a51e058ba607aa2a1d203de89287d69fa66af3820271e540aa51994e53c4"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM08-I01.json",
+      "size": 131819,
+      "sha256": "6b4ad08b0f5f3a90bea88bb93517d5583c6f1f7f4b74a5346d006ce798291186"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM09-I01.json",
+      "size": 134779,
+      "sha256": "36f9b4f4f90f062a5b5411ca04c619a11e45fd03375f621499a28b0bb16c0130"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM10-I01.json",
+      "size": 136219,
+      "sha256": "1da18f87ede9675f6e0af2fc47fb37fbaf4a080ff36d7f2306249acffa3f0f10"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM11-I01.json",
+      "size": 135163,
+      "sha256": "5e4bec36d81e0da88f66d92393d9347e3e565df4effa0417c45e85e6ccd46c5a"
     },
     {
       "path": "soal_fase_b/IDR-MTK-B-K3-B.3-KM01-I01.json",
@@ -93,9 +180,39 @@
       "sha256": "8dbed242fc2ae2a98f47b2919b5fe15394ce5969fce8f30ae7dcdc53cd99f988"
     },
     {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.3-KM02-I01.json",
+      "size": 128419,
+      "sha256": "e2e5d321bfaf93652c8fd3e1acd3ca61074b943cf8b8790a08ddca5bf7885596"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.3-KM03-I01.json",
+      "size": 129725,
+      "sha256": "096ededd067d54cb6d91acb5bb1e8cf74b71d96aee8c8accfe7a85363cdbebeb"
+    },
+    {
       "path": "soal_fase_b/IDR-MTK-B-K3-B.4-KM01-I01.json",
       "size": 118843,
       "sha256": "062f1c60e9d7fbdeb4ad66a71c1b7f7c72aea59dac494edbebdfa5c24833f36a"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.4-KM02-I01.json",
+      "size": 121754,
+      "sha256": "62ec1736a74b12e1524fc6c755628fa27aaf75a5abe5b165afa8de4c67598bb7"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.4-KM03-I01.json",
+      "size": 121930,
+      "sha256": "2bcb785bc71fdcab3a7890510ae035385624cb7d2cf4b83b0cd96c7502e6d6d2"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.4-KM04-I01.json",
+      "size": 126754,
+      "sha256": "3ba8534c02c342cc3d2e5dfcf0f726df70c4d080281971db7012de6c81fc7c4b"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.4-KM04-I02.json",
+      "size": 126930,
+      "sha256": "1b57015ce0ea25537dc749aaf3cf70424b3e977c77b955fc8dcf7c993e815770"
     },
     {
       "path": "soal_fase_b/IDR-MTK-B-K3-B.5-KM01-I01.json",
@@ -103,9 +220,29 @@
       "sha256": "93e4d677b02decf823440fc9c565b2aeb85b26b318abcdd1568cd2fb9be58ed2"
     },
     {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.5-KM02-I01.json",
+      "size": 133017,
+      "sha256": "6e1bcb88a3ef3e674210bd267187c4c839701cb306974020f1719212c75194ff"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.5-KM03-I01.json",
+      "size": 132966,
+      "sha256": "0563a63ec1f80ea47a75698fd7e591bdeda30be1012f381b885c3bb9604552f0"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.5-KM04-I01.json",
+      "size": 132522,
+      "sha256": "590be2819e1383f662870a19ff6d9668bac0b91a12cb71e458b4bfa3325329b8"
+    },
+    {
       "path": "soal_fase_b/IDR-MTK-B-K3-B.6-KM01-I01.json",
       "size": 132398,
       "sha256": "614491b5d2a1b815c0a9450dff789c3d3bbd2c112b08bc082df448d390e55973"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.6-KM02-I01.json",
+      "size": 133903,
+      "sha256": "8ab3e4b81ce2d3131060233bbd2a6ae59dcf82729da24168fa7d10f1d6aed5a0"
     },
     {
       "path": "soal_fase_b/IDR-MTK-B-K4-B.10-KM01-I01.json",
@@ -113,9 +250,29 @@
       "sha256": "d50839874c0859159886152599ae73a0ae838a62f61893fc7d667518addea54d"
     },
     {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.10-KM02-I01.json",
+      "size": 137904,
+      "sha256": "b7b06d86ab6a9f80d102ed5fb62fff39cb4c7d497a4fcbf94606b6bf6dc6cbff"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.10-KM03-I01.json",
+      "size": 136944,
+      "sha256": "f7123e28c388fb89b5c22be64d2e3b7d1835f4638c4277e8fcc729639e9d09ad"
+    },
+    {
       "path": "soal_fase_b/IDR-MTK-B-K4-B.7-KM01-I01.json",
       "size": 133169,
       "sha256": "aff8f39125860042a5fe07c93a2a6ac6967658386c422680e993ccfeabd00928"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.7-KM02-I01.json",
+      "size": 135250,
+      "sha256": "14d90ef9cc8bf0caafb0814e23c7ada94aada22a404c99fbae78a986d0fa0363"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.7-KM02-I02.json",
+      "size": 135259,
+      "sha256": "97a37d3df0670285f29bb03eb9f6b13f9f190d4a12727a1f9a298c61150588fb"
     },
     {
       "path": "soal_fase_b/IDR-MTK-B-K4-B.8-KM01-I01.json",
@@ -123,9 +280,49 @@
       "sha256": "24bf41ac0d0cf809b51ad8b50df6cb309c4fc8bb2cb862dda27324b4e51f436f"
     },
     {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.8-KM02-I01.json",
+      "size": 136996,
+      "sha256": "98020a594b0550ca4410d3c85766ea6ef8aed74da94a3058657f62f0fe4c1771"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.8-KM03-I01.json",
+      "size": 136954,
+      "sha256": "bd2b192df25978a3ee75cea15c23d43e34b72bf14dcc99650a82d2c333de8d1a"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.8-KM04-I01.json",
+      "size": 136971,
+      "sha256": "abc23b43389880d2a4b9a45fa57c658439dbf88490e4223583b937d693580f26"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.8-KM05-I01.json",
+      "size": 136800,
+      "sha256": "89f297de9f3f18aede698c8fde91d5c179a0ad1d4d274452925946ed9e6d1048"
+    },
+    {
       "path": "soal_fase_b/IDR-MTK-B-K4-B.9-KM01-I01.json",
       "size": 129579,
       "sha256": "20e71a81e605d29efb9b8db1726321040529742199afead0115cd11e5d546dfc"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.9-KM02-I01.json",
+      "size": 131459,
+      "sha256": "7533048d2a97d91f752fc687a22b970c566ddc6b074880ca6a4eeab7973af0ed"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.9-KM03-I01.json",
+      "size": 132819,
+      "sha256": "078fc811a24711e2f021c17869d575cdf0ea3bacc21a408c7028488a7faef046"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.9-KM04-I01.json",
+      "size": 131139,
+      "sha256": "cf47e2b916d90a57a83bfc1b51403e7d942779c71bf7a71c3dbabd9f9da37349"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.9-KM05-I01.json",
+      "size": 130979,
+      "sha256": "0ae606917aa673e0285630acf09736358a0b627669d10ac0ae4b98d2a6a73ccb"
     },
     {
       "path": "soal_fase_b/IDR-MTK-B-K4-D.1-KM01-I01.json",
@@ -133,9 +330,39 @@
       "sha256": "5f10d5e6c1b7f31277ac04082995e199569e48b444999975441521d82e5e2e42"
     },
     {
+      "path": "soal_fase_b/IDR-MTK-B-K4-D.1-KM02-I01.json",
+      "size": 148570,
+      "sha256": "3eb1f1bc1fa2940d15d80965c094dcf08c7f713f92136dde2117f959398d609f"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-D.1-KM03-I01.json",
+      "size": 145772,
+      "sha256": "8d8d49c622c4ff3350c601e9c9e3e8775b2feed794c396da51deaa15e08331eb"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-D.1-KM04-I01.json",
+      "size": 145141,
+      "sha256": "e0f418b7b3f1b9859f0c4684e1f97fd3d4c2bfa15093273ce7557ed839517f4c"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-D.1-KM05-I01.json",
+      "size": 172539,
+      "sha256": "a8a1d163e2c08202056a35da89a493c9e702707cc01098087a63dfe4343e267d"
+    },
+    {
       "path": "soal_fase_b/IDR-MTK-B-K4-D.2-KM01-I01.json",
       "size": 143822,
       "sha256": "95126ce489e92e7f5aef8af1034aeab26dc1498e0b5f314335659cafb5dda17f"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-D.2-KM02-I01.json",
+      "size": 146063,
+      "sha256": "afdc3079fff11cba89a28142fc30c77a6518bc841dcd2d421d3e0e2ed31b4160"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-D.2-KM03-I01.json",
+      "size": 145164,
+      "sha256": "bd4e6582df90f76c34f6f100929bea3c606efb7d5476d2e80c1da568f96bdfc6"
     },
     {
       "path": "soal_fase_b/IDR-MTK-B-K4-G.1-KM01-I01.json",
@@ -143,9 +370,34 @@
       "sha256": "5feb804352cbd7852f431b7583cfd9c6363241529f1aaa124a73ff8916fdfcfd"
     },
     {
+      "path": "soal_fase_b/IDR-MTK-B-K4-G.1-KM02-I01.json",
+      "size": 137255,
+      "sha256": "ddbb64efd1eb5018f53f86cc7947520cf9fe36c1455c7b74c647f4c4f27e7e24"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-G.1-KM02-I02.json",
+      "size": 137295,
+      "sha256": "820406575ae35ac09c77c5444580754797f96d60b3d749eb33e5072ee50eaa93"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-G.1-KM02-I03.json",
+      "size": 137375,
+      "sha256": "6a5e40cf9b3d7a4e103b7d8dfb4d56700a314f42c91933654ff06628721e0e18"
+    },
+    {
       "path": "soal_fase_b/IDR-MTK-B-K4-G.2-KM01-I01.json",
       "size": 131923,
       "sha256": "8e0d2cb02a7bac03e9253a08860c535b0f127446922b40d142ec73074d22d113"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-G.2-KM02-I01.json",
+      "size": 135600,
+      "sha256": "75fc2af4a4dad850f7ab63f2686bdb6f924bf80c036cf2de3d2bb017da2679b1"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-G.2-KM03-I01.json",
+      "size": 134622,
+      "sha256": "0b8b9b94f2f20de3410762b2b7045278981fd65e2a130dca0f3512ba773c3cbb"
     },
     {
       "path": "soal_fase_b/IDR-MTK-B-K4-P.1-KM01-I01.json",
@@ -153,9 +405,39 @@
       "sha256": "2648a3892627bc340f83a4c78c034207a26d845eca65646c000578f3356f4aad"
     },
     {
+      "path": "soal_fase_b/IDR-MTK-B-K4-P.1-KM02-I01.json",
+      "size": 122971,
+      "sha256": "240f262190eb28d04255ec2d9f02baa22726105d9005f19dee8e8cedae3ca99d"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-P.1-KM03-I01.json",
+      "size": 124611,
+      "sha256": "82ef18cb245a04478cff67320c83d84c30f88530f51977f90e802814550cb3a0"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-P.1-KM04-I01.json",
+      "size": 122811,
+      "sha256": "907d7a35450029d0ffe84edf2e2847dbea044811378b5243362567dd510e65b4"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-P.1-KM05-I01.json",
+      "size": 124451,
+      "sha256": "e825a5e01ac9a10a49968b48602ffe33336ea44f6b2304997c343d6cf79dcaa3"
+    },
+    {
       "path": "soal_fase_b/IDR-MTK-B-K4-P.2-KM01-I01.json",
       "size": 126929,
       "sha256": "60b64256090088302a682aa0a44d1ebeb6e4e93316460762b7c66e954215ba54"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-P.2-KM02-I01.json",
+      "size": 132449,
+      "sha256": "7ab860b6c8b3d6a53a3d87ee198efea6fa6b8544ed85907353670fe37924943f"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-P.2-KM02-I02.json",
+      "size": 132249,
+      "sha256": "f55c44b4226ead8a9120ba499f3dce03afbc0a49a3d8423572483f50938b245e"
     },
     {
       "path": "soal_fase_b/IDR-MTK-B-K4-P.3-KM01-I01.json",
@@ -163,9 +445,54 @@
       "sha256": "7c03bb4a133a6cd3207e6e5a930bff85f6abf09afc03cd4fd97f80de2910630a"
     },
     {
+      "path": "soal_fase_b/IDR-MTK-B-K4-P.3-KM02-I01.json",
+      "size": 131330,
+      "sha256": "381c1d6439dffb5e7c07e4a3b992fbe78ab30d0a601e0bcc37acd986a21c3052"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-P.3-KM02-I02.json",
+      "size": 131090,
+      "sha256": "cfdbc1b1e65a68144b3e91c2ae6c1ccdb1bfe7553efc88d514bd6f7e72a0eb95"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-P.3-KM03-I01.json",
+      "size": 130770,
+      "sha256": "85b0c4d749529eab521bc6c255150c6a713134f0ad5cc13f00a437532023afef"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-P.3-KM04-I01.json",
+      "size": 131490,
+      "sha256": "2c1bd7a1062696dba35458fc92235911ab42261960fba54a23d79633d9de2fc2"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-P.3-KM04-I02.json",
+      "size": 131250,
+      "sha256": "cc70728d18e07e3f75819ce8308bb09987ecccfcd9ec70d8652bfc380b237475"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-P.3-KM05-I01.json",
+      "size": 130930,
+      "sha256": "140398f9daac6d16e90bcfe8c02b01126ad14e3973824c2770a13239edc51daf"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K5-A.1-KM01-I01.json",
       "size": 137935,
       "sha256": "6c48910a4c193dae3a4ac1d366c334156f0fbfc30f04f3d719dadbdd05ba311e"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.1-KM02-I01.json",
+      "size": 137339,
+      "sha256": "9dbea10ce0a41fbce02ac2bc799bf00199a089b9cf116f236b923d4ecda85796"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.1-KM03-I01.json",
+      "size": 141179,
+      "sha256": "6b838404d45993d858400972ca168bad72ebcb8a839387c7d8c6c96327d413c0"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.1-KM04-I01.json",
+      "size": 143483,
+      "sha256": "29a6417d56a35cdd68ba702c3d3d68ac6069738ea8c23c12816cf02d712b14c6"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K5-A.2-KM01-I01.json",
@@ -173,9 +500,39 @@
       "sha256": "6d7c294bedfb8c3a4c878ec113283e4fe08ea8206c3f6b6bb66753c235efc312"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.2-KM02-I01.json",
+      "size": 132799,
+      "sha256": "ad9d91479856cc791a91cb579fcde6e2e80699f8e3e4370e9f04400e29a994ba"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.2-KM03-I01.json",
+      "size": 133771,
+      "sha256": "bc123dd8705e66d49dccb0e68dc905693ef1ad46e6cc9d3d14233cf40ddbab3a"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.2-KM04-I01.json",
+      "size": 132515,
+      "sha256": "47d9ac0f9c624aea05811d677fd3f44810eb05181be2d958d387036ff54ae2c5"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.2-KM05-I01.json",
+      "size": 132426,
+      "sha256": "aef5e3722220876a700bd63728997e29a68620ba4d85c51e648ce49ee0c29b99"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K5-A.3-KM01-I01.json",
       "size": 139927,
       "sha256": "b707afa98893327d6a7b7761bbabc5ec471446b466d9e41d56eb6b752c73228c"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.3-KM02-I01.json",
+      "size": 143751,
+      "sha256": "65e73eb593c368476b90b7982a1098f7a2d1b7af9e6e5e1603ffd9d3e84fe545"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.3-KM02-I02.json",
+      "size": 145075,
+      "sha256": "f51fa3a7998283b90df2a85607d4a0514d86f9262a8b8997506e905624fcd186"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K5-A.4-KM01-I01.json",
@@ -183,9 +540,39 @@
       "sha256": "4d46d478af07a928f2bcf6366af02ec109ef73f84c72fe1af848db8c30b072ce"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.4-KM02-I01.json",
+      "size": 138195,
+      "sha256": "a13c76fad9a2031c0517873c5492a76e8fd72148a1e0809ca2cd46f6169b80bd"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.4-KM02-I02.json",
+      "size": 138191,
+      "sha256": "c6b9eeea6f7e6521139a6072ca285caf374623d1b367d6d2f46f88e40c247fc8"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.4-KM03-I01.json",
+      "size": 138831,
+      "sha256": "284a38696ca7e07f2f8a6789ba67fae7be8deaa667f70c9d3256078b6566bb25"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.4-KM03-I02.json",
+      "size": 138035,
+      "sha256": "e4ab754cfb8ce53b95e5e830e5ff2d34874b3ebbfc7643f4a96e1b4c7002f408"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K5-B.1-KM01-I01.json",
       "size": 136960,
       "sha256": "980c3b3541ae87769f2d65e4ca3abab731af08705e6a327c6d401ad74c59a2b8"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.1-KM02-I01.json",
+      "size": 142852,
+      "sha256": "74f2287cbf0bc2335d386bb4e3cbe3c03e306029140c03305405559ffef3c961"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.1-KM03-I01.json",
+      "size": 140906,
+      "sha256": "c612472f195424becff79bc30e06b4d206bf82eef3a464c7edcbb38f55eff817"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K5-B.10-KM01-I01.json",
@@ -193,9 +580,44 @@
       "sha256": "53dd397111dfc0a005733e184b6e5bd33eb2a25fa586e0987b59231204449ad9"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.10-KM02-I01.json",
+      "size": 140147,
+      "sha256": "acaf2417d4eea80f00b473182b940d0ba38f6e994f2f37ab79d482c2c37dc2ef"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.10-KM02-I02.json",
+      "size": 140153,
+      "sha256": "d68f03620b03bac7fe978c1b047bb821ef40218f5b7e799bc5562609d4bf84d4"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.10-KM03-I01.json",
+      "size": 139973,
+      "sha256": "a5ce67c177e8bcc823a055ebe94d82707f0c5c84e834e9a59af60029e679e91b"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.10-KM03-I02.json",
+      "size": 139889,
+      "sha256": "f69fdcff89dfd9bd205349ea99d4304266f3de24541a8269ac14efcf0dd5de1a"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K5-B.11-KM01-I01.json",
       "size": 145964,
       "sha256": "a316c0b963814e8ff1afef119995fc8dd3550466bb39b6ee900e7d47a04e3837"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.11-KM02-I01.json",
+      "size": 147764,
+      "sha256": "a2e23d6f579ace2d6b6d751d9fc7a083dcc371835a6a6c7c132c73bca1532d15"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.11-KM02-I02.json",
+      "size": 147364,
+      "sha256": "c53855fdd78e0231f9795a0ff9e13d24e39c577e208093f5e95d15b23a38307e"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.11-KM02-I03.json",
+      "size": 147324,
+      "sha256": "5cce72ba9111449b99f7d69267cbebf0a354f5048537977f657d7180c704ffbe"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K5-B.12-KM01-I01.json",
@@ -203,9 +625,44 @@
       "sha256": "21a6feba8e94b21b338c7836c8958913d0b6afd5a454b8b8c5ea5b0635905aba"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.12-KM02-I01.json",
+      "size": 132780,
+      "sha256": "c5135d3eafad4365019e7566237b6c927c985c1ace970a8d3d4e75114a7599db"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.12-KM03-I01.json",
+      "size": 130340,
+      "sha256": "f3be93290538779a9087de997a490e9430feb973dc17713eee3de7908d8251b7"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K5-B.2-KM01-I01.json",
       "size": 141051,
       "sha256": "07de7d28e8e54d8bfc8cf9cc9f149b748f27b02954462ea25a87c6f21a729d1f"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.2-KM02-I01.json",
+      "size": 136904,
+      "sha256": "a987eac79f93f46ffefa8b38ec6794b1fdd55c303ee38a3993a064b76a126ed4"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.2-KM03-I01.json",
+      "size": 133939,
+      "sha256": "3e4992ee15e73561f2ae652a06dd848e0b703b02e95ddbe31a94f71c6bcd493f"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.2-KM04-I01.json",
+      "size": 141059,
+      "sha256": "c276d345b8c6a3cb6c3a0e941475973c45ea4d92fd3805c107efce276a39ef97"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.2-KM05-I01.json",
+      "size": 136702,
+      "sha256": "c1ad5dbbc7fedaceb36c7b79ced75dc60a133bcdd7f142e74e619cc36d531f4d"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.2-KM06-I01.json",
+      "size": 138141,
+      "sha256": "6175ed4d5aa8a8b0180e64efb3c0d3018c7070546b160eb6d1bbddb0041f85a6"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K5-B.3-KM01-I01.json",
@@ -213,9 +670,34 @@
       "sha256": "985790c9e5acb53f42aebbdede80b2b7544e36fbbae9f5f379560ccf33f4e045"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.3-KM02-I01.json",
+      "size": 136017,
+      "sha256": "d2eb7c237c00ef73d058d1155fd15378b0351d05cf426b444c221fbf1bfcf6d9"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K5-B.4-KM01-I01.json",
       "size": 127689,
       "sha256": "458685772d4db7d8871d23e04f30764f64a5907d95f0dff7f7cde2999bda89aa"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.4-KM02-I01.json",
+      "size": 131779,
+      "sha256": "3dee07def83d820a0b2b313da85eccb35e30de10458005d20ecce06b6ef48c1e"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.4-KM03-I01.json",
+      "size": 132499,
+      "sha256": "4b7bdc98421bf70a8921e6eba4b839e81c6dbdfceba212689c873f58c10e37cb"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.4-KM04-I01.json",
+      "size": 129851,
+      "sha256": "3780cce8a69d64aad0473ff63c23d2ced704adad4dcffd34821736906032fb4a"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.4-KM05-I01.json",
+      "size": 129721,
+      "sha256": "aad80c3ca062062243e331d1275d9573222e13edbd8da312720346ec659fedaa"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K5-B.5-KM01-I01.json",
@@ -223,9 +705,29 @@
       "sha256": "7caec118f5835b2af88a3135371dfcae83cb4c5d5eae3be1cd8181ee2edad3f7"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.5-KM02-I01.json",
+      "size": 129734,
+      "sha256": "8f5a69fa9fd95daec12bb087864f7bad46bb2954675aaaac75339a271594bb6e"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.5-KM03-I01.json",
+      "size": 128807,
+      "sha256": "68cf4ce2c11e83bbc430f4f60801cb667492bde03df4f5f3561cd7dae5a8a002"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K5-B.6-KM01-I01.json",
       "size": 125709,
       "sha256": "7de0d9bd20e14bb193d299204f5f58ff4400e0d29fd92f23e5b9e1bf7c98c469"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.6-KM02-I01.json",
+      "size": 128904,
+      "sha256": "cc9df5a00d056489eca88e39117960f907943c06ef84ec3ab3599cf04dab7bb8"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.6-KM03-I01.json",
+      "size": 128600,
+      "sha256": "8b7ed6364a629879f01cb1cbabcf3fe9e09e557dad4c730ebbdb75c6aaf2b2d0"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K5-B.7-KM01-I01.json",
@@ -233,9 +735,39 @@
       "sha256": "584756119dd71ff9cef0489a66ffd75cc1b532b9e9e2f6e632390d555f8294bc"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.7-KM02-I01.json",
+      "size": 134267,
+      "sha256": "eefcb00c566371a53500935fa7aaf4849b0eb0e43b223ce5c76d5cb1a3422644"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.7-KM03-I01.json",
+      "size": 134297,
+      "sha256": "539313c6d395d93198a6b046f66157228f0830e2cf91bcbb5411227f70e5dc7d"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K5-B.8-KM01-I01.json",
       "size": 135815,
       "sha256": "5bf12d7662e0f41c491e732a33ace37b1cf98a4fe07d15e6b795737bf5a8f561"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.8-KM02-I01.json",
+      "size": 135159,
+      "sha256": "3291de8135656808df8dff09b956e0dcab751af13dca8541a83f448f0eb929b6"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.8-KM02-I02.json",
+      "size": 135120,
+      "sha256": "65fae037c4cf17d7599ca42f7accebd45272b14ccb87c1e292d32ec3778fb64a"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.8-KM03-I01.json",
+      "size": 135272,
+      "sha256": "d80f855e7565f464f29eb85ec4cc4004122fb7ffba602ab83e6c3aaf5451ef71"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.8-KM03-I02.json",
+      "size": 135139,
+      "sha256": "05a7a9bd44dee42caaf351445cbc699196cd69ef98ec729b5e61ca9bf3bfe0a8"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K5-B.9-KM01-I01.json",
@@ -243,9 +775,39 @@
       "sha256": "aa52cd024e725aaae10fb72f5450762bff6a6f1ae2ea06a4deea2cdaf1bc8e45"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.9-KM02-I01.json",
+      "size": 141396,
+      "sha256": "d903b9f4733ba768b08ab938bba353e6970fe18f194c1a7d818c7ce7ae5698e3"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.9-KM02-I02.json",
+      "size": 141502,
+      "sha256": "dbe6dec991a6fbdef895e05dfa033dc4440186aa99b99d55e6a1b556e2146c0e"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.9-KM03-I01.json",
+      "size": 141595,
+      "sha256": "6ea576fd743bf7ee4a56c4167c3aa52e35194fbb08c024a8340bb76cd1a703d9"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.9-KM03-I02.json",
+      "size": 141690,
+      "sha256": "cc037cefbc72ff3ba24414de628945dc2ddb92fe1e9bbf03389c1cfa79239eea"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K6-A.10-KM01-I01.json",
       "size": 136106,
       "sha256": "32293cbbbda949070223a44634eb6c68b61b1f260f830fc134731b1b2f03331f"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-A.10-KM02-I01.json",
+      "size": 137813,
+      "sha256": "0a1d0a2bcd03d8d96aef0bba1b89d7b3487a51fbf942285029f23702028959ca"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-A.10-KM02-I02.json",
+      "size": 137807,
+      "sha256": "427cc17e3245c064811e6d56c57e51fb5f80d722d3bc69fcb92183696587bf34"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K6-A.5-KM01-I01.json",
@@ -253,9 +815,19 @@
       "sha256": "cf7192bb48212d18bff845c057ff07eb214b66a80b75f1ee2803ad9e033d1784"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K6-A.5-KM02-I01.json",
+      "size": 139641,
+      "sha256": "91c8016ffbd7eefe073c1e78e70a315ab2a9c47129f865204cd9b26554f14b7c"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K6-A.6-KM01-I01.json",
       "size": 134286,
       "sha256": "3558073cb2d37d9ff3cd15906be18e0bfaeb81ba18a8faeb4a3d87dcf470178b"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-A.6-KM02-I01.json",
+      "size": 137738,
+      "sha256": "822cfeb27f6483a0ad75e6bba6e9d8d3e6da514e3d1c8e32d6454ce0fddde3b7"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K6-A.7-KM01-I01.json",
@@ -263,9 +835,24 @@
       "sha256": "1a232706129576f42e5f06954ce29a53fecf52c751fda6d7fe10a308a920d607"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K6-A.7-KM02-I01.json",
+      "size": 138950,
+      "sha256": "8565853c751a7c78cc13bba9ff59ecc28474090ccf2b20aa1c68890e68974903"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K6-A.8-KM01-I01.json",
       "size": 136298,
       "sha256": "24ec6472c4f2ef1ed928cd1962490cb6eb3d197ef1fcd57933561f667e49b157"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-A.8-KM02-I01.json",
+      "size": 136345,
+      "sha256": "d33653526309461eaae26036dfcd0fb215f32e008d4cffc8639beb8be9ca3c89"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-A.8-KM03-I01.json",
+      "size": 136735,
+      "sha256": "7f1376e0734ee25767b91de689c8d9083de02ac47c9bc9ba4bfbf40069431a75"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K6-A.9-KM01-I01.json",
@@ -273,9 +860,34 @@
       "sha256": "37614d89f13df89f93c7c73aba6e4a4e6530b9785ff6c1599d0b3e9a5334cb1d"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K6-A.9-KM02-I01.json",
+      "size": 138487,
+      "sha256": "c5b154b3d19d7ab6037b1a47c01633b3527b992583e22e3ccc85c1120b0e06d8"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K6-D.1-KM01-I01.json",
       "size": 145717,
       "sha256": "acb42090c6e390dd15201f65d06a2ae4a8df466a48572497a1434524da117fad"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-D.1-KM02-I01.json",
+      "size": 147337,
+      "sha256": "74ae0d973840ae5cc1a3840462ee066190af57615fa674823e1ce867232939a2"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-D.1-KM03-I01.json",
+      "size": 147497,
+      "sha256": "47898b50912d7c3d5c1e043ac3c78a1831bbac0fbb4493474a3eabb6c956c406"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-D.1-KM04-I01.json",
+      "size": 147738,
+      "sha256": "f5923588e48f8f743bf4d54c0b904f0ca4040adb81a3b302b76e8a33efaa8709"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-D.1-KM05-I01.json",
+      "size": 172499,
+      "sha256": "33e28400a1e9f38b093d3d5796af0b5246b9b7be6885fe2d2ad2abd7b3425e55"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K6-D.2-KM01-I01.json",
@@ -283,9 +895,24 @@
       "sha256": "0810f1b11087e648f3a8c571ddb4071948f0d644c2a742e49507aaf6edb08fde"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K6-D.2-KM02-I01.json",
+      "size": 138036,
+      "sha256": "89bdb7c37a11f3dfec16ee2f851f0aba7aa5cab7b1a64e19061cc47f5524c0f6"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K6-D.3-KM01-I01.json",
       "size": 143303,
       "sha256": "be1262e945edb2c4ee8f7c202e40f1b9e40db49b1d75c34e745fe679b08c1246"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-D.3-KM02-I01.json",
+      "size": 145546,
+      "sha256": "01df8955173736af0620a2707c986d97b53b3a578d5d17ae08fd36a9e6d28104"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-D.3-KM03-I01.json",
+      "size": 146007,
+      "sha256": "3d2b5a8f01f4bbd1311ff5026c1c6a3c3bcfc3dc68fb38e8ff83d88d1e464892"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K6-G.1-KM01-I01.json",
@@ -293,9 +920,29 @@
       "sha256": "c263dfbdb850ccfe658e069ebb940c24a8ce136a4bcfa94851aa52680fce2e79"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K6-G.1-KM02-I01.json",
+      "size": 135529,
+      "sha256": "ee1992f04423bf148d162778c821bf9d4076969f8da6d4c8c9754cbfd1b04ddf"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-G.1-KM03-I01.json",
+      "size": 135468,
+      "sha256": "2cccd18af49803a77668b74c33826133a795699015188b3ff2b20129fb148c80"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K6-G.2-KM01-I01.json",
       "size": 138427,
       "sha256": "209a8bc16d277972e052eb6e7749c48a9f7dd79b53d898400f477dcaf88758e9"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-G.2-KM02-I01.json",
+      "size": 141633,
+      "sha256": "9f97e280a1ce2b6e693dcd8f0749b878a37eb1b98dab1addb8216a839af075e3"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-G.2-KM03-I01.json",
+      "size": 141336,
+      "sha256": "b9c34edea7798aa6c0f79ab18acaa2531b8480c74af08af2e5466804dd70b46f"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K6-G.3-KM01-I01.json",
@@ -303,9 +950,24 @@
       "sha256": "5b72915da8c1052c219402700b764b36b20848a8697e36e526d366b208ae94b4"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K6-G.3-KM02-I01.json",
+      "size": 141300,
+      "sha256": "3833d28f4dbbbf956e5e2b5a52d7c3e852e0df232e350eb5b8ed0fa6e8b5757f"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-G.3-KM02-I02.json",
+      "size": 141540,
+      "sha256": "bc43f4e6b245e260014d4580113927bad3e61b6ad556559009dc4444d9d13d1d"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K6-G.4-KM01-I01.json",
       "size": 126187,
       "sha256": "065404d04e50cf6659f6912b57faf86ad2e1b56e20da3f7fb3333e183ab21f0a"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-G.4-KM02-I01.json",
+      "size": 128266,
+      "sha256": "b475d7f6c12aa48243e5872793fb4ddd491244fcb8c95c22fbcacdc294c48afc"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K6-P.1-KM01-I01.json",
@@ -313,9 +975,34 @@
       "sha256": "e5d093a66520e45b4554f5c0b15bd0f906c6eb9acc38739962aae78764fc6e34"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.1-KM02-I01.json",
+      "size": 137768,
+      "sha256": "9337c068668d5ae2911a77c115df1be36ab3ac42979e80bc8449ebb31eff4cf8"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.1-KM02-I02.json",
+      "size": 136564,
+      "sha256": "8b2f636c6824f88e1bdc72893628c4806af9a9b8dc667c6a5f99192f021f7a04"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.1-KM03-I01.json",
+      "size": 137958,
+      "sha256": "58aa0cf5761bc402f2d282fcae5a197dece66f30441e305e10f79a14d91ca219"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.1-KM03-I02.json",
+      "size": 137442,
+      "sha256": "3dfabb1a71558a6499f47cceb57ed36b91c68d65287c865cc15cad6eb3fb0161"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K6-P.2-KM01-I01.json",
       "size": 125553,
       "sha256": "2e674a4e828a7520a3a6543470b7c36a5e7781ab3566d859a1ccdabbc940f897"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.2-KM02-I01.json",
+      "size": 129377,
+      "sha256": "09a40e0791f695d35e5b498b11caf297f7cd4873289a7ac907d417b66bdb57f5"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K6-P.3-KM01-I01.json",
@@ -323,9 +1010,29 @@
       "sha256": "670caa41194e249de607016b502a13334eb13321462fecd8aa3d29d239e6a433"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.3-KM02-I01.json",
+      "size": 133155,
+      "sha256": "5d9ecb0b364d7735814ca24ba69ac923b64a62fbaa39dd74b84a618fa190d88b"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.3-KM03-I01.json",
+      "size": 133323,
+      "sha256": "de45df30a9c689a3f45e053f08416a1f3ec3441a5b003e792afedd9f567162b5"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K6-P.4-KM01-I01.json",
       "size": 124898,
       "sha256": "714d198ac3edecd2b80d53ef727aefd7fa6cb3eab3087761d4d248398df86f5a"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.4-KM02-I01.json",
+      "size": 126641,
+      "sha256": "6c1fd7d7bbd6b023fa4715571abf96ef062e72a10c56363a058000e78fde862c"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.4-KM02-I02.json",
+      "size": 126669,
+      "sha256": "21cb71c0f74b366ddfd18adacbb0f67d0f08b73df0cf65e827869489b233192c"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K6-P.5-KM01-I01.json",
@@ -333,9 +1040,29 @@
       "sha256": "175fcb756bb1281eca6cb32e875789ac0ef3763225d36dbbc9b59cd2ded50d24"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.5-KM02-I01.json",
+      "size": 127155,
+      "sha256": "fb7cb8f93b70af967143a7e05e5fc8eda10cb502c292f7ee62d0547d05545d26"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.5-KM03-I01.json",
+      "size": 128830,
+      "sha256": "2a706332935aa24fe77b2a2a2323b19c90305cf9d5c2666fdda61dbe2ab2199e"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.5-KM04-I01.json",
+      "size": 128990,
+      "sha256": "afa056eeacd75e5fde738ec907b8f371d9a6a10fb8797f2d5309e1620ab51208"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K6-P.6-KM01-I01.json",
       "size": 135579,
       "sha256": "f3aab35d1d08848182615ea4aca5a6d94fd048b1e4c1dd41b661f60f0545ff9a"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.6-KM02-I01.json",
+      "size": 139379,
+      "sha256": "4f9048c5fa0efca282f155f109de2bd227e8afb98722569d5297876d21d336ed"
     },
     {
       "path": "soal_fase_c/IDR-MTK-C-K6-P.7-KM01-I01.json",
@@ -343,14 +1070,34 @@
       "sha256": "6b90c7ae4c4f4fc50faf5e31c4a99a1d2d4bc090c8c13b2766ec16f97d68d20c"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.7-KM02-I01.json",
+      "size": 123019,
+      "sha256": "7836bb830bf0f8d41b8e2f1d9c1af182570bdf316588857c078bc8c1c77b0ca0"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.7-KM03-I01.json",
+      "size": 156416,
+      "sha256": "ba0463d9746959bd6b661d565a2ab284b5a67f58013eea73a13e6a80cb5f5223"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K6-P.8-KM01-I01.json",
       "size": 158827,
       "sha256": "91b24c3f81ba2f3c2b40dc28a039e496f0c789a47c0c8fc55136272d987991e3"
     },
     {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.8-KM02-I01.json",
+      "size": 162229,
+      "sha256": "bcfbec5e75bc609312a57af6cfacf9b144998d7519280bc619881d319b2181c3"
+    },
+    {
       "path": "soal_fase_c/IDR-MTK-C-K6-P.9-KM01-I01.json",
       "size": 141254,
       "sha256": "a1e05202c43c7df39169bd3fcec52720baff96e3d691b867e0724a7a7b09d363"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.9-KM02-I01.json",
+      "size": 145752,
+      "sha256": "6e3e0a72808c7577cd139678bdddf325a5a106ef86e58e8dae0a4c503b27bcc0"
     },
     {
       "path": "soal_generator_fase_b/KONTRAK_DATA.md",
@@ -359,8 +1106,8 @@
     },
     {
       "path": "soal_generator_fase_b/README.md",
-      "size": 1371,
-      "sha256": "337e9f15c781da1f625e77639fc719241cd2f870b5b0eac1aff6ca8628a12357"
+      "size": 1572,
+      "sha256": "9b93e47ee384f639b1a3104abd95af874887631b59858ec1f0e8cb6f4c98c4c0"
     },
     {
       "path": "soal_generator_fase_b/VISUAL_PIPELINE.md",
@@ -374,18 +1121,23 @@
     },
     {
       "path": "soal_generator_fase_b/build_pages.py",
-      "size": 6181,
-      "sha256": "b66171d7cde34ea175bd122f3c11bc00a21e86fc5fd27d774d9e952177f67e41"
+      "size": 6568,
+      "sha256": "5c6ff5cf4507788673dd4c55897d34269222960eb5e7074dc3acdb4026a965a7"
     },
     {
       "path": "soal_generator_fase_b/build_phase_bc_catalog.py",
-      "size": 54960,
-      "sha256": "6996b0c791f10b75b194382942bd563c2df4928a9943be5d10b3cc1307d75820"
+      "size": 60011,
+      "sha256": "8c0d79d71b073e41cce9d42f8b2a3bafd9e09b89fdc88c583c8f0a5cee34459e"
+    },
+    {
+      "path": "soal_generator_fase_b/compile_canonical_phase_bc.py",
+      "size": 14602,
+      "sha256": "2b6f9bdc43eb533092b4ccfd8740b4d99fa3c68d221c30a30c93e576bd81649c"
     },
     {
       "path": "soal_generator_fase_b/config.json",
-      "size": 804460,
-      "sha256": "5a2263e633be366f67c028f72528dcfac64cf9d49ddf5be98f999953847b0937"
+      "size": 2372724,
+      "sha256": "701d5e4dee04bf7fc9b6381982a893cbd5aae324cccdce35b1210488136f228d"
     },
     {
       "path": "soal_generator_fase_b/gambar_generator.py",
@@ -399,23 +1151,23 @@
     },
     {
       "path": "soal_generator_fase_b/generator.py",
-      "size": 232510,
-      "sha256": "5861af096855d3bae658b5f87113f58b4562c0def3328fae9e10b753b951c96e"
+      "size": 232797,
+      "sha256": "736a8e104f64fda9e1d1a180f9e3a82e9a2ef4d7260e8978bac681357d19e520"
     },
     {
       "path": "soal_generator_fase_b/periksa.py",
-      "size": 39391,
-      "sha256": "720de12f3b7210d800d06d999a5bdf7c258157b3a7f6c69adab09db89f02d30b"
+      "size": 40850,
+      "sha256": "e2c9be6adcf83b9c5b45970d9d44e1fb1a3e9894dfdaac672e3df998b82722a5"
     },
     {
       "path": "soal_generator_fase_b/phase_b_templates.py",
-      "size": 13379,
-      "sha256": "16988eedb1c0ae3641e426df5d43e5bb14a1ce552b222d478230b86dbf3bba24"
+      "size": 15333,
+      "sha256": "c0cd76e1202f00f13169bb52a5a396dd894296b7c358f712dc09f93f46374ef8"
     },
     {
       "path": "soal_generator_fase_b/registry.json",
-      "size": 993832,
-      "sha256": "6f339b04ef861e428142342fc39cc3bfdc3f5bb37f821466ade311c1845cba1f"
+      "size": 4078914,
+      "sha256": "0f86fa412864defbb8ea5f24e6338bf4141ec7c7a93afcdf12f3694332c48cb2"
     },
     {
       "path": "soal_generator_fase_b/renderer_svg.py",
@@ -429,13 +1181,13 @@
     },
     {
       "path": "soal_generator_fase_b/tp_fase_b.json",
-      "size": 11798,
-      "sha256": "a00b22bd4b3584550a169140b0585bf82872b3862ba1656121080ada735c1aae"
+      "size": 17996,
+      "sha256": "81490ec7c2d3876e956e44e464dbbc37e929c4f44573a1bd70934427c4bb82ab"
     },
     {
       "path": "soal_generator_fase_b/visual_fields.json",
-      "size": 987,
-      "sha256": "a2afceb6ebcaee45eaa778a606a3ba78a3bc229ce39597ef8d0c60a02363fc2c"
+      "size": 1037,
+      "sha256": "7712ef3de38705e78ed43d69700ef6625a507cfd51777743a435ba9b7db34a64"
     },
     {
       "path": "soal_generator_fase_b/visual_pipeline.py",
@@ -464,13 +1216,13 @@
     },
     {
       "path": "soal_generator_fase_c/build_pages.py",
-      "size": 6181,
-      "sha256": "edd6fcab0eb3a95e682c9c7bf91174a520184ec1b0379c4c0733062907bb3046"
+      "size": 6568,
+      "sha256": "0e25c8b1f124a5f9cd1dd08e5b5ec1ba6100368e6dd17d8ed6d9d5f16dc257bd"
     },
     {
       "path": "soal_generator_fase_c/config.json",
-      "size": 1571354,
-      "sha256": "f98133a5152d28a9d01f0a4c7db11bc2f9b2e1b06a759c5b8942e48c88ce5fcc"
+      "size": 3599589,
+      "sha256": "3ff298e8d876c65e4d2383ecf0dab9a7168c908487c0db9d8d63c0d2e106374e"
     },
     {
       "path": "soal_generator_fase_c/gambar_generator.py",
@@ -484,23 +1236,23 @@
     },
     {
       "path": "soal_generator_fase_c/generator.py",
-      "size": 232510,
-      "sha256": "bd3721d1c0f7a400135dbe416fdc228e347be7ba0754095af92d8f424984a726"
+      "size": 232559,
+      "sha256": "32dce05cef0d72f46212ab1343973d19519cde6e93501f0041fe5974bda73531"
     },
     {
       "path": "soal_generator_fase_c/periksa.py",
-      "size": 39813,
-      "sha256": "6e821bd80d2830d6197570294322fff09d9cfe215e44bac0993df2d440d96594"
+      "size": 41406,
+      "sha256": "84e132b8116c2a56bff2b813c0bb453c293e66395267d36787683b92e8f5b678"
     },
     {
       "path": "soal_generator_fase_c/phase_c_templates.py",
-      "size": 8300,
-      "sha256": "83c5bce554ffbe1bf30606f040675f36bd4f26bbad288832a85b30ebb5db7e17"
+      "size": 10402,
+      "sha256": "9bba178cd5d85be1817aa489c07b6e271ac88581a929f0d84102b80e840b726b"
     },
     {
       "path": "soal_generator_fase_c/registry.json",
-      "size": 1919991,
-      "sha256": "6975d222cc089a2e39e3a96f5c11692c8d19b8fecd4d68e4027f10e1dfd037ef"
+      "size": 6488586,
+      "sha256": "bf8124a0f03d89fe4e4910cdadf99c043037a586146f97bab05940b855776890"
     },
     {
       "path": "soal_generator_fase_c/renderer_svg.py",
@@ -514,13 +1266,13 @@
     },
     {
       "path": "soal_generator_fase_c/tp_fase_c.json",
-      "size": 20758,
-      "sha256": "774755b0bb089ff241b385de628f14441e05529103afc2c1d335289b6d6ec1b6"
+      "size": 28089,
+      "sha256": "b8e56528c4df00da33a7579c631d13d68af50f6604008fdccb86769456e30cad"
     },
     {
       "path": "soal_generator_fase_c/visual_fields.json",
-      "size": 2953,
-      "sha256": "9c51a8448462dc9682fceff8753a4cf67b6c4a410ddb6febda060144e62ddd41"
+      "size": 3049,
+      "sha256": "769e6fc2e583c56c40e2048c720f3b3fe0d41d859cb964c3de819bb1f35a827e"
     },
     {
       "path": "soal_generator_fase_c/visual_pipeline.py",
@@ -532,5 +1284,1275 @@
       "size": 4066,
       "sha256": "aa0e9982db8365dc96328cbbd7adcb2c355b25d26133db5cf51fcb0e807cc222"
     }
-  ]
+  ],
+  "audit_provenance": {
+    "aggregate_sha256": "65cfbe4fe34f65b9ed27789e146d93422bfe4b36934e8d9eceebf87e1dcf3fd7",
+    "file_count": 252,
+    "total_bytes": 47883697,
+    "files": [
+      {
+        "path": "fase_bc_internal_audit.py",
+        "size": 21932,
+        "sha256": "a2ba7f793b619d23fcf58550e5b30caebdc0f1cb405e9e2430a0451af8ebde79"
+      },
+      {
+        "path": "fase_bc_pemetaan_km_indikator.json",
+        "size": 361425,
+        "sha256": "47eeaba836a1b34c7fcd86057aef2c80278aa50aacaf05fa3037f87f8279be5a"
+      },
+      {
+        "path": "fase_bc_peta_cakupan.md",
+        "size": 74361,
+        "sha256": "e79c12367a8ec5f81cb29e8b082f6482279a1218b37882e7b4f3bded632951c7"
+      },
+      {
+        "path": "fase_bc_production_manifest.json",
+        "size": 751282,
+        "sha256": "c761444645c08f970393e50f69991b26b8ec89aaba70d87c9f94b8a2bf5d1c2f"
+      },
+      {
+        "path": "fase_bc_rencana_penguraian_km_indikator.md",
+        "size": 28968,
+        "sha256": "444113a0118893657d1a229fd19678d354de6adb9c55b2776e74fdbe8e395ec8"
+      },
+      {
+        "path": "hierarki_CP_ATP_TP_KM_Indikator.md",
+        "size": 352808,
+        "sha256": "732833b08b3342d67cbc7c5e24ff33388a3d200f1d009ebd1b1bab5708edc03d"
+      },
+      {
+        "path": "soal_fase_b/AUDIT_HANDOFF.md",
+        "size": 4682,
+        "sha256": "f08a5988d030bdb7c0dcf12783b86a88a6885984626572cc2c141b703bf7e07c"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-A.1-KM01-I01.json",
+        "size": 158803,
+        "sha256": "d786704dfc7ea84a1a8ccd9bfa5196bb74e9ffe91cbb7d918345099dd88bb025"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-A.1-KM02-I01.json",
+        "size": 135418,
+        "sha256": "a3ccda9061f2e8643516709abcb765f70e98a18923c4d83225933bd3e6454a69"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-A.1-KM03-I01.json",
+        "size": 136041,
+        "sha256": "b7c9a7f5f7a23c5c0ecffbe7bb3353abf2830b055c83639a49f67c84cb5c69dc"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-A.2-KM01-I01.json",
+        "size": 185640,
+        "sha256": "0b3bd28af55db11ba4f8ad0f2b8e67785f71352a254609a9b8b6b0a447b1075b"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-A.2-KM02-I01.json",
+        "size": 220936,
+        "sha256": "128bb9d3a2a25d20a679a769a8ab848f4b86bed7086e37b329fe3af3bd1fb88f"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-A.2-KM03-I01.json",
+        "size": 147036,
+        "sha256": "d05b8730dbf3b626408e61609c0afd905bac5e48ce1e9d1f3806a1760d8fa8a5"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-A.2-KM04-I01.json",
+        "size": 191179,
+        "sha256": "15219187505bc5b454cd44b80f48a7ac92ce5b0d827e1f39e852cfbced365a10"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.1-KM01-I01.json",
+        "size": 280517,
+        "sha256": "d4fd23fa4c9d181795001a2bd63ea81800457cdf4ff9f7e377f908ea362838cd"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.1-KM02-I01.json",
+        "size": 174141,
+        "sha256": "ab4dad80aa374f4fd0ab509b1a003b679115709e24153792c51e693f933f071e"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.1-KM03-I01.json",
+        "size": 167552,
+        "sha256": "1d15f99a2f9c2d88646bc6e1fb5663b2d59d73d0b32fa3c4474297e8e0874324"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.1-KM04-I01.json",
+        "size": 128339,
+        "sha256": "720e7bb78186d9bd4d57e9b71cf46a9107b570977698cfffd516cbd2715be529"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.1-KM05-I01.json",
+        "size": 130619,
+        "sha256": "a223248100277b437dcd6b538ddb423ae75b5e924a03fbe97c373b7d4c34af78"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM01-I01.json",
+        "size": 209767,
+        "sha256": "a4561cd79d92d7aa0ff59b1a5ef86e49bcdd516c2b2245bc484453d9032f0442"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM02-I01.json",
+        "size": 158533,
+        "sha256": "24dd00d107f23bce969743854c188a52c8bec8ad871220797ddc388750687aba"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM03-I01.json",
+        "size": 174541,
+        "sha256": "b3f552a971bae5d50c93c8aba80ab8e4ae4dc6dc41238c0e3cd2841f9aab7b33"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM04-I01.json",
+        "size": 154651,
+        "sha256": "8cf7890515fcd9b54cd3ee51b998b9a15f80c9706e117a084fa90a56b224b725"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM05-I01.json",
+        "size": 138209,
+        "sha256": "c0a646a60940eee9472bc416baa84b9708f8908405975ab33db272fc27bdf2c9"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM06-I01.json",
+        "size": 137768,
+        "sha256": "5b553688fb118ed755459907f86f5fbd9bb9e97ba705778642fd0952fc36960c"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM07-I01.json",
+        "size": 141200,
+        "sha256": "2015a51e058ba607aa2a1d203de89287d69fa66af3820271e540aa51994e53c4"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM08-I01.json",
+        "size": 131819,
+        "sha256": "6b4ad08b0f5f3a90bea88bb93517d5583c6f1f7f4b74a5346d006ce798291186"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM09-I01.json",
+        "size": 134779,
+        "sha256": "36f9b4f4f90f062a5b5411ca04c619a11e45fd03375f621499a28b0bb16c0130"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM10-I01.json",
+        "size": 136219,
+        "sha256": "1da18f87ede9675f6e0af2fc47fb37fbaf4a080ff36d7f2306249acffa3f0f10"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM11-I01.json",
+        "size": 135163,
+        "sha256": "5e4bec36d81e0da88f66d92393d9347e3e565df4effa0417c45e85e6ccd46c5a"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.3-KM01-I01.json",
+        "size": 132507,
+        "sha256": "8dbed242fc2ae2a98f47b2919b5fe15394ce5969fce8f30ae7dcdc53cd99f988"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.3-KM02-I01.json",
+        "size": 128419,
+        "sha256": "e2e5d321bfaf93652c8fd3e1acd3ca61074b943cf8b8790a08ddca5bf7885596"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.3-KM03-I01.json",
+        "size": 129725,
+        "sha256": "096ededd067d54cb6d91acb5bb1e8cf74b71d96aee8c8accfe7a85363cdbebeb"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.4-KM01-I01.json",
+        "size": 118843,
+        "sha256": "062f1c60e9d7fbdeb4ad66a71c1b7f7c72aea59dac494edbebdfa5c24833f36a"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.4-KM02-I01.json",
+        "size": 121754,
+        "sha256": "62ec1736a74b12e1524fc6c755628fa27aaf75a5abe5b165afa8de4c67598bb7"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.4-KM03-I01.json",
+        "size": 121930,
+        "sha256": "2bcb785bc71fdcab3a7890510ae035385624cb7d2cf4b83b0cd96c7502e6d6d2"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.4-KM04-I01.json",
+        "size": 126754,
+        "sha256": "3ba8534c02c342cc3d2e5dfcf0f726df70c4d080281971db7012de6c81fc7c4b"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.4-KM04-I02.json",
+        "size": 126930,
+        "sha256": "1b57015ce0ea25537dc749aaf3cf70424b3e977c77b955fc8dcf7c993e815770"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.5-KM01-I01.json",
+        "size": 128259,
+        "sha256": "93e4d677b02decf823440fc9c565b2aeb85b26b318abcdd1568cd2fb9be58ed2"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.5-KM02-I01.json",
+        "size": 133017,
+        "sha256": "6e1bcb88a3ef3e674210bd267187c4c839701cb306974020f1719212c75194ff"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.5-KM03-I01.json",
+        "size": 132966,
+        "sha256": "0563a63ec1f80ea47a75698fd7e591bdeda30be1012f381b885c3bb9604552f0"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.5-KM04-I01.json",
+        "size": 132522,
+        "sha256": "590be2819e1383f662870a19ff6d9668bac0b91a12cb71e458b4bfa3325329b8"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.6-KM01-I01.json",
+        "size": 132398,
+        "sha256": "614491b5d2a1b815c0a9450dff789c3d3bbd2c112b08bc082df448d390e55973"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K3-B.6-KM02-I01.json",
+        "size": 133903,
+        "sha256": "8ab3e4b81ce2d3131060233bbd2a6ae59dcf82729da24168fa7d10f1d6aed5a0"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.10-KM01-I01.json",
+        "size": 133744,
+        "sha256": "d50839874c0859159886152599ae73a0ae838a62f61893fc7d667518addea54d"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.10-KM02-I01.json",
+        "size": 137904,
+        "sha256": "b7b06d86ab6a9f80d102ed5fb62fff39cb4c7d497a4fcbf94606b6bf6dc6cbff"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.10-KM03-I01.json",
+        "size": 136944,
+        "sha256": "f7123e28c388fb89b5c22be64d2e3b7d1835f4638c4277e8fcc729639e9d09ad"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.7-KM01-I01.json",
+        "size": 133169,
+        "sha256": "aff8f39125860042a5fe07c93a2a6ac6967658386c422680e993ccfeabd00928"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.7-KM02-I01.json",
+        "size": 135250,
+        "sha256": "14d90ef9cc8bf0caafb0814e23c7ada94aada22a404c99fbae78a986d0fa0363"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.7-KM02-I02.json",
+        "size": 135259,
+        "sha256": "97a37d3df0670285f29bb03eb9f6b13f9f190d4a12727a1f9a298c61150588fb"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.8-KM01-I01.json",
+        "size": 135367,
+        "sha256": "24bf41ac0d0cf809b51ad8b50df6cb309c4fc8bb2cb862dda27324b4e51f436f"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.8-KM02-I01.json",
+        "size": 136996,
+        "sha256": "98020a594b0550ca4410d3c85766ea6ef8aed74da94a3058657f62f0fe4c1771"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.8-KM03-I01.json",
+        "size": 136954,
+        "sha256": "bd2b192df25978a3ee75cea15c23d43e34b72bf14dcc99650a82d2c333de8d1a"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.8-KM04-I01.json",
+        "size": 136971,
+        "sha256": "abc23b43389880d2a4b9a45fa57c658439dbf88490e4223583b937d693580f26"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.8-KM05-I01.json",
+        "size": 136800,
+        "sha256": "89f297de9f3f18aede698c8fde91d5c179a0ad1d4d274452925946ed9e6d1048"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.9-KM01-I01.json",
+        "size": 129579,
+        "sha256": "20e71a81e605d29efb9b8db1726321040529742199afead0115cd11e5d546dfc"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.9-KM02-I01.json",
+        "size": 131459,
+        "sha256": "7533048d2a97d91f752fc687a22b970c566ddc6b074880ca6a4eeab7973af0ed"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.9-KM03-I01.json",
+        "size": 132819,
+        "sha256": "078fc811a24711e2f021c17869d575cdf0ea3bacc21a408c7028488a7faef046"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.9-KM04-I01.json",
+        "size": 131139,
+        "sha256": "cf47e2b916d90a57a83bfc1b51403e7d942779c71bf7a71c3dbabd9f9da37349"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-B.9-KM05-I01.json",
+        "size": 130979,
+        "sha256": "0ae606917aa673e0285630acf09736358a0b627669d10ac0ae4b98d2a6a73ccb"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-D.1-KM01-I01.json",
+        "size": 145871,
+        "sha256": "5f10d5e6c1b7f31277ac04082995e199569e48b444999975441521d82e5e2e42"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-D.1-KM02-I01.json",
+        "size": 148570,
+        "sha256": "3eb1f1bc1fa2940d15d80965c094dcf08c7f713f92136dde2117f959398d609f"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-D.1-KM03-I01.json",
+        "size": 145772,
+        "sha256": "8d8d49c622c4ff3350c601e9c9e3e8775b2feed794c396da51deaa15e08331eb"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-D.1-KM04-I01.json",
+        "size": 145141,
+        "sha256": "e0f418b7b3f1b9859f0c4684e1f97fd3d4c2bfa15093273ce7557ed839517f4c"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-D.1-KM05-I01.json",
+        "size": 172539,
+        "sha256": "a8a1d163e2c08202056a35da89a493c9e702707cc01098087a63dfe4343e267d"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-D.2-KM01-I01.json",
+        "size": 143822,
+        "sha256": "95126ce489e92e7f5aef8af1034aeab26dc1498e0b5f314335659cafb5dda17f"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-D.2-KM02-I01.json",
+        "size": 146063,
+        "sha256": "afdc3079fff11cba89a28142fc30c77a6518bc841dcd2d421d3e0e2ed31b4160"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-D.2-KM03-I01.json",
+        "size": 145164,
+        "sha256": "bd4e6582df90f76c34f6f100929bea3c606efb7d5476d2e80c1da568f96bdfc6"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-G.1-KM01-I01.json",
+        "size": 133895,
+        "sha256": "5feb804352cbd7852f431b7583cfd9c6363241529f1aaa124a73ff8916fdfcfd"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-G.1-KM02-I01.json",
+        "size": 137255,
+        "sha256": "ddbb64efd1eb5018f53f86cc7947520cf9fe36c1455c7b74c647f4c4f27e7e24"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-G.1-KM02-I02.json",
+        "size": 137295,
+        "sha256": "820406575ae35ac09c77c5444580754797f96d60b3d749eb33e5072ee50eaa93"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-G.1-KM02-I03.json",
+        "size": 137375,
+        "sha256": "6a5e40cf9b3d7a4e103b7d8dfb4d56700a314f42c91933654ff06628721e0e18"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-G.2-KM01-I01.json",
+        "size": 131923,
+        "sha256": "8e0d2cb02a7bac03e9253a08860c535b0f127446922b40d142ec73074d22d113"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-G.2-KM02-I01.json",
+        "size": 135600,
+        "sha256": "75fc2af4a4dad850f7ab63f2686bdb6f924bf80c036cf2de3d2bb017da2679b1"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-G.2-KM03-I01.json",
+        "size": 134622,
+        "sha256": "0b8b9b94f2f20de3410762b2b7045278981fd65e2a130dca0f3512ba773c3cbb"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-P.1-KM01-I01.json",
+        "size": 119891,
+        "sha256": "2648a3892627bc340f83a4c78c034207a26d845eca65646c000578f3356f4aad"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-P.1-KM02-I01.json",
+        "size": 122971,
+        "sha256": "240f262190eb28d04255ec2d9f02baa22726105d9005f19dee8e8cedae3ca99d"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-P.1-KM03-I01.json",
+        "size": 124611,
+        "sha256": "82ef18cb245a04478cff67320c83d84c30f88530f51977f90e802814550cb3a0"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-P.1-KM04-I01.json",
+        "size": 122811,
+        "sha256": "907d7a35450029d0ffe84edf2e2847dbea044811378b5243362567dd510e65b4"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-P.1-KM05-I01.json",
+        "size": 124451,
+        "sha256": "e825a5e01ac9a10a49968b48602ffe33336ea44f6b2304997c343d6cf79dcaa3"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-P.2-KM01-I01.json",
+        "size": 126929,
+        "sha256": "60b64256090088302a682aa0a44d1ebeb6e4e93316460762b7c66e954215ba54"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-P.2-KM02-I01.json",
+        "size": 132449,
+        "sha256": "7ab860b6c8b3d6a53a3d87ee198efea6fa6b8544ed85907353670fe37924943f"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-P.2-KM02-I02.json",
+        "size": 132249,
+        "sha256": "f55c44b4226ead8a9120ba499f3dce03afbc0a49a3d8423572483f50938b245e"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-P.3-KM01-I01.json",
+        "size": 129250,
+        "sha256": "7c03bb4a133a6cd3207e6e5a930bff85f6abf09afc03cd4fd97f80de2910630a"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-P.3-KM02-I01.json",
+        "size": 131330,
+        "sha256": "381c1d6439dffb5e7c07e4a3b992fbe78ab30d0a601e0bcc37acd986a21c3052"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-P.3-KM02-I02.json",
+        "size": 131090,
+        "sha256": "cfdbc1b1e65a68144b3e91c2ae6c1ccdb1bfe7553efc88d514bd6f7e72a0eb95"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-P.3-KM03-I01.json",
+        "size": 130770,
+        "sha256": "85b0c4d749529eab521bc6c255150c6a713134f0ad5cc13f00a437532023afef"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-P.3-KM04-I01.json",
+        "size": 131490,
+        "sha256": "2c1bd7a1062696dba35458fc92235911ab42261960fba54a23d79633d9de2fc2"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-P.3-KM04-I02.json",
+        "size": 131250,
+        "sha256": "cc70728d18e07e3f75819ce8308bb09987ecccfcd9ec70d8652bfc380b237475"
+      },
+      {
+        "path": "soal_fase_b/IDR-MTK-B-K4-P.3-KM05-I01.json",
+        "size": 130930,
+        "sha256": "140398f9daac6d16e90bcfe8c02b01126ad14e3973824c2770a13239edc51daf"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.1-KM01-I01.json",
+        "size": 137935,
+        "sha256": "6c48910a4c193dae3a4ac1d366c334156f0fbfc30f04f3d719dadbdd05ba311e"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.1-KM02-I01.json",
+        "size": 137339,
+        "sha256": "9dbea10ce0a41fbce02ac2bc799bf00199a089b9cf116f236b923d4ecda85796"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.1-KM03-I01.json",
+        "size": 141179,
+        "sha256": "6b838404d45993d858400972ca168bad72ebcb8a839387c7d8c6c96327d413c0"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.1-KM04-I01.json",
+        "size": 143483,
+        "sha256": "29a6417d56a35cdd68ba702c3d3d68ac6069738ea8c23c12816cf02d712b14c6"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.2-KM01-I01.json",
+        "size": 128205,
+        "sha256": "6d7c294bedfb8c3a4c878ec113283e4fe08ea8206c3f6b6bb66753c235efc312"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.2-KM02-I01.json",
+        "size": 132799,
+        "sha256": "ad9d91479856cc791a91cb579fcde6e2e80699f8e3e4370e9f04400e29a994ba"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.2-KM03-I01.json",
+        "size": 133771,
+        "sha256": "bc123dd8705e66d49dccb0e68dc905693ef1ad46e6cc9d3d14233cf40ddbab3a"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.2-KM04-I01.json",
+        "size": 132515,
+        "sha256": "47d9ac0f9c624aea05811d677fd3f44810eb05181be2d958d387036ff54ae2c5"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.2-KM05-I01.json",
+        "size": 132426,
+        "sha256": "aef5e3722220876a700bd63728997e29a68620ba4d85c51e648ce49ee0c29b99"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.3-KM01-I01.json",
+        "size": 139927,
+        "sha256": "b707afa98893327d6a7b7761bbabc5ec471446b466d9e41d56eb6b752c73228c"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.3-KM02-I01.json",
+        "size": 143751,
+        "sha256": "65e73eb593c368476b90b7982a1098f7a2d1b7af9e6e5e1603ffd9d3e84fe545"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.3-KM02-I02.json",
+        "size": 145075,
+        "sha256": "f51fa3a7998283b90df2a85607d4a0514d86f9262a8b8997506e905624fcd186"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.4-KM01-I01.json",
+        "size": 138392,
+        "sha256": "4d46d478af07a928f2bcf6366af02ec109ef73f84c72fe1af848db8c30b072ce"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.4-KM02-I01.json",
+        "size": 138195,
+        "sha256": "a13c76fad9a2031c0517873c5492a76e8fd72148a1e0809ca2cd46f6169b80bd"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.4-KM02-I02.json",
+        "size": 138191,
+        "sha256": "c6b9eeea6f7e6521139a6072ca285caf374623d1b367d6d2f46f88e40c247fc8"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.4-KM03-I01.json",
+        "size": 138831,
+        "sha256": "284a38696ca7e07f2f8a6789ba67fae7be8deaa667f70c9d3256078b6566bb25"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-A.4-KM03-I02.json",
+        "size": 138035,
+        "sha256": "e4ab754cfb8ce53b95e5e830e5ff2d34874b3ebbfc7643f4a96e1b4c7002f408"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.1-KM01-I01.json",
+        "size": 136960,
+        "sha256": "980c3b3541ae87769f2d65e4ca3abab731af08705e6a327c6d401ad74c59a2b8"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.1-KM02-I01.json",
+        "size": 142852,
+        "sha256": "74f2287cbf0bc2335d386bb4e3cbe3c03e306029140c03305405559ffef3c961"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.1-KM03-I01.json",
+        "size": 140906,
+        "sha256": "c612472f195424becff79bc30e06b4d206bf82eef3a464c7edcbb38f55eff817"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.10-KM01-I01.json",
+        "size": 139793,
+        "sha256": "53dd397111dfc0a005733e184b6e5bd33eb2a25fa586e0987b59231204449ad9"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.10-KM02-I01.json",
+        "size": 140147,
+        "sha256": "acaf2417d4eea80f00b473182b940d0ba38f6e994f2f37ab79d482c2c37dc2ef"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.10-KM02-I02.json",
+        "size": 140153,
+        "sha256": "d68f03620b03bac7fe978c1b047bb821ef40218f5b7e799bc5562609d4bf84d4"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.10-KM03-I01.json",
+        "size": 139973,
+        "sha256": "a5ce67c177e8bcc823a055ebe94d82707f0c5c84e834e9a59af60029e679e91b"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.10-KM03-I02.json",
+        "size": 139889,
+        "sha256": "f69fdcff89dfd9bd205349ea99d4304266f3de24541a8269ac14efcf0dd5de1a"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.11-KM01-I01.json",
+        "size": 145964,
+        "sha256": "a316c0b963814e8ff1afef119995fc8dd3550466bb39b6ee900e7d47a04e3837"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.11-KM02-I01.json",
+        "size": 147764,
+        "sha256": "a2e23d6f579ace2d6b6d751d9fc7a083dcc371835a6a6c7c132c73bca1532d15"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.11-KM02-I02.json",
+        "size": 147364,
+        "sha256": "c53855fdd78e0231f9795a0ff9e13d24e39c577e208093f5e95d15b23a38307e"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.11-KM02-I03.json",
+        "size": 147324,
+        "sha256": "5cce72ba9111449b99f7d69267cbebf0a354f5048537977f657d7180c704ffbe"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.12-KM01-I01.json",
+        "size": 130420,
+        "sha256": "21a6feba8e94b21b338c7836c8958913d0b6afd5a454b8b8c5ea5b0635905aba"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.12-KM02-I01.json",
+        "size": 132780,
+        "sha256": "c5135d3eafad4365019e7566237b6c927c985c1ace970a8d3d4e75114a7599db"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.12-KM03-I01.json",
+        "size": 130340,
+        "sha256": "f3be93290538779a9087de997a490e9430feb973dc17713eee3de7908d8251b7"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.2-KM01-I01.json",
+        "size": 141051,
+        "sha256": "07de7d28e8e54d8bfc8cf9cc9f149b748f27b02954462ea25a87c6f21a729d1f"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.2-KM02-I01.json",
+        "size": 136904,
+        "sha256": "a987eac79f93f46ffefa8b38ec6794b1fdd55c303ee38a3993a064b76a126ed4"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.2-KM03-I01.json",
+        "size": 133939,
+        "sha256": "3e4992ee15e73561f2ae652a06dd848e0b703b02e95ddbe31a94f71c6bcd493f"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.2-KM04-I01.json",
+        "size": 141059,
+        "sha256": "c276d345b8c6a3cb6c3a0e941475973c45ea4d92fd3805c107efce276a39ef97"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.2-KM05-I01.json",
+        "size": 136702,
+        "sha256": "c1ad5dbbc7fedaceb36c7b79ced75dc60a133bcdd7f142e74e619cc36d531f4d"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.2-KM06-I01.json",
+        "size": 138141,
+        "sha256": "6175ed4d5aa8a8b0180e64efb3c0d3018c7070546b160eb6d1bbddb0041f85a6"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.3-KM01-I01.json",
+        "size": 130238,
+        "sha256": "985790c9e5acb53f42aebbdede80b2b7544e36fbbae9f5f379560ccf33f4e045"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.3-KM02-I01.json",
+        "size": 136017,
+        "sha256": "d2eb7c237c00ef73d058d1155fd15378b0351d05cf426b444c221fbf1bfcf6d9"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.4-KM01-I01.json",
+        "size": 127689,
+        "sha256": "458685772d4db7d8871d23e04f30764f64a5907d95f0dff7f7cde2999bda89aa"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.4-KM02-I01.json",
+        "size": 131779,
+        "sha256": "3dee07def83d820a0b2b313da85eccb35e30de10458005d20ecce06b6ef48c1e"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.4-KM03-I01.json",
+        "size": 132499,
+        "sha256": "4b7bdc98421bf70a8921e6eba4b839e81c6dbdfceba212689c873f58c10e37cb"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.4-KM04-I01.json",
+        "size": 129851,
+        "sha256": "3780cce8a69d64aad0473ff63c23d2ced704adad4dcffd34821736906032fb4a"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.4-KM05-I01.json",
+        "size": 129721,
+        "sha256": "aad80c3ca062062243e331d1275d9573222e13edbd8da312720346ec659fedaa"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.5-KM01-I01.json",
+        "size": 127527,
+        "sha256": "7caec118f5835b2af88a3135371dfcae83cb4c5d5eae3be1cd8181ee2edad3f7"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.5-KM02-I01.json",
+        "size": 129734,
+        "sha256": "8f5a69fa9fd95daec12bb087864f7bad46bb2954675aaaac75339a271594bb6e"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.5-KM03-I01.json",
+        "size": 128807,
+        "sha256": "68cf4ce2c11e83bbc430f4f60801cb667492bde03df4f5f3561cd7dae5a8a002"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.6-KM01-I01.json",
+        "size": 125709,
+        "sha256": "7de0d9bd20e14bb193d299204f5f58ff4400e0d29fd92f23e5b9e1bf7c98c469"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.6-KM02-I01.json",
+        "size": 128904,
+        "sha256": "cc9df5a00d056489eca88e39117960f907943c06ef84ec3ab3599cf04dab7bb8"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.6-KM03-I01.json",
+        "size": 128600,
+        "sha256": "8b7ed6364a629879f01cb1cbabcf3fe9e09e557dad4c730ebbdb75c6aaf2b2d0"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.7-KM01-I01.json",
+        "size": 132496,
+        "sha256": "584756119dd71ff9cef0489a66ffd75cc1b532b9e9e2f6e632390d555f8294bc"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.7-KM02-I01.json",
+        "size": 134267,
+        "sha256": "eefcb00c566371a53500935fa7aaf4849b0eb0e43b223ce5c76d5cb1a3422644"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.7-KM03-I01.json",
+        "size": 134297,
+        "sha256": "539313c6d395d93198a6b046f66157228f0830e2cf91bcbb5411227f70e5dc7d"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.8-KM01-I01.json",
+        "size": 135815,
+        "sha256": "5bf12d7662e0f41c491e732a33ace37b1cf98a4fe07d15e6b795737bf5a8f561"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.8-KM02-I01.json",
+        "size": 135159,
+        "sha256": "3291de8135656808df8dff09b956e0dcab751af13dca8541a83f448f0eb929b6"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.8-KM02-I02.json",
+        "size": 135120,
+        "sha256": "65fae037c4cf17d7599ca42f7accebd45272b14ccb87c1e292d32ec3778fb64a"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.8-KM03-I01.json",
+        "size": 135272,
+        "sha256": "d80f855e7565f464f29eb85ec4cc4004122fb7ffba602ab83e6c3aaf5451ef71"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.8-KM03-I02.json",
+        "size": 135139,
+        "sha256": "05a7a9bd44dee42caaf351445cbc699196cd69ef98ec729b5e61ca9bf3bfe0a8"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.9-KM01-I01.json",
+        "size": 140826,
+        "sha256": "aa52cd024e725aaae10fb72f5450762bff6a6f1ae2ea06a4deea2cdaf1bc8e45"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.9-KM02-I01.json",
+        "size": 141396,
+        "sha256": "d903b9f4733ba768b08ab938bba353e6970fe18f194c1a7d818c7ce7ae5698e3"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.9-KM02-I02.json",
+        "size": 141502,
+        "sha256": "dbe6dec991a6fbdef895e05dfa033dc4440186aa99b99d55e6a1b556e2146c0e"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.9-KM03-I01.json",
+        "size": 141595,
+        "sha256": "6ea576fd743bf7ee4a56c4167c3aa52e35194fbb08c024a8340bb76cd1a703d9"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K5-B.9-KM03-I02.json",
+        "size": 141690,
+        "sha256": "cc037cefbc72ff3ba24414de628945dc2ddb92fe1e9bbf03389c1cfa79239eea"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-A.10-KM01-I01.json",
+        "size": 136106,
+        "sha256": "32293cbbbda949070223a44634eb6c68b61b1f260f830fc134731b1b2f03331f"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-A.10-KM02-I01.json",
+        "size": 137813,
+        "sha256": "0a1d0a2bcd03d8d96aef0bba1b89d7b3487a51fbf942285029f23702028959ca"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-A.10-KM02-I02.json",
+        "size": 137807,
+        "sha256": "427cc17e3245c064811e6d56c57e51fb5f80d722d3bc69fcb92183696587bf34"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-A.5-KM01-I01.json",
+        "size": 136201,
+        "sha256": "cf7192bb48212d18bff845c057ff07eb214b66a80b75f1ee2803ad9e033d1784"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-A.5-KM02-I01.json",
+        "size": 139641,
+        "sha256": "91c8016ffbd7eefe073c1e78e70a315ab2a9c47129f865204cd9b26554f14b7c"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-A.6-KM01-I01.json",
+        "size": 134286,
+        "sha256": "3558073cb2d37d9ff3cd15906be18e0bfaeb81ba18a8faeb4a3d87dcf470178b"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-A.6-KM02-I01.json",
+        "size": 137738,
+        "sha256": "822cfeb27f6483a0ad75e6bba6e9d8d3e6da514e3d1c8e32d6454ce0fddde3b7"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-A.7-KM01-I01.json",
+        "size": 132211,
+        "sha256": "1a232706129576f42e5f06954ce29a53fecf52c751fda6d7fe10a308a920d607"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-A.7-KM02-I01.json",
+        "size": 138950,
+        "sha256": "8565853c751a7c78cc13bba9ff59ecc28474090ccf2b20aa1c68890e68974903"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-A.8-KM01-I01.json",
+        "size": 136298,
+        "sha256": "24ec6472c4f2ef1ed928cd1962490cb6eb3d197ef1fcd57933561f667e49b157"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-A.8-KM02-I01.json",
+        "size": 136345,
+        "sha256": "d33653526309461eaae26036dfcd0fb215f32e008d4cffc8639beb8be9ca3c89"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-A.8-KM03-I01.json",
+        "size": 136735,
+        "sha256": "7f1376e0734ee25767b91de689c8d9083de02ac47c9bc9ba4bfbf40069431a75"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-A.9-KM01-I01.json",
+        "size": 135288,
+        "sha256": "37614d89f13df89f93c7c73aba6e4a4e6530b9785ff6c1599d0b3e9a5334cb1d"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-A.9-KM02-I01.json",
+        "size": 138487,
+        "sha256": "c5b154b3d19d7ab6037b1a47c01633b3527b992583e22e3ccc85c1120b0e06d8"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-D.1-KM01-I01.json",
+        "size": 145717,
+        "sha256": "acb42090c6e390dd15201f65d06a2ae4a8df466a48572497a1434524da117fad"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-D.1-KM02-I01.json",
+        "size": 147337,
+        "sha256": "74ae0d973840ae5cc1a3840462ee066190af57615fa674823e1ce867232939a2"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-D.1-KM03-I01.json",
+        "size": 147497,
+        "sha256": "47898b50912d7c3d5c1e043ac3c78a1831bbac0fbb4493474a3eabb6c956c406"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-D.1-KM04-I01.json",
+        "size": 147738,
+        "sha256": "f5923588e48f8f743bf4d54c0b904f0ca4040adb81a3b302b76e8a33efaa8709"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-D.1-KM05-I01.json",
+        "size": 172499,
+        "sha256": "33e28400a1e9f38b093d3d5796af0b5246b9b7be6885fe2d2ad2abd7b3425e55"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-D.2-KM01-I01.json",
+        "size": 133774,
+        "sha256": "0810f1b11087e648f3a8c571ddb4071948f0d644c2a742e49507aaf6edb08fde"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-D.2-KM02-I01.json",
+        "size": 138036,
+        "sha256": "89bdb7c37a11f3dfec16ee2f851f0aba7aa5cab7b1a64e19061cc47f5524c0f6"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-D.3-KM01-I01.json",
+        "size": 143303,
+        "sha256": "be1262e945edb2c4ee8f7c202e40f1b9e40db49b1d75c34e745fe679b08c1246"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-D.3-KM02-I01.json",
+        "size": 145546,
+        "sha256": "01df8955173736af0620a2707c986d97b53b3a578d5d17ae08fd36a9e6d28104"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-D.3-KM03-I01.json",
+        "size": 146007,
+        "sha256": "3d2b5a8f01f4bbd1311ff5026c1c6a3c3bcfc3dc68fb38e8ff83d88d1e464892"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-G.1-KM01-I01.json",
+        "size": 133491,
+        "sha256": "c263dfbdb850ccfe658e069ebb940c24a8ce136a4bcfa94851aa52680fce2e79"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-G.1-KM02-I01.json",
+        "size": 135529,
+        "sha256": "ee1992f04423bf148d162778c821bf9d4076969f8da6d4c8c9754cbfd1b04ddf"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-G.1-KM03-I01.json",
+        "size": 135468,
+        "sha256": "2cccd18af49803a77668b74c33826133a795699015188b3ff2b20129fb148c80"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-G.2-KM01-I01.json",
+        "size": 138427,
+        "sha256": "209a8bc16d277972e052eb6e7749c48a9f7dd79b53d898400f477dcaf88758e9"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-G.2-KM02-I01.json",
+        "size": 141633,
+        "sha256": "9f97e280a1ce2b6e693dcd8f0749b878a37eb1b98dab1addb8216a839af075e3"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-G.2-KM03-I01.json",
+        "size": 141336,
+        "sha256": "b9c34edea7798aa6c0f79ab18acaa2531b8480c74af08af2e5466804dd70b46f"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-G.3-KM01-I01.json",
+        "size": 139100,
+        "sha256": "5b72915da8c1052c219402700b764b36b20848a8697e36e526d366b208ae94b4"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-G.3-KM02-I01.json",
+        "size": 141300,
+        "sha256": "3833d28f4dbbbf956e5e2b5a52d7c3e852e0df232e350eb5b8ed0fa6e8b5757f"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-G.3-KM02-I02.json",
+        "size": 141540,
+        "sha256": "bc43f4e6b245e260014d4580113927bad3e61b6ad556559009dc4444d9d13d1d"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-G.4-KM01-I01.json",
+        "size": 126187,
+        "sha256": "065404d04e50cf6659f6912b57faf86ad2e1b56e20da3f7fb3333e183ab21f0a"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-G.4-KM02-I01.json",
+        "size": 128266,
+        "sha256": "b475d7f6c12aa48243e5872793fb4ddd491244fcb8c95c22fbcacdc294c48afc"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.1-KM01-I01.json",
+        "size": 137514,
+        "sha256": "e5d093a66520e45b4554f5c0b15bd0f906c6eb9acc38739962aae78764fc6e34"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.1-KM02-I01.json",
+        "size": 137768,
+        "sha256": "9337c068668d5ae2911a77c115df1be36ab3ac42979e80bc8449ebb31eff4cf8"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.1-KM02-I02.json",
+        "size": 136564,
+        "sha256": "8b2f636c6824f88e1bdc72893628c4806af9a9b8dc667c6a5f99192f021f7a04"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.1-KM03-I01.json",
+        "size": 137958,
+        "sha256": "58aa0cf5761bc402f2d282fcae5a197dece66f30441e305e10f79a14d91ca219"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.1-KM03-I02.json",
+        "size": 137442,
+        "sha256": "3dfabb1a71558a6499f47cceb57ed36b91c68d65287c865cc15cad6eb3fb0161"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.2-KM01-I01.json",
+        "size": 125553,
+        "sha256": "2e674a4e828a7520a3a6543470b7c36a5e7781ab3566d859a1ccdabbc940f897"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.2-KM02-I01.json",
+        "size": 129377,
+        "sha256": "09a40e0791f695d35e5b498b11caf297f7cd4873289a7ac907d417b66bdb57f5"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.3-KM01-I01.json",
+        "size": 131555,
+        "sha256": "670caa41194e249de607016b502a13334eb13321462fecd8aa3d29d239e6a433"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.3-KM02-I01.json",
+        "size": 133155,
+        "sha256": "5d9ecb0b364d7735814ca24ba69ac923b64a62fbaa39dd74b84a618fa190d88b"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.3-KM03-I01.json",
+        "size": 133323,
+        "sha256": "de45df30a9c689a3f45e053f08416a1f3ec3441a5b003e792afedd9f567162b5"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.4-KM01-I01.json",
+        "size": 124898,
+        "sha256": "714d198ac3edecd2b80d53ef727aefd7fa6cb3eab3087761d4d248398df86f5a"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.4-KM02-I01.json",
+        "size": 126641,
+        "sha256": "6c1fd7d7bbd6b023fa4715571abf96ef062e72a10c56363a058000e78fde862c"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.4-KM02-I02.json",
+        "size": 126669,
+        "sha256": "21cb71c0f74b366ddfd18adacbb0f67d0f08b73df0cf65e827869489b233192c"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.5-KM01-I01.json",
+        "size": 125692,
+        "sha256": "175fcb756bb1281eca6cb32e875789ac0ef3763225d36dbbc9b59cd2ded50d24"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.5-KM02-I01.json",
+        "size": 127155,
+        "sha256": "fb7cb8f93b70af967143a7e05e5fc8eda10cb502c292f7ee62d0547d05545d26"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.5-KM03-I01.json",
+        "size": 128830,
+        "sha256": "2a706332935aa24fe77b2a2a2323b19c90305cf9d5c2666fdda61dbe2ab2199e"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.5-KM04-I01.json",
+        "size": 128990,
+        "sha256": "afa056eeacd75e5fde738ec907b8f371d9a6a10fb8797f2d5309e1620ab51208"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.6-KM01-I01.json",
+        "size": 135579,
+        "sha256": "f3aab35d1d08848182615ea4aca5a6d94fd048b1e4c1dd41b661f60f0545ff9a"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.6-KM02-I01.json",
+        "size": 139379,
+        "sha256": "4f9048c5fa0efca282f155f109de2bd227e8afb98722569d5297876d21d336ed"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.7-KM01-I01.json",
+        "size": 120419,
+        "sha256": "6b90c7ae4c4f4fc50faf5e31c4a99a1d2d4bc090c8c13b2766ec16f97d68d20c"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.7-KM02-I01.json",
+        "size": 123019,
+        "sha256": "7836bb830bf0f8d41b8e2f1d9c1af182570bdf316588857c078bc8c1c77b0ca0"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.7-KM03-I01.json",
+        "size": 156416,
+        "sha256": "ba0463d9746959bd6b661d565a2ab284b5a67f58013eea73a13e6a80cb5f5223"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.8-KM01-I01.json",
+        "size": 158827,
+        "sha256": "91b24c3f81ba2f3c2b40dc28a039e496f0c789a47c0c8fc55136272d987991e3"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.8-KM02-I01.json",
+        "size": 162229,
+        "sha256": "bcfbec5e75bc609312a57af6cfacf9b144998d7519280bc619881d319b2181c3"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.9-KM01-I01.json",
+        "size": 141254,
+        "sha256": "a1e05202c43c7df39169bd3fcec52720baff96e3d691b867e0724a7a7b09d363"
+      },
+      {
+        "path": "soal_fase_c/IDR-MTK-C-K6-P.9-KM02-I01.json",
+        "size": 145752,
+        "sha256": "6e3e0a72808c7577cd139678bdddf325a5a106ef86e58e8dae0a4c503b27bcc0"
+      },
+      {
+        "path": "soal_generator_fase_b/KONTRAK_DATA.md",
+        "size": 9255,
+        "sha256": "d4a12c03fb7bf25c3cc8e398cbe46da76e9a2f0bed79f30ad3a03022a5f1a1ea"
+      },
+      {
+        "path": "soal_generator_fase_b/README.md",
+        "size": 1572,
+        "sha256": "9b93e47ee384f639b1a3104abd95af874887631b59858ec1f0e8cb6f4c98c4c0"
+      },
+      {
+        "path": "soal_generator_fase_b/VISUAL_PIPELINE.md",
+        "size": 7317,
+        "sha256": "722857013439b20a167566e4dbbfc7b7929c36917da3822f7f3085282ff9f804"
+      },
+      {
+        "path": "soal_generator_fase_b/blender_asset.py",
+        "size": 3134,
+        "sha256": "b88ef88c83f371fdc96d3c12993382ed1bcbe55ddc6edbeb41e0dad349223b81"
+      },
+      {
+        "path": "soal_generator_fase_b/build_pages.py",
+        "size": 6568,
+        "sha256": "5c6ff5cf4507788673dd4c55897d34269222960eb5e7074dc3acdb4026a965a7"
+      },
+      {
+        "path": "soal_generator_fase_b/build_phase_bc_catalog.py",
+        "size": 60011,
+        "sha256": "8c0d79d71b073e41cce9d42f8b2a3bafd9e09b89fdc88c583c8f0a5cee34459e"
+      },
+      {
+        "path": "soal_generator_fase_b/compile_canonical_phase_bc.py",
+        "size": 14602,
+        "sha256": "2b6f9bdc43eb533092b4ccfd8740b4d99fa3c68d221c30a30c93e576bd81649c"
+      },
+      {
+        "path": "soal_generator_fase_b/config.json",
+        "size": 2372724,
+        "sha256": "701d5e4dee04bf7fc9b6381982a893cbd5aae324cccdce35b1210488136f228d"
+      },
+      {
+        "path": "soal_generator_fase_b/gambar_generator.py",
+        "size": 13856,
+        "sha256": "803bb32b57b615ef6c4ff7961d144083a068977de1a8ea07650d852c7f0ed69c"
+      },
+      {
+        "path": "soal_generator_fase_b/generate_all.py",
+        "size": 6670,
+        "sha256": "616df246b74247e504b7dd7ab1b37b7a0b3aa4cbf39c2af402b1e49d6ceebbe2"
+      },
+      {
+        "path": "soal_generator_fase_b/generator.py",
+        "size": 232797,
+        "sha256": "736a8e104f64fda9e1d1a180f9e3a82e9a2ef4d7260e8978bac681357d19e520"
+      },
+      {
+        "path": "soal_generator_fase_b/periksa.py",
+        "size": 40850,
+        "sha256": "e2c9be6adcf83b9c5b45970d9d44e1fb1a3e9894dfdaac672e3df998b82722a5"
+      },
+      {
+        "path": "soal_generator_fase_b/phase_b_templates.py",
+        "size": 15333,
+        "sha256": "c0cd76e1202f00f13169bb52a5a396dd894296b7c358f712dc09f93f46374ef8"
+      },
+      {
+        "path": "soal_generator_fase_b/registry.json",
+        "size": 4078914,
+        "sha256": "0f86fa412864defbb8ea5f24e6338bf4141ec7c7a93afcdf12f3694332c48cb2"
+      },
+      {
+        "path": "soal_generator_fase_b/renderer_svg.py",
+        "size": 25851,
+        "sha256": "18564241d70f197f6c96831cec4bba4b9bf30e7bde5ef6f2d60e575ea99d3760"
+      },
+      {
+        "path": "soal_generator_fase_b/tests/test_visual_source_hash.py",
+        "size": 4165,
+        "sha256": "8ebcaa70350185c7b41808ba0fe987850cb6d49385710ed41c0738c73d7faa62"
+      },
+      {
+        "path": "soal_generator_fase_b/tp_fase_b.json",
+        "size": 17996,
+        "sha256": "81490ec7c2d3876e956e44e464dbbc37e929c4f44573a1bd70934427c4bb82ab"
+      },
+      {
+        "path": "soal_generator_fase_b/visual_fields.json",
+        "size": 1037,
+        "sha256": "7712ef3de38705e78ed43d69700ef6625a507cfd51777743a435ba9b7db34a64"
+      },
+      {
+        "path": "soal_generator_fase_b/visual_pipeline.py",
+        "size": 12920,
+        "sha256": "50f82c3d9c3d6b7fc3001e13f80aebbb2b7db2e1c684e2c9457a13a1b5b1dca2"
+      },
+      {
+        "path": "soal_generator_fase_b/visual_spec.py",
+        "size": 4066,
+        "sha256": "aa0e9982db8365dc96328cbbd7adcb2c355b25d26133db5cf51fcb0e807cc222"
+      },
+      {
+        "path": "soal_generator_fase_c/KONTRAK_DATA.md",
+        "size": 9208,
+        "sha256": "d01947fcb1cdbac2c3cb6b0eb05ac41aab468738d0eae4a5d64faa4da3dd0439"
+      },
+      {
+        "path": "soal_generator_fase_c/VISUAL_PIPELINE.md",
+        "size": 7263,
+        "sha256": "0ad624e0066747f560edae992bd4b29ebe9d31bdfaba7c35f1f6725845018a87"
+      },
+      {
+        "path": "soal_generator_fase_c/blender_asset.py",
+        "size": 3134,
+        "sha256": "b88ef88c83f371fdc96d3c12993382ed1bcbe55ddc6edbeb41e0dad349223b81"
+      },
+      {
+        "path": "soal_generator_fase_c/build_pages.py",
+        "size": 6568,
+        "sha256": "0e25c8b1f124a5f9cd1dd08e5b5ec1ba6100368e6dd17d8ed6d9d5f16dc257bd"
+      },
+      {
+        "path": "soal_generator_fase_c/config.json",
+        "size": 3599589,
+        "sha256": "3ff298e8d876c65e4d2383ecf0dab9a7168c908487c0db9d8d63c0d2e106374e"
+      },
+      {
+        "path": "soal_generator_fase_c/gambar_generator.py",
+        "size": 13856,
+        "sha256": "803bb32b57b615ef6c4ff7961d144083a068977de1a8ea07650d852c7f0ed69c"
+      },
+      {
+        "path": "soal_generator_fase_c/generate_all.py",
+        "size": 6670,
+        "sha256": "73d218918a59962a84a75d980938da4ae93c201f9a992156d5b93b49bfedafbe"
+      },
+      {
+        "path": "soal_generator_fase_c/generator.py",
+        "size": 232559,
+        "sha256": "32dce05cef0d72f46212ab1343973d19519cde6e93501f0041fe5974bda73531"
+      },
+      {
+        "path": "soal_generator_fase_c/periksa.py",
+        "size": 41406,
+        "sha256": "84e132b8116c2a56bff2b813c0bb453c293e66395267d36787683b92e8f5b678"
+      },
+      {
+        "path": "soal_generator_fase_c/phase_c_templates.py",
+        "size": 10402,
+        "sha256": "9bba178cd5d85be1817aa489c07b6e271ac88581a929f0d84102b80e840b726b"
+      },
+      {
+        "path": "soal_generator_fase_c/registry.json",
+        "size": 6488586,
+        "sha256": "bf8124a0f03d89fe4e4910cdadf99c043037a586146f97bab05940b855776890"
+      },
+      {
+        "path": "soal_generator_fase_c/renderer_svg.py",
+        "size": 25851,
+        "sha256": "18564241d70f197f6c96831cec4bba4b9bf30e7bde5ef6f2d60e575ea99d3760"
+      },
+      {
+        "path": "soal_generator_fase_c/tests/test_visual_source_hash.py",
+        "size": 4165,
+        "sha256": "8ebcaa70350185c7b41808ba0fe987850cb6d49385710ed41c0738c73d7faa62"
+      },
+      {
+        "path": "soal_generator_fase_c/tp_fase_c.json",
+        "size": 28089,
+        "sha256": "b8e56528c4df00da33a7579c631d13d68af50f6604008fdccb86769456e30cad"
+      },
+      {
+        "path": "soal_generator_fase_c/visual_fields.json",
+        "size": 3049,
+        "sha256": "769e6fc2e583c56c40e2048c720f3b3fe0d41d859cb964c3de819bb1f35a827e"
+      },
+      {
+        "path": "soal_generator_fase_c/visual_pipeline.py",
+        "size": 12913,
+        "sha256": "7eaf8a522dbf32a35ed3729f3346e97055f8d6ad07ca37003d3dfcce673dc283"
+      },
+      {
+        "path": "soal_generator_fase_c/visual_spec.py",
+        "size": 4066,
+        "sha256": "aa0e9982db8365dc96328cbbd7adcb2c355b25d26133db5cf51fcb0e807cc222"
+      }
+    ],
+    "manifest_archive_path": "AUDIT_SOURCE_MANIFEST_65cfbe4fe34f.json",
+    "manifest_archive_sha256": "c761444645c08f970393e50f69991b26b8ec89aaba70d87c9f94b8a2bf5d1c2f",
+    "report_sha256": "f83461a2d0e5759e3d9c1dc4ef8bb294836e632ee938a885b3d9fca5b819d3b4"
+  }
 }

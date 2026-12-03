@@ -1,0 +1,3107 @@
+{
+  "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+  "metode_penilaian": "Otomatis",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa jumlah seluruh data? Data: apel 7, jeruk 17, mangga 47.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          7,
+          17,
+          47
+        ],
+        "tugas": 2,
+        "_deskripsi": "Diagram batang tiga kategori: apel 7, jeruk 17, mangga 47."
+      },
+      "pilihan": {
+        "a": 71,
+        "b": 72,
+        "c": 70
+      },
+      "jawaban": "a",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 71.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 7, jeruk 17, mangga 47.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 7, jeruk 17, mangga 47. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "959eb71889e35478407fb63f14bdc228f7275c293969f6fa132e27afeddcad28",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-01",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              7,
+              17,
+              47
+            ],
+            "tugas": 2,
+            "_deskripsi": "Diagram batang tiga kategori: apel 7, jeruk 17, mangga 47."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 7, jeruk 17, mangga 47.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6607cbf6d0448b48f89a19fe7d6406b4f1803c3cd1957b75164a5fe131f4c93e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa selisih jumlah terbesar dan terkecil? Data: apel 12, jeruk 32, mangga 45.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          12,
+          32,
+          45
+        ],
+        "tugas": 3,
+        "_deskripsi": "Diagram batang tiga kategori: apel 12, jeruk 32, mangga 45."
+      },
+      "pilihan": {
+        "a": 32,
+        "b": 33,
+        "c": 34
+      },
+      "jawaban": "b",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 33.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 12, jeruk 32, mangga 45.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 12, jeruk 32, mangga 45. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "61fc38c843fae408bbdd8887835797ffac5ad3fd3c34d5b7074ab3d87e4137fb",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-02",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              12,
+              32,
+              45
+            ],
+            "tugas": 3,
+            "_deskripsi": "Diagram batang tiga kategori: apel 12, jeruk 32, mangga 45."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 12, jeruk 32, mangga 45.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a6aeed08cdaad67bf2ccc9cc5a15d0aad98d56b2c28eab8358e807ff1acee0f4"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa selisih jumlah terbesar dan terkecil? Data: apel 8, jeruk 20, mangga 17.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          8,
+          20,
+          17
+        ],
+        "tugas": 3,
+        "_deskripsi": "Diagram batang tiga kategori: apel 8, jeruk 20, mangga 17."
+      },
+      "pilihan": {
+        "a": 13,
+        "b": 11,
+        "c": 12
+      },
+      "jawaban": "c",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 12.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 8, jeruk 20, mangga 17.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 8, jeruk 20, mangga 17. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d5bf2aca8d89fc3c577fabfbb981fd81f77e90912984beca1d33570d21b11b3b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-03",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              8,
+              20,
+              17
+            ],
+            "tugas": 3,
+            "_deskripsi": "Diagram batang tiga kategori: apel 8, jeruk 20, mangga 17."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 8, jeruk 20, mangga 17.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "58973e299ebd907f3b2260fae132754574e7ad16c1bdf54e74f63331bae65899"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terkecil? Data: apel 10, jeruk 26, mangga 31.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          10,
+          26,
+          31
+        ],
+        "tugas": 1,
+        "_deskripsi": "Diagram batang tiga kategori: apel 10, jeruk 26, mangga 31."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "a",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah apel.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 10, jeruk 26, mangga 31.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 10, jeruk 26, mangga 31. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "51a7f562e8483577c6488a4c22f8dec7ff326febbfc43184b56bbd8e01a44435",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-04",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              10,
+              26,
+              31
+            ],
+            "tugas": 1,
+            "_deskripsi": "Diagram batang tiga kategori: apel 10, jeruk 26, mangga 31."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 10, jeruk 26, mangga 31.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "16bbbaec3a7ec44e73f83b7311b7080678cc56596a17575eba6b49a73a0bce31"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa jumlah seluruh data? Data: apel 11, jeruk 29, mangga 38.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          11,
+          29,
+          38
+        ],
+        "tugas": 2,
+        "_deskripsi": "Diagram batang tiga kategori: apel 11, jeruk 29, mangga 38."
+      },
+      "pilihan": {
+        "a": 79,
+        "b": 77,
+        "c": 78
+      },
+      "jawaban": "c",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 78.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 11, jeruk 29, mangga 38.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 11, jeruk 29, mangga 38. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3b32205d0ae9d715ab8e397b606b8f246432869401ad9d39db1475e4532470f8",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-05",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              11,
+              29,
+              38
+            ],
+            "tugas": 2,
+            "_deskripsi": "Diagram batang tiga kategori: apel 11, jeruk 29, mangga 38."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 11, jeruk 29, mangga 38.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4152026c88c88d576caea97f1303a71e4cb9686fe9c7000b7a2b74329c1ab4ba"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terbesar? Data: apel 9, jeruk 23, mangga 24.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          9,
+          23,
+          24
+        ],
+        "tugas": 0,
+        "_deskripsi": "Diagram batang tiga kategori: apel 9, jeruk 23, mangga 24."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah mangga.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 9, jeruk 23, mangga 24.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 9, jeruk 23, mangga 24. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "879ed8f035ee7498e0d920f38655fe42930dcc93bd961cfd82c3b167980d0761",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-06",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              9,
+              23,
+              24
+            ],
+            "tugas": 0,
+            "_deskripsi": "Diagram batang tiga kategori: apel 9, jeruk 23, mangga 24."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 9, jeruk 23, mangga 24.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "53e4a52a9493aa5895a432525a4c48969af5eb4b477898e62ea338db138df858"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terbesar? Data: apel 13, jeruk 35, mangga 15.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          13,
+          35,
+          15
+        ],
+        "tugas": 0,
+        "_deskripsi": "Diagram batang tiga kategori: apel 13, jeruk 35, mangga 15."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "apel",
+        "c": "mangga"
+      },
+      "jawaban": "a",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah jeruk.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 13, jeruk 35, mangga 15.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 13, jeruk 35, mangga 15. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fcd7a0d46713b89c9a48bfcaf99cf741e8ba1d4dec7317ba713ec89b0d412c98",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-07",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              13,
+              35,
+              15
+            ],
+            "tugas": 0,
+            "_deskripsi": "Diagram batang tiga kategori: apel 13, jeruk 35, mangga 15."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 13, jeruk 35, mangga 15.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2d3ef510ab70f57fc8a8c18d238e80bee8cbf21702f2d4867d6a74aabff98e0c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa selisih jumlah terbesar dan terkecil? Data: apel 16, jeruk 15, mangga 36.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          16,
+          15,
+          36
+        ],
+        "tugas": 3,
+        "_deskripsi": "Diagram batang tiga kategori: apel 16, jeruk 15, mangga 36."
+      },
+      "pilihan": {
+        "a": 21,
+        "b": 22,
+        "c": 20
+      },
+      "jawaban": "a",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 21.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 16, jeruk 15, mangga 36.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 16, jeruk 15, mangga 36. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6829bea2242803d014948627a94eb36cf192212844b6dd7cf1488d16cd32c4b7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-08",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              16,
+              15,
+              36
+            ],
+            "tugas": 3,
+            "_deskripsi": "Diagram batang tiga kategori: apel 16, jeruk 15, mangga 36."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 16, jeruk 15, mangga 36.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a89bef1736c16d7257ca42e50c01a3a4b69459144404e29fdf9dcbea8d839bbe"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terkecil? Data: apel 14, jeruk 9, mangga 22.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          14,
+          9,
+          22
+        ],
+        "tugas": 1,
+        "_deskripsi": "Diagram batang tiga kategori: apel 14, jeruk 9, mangga 22."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "mangga",
+        "c": "jeruk"
+      },
+      "jawaban": "c",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah jeruk.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 14, jeruk 9, mangga 22.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 14, jeruk 9, mangga 22. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "de35fa525112af60d9ff1dd7c8bd17a9575660a3ccf4121c6907b7e317c34121",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-09",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              14,
+              9,
+              22
+            ],
+            "tugas": 1,
+            "_deskripsi": "Diagram batang tiga kategori: apel 14, jeruk 9, mangga 22."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 14, jeruk 9, mangga 22.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e4364c2c3c6814caac0bdc1d16d453dcfcade4b58d733d27864e05e8a46a30e8"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa jumlah seluruh data? Data: apel 15, jeruk 12, mangga 29.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          15,
+          12,
+          29
+        ],
+        "tugas": 2,
+        "_deskripsi": "Diagram batang tiga kategori: apel 15, jeruk 12, mangga 29."
+      },
+      "pilihan": {
+        "a": 55,
+        "b": 56,
+        "c": 57
+      },
+      "jawaban": "b",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 56.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 15, jeruk 12, mangga 29.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 15, jeruk 12, mangga 29. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "523eceb9b852dc13b8b3e4d8e521b3a7a566475bebdc2730e7a196cb6f160008",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-DIA-10",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              15,
+              12,
+              29
+            ],
+            "tugas": 2,
+            "_deskripsi": "Diagram batang tiga kategori: apel 15, jeruk 12, mangga 29."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 15, jeruk 12, mangga 29.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ba6a764a85feec2a19d26a41de9b486aa7e6dfb58d6eadcbe58ebcc8b630fdb2"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa selisih jumlah terbesar dan terkecil? Data: apel 20, jeruk 27, mangga 27.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          20,
+          27,
+          27
+        ],
+        "tugas": 3,
+        "_deskripsi": "Diagram batang tiga kategori: apel 20, jeruk 27, mangga 27."
+      },
+      "pilihan": {
+        "a": 8,
+        "b": 6,
+        "c": 7
+      },
+      "jawaban": "c",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 7.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 20, jeruk 27, mangga 27.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 20, jeruk 27, mangga 27. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ffa128b4e938754168a458d3533e7766825c48d79f287179c2056205f6ac058d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-01",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              20,
+              27,
+              27
+            ],
+            "tugas": 3,
+            "_deskripsi": "Diagram batang tiga kategori: apel 20, jeruk 27, mangga 27."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 20, jeruk 27, mangga 27.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "065a29c992fa4047212d3438881991c0253e026ecf468a938a2b22c39ecf8254"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terkecil? Data: apel 7, jeruk 16, mangga 32.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          7,
+          16,
+          32
+        ],
+        "tugas": 1,
+        "_deskripsi": "Diagram batang tiga kategori: apel 7, jeruk 16, mangga 32."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "c",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah apel.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 7, jeruk 16, mangga 32.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 7, jeruk 16, mangga 32. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e75feb037d37333763bdb842c9252e7b2a4e469352c3427cd820226cada4c733",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-02",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              7,
+              16,
+              32
+            ],
+            "tugas": 1,
+            "_deskripsi": "Diagram batang tiga kategori: apel 7, jeruk 16, mangga 32."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 7, jeruk 16, mangga 32.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "238a8ebfa18118a0d6b78cfa61e90e9695d91fa702dbbd5d1f0f4dbb93ff7dbd"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terbesar? Data: apel 2, jeruk 30, mangga 34.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          2,
+          30,
+          34
+        ],
+        "tugas": 0,
+        "_deskripsi": "Diagram batang tiga kategori: apel 2, jeruk 30, mangga 34."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah mangga.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 2, jeruk 30, mangga 34.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 2, jeruk 30, mangga 34. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c30fd5913d89870f0ee9f6ddae9ec468b067b7d827cbc9a2448cbf7d67707814",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-03",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              2,
+              30,
+              34
+            ],
+            "tugas": 0,
+            "_deskripsi": "Diagram batang tiga kategori: apel 2, jeruk 30, mangga 34."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 2, jeruk 30, mangga 34.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0ee8d2dfa077f825e8bd99f7975d839ec9d351ad06b066c96b05161f5ccf0120"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa jumlah seluruh data? Data: apel 4, jeruk 7, mangga 48.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          4,
+          7,
+          48
+        ],
+        "tugas": 2,
+        "_deskripsi": "Diagram batang tiga kategori: apel 4, jeruk 7, mangga 48."
+      },
+      "pilihan": {
+        "a": 60,
+        "b": 58,
+        "c": 59
+      },
+      "jawaban": "c",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 59.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 4, jeruk 7, mangga 48.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 4, jeruk 7, mangga 48. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "48fa01fa90100466e757cfcb40eff1c6acfd90ef058c5673199110dc17b5e57b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-04",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              4,
+              7,
+              48
+            ],
+            "tugas": 2,
+            "_deskripsi": "Diagram batang tiga kategori: apel 4, jeruk 7, mangga 48."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 4, jeruk 7, mangga 48.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4f80aed67f86bd38f3b8499916ac6e934a75d8e6aa0f634f1ac26d02a62ff58d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa selisih jumlah terbesar dan terkecil? Data: apel 5, jeruk 10, mangga 18.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          5,
+          10,
+          18
+        ],
+        "tugas": 3,
+        "_deskripsi": "Diagram batang tiga kategori: apel 5, jeruk 10, mangga 18."
+      },
+      "pilihan": {
+        "a": 12,
+        "b": 13,
+        "c": 14
+      },
+      "jawaban": "b",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 13.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 5, jeruk 10, mangga 18.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 5, jeruk 10, mangga 18. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8284137c376ca146f84aaa8a08d350fe0b97da321e2457083c2f0f1a31017c1a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-05",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              5,
+              10,
+              18
+            ],
+            "tugas": 3,
+            "_deskripsi": "Diagram batang tiga kategori: apel 5, jeruk 10, mangga 18."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 5, jeruk 10, mangga 18.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b08c8e5ea784794af5cd26530003f38964665ced6fd740304f99701ba6060360"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terbesar? Data: apel 6, jeruk 13, mangga 25.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          6,
+          13,
+          25
+        ],
+        "tugas": 0,
+        "_deskripsi": "Diagram batang tiga kategori: apel 6, jeruk 13, mangga 25."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "a",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah mangga.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 6, jeruk 13, mangga 25.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 6, jeruk 13, mangga 25. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cdadca15253a55a44aeb5ad9ba03c0a583f8ad5bd4bf2f0a69920b2172b5a0a4",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-06",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              6,
+              13,
+              25
+            ],
+            "tugas": 0,
+            "_deskripsi": "Diagram batang tiga kategori: apel 6, jeruk 13, mangga 25."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 6, jeruk 13, mangga 25.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "59a4656211cb761fefddc10ad627dd271d8522ead96fe2571cc2b37168cfda0b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terbesar? Data: apel 17, jeruk 18, mangga 43.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          17,
+          18,
+          43
+        ],
+        "tugas": 0,
+        "_deskripsi": "Diagram batang tiga kategori: apel 17, jeruk 18, mangga 43."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "c",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah mangga.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 17, jeruk 18, mangga 43.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 17, jeruk 18, mangga 43. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "faf41ad8aea9d94d1eba0761d298eef2dddf51d0975547399204eacc7f484cd1",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-07",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              17,
+              18,
+              43
+            ],
+            "tugas": 0,
+            "_deskripsi": "Diagram batang tiga kategori: apel 17, jeruk 18, mangga 43."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 17, jeruk 18, mangga 43.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b118318a66863e32a5165f5082c947af66384a3ace63ba8d142524ad6e0127fa"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa jumlah seluruh data? Data: apel 19, jeruk 24, mangga 20.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          19,
+          24,
+          20
+        ],
+        "tugas": 2,
+        "_deskripsi": "Diagram batang tiga kategori: apel 19, jeruk 24, mangga 20."
+      },
+      "pilihan": {
+        "a": 63,
+        "b": 64,
+        "c": 62
+      },
+      "jawaban": "a",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 63.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 19, jeruk 24, mangga 20.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 19, jeruk 24, mangga 20. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3931079e4a05e26b0a2e39bcc0e81d71760e6d8421ecb9f262c9d7aa17d6915b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-08",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              19,
+              24,
+              20
+            ],
+            "tugas": 2,
+            "_deskripsi": "Diagram batang tiga kategori: apel 19, jeruk 24, mangga 20."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 19, jeruk 24, mangga 20.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b6520fa4059decf3e3d9195aedcf4f24b1e8a2bc0f2bcbb908cd82a5fb7ded8b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terkecil? Data: apel 18, jeruk 21, mangga 13.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          18,
+          21,
+          13
+        ],
+        "tugas": 1,
+        "_deskripsi": "Diagram batang tiga kategori: apel 18, jeruk 21, mangga 13."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah mangga.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 18, jeruk 21, mangga 13.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 18, jeruk 21, mangga 13. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cc43cf5d812e3f202634e6a7deea6f5c9f526a1e0521da50d70fdb07c4ad4441",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-09",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              18,
+              21,
+              13
+            ],
+            "tugas": 1,
+            "_deskripsi": "Diagram batang tiga kategori: apel 18, jeruk 21, mangga 13."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 18, jeruk 21, mangga 13.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7188e001332c984420e61a488474351eaebe9f16c7add42f2902fd6fa9274a1f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terkecil? Data: apel 3, jeruk 33, mangga 41.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          3,
+          33,
+          41
+        ],
+        "tugas": 1,
+        "_deskripsi": "Diagram batang tiga kategori: apel 3, jeruk 33, mangga 41."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "a",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah apel.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 3, jeruk 33, mangga 41.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 3, jeruk 33, mangga 41. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "276571019e56725e8684cf4307ead0f782081edf5ca912a8584ee0ef76d91165",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PGT-10",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              3,
+              33,
+              41
+            ],
+            "tugas": 1,
+            "_deskripsi": "Diagram batang tiga kategori: apel 3, jeruk 33, mangga 41."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 3, jeruk 33, mangga 41.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "995f4e9586a19238edac4bdabaff5f1cd4650604f05fdeadd70b0d8997763797"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terkecil? Data: apel 15, jeruk 11, mangga 14.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          15,
+          11,
+          14
+        ],
+        "tugas": 1,
+        "_deskripsi": "Diagram batang tiga kategori: apel 15, jeruk 11, mangga 14."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "apel",
+        "c": "mangga"
+      },
+      "jawaban": "a",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah jeruk.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 15, jeruk 11, mangga 14.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 15, jeruk 11, mangga 14. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3a89437bdb6927a592618f61ee14d414e486d67491a10f5e8f816e9004499e7b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-01",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              15,
+              11,
+              14
+            ],
+            "tugas": 1,
+            "_deskripsi": "Diagram batang tiga kategori: apel 15, jeruk 11, mangga 14."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 15, jeruk 11, mangga 14.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d57cbb0f8c57bf579bb2365edf4a6378865ad1418524cd83112625a7877d60ff"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terkecil? Data: apel 11, jeruk 28, mangga 23.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          11,
+          28,
+          23
+        ],
+        "tugas": 1,
+        "_deskripsi": "Diagram batang tiga kategori: apel 11, jeruk 28, mangga 23."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "b",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah apel.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 11, jeruk 28, mangga 23.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 11, jeruk 28, mangga 23. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1a805e0b45c4f1acf13128afee18508ba718fef1187341d3b2a8ad26aca24baf",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-02",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              11,
+              28,
+              23
+            ],
+            "tugas": 1,
+            "_deskripsi": "Diagram batang tiga kategori: apel 11, jeruk 28, mangga 23."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 11, jeruk 28, mangga 23.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b5f8f1ba3ad013a1862ae4e14679a03e18e47e05cb3e3abc15512c31fd2848e7"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terbesar? Data: apel 10, jeruk 25, mangga 16.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          10,
+          25,
+          16
+        ],
+        "tugas": 0,
+        "_deskripsi": "Diagram batang tiga kategori: apel 10, jeruk 25, mangga 16."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "mangga",
+        "c": "jeruk"
+      },
+      "jawaban": "c",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah jeruk.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 10, jeruk 25, mangga 16.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 10, jeruk 25, mangga 16. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3c474e9e575fe3913ab6403ecd0ea4ec82ab89e2430769f433779703fad37528",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-03",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              10,
+              25,
+              16
+            ],
+            "tugas": 0,
+            "_deskripsi": "Diagram batang tiga kategori: apel 10, jeruk 25, mangga 16."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 10, jeruk 25, mangga 16.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b5060685307946ed42b39a9792e8b78a57a3ad560dce8a71f866f575424d64c2"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa jumlah seluruh data? Data: apel 8, jeruk 19, mangga 39.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          8,
+          19,
+          39
+        ],
+        "tugas": 2,
+        "_deskripsi": "Diagram batang tiga kategori: apel 8, jeruk 19, mangga 39."
+      },
+      "pilihan": {
+        "a": 65,
+        "b": 66,
+        "c": 67
+      },
+      "jawaban": "b",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 66.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 8, jeruk 19, mangga 39.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 8, jeruk 19, mangga 39. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0b8d38686242b9dccb0c4d8a840dd956c9af0a2db5ff4e7c7fd2305b2f79bf1a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-04",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              8,
+              19,
+              39
+            ],
+            "tugas": 2,
+            "_deskripsi": "Diagram batang tiga kategori: apel 8, jeruk 19, mangga 39."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 8, jeruk 19, mangga 39.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ff8277f458d23feda2b0259ef430e8a5765b5bfc54fd2c830590764ca784751d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa selisih jumlah terbesar dan terkecil? Data: apel 9, jeruk 22, mangga 46.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          9,
+          22,
+          46
+        ],
+        "tugas": 3,
+        "_deskripsi": "Diagram batang tiga kategori: apel 9, jeruk 22, mangga 46."
+      },
+      "pilihan": {
+        "a": 37,
+        "b": 38,
+        "c": 36
+      },
+      "jawaban": "a",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 37.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 9, jeruk 22, mangga 46.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 9, jeruk 22, mangga 46. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6b7cc42d984be8f9c085537a517c4214d57fe6432877a2f43b04ef05d2c0a838",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-05",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              9,
+              22,
+              46
+            ],
+            "tugas": 3,
+            "_deskripsi": "Diagram batang tiga kategori: apel 9, jeruk 22, mangga 46."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 9, jeruk 22, mangga 46.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "db8836e28f7e790456debc25b56f2e9c413315e6172c11f2e1685e69ca9c06d9"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa selisih jumlah terbesar dan terkecil? Data: apel 13, jeruk 34, mangga 37.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          13,
+          34,
+          37
+        ],
+        "tugas": 3,
+        "_deskripsi": "Diagram batang tiga kategori: apel 13, jeruk 34, mangga 37."
+      },
+      "pilihan": {
+        "a": 25,
+        "b": 23,
+        "c": 24
+      },
+      "jawaban": "c",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 24.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 13, jeruk 34, mangga 37.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 13, jeruk 34, mangga 37. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "93257ef872d4704320ce1f7173784fe357b2e6cfa3595eb3b504d4ad971207ff",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-06",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              13,
+              34,
+              37
+            ],
+            "tugas": 3,
+            "_deskripsi": "Diagram batang tiga kategori: apel 13, jeruk 34, mangga 37."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 13, jeruk 34, mangga 37.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a7fcf954fd816acec24ef6330c8d94ca518495d013a828954d28f0e2a4ca8fdd"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa jumlah seluruh data? Data: apel 12, jeruk 31, mangga 30.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          12,
+          31,
+          30
+        ],
+        "tugas": 2,
+        "_deskripsi": "Diagram batang tiga kategori: apel 12, jeruk 31, mangga 30."
+      },
+      "pilihan": {
+        "a": 73,
+        "b": 74,
+        "c": 72
+      },
+      "jawaban": "a",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 73.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 12, jeruk 31, mangga 30.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 12, jeruk 31, mangga 30. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b3a4744e2cd9db878fb0fce8d1cf07b3a942c64ddde23e8105bcfa303d544841",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-07",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              12,
+              31,
+              30
+            ],
+            "tugas": 2,
+            "_deskripsi": "Diagram batang tiga kategori: apel 12, jeruk 31, mangga 30."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 12, jeruk 31, mangga 30.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3a04f91a44f8604accd6e61cd3fd7fa803c5237984031e27d694da37255d43b3"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa selisih jumlah terbesar dan terkecil? Data: apel 17, jeruk 17, mangga 28.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          17,
+          17,
+          28
+        ],
+        "tugas": 3,
+        "_deskripsi": "Diagram batang tiga kategori: apel 17, jeruk 17, mangga 28."
+      },
+      "pilihan": {
+        "a": 10,
+        "b": 11,
+        "c": 12
+      },
+      "jawaban": "b",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 11.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 17, jeruk 17, mangga 28.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 17, jeruk 17, mangga 28. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "156a2c55897827b703528381ef66ee1b6165b1bc8da04127618439f0e0dbac57",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-08",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              17,
+              17,
+              28
+            ],
+            "tugas": 3,
+            "_deskripsi": "Diagram batang tiga kategori: apel 17, jeruk 17, mangga 28."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 17, jeruk 17, mangga 28.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8cd66a79dd14cfcc66d1abbb9fce7740bf8093fd6d254fd034d621e61cb9f5ae"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terbesar? Data: apel 14, jeruk 8, mangga 44.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          14,
+          8,
+          44
+        ],
+        "tugas": 0,
+        "_deskripsi": "Diagram batang tiga kategori: apel 14, jeruk 8, mangga 44."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah mangga.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 14, jeruk 8, mangga 44.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 14, jeruk 8, mangga 44. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "21e89f6f57361f25c63e4d5bbf2c44b4734bf167a0553d712bd5bc2869f59dfc",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-09",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              14,
+              8,
+              44
+            ],
+            "tugas": 0,
+            "_deskripsi": "Diagram batang tiga kategori: apel 14, jeruk 8, mangga 44."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 14, jeruk 8, mangga 44.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0d8bc7c358e610c8e4b657c7591586519eea177198e7a2a62fdd6597297d3438"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa jumlah seluruh data? Data: apel 16, jeruk 14, mangga 21.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          16,
+          14,
+          21
+        ],
+        "tugas": 2,
+        "_deskripsi": "Diagram batang tiga kategori: apel 16, jeruk 14, mangga 21."
+      },
+      "pilihan": {
+        "a": 52,
+        "b": 50,
+        "c": 51
+      },
+      "jawaban": "c",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 51.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 16, jeruk 14, mangga 21.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 16, jeruk 14, mangga 21. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "399b33d75434b462aa95d62b1629bd557307de5e6c8aca250776d61e7e1c0c28",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-PYN-10",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              16,
+              14,
+              21
+            ],
+            "tugas": 2,
+            "_deskripsi": "Diagram batang tiga kategori: apel 16, jeruk 14, mangga 21."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 16, jeruk 14, mangga 21.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "348ed966839b29103ca49fb2656a51a32d6c3d8c27f944aa1749f2b60106cc36"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa selisih jumlah terbesar dan terkecil? Data: apel 2, jeruk 29, mangga 19.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          2,
+          29,
+          19
+        ],
+        "tugas": 3,
+        "_deskripsi": "Diagram batang tiga kategori: apel 2, jeruk 29, mangga 19."
+      },
+      "pilihan": {
+        "a": 27,
+        "b": 28,
+        "c": 26
+      },
+      "jawaban": "a",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 27.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 2, jeruk 29, mangga 19.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 2, jeruk 29, mangga 19. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "367a920606f24fa347a4b47e3063b91dc90461f1c6e040363cfd23fe6590c71a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-01",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              2,
+              29,
+              19
+            ],
+            "tugas": 3,
+            "_deskripsi": "Diagram batang tiga kategori: apel 2, jeruk 29, mangga 19."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 2, jeruk 29, mangga 19.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0f9b7b20abbf905081907b99090d9586cafba9147630b3d8fd8f7019ffba91a5"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terbesar? Data: apel 7, jeruk 15, mangga 17.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          7,
+          15,
+          17
+        ],
+        "tugas": 0,
+        "_deskripsi": "Diagram batang tiga kategori: apel 7, jeruk 15, mangga 17."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah mangga.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 7, jeruk 15, mangga 17.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 7, jeruk 15, mangga 17. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "825d69dc1c1098885d8483e8dfe930ca3391c8ca257ea3ea8c718a33f2f5127e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-02",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              7,
+              15,
+              17
+            ],
+            "tugas": 0,
+            "_deskripsi": "Diagram batang tiga kategori: apel 7, jeruk 15, mangga 17."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 7, jeruk 15, mangga 17.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c534d6f9dc2018851fb76c4682cd69796b21044b122b7d8aa5fb9eea8539c9f0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa selisih jumlah terbesar dan terkecil? Data: apel 6, jeruk 12, mangga 47.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          6,
+          12,
+          47
+        ],
+        "tugas": 3,
+        "_deskripsi": "Diagram batang tiga kategori: apel 6, jeruk 12, mangga 47."
+      },
+      "pilihan": {
+        "a": 42,
+        "b": 40,
+        "c": 41
+      },
+      "jawaban": "c",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 41.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 6, jeruk 12, mangga 47.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 6, jeruk 12, mangga 47. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "883f1eeb38eacf8b43885731c702eb61b6e1214810351fc85d05cf21e609722b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-03",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              6,
+              12,
+              47
+            ],
+            "tugas": 3,
+            "_deskripsi": "Diagram batang tiga kategori: apel 6, jeruk 12, mangga 47."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 6, jeruk 12, mangga 47.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f060f685116f2655e8c6e56868500be4f92f93198cdd13ed0a6488c507a5ebf1"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa jumlah seluruh data? Data: apel 20, jeruk 26, mangga 12.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          20,
+          26,
+          12
+        ],
+        "tugas": 2,
+        "_deskripsi": "Diagram batang tiga kategori: apel 20, jeruk 26, mangga 12."
+      },
+      "pilihan": {
+        "a": 57,
+        "b": 58,
+        "c": 59
+      },
+      "jawaban": "b",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 58.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 20, jeruk 26, mangga 12.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 20, jeruk 26, mangga 12. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3ef962152c79cdf95f56cb5b6f5347a2a5addc4b7ab45a17c862efcd2470ef0d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-04",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              20,
+              26,
+              12
+            ],
+            "tugas": 2,
+            "_deskripsi": "Diagram batang tiga kategori: apel 20, jeruk 26, mangga 12."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 20, jeruk 26, mangga 12.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f2a634ee70a1acbf8a57c58dfd54bfb0aca1692a8676f9be37eac0f97d96d44c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Berapa jumlah seluruh data? Data: apel 5, jeruk 9, mangga 40.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          5,
+          9,
+          40
+        ],
+        "tugas": 2,
+        "_deskripsi": "Diagram batang tiga kategori: apel 5, jeruk 9, mangga 40."
+      },
+      "pilihan": {
+        "a": 54,
+        "b": 55,
+        "c": 53
+      },
+      "jawaban": "a",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah 54.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 5, jeruk 9, mangga 40.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 5, jeruk 9, mangga 40. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "705d1cdc6634a3fc1b76f949fdc809b05ef946154ca50cf19c90b67c3507e946",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-05",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              5,
+              9,
+              40
+            ],
+            "tugas": 2,
+            "_deskripsi": "Diagram batang tiga kategori: apel 5, jeruk 9, mangga 40."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 5, jeruk 9, mangga 40.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "95100874500204288059f796b36e20b3a2594469cf056e5b188c9abd668cab51"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terkecil? Data: apel 8, jeruk 18, mangga 24.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          8,
+          18,
+          24
+        ],
+        "tugas": 1,
+        "_deskripsi": "Diagram batang tiga kategori: apel 8, jeruk 18, mangga 24."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "a",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah apel.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 8, jeruk 18, mangga 24.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 8, jeruk 18, mangga 24. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "100235dd1f11d02b6b081f562dd3ff10f3de25f7c4f2c5422edf723f884e97c8",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-06",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              8,
+              18,
+              24
+            ],
+            "tugas": 1,
+            "_deskripsi": "Diagram batang tiga kategori: apel 8, jeruk 18, mangga 24."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 8, jeruk 18, mangga 24.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5cb53c0a6913b72271d1aae31f64de1fd681ac733177e1687ecdecde70d8dc37"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terbesar? Data: apel 18, jeruk 20, mangga 35.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          18,
+          20,
+          35
+        ],
+        "tugas": 0,
+        "_deskripsi": "Diagram batang tiga kategori: apel 18, jeruk 20, mangga 35."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "a",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah mangga.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 18, jeruk 20, mangga 35.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 18, jeruk 20, mangga 35. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "65710f73080323c334870476d064f558885faf7b33e09479e9db2a6abcd06f98",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-07",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              18,
+              20,
+              35
+            ],
+            "tugas": 0,
+            "_deskripsi": "Diagram batang tiga kategori: apel 18, jeruk 20, mangga 35."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 18, jeruk 20, mangga 35.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3d92817e69747a12ced6db54118b21ddf31272cd85265df57c23cc0af4300271"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terkecil? Data: apel 19, jeruk 23, mangga 42.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          19,
+          23,
+          42
+        ],
+        "tugas": 1,
+        "_deskripsi": "Diagram batang tiga kategori: apel 19, jeruk 23, mangga 42."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "c",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah apel.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 19, jeruk 23, mangga 42.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 19, jeruk 23, mangga 42. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "59878d180d44566d2a183888c3953e0a924240fffec7daac7beb0a8c59626d31",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-08",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              19,
+              23,
+              42
+            ],
+            "tugas": 1,
+            "_deskripsi": "Diagram batang tiga kategori: apel 19, jeruk 23, mangga 42."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 19, jeruk 23, mangga 42.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "08205465e082b225ea7aff65911fa1d8e7d824b4af268816d04331af282fd448"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terkecil? Data: apel 4, jeruk 35, mangga 33.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          4,
+          35,
+          33
+        ],
+        "tugas": 1,
+        "_deskripsi": "Diagram batang tiga kategori: apel 4, jeruk 35, mangga 33."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "b",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah apel.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 4, jeruk 35, mangga 33.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 4, jeruk 35, mangga 33. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9b5db3d08414423461e07210476c7adac48d838ef8a284d296feaf141c8e914b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-09",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              4,
+              35,
+              33
+            ],
+            "tugas": 1,
+            "_deskripsi": "Diagram batang tiga kategori: apel 4, jeruk 35, mangga 33."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 4, jeruk 35, mangga 33.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7c7ea4bd28492b0f1e6866e06f028634de674fc0bb10eca8ad3ae3e91cbc78df"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "soal_type": "b_data_analyze",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_id": "TP-MTK-B-K4-D.1",
+      "km_id": "KM-MTK-B-K4-D.1-02",
+      "cp_id": "CP-MTK-B-1.5",
+      "kelas": 4,
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "km_rumusan": "Murid mampu membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid membaca data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan dengan tepat.",
+      "pertanyaan": "Kategori mana memiliki jumlah terbesar? Data: apel 3, jeruk 32, mangga 26.",
+      "visual_data": {
+        "kategori": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          3,
+          32,
+          26
+        ],
+        "tugas": 0,
+        "_deskripsi": "Diagram batang tiga kategori: apel 3, jeruk 32, mangga 26."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "mangga",
+        "c": "jeruk"
+      },
+      "jawaban": "c",
+      "penjelasan": "Data pada stimulus menunjukkan jawaban yang diminta adalah jeruk.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Diagram batang tiga kategori: apel 3, jeruk 32, mangga 26.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Diagram batang tiga kategori: apel 3, jeruk 32, mangga 26. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "91dc7189fa7afe83de42f6d8cc3d09382736637d695e63c57188fd1b3751a64e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K4-D.1-KM02-I01-CU-10",
+        "indikator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+        "template": "b_data_analyze",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "kategori": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              3,
+              32,
+              26
+            ],
+            "tugas": 0,
+            "_deskripsi": "Diagram batang tiga kategori: apel 3, jeruk 32, mangga 26."
+          }
+        },
+        "deskripsi_gambar": "Diagram batang tiga kategori: apel 3, jeruk 32, mangga 26.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "464b9a8f45264eb755e850ca225c192dc0f8c3be481b87fe48044315cca797c0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    }
+  ]
+}

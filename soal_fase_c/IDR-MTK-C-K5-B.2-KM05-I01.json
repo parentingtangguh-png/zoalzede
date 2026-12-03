@@ -1,0 +1,2467 @@
+{
+  "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+  "metode_penilaian": "Otomatis",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ribuan dalam bilangan 817.826?",
+      "visual_data": {
+        "bilangan": 817826,
+        "posisi": "ribuan",
+        "digit": 7,
+        "_deskripsi": "Kartu bilangan 817.826 dengan posisi ribuan diberi penanda."
+      },
+      "pilihan": {
+        "a": 6000,
+        "b": 7000,
+        "c": 8000
+      },
+      "jawaban": "b",
+      "penjelasan": "Digit 7 pada posisi ribuan bernilai 7 × 1000 = 7000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 817.826 dengan posisi ribuan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 817.826 dengan posisi ribuan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2e9a5a6ff13a5e550bf5ef9c9c452da670af2f08603bb8e26a7105f1e61b23f1",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-01",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 817826,
+            "posisi": "ribuan",
+            "digit": 7,
+            "_deskripsi": "Kartu bilangan 817.826 dengan posisi ribuan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 817.826 dengan posisi ribuan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9e45447b2b8519322dc3bb2c2301791333d7755114c1e35cdae0099628a4b84b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi puluhan ribu dalam bilangan 809.907?",
+      "visual_data": {
+        "bilangan": 809907,
+        "posisi": "puluhan ribu",
+        "digit": 0,
+        "_deskripsi": "Kartu bilangan 809.907 dengan posisi puluhan ribu diberi penanda."
+      },
+      "pilihan": {
+        "a": 10000,
+        "b": 1,
+        "c": 0
+      },
+      "jawaban": "c",
+      "penjelasan": "Digit 0 pada posisi puluhan ribu bernilai 0 × 10000 = 0.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 809.907 dengan posisi puluhan ribu diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 809.907 dengan posisi puluhan ribu diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "febf514770e29aaa2a0b7c04957c6b014ab26eab6fafde245c6ebfc296535645",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-02",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 809907,
+            "posisi": "puluhan ribu",
+            "digit": 0,
+            "_deskripsi": "Kartu bilangan 809.907 dengan posisi puluhan ribu diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 809.907 dengan posisi puluhan ribu diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5e44e60a1ca53496fec5c4e379a4e76d0e42d171dfa5ef8940c2db398b8c1930"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ribuan dalam bilangan 770.312?",
+      "visual_data": {
+        "bilangan": 770312,
+        "posisi": "ribuan",
+        "digit": 0,
+        "_deskripsi": "Kartu bilangan 770.312 dengan posisi ribuan diberi penanda."
+      },
+      "pilihan": {
+        "a": 1,
+        "b": 0,
+        "c": 1000
+      },
+      "jawaban": "b",
+      "penjelasan": "Digit 0 pada posisi ribuan bernilai 0 × 1000 = 0.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 770.312 dengan posisi ribuan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 770.312 dengan posisi ribuan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1bfff768ec9361b26a8eb0fc7d49cdb5f83ebf4bc26e9d9153771b88d234ce93",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-03",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 770312,
+            "posisi": "ribuan",
+            "digit": 0,
+            "_deskripsi": "Kartu bilangan 770.312 dengan posisi ribuan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 770.312 dengan posisi ribuan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2c31c4747b29115b0ac17123b008934eec8830d74b9108f65e497b25d527a4c9"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ratusan ribu dalam bilangan 801.988?",
+      "visual_data": {
+        "bilangan": 801988,
+        "posisi": "ratusan ribu",
+        "digit": 8,
+        "_deskripsi": "Kartu bilangan 801.988 dengan posisi ratusan ribu diberi penanda."
+      },
+      "pilihan": {
+        "a": 800000,
+        "b": 900000,
+        "c": 700000
+      },
+      "jawaban": "a",
+      "penjelasan": "Digit 8 pada posisi ratusan ribu bernilai 8 × 100000 = 800000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 801.988 dengan posisi ratusan ribu diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 801.988 dengan posisi ratusan ribu diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "58f8e88009211a6315f6796342ca2979946d2bf748db2c4e47e38be3ce1ab1dc",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-04",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 801988,
+            "posisi": "ratusan ribu",
+            "digit": 8,
+            "_deskripsi": "Kartu bilangan 801.988 dengan posisi ratusan ribu diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 801.988 dengan posisi ratusan ribu diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5f171ca0d764426edd7f493588373fd252ce467ebaa40b6cb2ffa8c2b322a7f8"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi puluhan dalam bilangan 833.664?",
+      "visual_data": {
+        "bilangan": 833664,
+        "posisi": "puluhan",
+        "digit": 6,
+        "_deskripsi": "Kartu bilangan 833.664 dengan posisi puluhan diberi penanda."
+      },
+      "pilihan": {
+        "a": 70,
+        "b": 50,
+        "c": 60
+      },
+      "jawaban": "c",
+      "penjelasan": "Digit 6 pada posisi puluhan bernilai 6 × 10 = 60.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 833.664 dengan posisi puluhan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 833.664 dengan posisi puluhan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0d3e11f835aac4eebaa67e18020346346c1a91d77d2e30f792414e056da9bbd7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-05",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 833664,
+            "posisi": "puluhan",
+            "digit": 6,
+            "_deskripsi": "Kartu bilangan 833.664 dengan posisi puluhan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 833.664 dengan posisi puluhan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fbc20092e80c63fe404ebc2fb2c87ec78fdcd266a9fa60b87057430dbecd7ad2"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ratusan dalam bilangan 778.231?",
+      "visual_data": {
+        "bilangan": 778231,
+        "posisi": "ratusan",
+        "digit": 2,
+        "_deskripsi": "Kartu bilangan 778.231 dengan posisi ratusan diberi penanda."
+      },
+      "pilihan": {
+        "a": 200,
+        "b": 300,
+        "c": 100
+      },
+      "jawaban": "a",
+      "penjelasan": "Digit 2 pada posisi ratusan bernilai 2 × 100 = 200.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 778.231 dengan posisi ratusan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 778.231 dengan posisi ratusan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bd602efd115dc2c37fab6e136f34c9e23e8c6b047b65f1e4fbf8b4b80582c92e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-06",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 778231,
+            "posisi": "ratusan",
+            "digit": 2,
+            "_deskripsi": "Kartu bilangan 778.231 dengan posisi ratusan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 778.231 dengan posisi ratusan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c35d689113bf799a8f6bda8345f43bfd0cf5b729dd0d84703c99d35529d74708"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ratusan dalam bilangan 825.745?",
+      "visual_data": {
+        "bilangan": 825745,
+        "posisi": "ratusan",
+        "digit": 7,
+        "_deskripsi": "Kartu bilangan 825.745 dengan posisi ratusan diberi penanda."
+      },
+      "pilihan": {
+        "a": 700,
+        "b": 800,
+        "c": 600
+      },
+      "jawaban": "a",
+      "penjelasan": "Digit 7 pada posisi ratusan bernilai 7 × 100 = 700.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 825.745 dengan posisi ratusan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 825.745 dengan posisi ratusan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c635a6f4a9415e5feeab685f85a8a720d8d35d73bf34db9798304ecc02e737ab",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-07",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 825745,
+            "posisi": "ratusan",
+            "digit": 7,
+            "_deskripsi": "Kartu bilangan 825.745 dengan posisi ratusan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 825.745 dengan posisi ratusan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5c148c48d673ca83f1b563ca5c72c59606226ea7a9160a5381dbdd6378f70c98"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi satuan dalam bilangan 841.583?",
+      "visual_data": {
+        "bilangan": 841583,
+        "posisi": "satuan",
+        "digit": 3,
+        "_deskripsi": "Kartu bilangan 841.583 dengan posisi satuan diberi penanda."
+      },
+      "pilihan": {
+        "a": 2,
+        "b": 3,
+        "c": 4
+      },
+      "jawaban": "b",
+      "penjelasan": "Digit 3 pada posisi satuan bernilai 3 × 1 = 3.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 841.583 dengan posisi satuan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 841.583 dengan posisi satuan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "59ea7238a1eb0b0690c5b66c9d8f703359df76e09469b85d6814454a858de04e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-08",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 841583,
+            "posisi": "satuan",
+            "digit": 3,
+            "_deskripsi": "Kartu bilangan 841.583 dengan posisi satuan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 841.583 dengan posisi satuan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0b88b11157f8b73bbd8ef5d6cb3797506252614a4654d6aa89b26bf256302944"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi satuan dalam bilangan 794.069?",
+      "visual_data": {
+        "bilangan": 794069,
+        "posisi": "satuan",
+        "digit": 9,
+        "_deskripsi": "Kartu bilangan 794.069 dengan posisi satuan diberi penanda."
+      },
+      "pilihan": {
+        "a": 8,
+        "b": 9,
+        "c": 10
+      },
+      "jawaban": "b",
+      "penjelasan": "Digit 9 pada posisi satuan bernilai 9 × 1 = 9.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 794.069 dengan posisi satuan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 794.069 dengan posisi satuan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f5388ea165536f9d5a4b8733a313caf182408b1a9503a38fb3200d849dad86c2",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-09",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 794069,
+            "posisi": "satuan",
+            "digit": 9,
+            "_deskripsi": "Kartu bilangan 794.069 dengan posisi satuan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 794.069 dengan posisi satuan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "462888d576afb71cb39a30c4a861ad4a5d418f73660e3c24756c70384c6ae4e9"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi puluhan dalam bilangan 786.150?",
+      "visual_data": {
+        "bilangan": 786150,
+        "posisi": "puluhan",
+        "digit": 5,
+        "_deskripsi": "Kartu bilangan 786.150 dengan posisi puluhan diberi penanda."
+      },
+      "pilihan": {
+        "a": 60,
+        "b": 40,
+        "c": 50
+      },
+      "jawaban": "c",
+      "penjelasan": "Digit 5 pada posisi puluhan bernilai 5 × 10 = 50.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 786.150 dengan posisi puluhan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 786.150 dengan posisi puluhan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "739b286514e2b4441f4865f1184a73783d729afc9b7a8d43e6150fe1c0923052",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-DIA-10",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 786150,
+            "posisi": "puluhan",
+            "digit": 5,
+            "_deskripsi": "Kartu bilangan 786.150 dengan posisi puluhan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 786.150 dengan posisi puluhan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "dfa5a286f209fedc7db7e76ed232b454ab07ea1fbbbc28d87cc0e06782de604d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ratusan dalam bilangan 873.259?",
+      "visual_data": {
+        "bilangan": 873259,
+        "posisi": "ratusan",
+        "digit": 2,
+        "_deskripsi": "Kartu bilangan 873.259 dengan posisi ratusan diberi penanda."
+      },
+      "pilihan": {
+        "a": 200,
+        "b": 300,
+        "c": 100
+      },
+      "jawaban": "a",
+      "penjelasan": "Digit 2 pada posisi ratusan bernilai 2 × 100 = 200.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 873.259 dengan posisi ratusan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 873.259 dengan posisi ratusan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "38d5769323adbb2525cb7170edee0e64a00e29fef7e9ec6f81d4fab90f8201ba",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-01",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 873259,
+            "posisi": "ratusan",
+            "digit": 2,
+            "_deskripsi": "Kartu bilangan 873.259 dengan posisi ratusan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 873.259 dengan posisi ratusan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bdea5919ee2157c7d46168ab9a31964221b2583f3aeaef592d0cab3037dddc16"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ratusan ribu dalam bilangan 849.502?",
+      "visual_data": {
+        "bilangan": 849502,
+        "posisi": "ratusan ribu",
+        "digit": 8,
+        "_deskripsi": "Kartu bilangan 849.502 dengan posisi ratusan ribu diberi penanda."
+      },
+      "pilihan": {
+        "a": 800000,
+        "b": 900000,
+        "c": 700000
+      },
+      "jawaban": "a",
+      "penjelasan": "Digit 8 pada posisi ratusan ribu bernilai 8 × 100000 = 800000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 849.502 dengan posisi ratusan ribu diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 849.502 dengan posisi ratusan ribu diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "19062fb97c387829404a5f6095313421cbd2363aca9d0af148ed1ac2ad9aedcc",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-02",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 849502,
+            "posisi": "ratusan ribu",
+            "digit": 8,
+            "_deskripsi": "Kartu bilangan 849.502 dengan posisi ratusan ribu diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 849.502 dengan posisi ratusan ribu diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f16631ece352275254c306693f21875c16140e48d8d3b53cc93a913e788bab96"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ribuan dalam bilangan 112.854?",
+      "visual_data": {
+        "bilangan": 112854,
+        "posisi": "ribuan",
+        "digit": 2,
+        "_deskripsi": "Kartu bilangan 112.854 dengan posisi ribuan diberi penanda."
+      },
+      "pilihan": {
+        "a": 1000,
+        "b": 2000,
+        "c": 3000
+      },
+      "jawaban": "b",
+      "penjelasan": "Digit 2 pada posisi ribuan bernilai 2 × 1000 = 2000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 112.854 dengan posisi ribuan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 112.854 dengan posisi ribuan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3adef1898607ec24001a4b0c476531fdc3f51c16a817f0b72ebeafbe57d5ab55",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-03",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 112854,
+            "posisi": "ribuan",
+            "digit": 2,
+            "_deskripsi": "Kartu bilangan 112.854 dengan posisi ribuan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 112.854 dengan posisi ribuan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8513dbb4ecf4e7d4f73283162f5b2d8d76fce497797d7516b2641d76e155c592"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi puluhan ribu dalam bilangan 104.935?",
+      "visual_data": {
+        "bilangan": 104935,
+        "posisi": "puluhan ribu",
+        "digit": 0,
+        "_deskripsi": "Kartu bilangan 104.935 dengan posisi puluhan ribu diberi penanda."
+      },
+      "pilihan": {
+        "a": 10000,
+        "b": 1,
+        "c": 0
+      },
+      "jawaban": "c",
+      "penjelasan": "Digit 0 pada posisi puluhan ribu bernilai 0 × 10000 = 0.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 104.935 dengan posisi puluhan ribu diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 104.935 dengan posisi puluhan ribu diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ec3881ed2cd69ce4f8252ef06e57095df6909d296ea00901512836de632723aa",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-04",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 104935,
+            "posisi": "puluhan ribu",
+            "digit": 0,
+            "_deskripsi": "Kartu bilangan 104.935 dengan posisi puluhan ribu diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 104.935 dengan posisi puluhan ribu diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9fc3b48cd81b487cb53a13c37ce26ba68854b4080748f2981187f36b520cd92a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ribuan dalam bilangan 865.340?",
+      "visual_data": {
+        "bilangan": 865340,
+        "posisi": "ribuan",
+        "digit": 5,
+        "_deskripsi": "Kartu bilangan 865.340 dengan posisi ribuan diberi penanda."
+      },
+      "pilihan": {
+        "a": 4000,
+        "b": 5000,
+        "c": 6000
+      },
+      "jawaban": "b",
+      "penjelasan": "Digit 5 pada posisi ribuan bernilai 5 × 1000 = 5000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 865.340 dengan posisi ribuan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 865.340 dengan posisi ribuan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e67fd6ce29a4dcf002924c6f2afcb8ac6a3fed6061268f8c8decdcd41536aa1d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-05",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 865340,
+            "posisi": "ribuan",
+            "digit": 5,
+            "_deskripsi": "Kartu bilangan 865.340 dengan posisi ribuan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 865.340 dengan posisi ribuan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7883547895ee54d445ae2069f8278f55fb201bf791bcecb47ffd663abc3b3f56"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ratusan ribu dalam bilangan 897.016?",
+      "visual_data": {
+        "bilangan": 897016,
+        "posisi": "ratusan ribu",
+        "digit": 8,
+        "_deskripsi": "Kartu bilangan 897.016 dengan posisi ratusan ribu diberi penanda."
+      },
+      "pilihan": {
+        "a": 800000,
+        "b": 900000,
+        "c": 700000
+      },
+      "jawaban": "a",
+      "penjelasan": "Digit 8 pada posisi ratusan ribu bernilai 8 × 100000 = 800000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 897.016 dengan posisi ratusan ribu diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 897.016 dengan posisi ratusan ribu diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "25ecbaaeee39e3a49bd165d344ba86103f884c5e8a953fb72f2b9e745a44d5e0",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-06",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 897016,
+            "posisi": "ratusan ribu",
+            "digit": 8,
+            "_deskripsi": "Kartu bilangan 897.016 dengan posisi ratusan ribu diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 897.016 dengan posisi ratusan ribu diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a14e3bfc9f7bc22558f926ad269f795f9563868c739da28097778cd2202209d3"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ratusan dalam bilangan 120.773?",
+      "visual_data": {
+        "bilangan": 120773,
+        "posisi": "ratusan",
+        "digit": 7,
+        "_deskripsi": "Kartu bilangan 120.773 dengan posisi ratusan diberi penanda."
+      },
+      "pilihan": {
+        "a": 700,
+        "b": 800,
+        "c": 600
+      },
+      "jawaban": "a",
+      "penjelasan": "Digit 7 pada posisi ratusan bernilai 7 × 100 = 700.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 120.773 dengan posisi ratusan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 120.773 dengan posisi ratusan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2fd94d8dd0d03364654911c6482eda7cecf3b28e56f03d04441dc1b210f2e0b2",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-07",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 120773,
+            "posisi": "ratusan",
+            "digit": 7,
+            "_deskripsi": "Kartu bilangan 120.773 dengan posisi ratusan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 120.773 dengan posisi ratusan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c229cc2adfb6fdd6e384106b029d4d68baec7700bd6e09dc20644779894dc47f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi satuan dalam bilangan 889.097?",
+      "visual_data": {
+        "bilangan": 889097,
+        "posisi": "satuan",
+        "digit": 7,
+        "_deskripsi": "Kartu bilangan 889.097 dengan posisi satuan diberi penanda."
+      },
+      "pilihan": {
+        "a": 6,
+        "b": 7,
+        "c": 8
+      },
+      "jawaban": "b",
+      "penjelasan": "Digit 7 pada posisi satuan bernilai 7 × 1 = 7.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 889.097 dengan posisi satuan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 889.097 dengan posisi satuan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "13c666bb6255d0110136dda2652e3cdc239bd1895cd0e9537177a4279bb5ceef",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-08",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 889097,
+            "posisi": "satuan",
+            "digit": 7,
+            "_deskripsi": "Kartu bilangan 889.097 dengan posisi satuan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 889.097 dengan posisi satuan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4facc7a6fc1b70b1f23fbf1266e66c8d53993ece8a85a9d939ae5f08d2468c3f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi puluhan dalam bilangan 881.178?",
+      "visual_data": {
+        "bilangan": 881178,
+        "posisi": "puluhan",
+        "digit": 7,
+        "_deskripsi": "Kartu bilangan 881.178 dengan posisi puluhan diberi penanda."
+      },
+      "pilihan": {
+        "a": 80,
+        "b": 60,
+        "c": 70
+      },
+      "jawaban": "c",
+      "penjelasan": "Digit 7 pada posisi puluhan bernilai 7 × 10 = 70.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 881.178 dengan posisi puluhan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 881.178 dengan posisi puluhan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9795d73c1a090371e0176678b0e3038510cd9ad99b6438edaa6905403afa0e32",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-09",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 881178,
+            "posisi": "puluhan",
+            "digit": 7,
+            "_deskripsi": "Kartu bilangan 881.178 dengan posisi puluhan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 881.178 dengan posisi puluhan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a571591a54b4b798c49d3c54b2b63ea9da455c18fdbee12edcb963dead73b029"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi puluhan ribu dalam bilangan 857.421?",
+      "visual_data": {
+        "bilangan": 857421,
+        "posisi": "puluhan ribu",
+        "digit": 5,
+        "_deskripsi": "Kartu bilangan 857.421 dengan posisi puluhan ribu diberi penanda."
+      },
+      "pilihan": {
+        "a": 60000,
+        "b": 40000,
+        "c": 50000
+      },
+      "jawaban": "c",
+      "penjelasan": "Digit 5 pada posisi puluhan ribu bernilai 5 × 10000 = 50000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 857.421 dengan posisi puluhan ribu diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 857.421 dengan posisi puluhan ribu diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6dafbb3ca774910c47b94e193e218ff3ba20af91a488d15d167df00ec07e8db8",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PGT-10",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 857421,
+            "posisi": "puluhan ribu",
+            "digit": 5,
+            "_deskripsi": "Kartu bilangan 857.421 dengan posisi puluhan ribu diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 857.421 dengan posisi puluhan ribu diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8b12c42129917274ed7acc693e05802417f143fdc83af2b7a47c605529339dfb"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi puluhan dalam bilangan 128.692?",
+      "visual_data": {
+        "bilangan": 128692,
+        "posisi": "puluhan",
+        "digit": 9,
+        "_deskripsi": "Kartu bilangan 128.692 dengan posisi puluhan diberi penanda."
+      },
+      "pilihan": {
+        "a": 100,
+        "b": 80,
+        "c": 90
+      },
+      "jawaban": "c",
+      "penjelasan": "Digit 9 pada posisi puluhan bernilai 9 × 10 = 90.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 128.692 dengan posisi puluhan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 128.692 dengan posisi puluhan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9f9f81fb03319a956729982c47eafac334197c2b11e0043930802c130be01f9e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-01",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 128692,
+            "posisi": "puluhan",
+            "digit": 9,
+            "_deskripsi": "Kartu bilangan 128.692 dengan posisi puluhan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 128.692 dengan posisi puluhan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bb5d8d48a87e93621c09e23ce72a5a54a0dc1566e14a8491335121d57eb5db72"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi puluhan ribu dalam bilangan 199.963?",
+      "visual_data": {
+        "bilangan": 199963,
+        "posisi": "puluhan ribu",
+        "digit": 9,
+        "_deskripsi": "Kartu bilangan 199.963 dengan posisi puluhan ribu diberi penanda."
+      },
+      "pilihan": {
+        "a": 100000,
+        "b": 80000,
+        "c": 90000
+      },
+      "jawaban": "c",
+      "penjelasan": "Digit 9 pada posisi puluhan ribu bernilai 9 × 10000 = 90000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 199.963 dengan posisi puluhan ribu diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 199.963 dengan posisi puluhan ribu diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4a8af9f7b12d8e5b6fe27d1fa22ec3e9da083bc564ee96a919ce73cdf0a75c50",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-02",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 199963,
+            "posisi": "puluhan ribu",
+            "digit": 9,
+            "_deskripsi": "Kartu bilangan 199.963 dengan posisi puluhan ribu diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 199.963 dengan posisi puluhan ribu diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "db52aa8324de20c4ddc805c64b8e57ab72ccc2df0d38d22a495108f42152f35b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ratusan dalam bilangan 168.287?",
+      "visual_data": {
+        "bilangan": 168287,
+        "posisi": "ratusan",
+        "digit": 2,
+        "_deskripsi": "Kartu bilangan 168.287 dengan posisi ratusan diberi penanda."
+      },
+      "pilihan": {
+        "a": 200,
+        "b": 300,
+        "c": 100
+      },
+      "jawaban": "a",
+      "penjelasan": "Digit 2 pada posisi ratusan bernilai 2 × 100 = 200.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 168.287 dengan posisi ratusan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 168.287 dengan posisi ratusan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "76773699c0a8772b12b3484391707ddba8bc406aa5957a6e7178ef4519d8d6d7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-03",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 168287,
+            "posisi": "ratusan",
+            "digit": 2,
+            "_deskripsi": "Kartu bilangan 168.287 dengan posisi ratusan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 168.287 dengan posisi ratusan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ae3014759b2b91d2d7449c7f65c3a9610ab6baf815e5fb3f210ea242367540dd"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi puluhan ribu dalam bilangan 152.449?",
+      "visual_data": {
+        "bilangan": 152449,
+        "posisi": "puluhan ribu",
+        "digit": 5,
+        "_deskripsi": "Kartu bilangan 152.449 dengan posisi puluhan ribu diberi penanda."
+      },
+      "pilihan": {
+        "a": 60000,
+        "b": 40000,
+        "c": 50000
+      },
+      "jawaban": "c",
+      "penjelasan": "Digit 5 pada posisi puluhan ribu bernilai 5 × 10000 = 50000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 152.449 dengan posisi puluhan ribu diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 152.449 dengan posisi puluhan ribu diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "04aebff40fcc43d753224b5f87a646bc742af3c588ddb4b43496c2c272f75c4c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-04",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 152449,
+            "posisi": "puluhan ribu",
+            "digit": 5,
+            "_deskripsi": "Kartu bilangan 152.449 dengan posisi puluhan ribu diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 152.449 dengan posisi puluhan ribu diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "15f93478b1e17fe241341538bb7c8e9d9a6b4d3ee1d1d724b8242aa97d50cbb6"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi satuan dalam bilangan 136.611?",
+      "visual_data": {
+        "bilangan": 136611,
+        "posisi": "satuan",
+        "digit": 1,
+        "_deskripsi": "Kartu bilangan 136.611 dengan posisi satuan diberi penanda."
+      },
+      "pilihan": {
+        "a": 0,
+        "b": 1,
+        "c": 2
+      },
+      "jawaban": "b",
+      "penjelasan": "Digit 1 pada posisi satuan bernilai 1 × 1 = 1.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 136.611 dengan posisi satuan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 136.611 dengan posisi satuan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0c8c2858bf6ff5f6943470182641c64de7650631a0a7dedf09c0a1405f23430a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-05",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 136611,
+            "posisi": "satuan",
+            "digit": 1,
+            "_deskripsi": "Kartu bilangan 136.611 dengan posisi satuan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 136.611 dengan posisi satuan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b9dc5378d493c9bfc8f66c1b088bf8e32d6166f4ab36619a1a80a41ac9bdd973"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ribuan dalam bilangan 160.368?",
+      "visual_data": {
+        "bilangan": 160368,
+        "posisi": "ribuan",
+        "digit": 0,
+        "_deskripsi": "Kartu bilangan 160.368 dengan posisi ribuan diberi penanda."
+      },
+      "pilihan": {
+        "a": 1,
+        "b": 0,
+        "c": 1000
+      },
+      "jawaban": "b",
+      "penjelasan": "Digit 0 pada posisi ribuan bernilai 0 × 1000 = 0.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 160.368 dengan posisi ribuan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 160.368 dengan posisi ribuan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "eab14d1d88fca34b085a98979ff3ab050f37719e6c879b7c1a2c2edf522b4972",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-06",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 160368,
+            "posisi": "ribuan",
+            "digit": 0,
+            "_deskripsi": "Kartu bilangan 160.368 dengan posisi ribuan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 160.368 dengan posisi ribuan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "be56e8b1e1acbf5b47c1db37c70af6c8b07169e5a103fcb8c20a7e12a6760da5"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi satuan dalam bilangan 184.125?",
+      "visual_data": {
+        "bilangan": 184125,
+        "posisi": "satuan",
+        "digit": 5,
+        "_deskripsi": "Kartu bilangan 184.125 dengan posisi satuan diberi penanda."
+      },
+      "pilihan": {
+        "a": 4,
+        "b": 5,
+        "c": 6
+      },
+      "jawaban": "b",
+      "penjelasan": "Digit 5 pada posisi satuan bernilai 5 × 1 = 5.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 184.125 dengan posisi satuan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 184.125 dengan posisi satuan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b93c7a0bd5ce9a8f509ded00336864f4029c8d20c31bf66980eb7955bd8ee69b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-07",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 184125,
+            "posisi": "satuan",
+            "digit": 5,
+            "_deskripsi": "Kartu bilangan 184.125 dengan posisi satuan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 184.125 dengan posisi satuan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "182c7d0ad84d1d0fec85bdcaec99255286b9b4d4cf69fa16b403f4af3f6c0132"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ratusan ribu dalam bilangan 192.044?",
+      "visual_data": {
+        "bilangan": 192044,
+        "posisi": "ratusan ribu",
+        "digit": 1,
+        "_deskripsi": "Kartu bilangan 192.044 dengan posisi ratusan ribu diberi penanda."
+      },
+      "pilihan": {
+        "a": 100000,
+        "b": 200000,
+        "c": 0
+      },
+      "jawaban": "a",
+      "penjelasan": "Digit 1 pada posisi ratusan ribu bernilai 1 × 100000 = 100000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 192.044 dengan posisi ratusan ribu diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 192.044 dengan posisi ratusan ribu diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "885afb2d1637aa88d688d964d57a56f0326315eea3c03e27cd704e457b99c9ae",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-08",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 192044,
+            "posisi": "ratusan ribu",
+            "digit": 1,
+            "_deskripsi": "Kartu bilangan 192.044 dengan posisi ratusan ribu diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 192.044 dengan posisi ratusan ribu diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "13d39c80a1f6b957c59e87456519f01a752be50e0117997a30aae55e2c029c8d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ratusan ribu dalam bilangan 144.530?",
+      "visual_data": {
+        "bilangan": 144530,
+        "posisi": "ratusan ribu",
+        "digit": 1,
+        "_deskripsi": "Kartu bilangan 144.530 dengan posisi ratusan ribu diberi penanda."
+      },
+      "pilihan": {
+        "a": 100000,
+        "b": 200000,
+        "c": 0
+      },
+      "jawaban": "a",
+      "penjelasan": "Digit 1 pada posisi ratusan ribu bernilai 1 × 100000 = 100000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 144.530 dengan posisi ratusan ribu diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 144.530 dengan posisi ratusan ribu diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "98377ef91332e7d48acdf14b59323066e7b2c559afae17514cd1c6f2b48a405e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-09",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 144530,
+            "posisi": "ratusan ribu",
+            "digit": 1,
+            "_deskripsi": "Kartu bilangan 144.530 dengan posisi ratusan ribu diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 144.530 dengan posisi ratusan ribu diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7f7bf834e92d7df310dba9834f4285f1b6ed12a1c1ed52aa9d996e26ab09dc73"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi puluhan dalam bilangan 176.206?",
+      "visual_data": {
+        "bilangan": 176206,
+        "posisi": "puluhan",
+        "digit": 0,
+        "_deskripsi": "Kartu bilangan 176.206 dengan posisi puluhan diberi penanda."
+      },
+      "pilihan": {
+        "a": 10,
+        "b": 1,
+        "c": 0
+      },
+      "jawaban": "c",
+      "penjelasan": "Digit 0 pada posisi puluhan bernilai 0 × 10 = 0.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 176.206 dengan posisi puluhan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 176.206 dengan posisi puluhan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4c03b698d78a7b95edd0e24bcc82497f25b1df5bb9eed8fc22a620bf79466ad0",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-PYN-10",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 176206,
+            "posisi": "puluhan",
+            "digit": 0,
+            "_deskripsi": "Kartu bilangan 176.206 dengan posisi puluhan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 176.206 dengan posisi puluhan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "46d6a664a26f8a407ccc31d2765dd0eac09bbbbd395eb0768797d0f52b879f19"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi satuan dalam bilangan 231.639?",
+      "visual_data": {
+        "bilangan": 231639,
+        "posisi": "satuan",
+        "digit": 9,
+        "_deskripsi": "Kartu bilangan 231.639 dengan posisi satuan diberi penanda."
+      },
+      "pilihan": {
+        "a": 8,
+        "b": 9,
+        "c": 10
+      },
+      "jawaban": "b",
+      "penjelasan": "Digit 9 pada posisi satuan bernilai 9 × 1 = 9.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 231.639 dengan posisi satuan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 231.639 dengan posisi satuan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "253515a14f377020d956d7a97a13bf436f98aea0c96f5b8e83a858bcf0077176",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-01",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 231639,
+            "posisi": "satuan",
+            "digit": 9,
+            "_deskripsi": "Kartu bilangan 231.639 dengan posisi satuan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 231.639 dengan posisi satuan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "526acaec1079e4d371a4e3a3ba47a41dec7d92bfd1e6c21e53619e2a1883665d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ratusan dalam bilangan 263.315?",
+      "visual_data": {
+        "bilangan": 263315,
+        "posisi": "ratusan",
+        "digit": 3,
+        "_deskripsi": "Kartu bilangan 263.315 dengan posisi ratusan diberi penanda."
+      },
+      "pilihan": {
+        "a": 300,
+        "b": 400,
+        "c": 200
+      },
+      "jawaban": "a",
+      "penjelasan": "Digit 3 pada posisi ratusan bernilai 3 × 100 = 300.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 263.315 dengan posisi ratusan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 263.315 dengan posisi ratusan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2a1fd3d63ec5d664f0c8370a5edd247d28997d1f0be8bcc145ef2514680edb2c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-02",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 263315,
+            "posisi": "ratusan",
+            "digit": 3,
+            "_deskripsi": "Kartu bilangan 263.315 dengan posisi ratusan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 263.315 dengan posisi ratusan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "19c4a56291a812dadf85063e8fa599030c0967edcbab6a702ec0062b4432a9dc"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ribuan dalam bilangan 255.396?",
+      "visual_data": {
+        "bilangan": 255396,
+        "posisi": "ribuan",
+        "digit": 5,
+        "_deskripsi": "Kartu bilangan 255.396 dengan posisi ribuan diberi penanda."
+      },
+      "pilihan": {
+        "a": 4000,
+        "b": 5000,
+        "c": 6000
+      },
+      "jawaban": "b",
+      "penjelasan": "Digit 5 pada posisi ribuan bernilai 5 × 1000 = 5000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 255.396 dengan posisi ribuan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 255.396 dengan posisi ribuan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1dd2003f8bcff6c1c3fba03fb4c04933a05e1fd991b9b1e406f7e88212a61ffd",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-03",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 255396,
+            "posisi": "ribuan",
+            "digit": 5,
+            "_deskripsi": "Kartu bilangan 255.396 dengan posisi ribuan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 255.396 dengan posisi ribuan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8341687e472229bec46a1545689dbb19f91226b19c7123c2718bd8194733239a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi satuan dalam bilangan 279.153?",
+      "visual_data": {
+        "bilangan": 279153,
+        "posisi": "satuan",
+        "digit": 3,
+        "_deskripsi": "Kartu bilangan 279.153 dengan posisi satuan diberi penanda."
+      },
+      "pilihan": {
+        "a": 2,
+        "b": 3,
+        "c": 4
+      },
+      "jawaban": "b",
+      "penjelasan": "Digit 3 pada posisi satuan bernilai 3 × 1 = 3.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 279.153 dengan posisi satuan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 279.153 dengan posisi satuan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b6e87ad441b820d06f544adb79f82cab2a98f015401161762d246c8e59644317",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-04",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 279153,
+            "posisi": "satuan",
+            "digit": 3,
+            "_deskripsi": "Kartu bilangan 279.153 dengan posisi satuan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 279.153 dengan posisi satuan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9184d5eb2e093752664b4a5d4ce297bdea6aa2ea3e245267975d18bf245c79d9"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi puluhan ribu dalam bilangan 247.477?",
+      "visual_data": {
+        "bilangan": 247477,
+        "posisi": "puluhan ribu",
+        "digit": 4,
+        "_deskripsi": "Kartu bilangan 247.477 dengan posisi puluhan ribu diberi penanda."
+      },
+      "pilihan": {
+        "a": 50000,
+        "b": 30000,
+        "c": 40000
+      },
+      "jawaban": "c",
+      "penjelasan": "Digit 4 pada posisi puluhan ribu bernilai 4 × 10000 = 40000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 247.477 dengan posisi puluhan ribu diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 247.477 dengan posisi puluhan ribu diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c125f3bc63392193bb064f8ecc9e1c2df637e97644520ddbc8994014c46d9fbc",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-05",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 247477,
+            "posisi": "puluhan ribu",
+            "digit": 4,
+            "_deskripsi": "Kartu bilangan 247.477 dengan posisi puluhan ribu diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 247.477 dengan posisi puluhan ribu diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1ab590fd709da2264ffa15c00bec355a97463772038591fa16ededa8fc0bb472"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ratusan dalam bilangan 215.801?",
+      "visual_data": {
+        "bilangan": 215801,
+        "posisi": "ratusan",
+        "digit": 8,
+        "_deskripsi": "Kartu bilangan 215.801 dengan posisi ratusan diberi penanda."
+      },
+      "pilihan": {
+        "a": 800,
+        "b": 900,
+        "c": 700
+      },
+      "jawaban": "a",
+      "penjelasan": "Digit 8 pada posisi ratusan bernilai 8 × 100 = 800.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 215.801 dengan posisi ratusan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 215.801 dengan posisi ratusan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "79f697df3c2568a39ef8856bf04b609874ef66cf842adb6e886184bc23d519e2",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-06",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 215801,
+            "posisi": "ratusan",
+            "digit": 8,
+            "_deskripsi": "Kartu bilangan 215.801 dengan posisi ratusan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 215.801 dengan posisi ratusan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "35d27dd87ecd2b13a9d67154afb3253cc7d5d8d3da03f4954866ecef7e89e4f3"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi puluhan dalam bilangan 223.720?",
+      "visual_data": {
+        "bilangan": 223720,
+        "posisi": "puluhan",
+        "digit": 2,
+        "_deskripsi": "Kartu bilangan 223.720 dengan posisi puluhan diberi penanda."
+      },
+      "pilihan": {
+        "a": 30,
+        "b": 10,
+        "c": 20
+      },
+      "jawaban": "c",
+      "penjelasan": "Digit 2 pada posisi puluhan bernilai 2 × 10 = 20.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 223.720 dengan posisi puluhan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 223.720 dengan posisi puluhan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f99c238efd6eb13f547358d1332976b84834a4473d4c0b95f60d7900ebf21407",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-07",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 223720,
+            "posisi": "puluhan",
+            "digit": 2,
+            "_deskripsi": "Kartu bilangan 223.720 dengan posisi puluhan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 223.720 dengan posisi puluhan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "64b4e655828b1261dfabfe9fbe1ab036f2771df3f5627d8137c3769e777751c7"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi puluhan dalam bilangan 271.234?",
+      "visual_data": {
+        "bilangan": 271234,
+        "posisi": "puluhan",
+        "digit": 3,
+        "_deskripsi": "Kartu bilangan 271.234 dengan posisi puluhan diberi penanda."
+      },
+      "pilihan": {
+        "a": 40,
+        "b": 20,
+        "c": 30
+      },
+      "jawaban": "c",
+      "penjelasan": "Digit 3 pada posisi puluhan bernilai 3 × 10 = 30.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 271.234 dengan posisi puluhan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 271.234 dengan posisi puluhan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c79dbc9f9fd717ec66e86c0e707e5f8f93fefde5f55f067f86b68ad3dc020b05",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-08",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 271234,
+            "posisi": "puluhan",
+            "digit": 3,
+            "_deskripsi": "Kartu bilangan 271.234 dengan posisi puluhan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 271.234 dengan posisi puluhan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "66dfb9d799f03fbbc6cf58f088d6b4c655442b813a670b0bf21a389d5037fa03"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ratusan ribu dalam bilangan 239.558?",
+      "visual_data": {
+        "bilangan": 239558,
+        "posisi": "ratusan ribu",
+        "digit": 2,
+        "_deskripsi": "Kartu bilangan 239.558 dengan posisi ratusan ribu diberi penanda."
+      },
+      "pilihan": {
+        "a": 200000,
+        "b": 300000,
+        "c": 100000
+      },
+      "jawaban": "a",
+      "penjelasan": "Digit 2 pada posisi ratusan ribu bernilai 2 × 100000 = 200000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 239.558 dengan posisi ratusan ribu diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 239.558 dengan posisi ratusan ribu diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a4e41699b30a81bedb145707b015f42abde1659501c0b56bb74e6b6cbc61b21b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-09",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 239558,
+            "posisi": "ratusan ribu",
+            "digit": 2,
+            "_deskripsi": "Kartu bilangan 239.558 dengan posisi ratusan ribu diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 239.558 dengan posisi ratusan ribu diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "56dccc244761634f5f5c8af11e5c7eec653a12bd36b54cbf933fd62c85ec8917"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "soal_type": "c_place_value_1000000",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.2",
+      "km_id": "KM-MTK-C-K5-B.2-05",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai tempat, membandingkan, mengurutkan, menyusun, dan menguraikan bilangan cacah sampai 1.000.000 berdasarkan nilai tempat.",
+      "km_rumusan": "Murid mampu menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat sesuai batas dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kombinasi yang memuat objek sesuai batas TP, murid menyusun bilangan cacah sampai 1.000.000 dari bagian nilai tempatnya dengan tepat.",
+      "pertanyaan": "Berapa nilai angka pada posisi ribuan dalam bilangan 207.882?",
+      "visual_data": {
+        "bilangan": 207882,
+        "posisi": "ribuan",
+        "digit": 7,
+        "_deskripsi": "Kartu bilangan 207.882 dengan posisi ribuan diberi penanda."
+      },
+      "pilihan": {
+        "a": 6000,
+        "b": 7000,
+        "c": 8000
+      },
+      "jawaban": "b",
+      "penjelasan": "Digit 7 pada posisi ribuan bernilai 7 × 1000 = 7000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kombinasi",
+      "deskripsi_gambar": "Kartu bilangan 207.882 dengan posisi ribuan diberi penanda.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu bilangan 207.882 dengan posisi ribuan diberi penanda. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "16762b15e5d8615492ddf0be16f23781b5b03839e734cde198eb0d2778757537",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.2-KM05-I01-CU-10",
+        "indikator_id": "IDR-MTK-C-K5-B.2-KM05-I01",
+        "template": "c_place_value_1000000",
+        "stimulus": "Kombinasi",
+        "data": {
+          "visual_data": {
+            "bilangan": 207882,
+            "posisi": "ribuan",
+            "digit": 7,
+            "_deskripsi": "Kartu bilangan 207.882 dengan posisi ribuan diberi penanda."
+          }
+        },
+        "deskripsi_gambar": "Kartu bilangan 207.882 dengan posisi ribuan diberi penanda.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7cba5ca5a6cbb8ae976d0ad5f79d333102ef9ded25b9828a002278ced429a549"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    }
+  ]
+}

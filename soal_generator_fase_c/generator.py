@@ -1767,7 +1767,8 @@ def terapkan_kategori_dan_penilaian(soal, kategori, metode_dasar, soal_type=None
             'ambil_informasi', 'selesaikan_masalah', 'susun_strategi_dan_alasan'}:
         tugas_sudah_menghasilkan = soal_type in {
             'teks_cerita_tulis', 'pecahan_gambar_tulis', 'pola_buat',
-            'pola_lengkap', 'atribut_pola', 'data_turus', 'data_piktogram'
+            'pola_lengkap', 'atribut_pola', 'data_turus', 'data_piktogram',
+            'c_data_construct', 'c_angle_draw'
         }
         if metode_dasar == 'Otomatis':
             pilihan = soal.pop('pilihan', {})

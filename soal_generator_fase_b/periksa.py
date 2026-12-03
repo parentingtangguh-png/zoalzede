@@ -100,9 +100,12 @@ def _periksa_identitas_katalog(cfg, indicators):
         if not catalog_entry:
             issues.append(f"{indicator_id}: tp_id {tp_id!r} tidak ada di katalog")
             continue
-        for key in ('cp_id', 'kelas', 'soal_type'):
+        for key in ('cp_id', 'kelas'):
             if entry.get(key) != catalog_entry.get(key):
                 issues.append(f"{indicator_id}: {key}={entry.get(key)!r} tidak cocok dengan katalog {catalog_entry.get(key)!r}")
+        allowed_types = {catalog_entry.get('soal_type'), *catalog_entry.get('additional_soal_types', [])}
+        if entry.get('soal_type') not in allowed_types:
+            issues.append(f"{indicator_id}: soal_type={entry.get('soal_type')!r} tidak tercantum sebagai template TP")
         if entry.get('soal_type') not in phase_b_templates.IMPLEMENTED_TEMPLATES:
             issues.append(f"{indicator_id}: template {entry.get('soal_type')!r} belum memiliki pembangun soal Fase B")
         km_id = entry.get('km_id')
@@ -149,6 +152,12 @@ def periksa_config(cfg=None):
         if v.get('penilaian') not in PENILAIAN_SAH:
             masalah.append(f"{i}: penilaian '{v.get('penilaian')}' bukan "
                            f"salah satu dari {PENILAIAN_SAH}")
+        if v.get('soal_type') in phase_b_templates.PRODUCTION_TEMPLATES:
+            if v.get('penilaian') != 'Orang tua' or any(
+                    kategori != 'III'
+                    for daftar in (v.get('kategori_per_jenis') or {}).values()
+                    for kategori in (daftar if isinstance(daftar, list) else [])):
+                masalah.append(f"{i}: template produksi harus memakai kategori III dan penilaian Orang tua")
         kategori_per_jenis = v.get('kategori_per_jenis') or {}
         if set(kategori_per_jenis) != set(G.JENIS_SOAL):
             masalah.append(f"{i}: kategori_per_jenis memuat "
@@ -633,6 +642,13 @@ def periksa_hasil(data, cfg=None, *, strict_visual_ids=None):
                 if any('bagaimana gambar atau informasi yang ditampilkan digunakan' in str(r).lower()
                        for r in (rub or [])):
                     masalah.append(f"{sid}: kriteria alasan masih generik dan tidak memeriksa hubungan stimulus-jawaban")
+            if s.get('soal_type') in phase_b_templates.PRODUCTION_TEMPLATES:
+                if metode_soal != 'Orang tua' or 'pilihan' in s:
+                    masalah.append(f"{sid}: produksi representasi harus respons terbuka dengan penilaian Orang tua")
+                if not isinstance(s.get('jawaban'), str) or not s.get('jawaban', '').strip() or len(s.get('rubrik') or []) < 2:
+                    masalah.append(f"{sid}: produksi representasi memerlukan jawaban model dan rubrik")
+                if not any(v in str(s.get('pertanyaan', '')).lower() for v in ('sajikan', 'buat', 'lengkapi', 'susun')):
+                    masalah.append(f"{sid}: pertanyaan tidak meminta murid menghasilkan atau melengkapi representasi data")
 
             # D5: tidak boleh ada sisa rangka
             for kunci in ('pertanyaan', 'panduan', 'catatan'):

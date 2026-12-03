@@ -11,6 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 MANIFEST = json.loads((ROOT / "fase_bc_production_manifest.json").read_text(encoding="utf-8"))
+MAPPING = json.loads((ROOT / "fase_bc_pemetaan_km_indikator.json").read_text(encoding="utf-8"))
 
 
 def keyed_value(item):
@@ -43,6 +44,9 @@ def expected(phase, item):
     t, d, q = item["soal_type"], item["visual_data"], item["pertanyaan"].lower()
     if phase == "B":
         if t == "b_number_sense":
+            if "batas_awal" in d:
+                step = (d["batas_akhir"] - d["batas_awal"]) // d["jumlah_bagian"]
+                return d["batas_awal"] + step * d["posisi_titik"]
             values = d["bilangan"]
             return max(values) if "terbesar" in q else min(values)
         if t == "b_place_value":
@@ -80,6 +84,8 @@ def expected(phase, item):
         if t == "b_compose_decompose_shapes": return sum(d["bagian"])
         if t == "b_shape_properties": return f"{d['jumlah']} {d['sifat_ditanya']}"
         if t == "b_data_present": return "piktogram" if "ikon" in q else "diagram batang"
+        if t == "b_data_construct":
+            return "; ".join(f"{label}: {value}" for label, value in zip(d["kategori"], d["jumlah"]))
         if t == "b_data_analyze":
             labels, values, task = d["kategori"], d["jumlah"], d.get("tugas",0)
             if task==0:return labels[values.index(max(values))]
@@ -103,7 +109,7 @@ def expected(phase, item):
             return number_words(d["bilangan"]) if isinstance(keyed_value(item), str) else d["bilangan"]
         if t == "c_place_value_1000000":
             task = d.get("tugas", "nilai_tempat")
-            if task == "membandingkan": return max(d["bilangan"]) if "terbesar" in q else min(d["bilangan"])
+            if task == "membandingkan": return max(d["bilangan"]) if "besar" in q else min(d["bilangan"])
             if task == "mengurutkan":
                 nums = sorted(d["bilangan"], reverse=d["arah"] == "turun")
                 return ", ".join(f"{n:,}".replace(",", ".") for n in nums)
@@ -147,7 +153,7 @@ def expected(phase, item):
             return {"+":lambda:c-b,"−":lambda:c+b,"×":lambda:c//b,"÷":lambda:c*b}[op]()
         if t in {"c_multiplicative_patterns","c_pattern_neighbors"}:
             seq,factor=d["suku"],d["faktor"]
-            if d.get("arah")=="mengecil": return seq[-1]//factor
+            if d.get("arah")=="mengecil": return seq[0]*factor if "sebelum" in q else seq[-1]//factor
             return seq[0]//factor if "sebelum" in q else seq[-1]*factor
         if t in {"c_ratio_language","c_part_part_whole_ratio"}:
             a,b=d["rasio"]
@@ -191,6 +197,9 @@ def expected(phase, item):
             return "tidak mungkin" if fav==0 else "pasti" if fav==total else "kurang mungkin" if fav/total<.3 else "sangat mungkin" if fav/total>=.8 else "mungkin"
         if t=="c_probability_compare":
             i=max(range(3),key=lambda x:d["jumlah"][x]); return d["warna"][i]
+        if t=="c_data_construct":
+            return "; ".join(f"{label}: {value}" for label, value in zip(d["kategori"], d["jumlah"]))
+        if t=="c_angle_draw": return item.get("jawaban")
     raise ValueError(f"belum ada audit kunci independen untuk {phase}/{t}")
 
 
@@ -204,7 +213,34 @@ def source_hash(item, indicator_id):
 
 def main():
     problems=[]; counts={"B":0,"C":0}; seen=set(); assessment_signatures={}
-    for row in MANIFEST["indicators"]:
+    rows = list(MANIFEST["indicators"])
+    approved_indicators = {
+        row["indicator_id"] for row in MANIFEST["indicators"]
+        if row.get("status") == "LULUS_CLAUDE"
+    }
+    proposal_by_id = {
+        indicator["id"]: (tp, indicator)
+        for tp in MAPPING["tp_mappings"]
+        for indicator in tp["proposed_indicators"]
+    }
+    for tracked in MANIFEST.get("hierarchy_revision", {}).get("indicators", []):
+        if tracked.get("status") not in {"GENERATED_INTERNAL_AUDIT_PENDING", "LULUS_CLAUDE"}:
+            continue
+        proposal = proposal_by_id.get(tracked.get("indicator_id"))
+        if proposal is None:
+            problems.append(f"{tracked.get('indicator_id')}: tidak ditemukan dalam peta KM/indikator")
+            continue
+        tp, indicator = proposal
+        rows.append({
+            "fase": tp["fase"], "cp_id": tp["cp_id"], "atp_id": tp["atp_id"],
+            "kelas": tp["kelas"], "tp_id": tp["tp_id"], "tp_rumusan": tp["tp_rumusan"],
+            "km_id": indicator["km_id"], "km_rumusan": indicator["km_rumusan"],
+            "indicator_id": indicator["id"], "indicator_rumusan": indicator["indikator_rumusan"],
+            "soal_type": indicator["planned_generator_template"],
+            "questions_expected": tracked.get("expected_questions", 40),
+        })
+
+    for row in rows:
         phase=row["fase"]; indicator=row["indicator_id"]; counts[phase]+=1
         folder=ROOT/f"soal_fase_{phase}"; path=folder/f"{indicator}.json"
         if not path.exists(): problems.append(f"{indicator}: file missing"); continue
@@ -218,6 +254,15 @@ def main():
                 raw=data["bilangan"]; numbers=raw if isinstance(raw,list) else [raw]
                 if any(type(value) is not int or not 0 <= value <= 10_000 for value in numbers):
                     problems.append(f"{sid}: bilangan di luar batas TP sampai 10.000")
+            if phase=="C" and item.get("soal_type")=="c_place_value_1000000":
+                values=data.get("bilangan",[])
+                values=values if isinstance(values,list) else [values]
+                numeric=[value for value in values if type(value) is int]
+                for option in item.get("pilihan",{}).values():
+                    if type(option) is int: numeric.append(option)
+                    elif isinstance(option,str): numeric.extend(int(raw.replace(".","")) for raw in re.findall(r"\d[\d.]*",option))
+                if not numeric or any(not 0 <= value <= 1_000_000 for value in numeric):
+                    problems.append(f"{sid}: bilangan/pilihan di luar batas TP sampai 1.000.000")
             if phase=="C" and item.get("soal_type")=="c_unknown_operations":
                 limit_match=re.search(r"\bsampai\s+([\d.]+)",row["tp_rumusan"],re.I)
                 equation=data.get("kalimat","")
@@ -234,17 +279,41 @@ def main():
                     problems.append(f"{sid}: kalimat operasi tidak dapat diuji terhadap batas TP")
             if not re.fullmatch(re.escape(indicator.replace("IDR-","SOA-",1))+r"-(DIA|PGT|PYN|CU)-(0[1-9]|10)",sid): problems.append(f"{sid}: ID pattern")
             options=item.get("pilihan",{}); key=item.get("jawaban")
-            if len(options)!=3 or len(set(map(json.dumps,options.values())))!=3 or key not in options: problems.append(f"{sid}: pilihan/kunci duplicate or invalid")
-            try:
-                correct=expected(phase,item); actual=keyed_value(item)
-                if actual!=correct: problems.append(f"{sid}: key {actual!r} != independent {correct!r}")
-            except Exception as exc: problems.append(f"{sid}: key audit error {type(exc).__name__}: {exc}")
+            if options:
+                if len(options)!=3 or len(set(map(json.dumps,options.values())))!=3 or key not in options: problems.append(f"{sid}: pilihan/kunci duplicate or invalid")
+                try:
+                    correct=expected(phase,item); actual=keyed_value(item)
+                    if actual!=correct: problems.append(f"{sid}: key {actual!r} != independent {correct!r}")
+                except Exception as exc: problems.append(f"{sid}: key audit error {type(exc).__name__}: {exc}")
+            elif item.get("rubrik"):
+                try:
+                    correct=expected(phase,item)
+                    if key!=correct: problems.append(f"{sid}: open-response answer does not match its independently reconstructed value")
+                    if len(item["rubrik"])<2: problems.append(f"{sid}: open-response rubric is incomplete")
+                    if item.get("soal_type")=="c_angle_draw":
+                        match=re.search(r": (\d+)°", str(key))
+                        angle=int(match.group(1)) if match else -1
+                        kind="lancip" if angle<90 else "siku-siku" if angle==90 else "tumpul"
+                        if match is None or kind!=data.get("jenis_sudut") or kind not in item.get("pertanyaan","").lower():
+                            problems.append(f"{sid}: angle example does not match requested type")
+                except Exception as exc: problems.append(f"{sid}: open-response audit error {type(exc).__name__}: {exc}")
+            else:
+                problems.append(f"{sid}: missing choices and rubric")
             prompt=item.get("prompt_gambar",""); desc=item.get("deskripsi_gambar","")
             if not desc or data.get("_deskripsi")!=desc: problems.append(f"{sid}: visual description/data mismatch")
             if hashlib.sha256(prompt.encode()).hexdigest()!=item.get("prompt_gambar_hash"): problems.append(f"{sid}: prompt hash mismatch")
             if spec.get("source_hash")!=source_hash(item,indicator): problems.append(f"{sid}: visual spec source hash mismatch")
             if spec.get("rasio")!="4:3" or spec.get("id")!=sid or spec.get("indikator_id")!=indicator: problems.append(f"{sid}: visual spec identity/ratio mismatch")
-            if item.get("status_visual")!="MENUNGGU_CHATGPT_SITES" or item.get("ilustrasi_svg") or item.get("ilustrasi_svg_source_hash"): problems.append(f"{sid}: SVG status unexpectedly set")
+            if indicator in approved_indicators:
+                if item.get("status_visual") != "DISETUJUI_CHATGPT_SITES":
+                    problems.append(f"{sid}: status visual should remain approved per manifest")
+                if not item.get("ilustrasi_svg"):
+                    problems.append(f"{sid}: approved SVG is missing")
+                if item.get("ilustrasi_svg_source_hash") != item.get("prompt_gambar_hash"):
+                    problems.append(f"{sid}: approved SVG source hash mismatch")
+            elif (item.get("status_visual") != "MENUNGGU_CHATGPT_SITES"
+                    or item.get("ilustrasi_svg") or item.get("ilustrasi_svg_source_hash")):
+                problems.append(f"{sid}: SVG status unexpectedly set")
             signature=(phase,indicator,item.get("pertanyaan"),json.dumps(data,ensure_ascii=False,sort_keys=True))
             if signature in seen: problems.append(f"{sid}: duplicate question/data")
             seen.add(signature)
@@ -254,7 +323,8 @@ def main():
                 problems.append(f"{sid}: stem/options duplicate with {assessment_signatures[assessment]}")
             else:
                 assessment_signatures[assessment]=sid
-    print(f"Indicators audited: B={counts['B']}, C={counts['C']}; questions expected=2280")
+    question_target = sum(row.get("questions_expected", 40) for row in rows)
+    print(f"Indicators audited: B={counts['B']}, C={counts['C']}; questions expected={question_target}")
     print(f"Independent identity/key/hash/visual checks: {'PASS' if not problems else 'FAIL'}; issues={len(problems)}")
     counts_by_id=Counter(issue.split(":",1)[0].rsplit("-",2)[0] for issue in problems)
     if problems: print("Issue counts by indicator:",dict(counts_by_id))

@@ -1767,7 +1767,8 @@ def terapkan_kategori_dan_penilaian(soal, kategori, metode_dasar, soal_type=None
             'ambil_informasi', 'selesaikan_masalah', 'susun_strategi_dan_alasan'}:
         tugas_sudah_menghasilkan = soal_type in {
             'teks_cerita_tulis', 'pecahan_gambar_tulis', 'pola_buat',
-            'pola_lengkap', 'atribut_pola', 'data_turus', 'data_piktogram'
+            'pola_lengkap', 'atribut_pola', 'data_turus', 'data_piktogram',
+            'b_data_construct'
         }
         if metode_dasar == 'Otomatis':
             pilihan = soal.pop('pilihan', {})
@@ -4425,6 +4426,12 @@ def build_soal(ind_id, ind_cfg, jenis, no, combo, global_cfg):
 
     tambah_penjelasan(soal, st, jenis, operasi)
     tambah_stimulus_gambar(soal, st, ind_cfg)
+    if st == 'b_data_construct':
+        soal['pilihan'] = None
+        soal.pop('pilihan', None)
+        soal['jawaban'] = combo['model_answer']
+        soal['rubrik'] = list(combo['rubrik'])
+        soal['varian_tugas'] = 'produksi_representasi'
     kategori = ind_cfg['kategori_per_jenis'][jenis][no - 1]
     soal = terapkan_kategori_dan_penilaian(
         soal, kategori, ind_cfg['penilaian'], soal_type=st)

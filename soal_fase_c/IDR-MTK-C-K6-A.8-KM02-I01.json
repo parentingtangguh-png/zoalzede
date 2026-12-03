@@ -1,0 +1,2627 @@
+{
+  "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+  "metode_penilaian": "Otomatis",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 11 kelereng merah dan 13 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          11,
+          13
+        ],
+        "faktor": 5,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 11 dan 13, serta faktor skala 5."
+      },
+      "pilihan": {
+        "a": "11:24",
+        "b": "11:14",
+        "c": "12:13"
+      },
+      "jawaban": "a",
+      "penjelasan": "Rasio yang digunakan adalah 11:13; setelah menerapkan faktor skala 5, nilai yang dicari adalah 11:24.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 11 dan 13, serta faktor skala 5.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 11 dan 13, serta faktor skala 5. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e40f5f7eae6caba5c61ee8ba0bb23c52481ed3e4241fe418102b610324902186",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-01",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              11,
+              13
+            ],
+            "faktor": 5,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 11 dan 13, serta faktor skala 5."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 11 dan 13, serta faktor skala 5.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "09057d4cd1528fa4d858fd5dcd0022b4b6820dbe0f90d451ef6c3324b2b91285"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 12 kelereng merah dan 5 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          12,
+          5
+        ],
+        "faktor": 6,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 12 dan 5, serta faktor skala 6."
+      },
+      "pilihan": {
+        "a": "12:6",
+        "b": "13:5",
+        "c": "12:5"
+      },
+      "jawaban": "c",
+      "penjelasan": "Rasio yang digunakan adalah 12:5; setelah menerapkan faktor skala 6, nilai yang dicari adalah 12:5.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 12 dan 5, serta faktor skala 6.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 12 dan 5, serta faktor skala 6. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "38e4cde837fce87dbb2d29fbc47e256acb76aace2c471c38d01f84d351c71b05",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-02",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              12,
+              5
+            ],
+            "faktor": 6,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 12 dan 5, serta faktor skala 6."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 12 dan 5, serta faktor skala 6.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "59319df9997640ebf3a889645405490e13da052fe4659da2b7632fe2ac00ceb4"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 3 kelereng merah dan 7 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          3,
+          7
+        ],
+        "faktor": 3,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 3 dan 7, serta faktor skala 3."
+      },
+      "pilihan": {
+        "a": "3:8",
+        "b": "4:7",
+        "c": "3:10"
+      },
+      "jawaban": "c",
+      "penjelasan": "Rasio yang digunakan adalah 3:7; setelah menerapkan faktor skala 3, nilai yang dicari adalah 3:10.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 3 dan 7, serta faktor skala 3.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 3 dan 7, serta faktor skala 3. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "677772d9f07026f98c6da5712a7fa961f3dec62674ae0466cc56d91f256985db",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-03",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              3,
+              7
+            ],
+            "faktor": 3,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 3 dan 7, serta faktor skala 3."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 3 dan 7, serta faktor skala 3.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8d4121192b2b818404af4982cc0a07ecf1e0994408572dc54999c0daee737377"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 4 kelereng merah dan 12 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          4,
+          12
+        ],
+        "faktor": 4,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 4 dan 12, serta faktor skala 4."
+      },
+      "pilihan": {
+        "a": "5:12",
+        "b": "4:12",
+        "c": "4:13"
+      },
+      "jawaban": "b",
+      "penjelasan": "Rasio yang digunakan adalah 4:12; setelah menerapkan faktor skala 4, nilai yang dicari adalah 4:12.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 4 dan 12, serta faktor skala 4.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 4 dan 12, serta faktor skala 4. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "458cc90adf38833b09cb48873ace92cc7b5f26b43b81073c1a7bf048e17c3afe",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-04",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              4,
+              12
+            ],
+            "faktor": 4,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 4 dan 12, serta faktor skala 4."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 4 dan 12, serta faktor skala 4.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0b2d6ca24b081e7ac319520af9f0192af901210c45a95145bda47280763da890"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 13 kelereng merah dan 10 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          13,
+          10
+        ],
+        "faktor": 7,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 13 dan 10, serta faktor skala 7."
+      },
+      "pilihan": {
+        "a": "14:10",
+        "b": "13:23",
+        "c": "13:11"
+      },
+      "jawaban": "b",
+      "penjelasan": "Rasio yang digunakan adalah 13:10; setelah menerapkan faktor skala 7, nilai yang dicari adalah 13:23.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 13 dan 10, serta faktor skala 7.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 13 dan 10, serta faktor skala 7. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "880f9f8f9bc51a0b18cf195e107828f730e7e9c0da088006e3d4bd5f38ce945b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-05",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              13,
+              10
+            ],
+            "faktor": 7,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 13 dan 10, serta faktor skala 7."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 13 dan 10, serta faktor skala 7.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e8969a4c2402ff9b91417256474776f742a2e600e8a52fd09917183f8a26049c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 6 kelereng merah dan 9 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          6,
+          9
+        ],
+        "faktor": 6,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 6 dan 9, serta faktor skala 6."
+      },
+      "pilihan": {
+        "a": "6:10",
+        "b": "7:9",
+        "c": "6:9"
+      },
+      "jawaban": "c",
+      "penjelasan": "Rasio yang digunakan adalah 6:9; setelah menerapkan faktor skala 6, nilai yang dicari adalah 6:9.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 6 dan 9, serta faktor skala 6.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 6 dan 9, serta faktor skala 6. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3cf5f2aba92db67ab7c8d6ae19b1b291dac19f9649e7bd0aea0c923066a78c19",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-06",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              6,
+              9
+            ],
+            "faktor": 6,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 6 dan 9, serta faktor skala 6."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 6 dan 9, serta faktor skala 6.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e552b97c4db1c17783b7f1876fa04a0d8c4123b1d5ccdcece122dcff9dbfb7a1"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 8 kelereng merah dan 6 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          8,
+          6
+        ],
+        "faktor": 2,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 8 dan 6, serta faktor skala 2."
+      },
+      "pilihan": {
+        "a": "8:6",
+        "b": "8:7",
+        "c": "9:6"
+      },
+      "jawaban": "a",
+      "penjelasan": "Rasio yang digunakan adalah 8:6; setelah menerapkan faktor skala 2, nilai yang dicari adalah 8:6.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 8 dan 6, serta faktor skala 2.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 8 dan 6, serta faktor skala 2. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f7e943c6a456d0a22f377a7e1140648d99ac395173cf02a56b9d20447d486f7b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-07",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              8,
+              6
+            ],
+            "faktor": 2,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 8 dan 6, serta faktor skala 2."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 8 dan 6, serta faktor skala 2.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "213099b67180a4c515eb4cca3cff1f679cd6196be7848aa810cf677ded2b1c5e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 5 kelereng merah dan 4 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          5,
+          4
+        ],
+        "faktor": 5,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 5 dan 4, serta faktor skala 5."
+      },
+      "pilihan": {
+        "a": "5:9",
+        "b": "5:5",
+        "c": "6:4"
+      },
+      "jawaban": "a",
+      "penjelasan": "Rasio yang digunakan adalah 5:4; setelah menerapkan faktor skala 5, nilai yang dicari adalah 5:9.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 5 dan 4, serta faktor skala 5.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 5 dan 4, serta faktor skala 5. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b586920033e5eb1a016cd8d67d1622c9600b29dfbb064b8cc272271e3a637efd",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-08",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              5,
+              4
+            ],
+            "faktor": 5,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 5 dan 4, serta faktor skala 5."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 5 dan 4, serta faktor skala 5.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f0eeebbc738eff47e4368213beffce70c6a7d8127a1c8ee6b3777e0893ab9a72"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 7 kelereng merah dan 14 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          7,
+          14
+        ],
+        "faktor": 7,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 7 dan 14, serta faktor skala 7."
+      },
+      "pilihan": {
+        "a": "8:14",
+        "b": "7:21",
+        "c": "7:15"
+      },
+      "jawaban": "b",
+      "penjelasan": "Rasio yang digunakan adalah 7:14; setelah menerapkan faktor skala 7, nilai yang dicari adalah 7:21.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 7 dan 14, serta faktor skala 7.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 7 dan 14, serta faktor skala 7. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "37360c0133620aab2136b81f6247f3a1f258f1725f27b8323ef0a2654d2ff60e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-09",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              7,
+              14
+            ],
+            "faktor": 7,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 7 dan 14, serta faktor skala 7."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 7 dan 14, serta faktor skala 7.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f03a83ef3a826740fe996ceb39c8c93791584b414233a9a856e7f09f57c941e4"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 2 kelereng merah dan 15 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          2,
+          15
+        ],
+        "faktor": 2,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 2 dan 15, serta faktor skala 2."
+      },
+      "pilihan": {
+        "a": "2:15",
+        "b": "2:16",
+        "c": "3:15"
+      },
+      "jawaban": "a",
+      "penjelasan": "Rasio yang digunakan adalah 2:15; setelah menerapkan faktor skala 2, nilai yang dicari adalah 2:15.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 2 dan 15, serta faktor skala 2.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 2 dan 15, serta faktor skala 2. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b44a3a9144686c203c61a05db09c19f3ba1e493abea623ca2ab0def0b4ec8558",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-DIA-10",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              2,
+              15
+            ],
+            "faktor": 2,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 2 dan 15, serta faktor skala 2."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 2 dan 15, serta faktor skala 2.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "feb99acb6284aa2fb330af9740a47fb630a7b7c2e2f9a9a89d05b2121f38b4e5"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 3 kelereng merah dan 15 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          3,
+          15
+        ],
+        "faktor": 3,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 3 dan 15, serta faktor skala 3."
+      },
+      "pilihan": {
+        "a": "3:16",
+        "b": "4:15",
+        "c": "3:18"
+      },
+      "jawaban": "c",
+      "penjelasan": "Rasio yang digunakan adalah 3:15; setelah menerapkan faktor skala 3, nilai yang dicari adalah 3:18.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 3 dan 15, serta faktor skala 3.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 3 dan 15, serta faktor skala 3. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f2a348e8f413e9aa5f01b2e346309224f911dd30b53af7793643f7ceb852e1e3",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-01",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              3,
+              15
+            ],
+            "faktor": 3,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 3 dan 15, serta faktor skala 3."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 3 dan 15, serta faktor skala 3.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a874a83923cd70c80a79bc8c9170061aa215a085b0774bac6cb13bc6a56803fa"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 2 kelereng merah dan 10 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          2,
+          10
+        ],
+        "faktor": 2,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 2 dan 10, serta faktor skala 2."
+      },
+      "pilihan": {
+        "a": "2:10",
+        "b": "2:11",
+        "c": "3:10"
+      },
+      "jawaban": "a",
+      "penjelasan": "Rasio yang digunakan adalah 2:10; setelah menerapkan faktor skala 2, nilai yang dicari adalah 2:10.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 2 dan 10, serta faktor skala 2.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 2 dan 10, serta faktor skala 2. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "91fc650338ebbabe33969b6b2d160d88c0265dcb0326af409f5e8355f3614263",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-02",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              2,
+              10
+            ],
+            "faktor": 2,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 2 dan 10, serta faktor skala 2."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 2 dan 10, serta faktor skala 2.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5fc743342c8bf6f0fc9f47ad005e766b54411ec2c1169fa98bbffc286acda3f2"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 6 kelereng merah dan 4 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          6,
+          4
+        ],
+        "faktor": 6,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 6 dan 4, serta faktor skala 6."
+      },
+      "pilihan": {
+        "a": "6:5",
+        "b": "7:4",
+        "c": "6:4"
+      },
+      "jawaban": "c",
+      "penjelasan": "Rasio yang digunakan adalah 6:4; setelah menerapkan faktor skala 6, nilai yang dicari adalah 6:4.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 6 dan 4, serta faktor skala 6.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 6 dan 4, serta faktor skala 6. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "da84794e19328f15e136be7086c847ae6384ae7b1dcb56119f975d44298064f5",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-03",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              6,
+              4
+            ],
+            "faktor": 6,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 6 dan 4, serta faktor skala 6."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 6 dan 4, serta faktor skala 6.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d346818a47c347d793a45d26574d837ad7610fa40c453d4a05644016720f93ce"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 9 kelereng merah dan 11 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          9,
+          11
+        ],
+        "faktor": 3,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 9 dan 11, serta faktor skala 3."
+      },
+      "pilihan": {
+        "a": "9:12",
+        "b": "10:11",
+        "c": "9:20"
+      },
+      "jawaban": "c",
+      "penjelasan": "Rasio yang digunakan adalah 9:11; setelah menerapkan faktor skala 3, nilai yang dicari adalah 9:20.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 9 dan 11, serta faktor skala 3.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 9 dan 11, serta faktor skala 3. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "55e21d9b52d964040835b3f4cb40b2384e4cd19ca01c24e701a34a7822c104ad",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-04",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              9,
+              11
+            ],
+            "faktor": 3,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 9 dan 11, serta faktor skala 3."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 9 dan 11, serta faktor skala 3.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5e6088c40c10209a350c89099079ce84cbb037f3c43e07d29cc647b952fce0f5"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 13 kelereng merah dan 5 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          13,
+          5
+        ],
+        "faktor": 7,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 13 dan 5, serta faktor skala 7."
+      },
+      "pilihan": {
+        "a": "14:5",
+        "b": "13:18",
+        "c": "13:6"
+      },
+      "jawaban": "b",
+      "penjelasan": "Rasio yang digunakan adalah 13:5; setelah menerapkan faktor skala 7, nilai yang dicari adalah 13:18.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 13 dan 5, serta faktor skala 7.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 13 dan 5, serta faktor skala 7. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f615a57fa525bb1884c97573ea11378379ec2aa04cdf9ebf6028106fdc2d6649",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-05",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              13,
+              5
+            ],
+            "faktor": 7,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 13 dan 5, serta faktor skala 7."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 13 dan 5, serta faktor skala 7.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cbae0914aa6620f115312f807fbd44c5accedc83f8f660b58f0182a13638ed25"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 12 kelereng merah dan 13 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          12,
+          13
+        ],
+        "faktor": 6,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 12 dan 13, serta faktor skala 6."
+      },
+      "pilihan": {
+        "a": "12:14",
+        "b": "13:13",
+        "c": "12:13"
+      },
+      "jawaban": "c",
+      "penjelasan": "Rasio yang digunakan adalah 12:13; setelah menerapkan faktor skala 6, nilai yang dicari adalah 12:13.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 12 dan 13, serta faktor skala 6.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 12 dan 13, serta faktor skala 6. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6ac3034e4a5c7516ffa10ce5f40a8f2c298586069f976a39057b38aaffea2fef",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-06",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              12,
+              13
+            ],
+            "faktor": 6,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 12 dan 13, serta faktor skala 6."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 12 dan 13, serta faktor skala 6.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d265b7b40899b13dc5caba6765e2a3adf86728388d1d716367945be295ba229c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 5 kelereng merah dan 12 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          5,
+          12
+        ],
+        "faktor": 5,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 5 dan 12, serta faktor skala 5."
+      },
+      "pilihan": {
+        "a": "5:17",
+        "b": "5:13",
+        "c": "6:12"
+      },
+      "jawaban": "a",
+      "penjelasan": "Rasio yang digunakan adalah 5:12; setelah menerapkan faktor skala 5, nilai yang dicari adalah 5:17.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 5 dan 12, serta faktor skala 5.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 5 dan 12, serta faktor skala 5. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7c65c8d340617e96a0f64b3f9e346a6904703a210e56f9ecd874abb9a8489310",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-07",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              5,
+              12
+            ],
+            "faktor": 5,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 5 dan 12, serta faktor skala 5."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 5 dan 12, serta faktor skala 5.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b6f679469d01298f94caf39c8202096a61583e1bba2be7569199dd58caa770a4"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 11 kelereng merah dan 8 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          11,
+          8
+        ],
+        "faktor": 5,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 11 dan 8, serta faktor skala 5."
+      },
+      "pilihan": {
+        "a": "11:19",
+        "b": "11:9",
+        "c": "12:8"
+      },
+      "jawaban": "a",
+      "penjelasan": "Rasio yang digunakan adalah 11:8; setelah menerapkan faktor skala 5, nilai yang dicari adalah 11:19.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 11 dan 8, serta faktor skala 5.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 11 dan 8, serta faktor skala 5. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "61ceedbd7086cbdab1b171f27583b16c2ae34ebaa343cd47fba4b9092f16ccb8",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-08",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              11,
+              8
+            ],
+            "faktor": 5,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 11 dan 8, serta faktor skala 5."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 11 dan 8, serta faktor skala 5.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "22a2c547f5c3a9746366a3ae3a27a1220cb1554baf41d34b86eddc8b601576fa"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 4 kelereng merah dan 7 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          4,
+          7
+        ],
+        "faktor": 4,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 4 dan 7, serta faktor skala 4."
+      },
+      "pilihan": {
+        "a": "5:7",
+        "b": "4:7",
+        "c": "4:8"
+      },
+      "jawaban": "b",
+      "penjelasan": "Rasio yang digunakan adalah 4:7; setelah menerapkan faktor skala 4, nilai yang dicari adalah 4:7.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 4 dan 7, serta faktor skala 4.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 4 dan 7, serta faktor skala 4. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2167a40acce3d1bffc605d4085a2cc0e82491aca022fd990fea53ba4947192c9",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-09",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              4,
+              7
+            ],
+            "faktor": 4,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 4 dan 7, serta faktor skala 4."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 4 dan 7, serta faktor skala 4.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b0f2c26599c154da7fc0f5eb7fc2bd901e0d33dd8915fcd67ab883541fb70143"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 10 kelereng merah dan 3 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          10,
+          3
+        ],
+        "faktor": 4,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 10 dan 3, serta faktor skala 4."
+      },
+      "pilihan": {
+        "a": "11:3",
+        "b": "10:3",
+        "c": "10:4"
+      },
+      "jawaban": "b",
+      "penjelasan": "Rasio yang digunakan adalah 10:3; setelah menerapkan faktor skala 4, nilai yang dicari adalah 10:3.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 10 dan 3, serta faktor skala 4.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 10 dan 3, serta faktor skala 4. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bca77beff3e6c231a700a604d84dcb01c22136cfe713f78ba91b6c42ef3496c9",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PGT-10",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              10,
+              3
+            ],
+            "faktor": 4,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 10 dan 3, serta faktor skala 4."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 10 dan 3, serta faktor skala 4.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7ac185e1013df8a0119d7e176baf775f71eebb2b44a24ddadb930edfabd7cf08"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 3 kelereng merah dan 10 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          3,
+          10
+        ],
+        "faktor": 3,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 3 dan 10, serta faktor skala 3."
+      },
+      "pilihan": {
+        "a": "3:11",
+        "b": "4:10",
+        "c": "3:13"
+      },
+      "jawaban": "c",
+      "penjelasan": "Rasio yang digunakan adalah 3:10; setelah menerapkan faktor skala 3, nilai yang dicari adalah 3:13.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 3 dan 10, serta faktor skala 3.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 3 dan 10, serta faktor skala 3. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3411b0c965e7b5e76aaea5d499c95280fd847b9e9abea31cb65d76d1aedfa880",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-01",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              3,
+              10
+            ],
+            "faktor": 3,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 3 dan 10, serta faktor skala 3."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 3 dan 10, serta faktor skala 3.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "693e78ca853ca4fc64c88e84b73f93e06d9b0ba40148351935701dbc413f7eed"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 13 kelereng merah dan 13 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          13,
+          13
+        ],
+        "faktor": 7,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 13 dan 13, serta faktor skala 7."
+      },
+      "pilihan": {
+        "a": "14:13",
+        "b": "13:26",
+        "c": "13:14"
+      },
+      "jawaban": "b",
+      "penjelasan": "Rasio yang digunakan adalah 13:13; setelah menerapkan faktor skala 7, nilai yang dicari adalah 13:26.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 13 dan 13, serta faktor skala 7.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 13 dan 13, serta faktor skala 7. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "896e8a3bfd8e64c0388dc7323b9598d310cd91c43f424f5a6616db10dac1fbaf",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-02",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              13,
+              13
+            ],
+            "faktor": 7,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 13 dan 13, serta faktor skala 7."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 13 dan 13, serta faktor skala 7.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b13a8a7e9e7b515e9a05d649954d269a120a2c045a178b8b7cea4eeada09e0cd"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 9 kelereng merah dan 6 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          9,
+          6
+        ],
+        "faktor": 3,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 9 dan 6, serta faktor skala 3."
+      },
+      "pilihan": {
+        "a": "9:7",
+        "b": "10:6",
+        "c": "9:15"
+      },
+      "jawaban": "c",
+      "penjelasan": "Rasio yang digunakan adalah 9:6; setelah menerapkan faktor skala 3, nilai yang dicari adalah 9:15.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 9 dan 6, serta faktor skala 3.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 9 dan 6, serta faktor skala 3. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "45c221f03ea6809df21c1e0ede5c2951632753840cb14a98ebf1515491525a35",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-03",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              9,
+              6
+            ],
+            "faktor": 3,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 9 dan 6, serta faktor skala 3."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 9 dan 6, serta faktor skala 3.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f54213d2988973cd9cbe307d058ba753aec10564aa5dac733cfd5627d672bcc2"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 11 kelereng merah dan 3 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          11,
+          3
+        ],
+        "faktor": 5,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 11 dan 3, serta faktor skala 5."
+      },
+      "pilihan": {
+        "a": "11:14",
+        "b": "11:4",
+        "c": "12:3"
+      },
+      "jawaban": "a",
+      "penjelasan": "Rasio yang digunakan adalah 11:3; setelah menerapkan faktor skala 5, nilai yang dicari adalah 11:14.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 11 dan 3, serta faktor skala 5.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 11 dan 3, serta faktor skala 5. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "60c41f16832f48c80f846d171e182fab8d7879b062b6f21aac613836edb73bf8",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-04",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              11,
+              3
+            ],
+            "faktor": 5,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 11 dan 3, serta faktor skala 5."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 11 dan 3, serta faktor skala 5.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "055129463e0c2dd122787ce889c8b3a1f9e0c02efe3ad1c5e7403e9c8449a42e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 4 kelereng merah dan 15 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          4,
+          15
+        ],
+        "faktor": 4,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 4 dan 15, serta faktor skala 4."
+      },
+      "pilihan": {
+        "a": "5:15",
+        "b": "4:15",
+        "c": "4:16"
+      },
+      "jawaban": "b",
+      "penjelasan": "Rasio yang digunakan adalah 4:15; setelah menerapkan faktor skala 4, nilai yang dicari adalah 4:15.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 4 dan 15, serta faktor skala 4.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 4 dan 15, serta faktor skala 4. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8e7779b470cb5f6ee5b9f820518ce51133a3dfc222e9222cc30bf91dcfde64b2",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-05",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              4,
+              15
+            ],
+            "faktor": 4,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 4 dan 15, serta faktor skala 4."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 4 dan 15, serta faktor skala 4.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ba1dda4cc8b5ddcbf128e89a844d5f9b6497784d84ecb50fb4e82561f0d30028"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 12 kelereng merah dan 8 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          12,
+          8
+        ],
+        "faktor": 6,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 12 dan 8, serta faktor skala 6."
+      },
+      "pilihan": {
+        "a": "12:9",
+        "b": "13:8",
+        "c": "12:8"
+      },
+      "jawaban": "c",
+      "penjelasan": "Rasio yang digunakan adalah 12:8; setelah menerapkan faktor skala 6, nilai yang dicari adalah 12:8.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 12 dan 8, serta faktor skala 6.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 12 dan 8, serta faktor skala 6. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f029acff029a709497c38e1293347394f29e099169836eb7c70dac63cf4b6830",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-06",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              12,
+              8
+            ],
+            "faktor": 6,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 12 dan 8, serta faktor skala 6."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 12 dan 8, serta faktor skala 6.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8ac7f95348fe8df0aca9959c5191ba1ba3634403f8a30d14df50659249260452"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 2 kelereng merah dan 5 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          2,
+          5
+        ],
+        "faktor": 2,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 2 dan 5, serta faktor skala 2."
+      },
+      "pilihan": {
+        "a": "2:5",
+        "b": "2:6",
+        "c": "3:5"
+      },
+      "jawaban": "a",
+      "penjelasan": "Rasio yang digunakan adalah 2:5; setelah menerapkan faktor skala 2, nilai yang dicari adalah 2:5.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 2 dan 5, serta faktor skala 2.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 2 dan 5, serta faktor skala 2. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0b5fa7e9e23ce09666d3db1b8e5be2c0773035252152afa1fad3c0364ab25c12",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-07",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              2,
+              5
+            ],
+            "faktor": 2,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 2 dan 5, serta faktor skala 2."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 2 dan 5, serta faktor skala 2.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ef18e6c210d750fee8a832143a48887dd6721975b08f3d0dd52f0671e6bac528"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 10 kelereng merah dan 11 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          10,
+          11
+        ],
+        "faktor": 4,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 10 dan 11, serta faktor skala 4."
+      },
+      "pilihan": {
+        "a": "11:11",
+        "b": "10:11",
+        "c": "10:12"
+      },
+      "jawaban": "b",
+      "penjelasan": "Rasio yang digunakan adalah 10:11; setelah menerapkan faktor skala 4, nilai yang dicari adalah 10:11.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 10 dan 11, serta faktor skala 4.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 10 dan 11, serta faktor skala 4. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c7f3704d01d2165e56ec53700b2eb170dbb30ea0b690c615429d0706a23c3f25",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-08",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              10,
+              11
+            ],
+            "faktor": 4,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 10 dan 11, serta faktor skala 4."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 10 dan 11, serta faktor skala 4.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d974012de9f2dc3dc011e4bbd11204db2fd629f7f04e83e1d564ab8fef61a19e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 7 kelereng merah dan 9 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          7,
+          9
+        ],
+        "faktor": 7,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 7 dan 9, serta faktor skala 7."
+      },
+      "pilihan": {
+        "a": "8:9",
+        "b": "7:16",
+        "c": "7:10"
+      },
+      "jawaban": "b",
+      "penjelasan": "Rasio yang digunakan adalah 7:9; setelah menerapkan faktor skala 7, nilai yang dicari adalah 7:16.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 7 dan 9, serta faktor skala 7.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 7 dan 9, serta faktor skala 7. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "05d75d2555384dd1b0076013429aefc772142862392186f1c56e5f67d925030b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-09",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              7,
+              9
+            ],
+            "faktor": 7,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 7 dan 9, serta faktor skala 7."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 7 dan 9, serta faktor skala 7.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ab040d34d586886e375029389cfbe7ebdf61236a0e884a52a95caa193fa2f625"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 8 kelereng merah dan 14 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          8,
+          14
+        ],
+        "faktor": 2,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 8 dan 14, serta faktor skala 2."
+      },
+      "pilihan": {
+        "a": "8:14",
+        "b": "8:15",
+        "c": "9:14"
+      },
+      "jawaban": "a",
+      "penjelasan": "Rasio yang digunakan adalah 8:14; setelah menerapkan faktor skala 2, nilai yang dicari adalah 8:14.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 8 dan 14, serta faktor skala 2.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 8 dan 14, serta faktor skala 2. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6749cf094027ad0d0f6d906aaace49865dd9939b9dce1e2f9b271a884b5056c6",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-PYN-10",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              8,
+              14
+            ],
+            "faktor": 2,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 8 dan 14, serta faktor skala 2."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 8 dan 14, serta faktor skala 2.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "43f9bb4f9ee0aa7658ccf28651ba9a66a21546f982584c83473d3d266b636cee"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 7 kelereng merah dan 4 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          7,
+          4
+        ],
+        "faktor": 7,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 7 dan 4, serta faktor skala 7."
+      },
+      "pilihan": {
+        "a": "8:4",
+        "b": "7:11",
+        "c": "7:5"
+      },
+      "jawaban": "b",
+      "penjelasan": "Rasio yang digunakan adalah 7:4; setelah menerapkan faktor skala 7, nilai yang dicari adalah 7:11.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 7 dan 4, serta faktor skala 7.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 7 dan 4, serta faktor skala 7. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9a11738f08056dd72a467812fc7e86ef24faa14893370782402e3966c370c21c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-01",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              7,
+              4
+            ],
+            "faktor": 7,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 7 dan 4, serta faktor skala 7."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 7 dan 4, serta faktor skala 7.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b77896f1a92783036f955a4a706b2b23d347cdc356b16e15805d2ed136764ae8"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 13 kelereng merah dan 8 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          13,
+          8
+        ],
+        "faktor": 7,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 13 dan 8, serta faktor skala 7."
+      },
+      "pilihan": {
+        "a": "14:8",
+        "b": "13:21",
+        "c": "13:9"
+      },
+      "jawaban": "b",
+      "penjelasan": "Rasio yang digunakan adalah 13:8; setelah menerapkan faktor skala 7, nilai yang dicari adalah 13:21.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 13 dan 8, serta faktor skala 7.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 13 dan 8, serta faktor skala 7. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e4772d664dbceb15e46e4af4bde56e5323b13941eea3ab9d214ff90c5e7e1339",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-02",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              13,
+              8
+            ],
+            "faktor": 7,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 13 dan 8, serta faktor skala 7."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 13 dan 8, serta faktor skala 7.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2784a8a02665e56961e7281637342a6c15f9b42947c74ed5728c4f7c7263fff4"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 2 kelereng merah dan 13 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          2,
+          13
+        ],
+        "faktor": 2,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 2 dan 13, serta faktor skala 2."
+      },
+      "pilihan": {
+        "a": "2:13",
+        "b": "2:14",
+        "c": "3:13"
+      },
+      "jawaban": "a",
+      "penjelasan": "Rasio yang digunakan adalah 2:13; setelah menerapkan faktor skala 2, nilai yang dicari adalah 2:13.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 2 dan 13, serta faktor skala 2.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 2 dan 13, serta faktor skala 2. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "31dcb2626711bd5bace2e52afd4fe7c314ee7c0b39f954563638cfe8397b0f2b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-03",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              2,
+              13
+            ],
+            "faktor": 2,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 2 dan 13, serta faktor skala 2."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 2 dan 13, serta faktor skala 2.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a8eaae7f13b99f64f46bd962edb7898ba9860e073657d0c2b3be011e80b505c4"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 12 kelereng merah dan 3 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          12,
+          3
+        ],
+        "faktor": 6,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 12 dan 3, serta faktor skala 6."
+      },
+      "pilihan": {
+        "a": "12:4",
+        "b": "13:3",
+        "c": "12:3"
+      },
+      "jawaban": "c",
+      "penjelasan": "Rasio yang digunakan adalah 12:3; setelah menerapkan faktor skala 6, nilai yang dicari adalah 12:3.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 12 dan 3, serta faktor skala 6.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 12 dan 3, serta faktor skala 6. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6c274af8e97673ceb96e5ef0d658c6b9bd84b90e082180f6f99493a81f09522c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-04",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              12,
+              3
+            ],
+            "faktor": 6,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 12 dan 3, serta faktor skala 6."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 12 dan 3, serta faktor skala 6.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "12ae38abd78a80653637f70730e25ff1d940942e7a7f9592d7b80d6bc11bc98a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 5 kelereng merah dan 7 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          5,
+          7
+        ],
+        "faktor": 5,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 5 dan 7, serta faktor skala 5."
+      },
+      "pilihan": {
+        "a": "5:12",
+        "b": "5:8",
+        "c": "6:7"
+      },
+      "jawaban": "a",
+      "penjelasan": "Rasio yang digunakan adalah 5:7; setelah menerapkan faktor skala 5, nilai yang dicari adalah 5:12.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 5 dan 7, serta faktor skala 5.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 5 dan 7, serta faktor skala 5. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4aa31785a2832852820799984b367222e2f9e05e1267a0031aa617cafb7e1193",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-05",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              5,
+              7
+            ],
+            "faktor": 5,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 5 dan 7, serta faktor skala 5."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 5 dan 7, serta faktor skala 5.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "014924c236bd8ea056fdde505067ec71d75c6994bbd49dde62d84cde1657fd1c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 11 kelereng merah dan 11 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          11,
+          11
+        ],
+        "faktor": 5,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 11 dan 11, serta faktor skala 5."
+      },
+      "pilihan": {
+        "a": "11:22",
+        "b": "11:12",
+        "c": "12:11"
+      },
+      "jawaban": "a",
+      "penjelasan": "Rasio yang digunakan adalah 11:11; setelah menerapkan faktor skala 5, nilai yang dicari adalah 11:22.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 11 dan 11, serta faktor skala 5.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 11 dan 11, serta faktor skala 5. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b85d506aa7781d3c77b6e7876869be22f39e31b75712e24a2dacf5c4529c444b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-06",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              11,
+              11
+            ],
+            "faktor": 5,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 11 dan 11, serta faktor skala 5."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 11 dan 11, serta faktor skala 5.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "859e5bd1c0007cb774ebede00b0962ce207574d4c15e988778ab4f51048742fb"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 9 kelereng merah dan 14 biru. Berapa rasio merah terhadap seluruh kelereng?",
+      "visual_data": {
+        "rasio": [
+          9,
+          14
+        ],
+        "faktor": 3,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 9 dan 14, serta faktor skala 3."
+      },
+      "pilihan": {
+        "a": "9:15",
+        "b": "10:14",
+        "c": "9:23"
+      },
+      "jawaban": "c",
+      "penjelasan": "Rasio yang digunakan adalah 9:14; setelah menerapkan faktor skala 3, nilai yang dicari adalah 9:23.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 9 dan 14, serta faktor skala 3.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 9 dan 14, serta faktor skala 3. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e4ad4498be2591133a3abc62df136f239d65edf2470e901375a4139771449b84",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-07",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              9,
+              14
+            ],
+            "faktor": 3,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 9 dan 14, serta faktor skala 3."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 9 dan 14, serta faktor skala 3.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2dbdf1b174a013406dc52143be67063c1f2ce95bfe696441406b675b75d8ac7c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 6 kelereng merah dan 12 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          6,
+          12
+        ],
+        "faktor": 6,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 6 dan 12, serta faktor skala 6."
+      },
+      "pilihan": {
+        "a": "6:13",
+        "b": "7:12",
+        "c": "6:12"
+      },
+      "jawaban": "c",
+      "penjelasan": "Rasio yang digunakan adalah 6:12; setelah menerapkan faktor skala 6, nilai yang dicari adalah 6:12.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 6 dan 12, serta faktor skala 6.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 6 dan 12, serta faktor skala 6. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b486047ff223d1e8f58232dd772bdb48ea34167864cbd6c7c0d7a139ea1cd97f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-08",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              6,
+              12
+            ],
+            "faktor": 6,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 6 dan 12, serta faktor skala 6."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 6 dan 12, serta faktor skala 6.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "549dd0bc58359fe1dc63410872ac60dd6b31aca0855121d782bd10d4c90b7c89"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 10 kelereng merah dan 6 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          10,
+          6
+        ],
+        "faktor": 4,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 10 dan 6, serta faktor skala 4."
+      },
+      "pilihan": {
+        "a": "11:6",
+        "b": "10:6",
+        "c": "10:7"
+      },
+      "jawaban": "b",
+      "penjelasan": "Rasio yang digunakan adalah 10:6; setelah menerapkan faktor skala 4, nilai yang dicari adalah 10:6.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 10 dan 6, serta faktor skala 4.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 10 dan 6, serta faktor skala 4. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e67c59a1bb72525041869f111cbf3f40945323ce9067997bde1e1f1039c9a757",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-09",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              10,
+              6
+            ],
+            "faktor": 4,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 10 dan 6, serta faktor skala 4."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 10 dan 6, serta faktor skala 4.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "481893ac8449d6cb06d3e90bd01f610da1f3aa2bc68af479b2bb7cc95d7e279b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "soal_type": "c_part_part_whole_ratio",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-A.8",
+      "km_id": "KM-MTK-C-K6-A.8-02",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menyatakan rasio bagian terhadap bagian dan bagian terhadap keseluruhan.",
+      "km_rumusan": "Murid mampu menyatakan rasio bagian terhadap bagian dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyatakan rasio bagian terhadap bagian dengan tepat.",
+      "pertanyaan": "Ada 8 kelereng merah dan 9 biru. Berapa rasio merah terhadap kelereng biru?",
+      "visual_data": {
+        "rasio": [
+          8,
+          9
+        ],
+        "faktor": 2,
+        "_deskripsi": "Tabel rasio dengan pasangan nilai 8 dan 9, serta faktor skala 2."
+      },
+      "pilihan": {
+        "a": "8:9",
+        "b": "8:10",
+        "c": "9:9"
+      },
+      "jawaban": "a",
+      "penjelasan": "Rasio yang digunakan adalah 8:9; setelah menerapkan faktor skala 2, nilai yang dicari adalah 8:9.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 8 dan 9, serta faktor skala 2.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Tabel rasio dengan pasangan nilai 8 dan 9, serta faktor skala 2. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "dbaa73f31aac7e2c988e84d38121b43e389e9aedbd60e30e3ae4f278c56f3898",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-A.8-KM02-I01-CU-10",
+        "indikator_id": "IDR-MTK-C-K6-A.8-KM02-I01",
+        "template": "c_part_part_whole_ratio",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "rasio": [
+              8,
+              9
+            ],
+            "faktor": 2,
+            "_deskripsi": "Tabel rasio dengan pasangan nilai 8 dan 9, serta faktor skala 2."
+          }
+        },
+        "deskripsi_gambar": "Tabel rasio dengan pasangan nilai 8 dan 9, serta faktor skala 2.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6d565b76943e9e8a818927e67777659486a683ed88b289dbeb2f53d171e6b91a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    }
+  ]
+}

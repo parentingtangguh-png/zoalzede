@@ -1,0 +1,2547 @@
+{
+  "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+  "metode_penilaian": "Otomatis",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 8, kedalaman 3, dan tinggi 5. Berapa petak pada tampak atas?",
+      "visual_data": {
+        "lebar": 8,
+        "kedalaman": 3,
+        "tinggi": 5,
+        "tampak": "atas",
+        "_deskripsi": "Susunan kubus berukuran lebar 8, kedalaman 3, dan tinggi 5; tampak atas diminta."
+      },
+      "pilihan": {
+        "a": 24,
+        "b": 32,
+        "c": 21
+      },
+      "jawaban": "a",
+      "penjelasan": "Tampak atas menunjukkan ukuran 8 × 3, jadi ada 24 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 8, kedalaman 3, dan tinggi 5; tampak atas diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 8, kedalaman 3, dan tinggi 5; tampak atas diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b7dd5a9ed055c455513636f9a06be07cbc749598cb89cb4b8ec26cc2edad61ff",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-01",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 8,
+            "kedalaman": 3,
+            "tinggi": 5,
+            "tampak": "atas",
+            "_deskripsi": "Susunan kubus berukuran lebar 8, kedalaman 3, dan tinggi 5; tampak atas diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 8, kedalaman 3, dan tinggi 5; tampak atas diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2bfb6925d27a7c9c865d081964309d5508eebaffdbd4908ceee579eaa33f6e1f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 6, kedalaman 3, dan tinggi 4. Berapa petak pada tampak depan?",
+      "visual_data": {
+        "lebar": 6,
+        "kedalaman": 3,
+        "tinggi": 4,
+        "tampak": "depan",
+        "_deskripsi": "Susunan kubus berukuran lebar 6, kedalaman 3, dan tinggi 4; tampak depan diminta."
+      },
+      "pilihan": {
+        "a": 30,
+        "b": 20,
+        "c": 24
+      },
+      "jawaban": "c",
+      "penjelasan": "Tampak depan menunjukkan ukuran 6 × 4, jadi ada 24 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 6, kedalaman 3, dan tinggi 4; tampak depan diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 6, kedalaman 3, dan tinggi 4; tampak depan diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a6c9379dc8285baf9414048fcd22520fd6550d1abd3b1d13026102b7b191e514",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-02",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 6,
+            "kedalaman": 3,
+            "tinggi": 4,
+            "tampak": "depan",
+            "_deskripsi": "Susunan kubus berukuran lebar 6, kedalaman 3, dan tinggi 4; tampak depan diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 6, kedalaman 3, dan tinggi 4; tampak depan diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c5cb7bca516bad77666e5e6447ce47ce8106ce87cdf21a84346a286bc32c02b8"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 7, kedalaman 3, dan tinggi 4. Berapa petak pada tampak samping?",
+      "visual_data": {
+        "lebar": 7,
+        "kedalaman": 3,
+        "tinggi": 4,
+        "tampak": "samping",
+        "_deskripsi": "Susunan kubus berukuran lebar 7, kedalaman 3, dan tinggi 4; tampak samping diminta."
+      },
+      "pilihan": {
+        "a": 8,
+        "b": 12,
+        "c": 15
+      },
+      "jawaban": "b",
+      "penjelasan": "Tampak samping menunjukkan ukuran 3 × 4, jadi ada 12 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 7, kedalaman 3, dan tinggi 4; tampak samping diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 7, kedalaman 3, dan tinggi 4; tampak samping diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6a951149fd3b82691274a23dea54e9a5fd88a9e991802f83b81e34223515674f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-03",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 7,
+            "kedalaman": 3,
+            "tinggi": 4,
+            "tampak": "samping",
+            "_deskripsi": "Susunan kubus berukuran lebar 7, kedalaman 3, dan tinggi 4; tampak samping diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 7, kedalaman 3, dan tinggi 4; tampak samping diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "440cc811aa19b4c749c83f1dcfc0f8bafaf146ed819cad9be69cf83333e37694"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 11, kedalaman 3, dan tinggi 6. Berapa petak pada tampak atas?",
+      "visual_data": {
+        "lebar": 11,
+        "kedalaman": 3,
+        "tinggi": 6,
+        "tampak": "atas",
+        "_deskripsi": "Susunan kubus berukuran lebar 11, kedalaman 3, dan tinggi 6; tampak atas diminta."
+      },
+      "pilihan": {
+        "a": 33,
+        "b": 44,
+        "c": 30
+      },
+      "jawaban": "a",
+      "penjelasan": "Tampak atas menunjukkan ukuran 11 × 3, jadi ada 33 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 11, kedalaman 3, dan tinggi 6; tampak atas diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 11, kedalaman 3, dan tinggi 6; tampak atas diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "db34e964e5b43d21c18d56dd2c490c0f8487ce071ffc67555df686356a036c96",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-04",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 11,
+            "kedalaman": 3,
+            "tinggi": 6,
+            "tampak": "atas",
+            "_deskripsi": "Susunan kubus berukuran lebar 11, kedalaman 3, dan tinggi 6; tampak atas diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 11, kedalaman 3, dan tinggi 6; tampak atas diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c8a4af043d06ce29318b9c640f87a56db8ae4995e2a86f1b5ecc774c670d459f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 3, kedalaman 3, dan tinggi 3. Berapa petak pada tampak depan?",
+      "visual_data": {
+        "lebar": 3,
+        "kedalaman": 3,
+        "tinggi": 3,
+        "tampak": "depan",
+        "_deskripsi": "Susunan kubus berukuran lebar 3, kedalaman 3, dan tinggi 3; tampak depan diminta."
+      },
+      "pilihan": {
+        "a": 12,
+        "b": 6,
+        "c": 9
+      },
+      "jawaban": "c",
+      "penjelasan": "Tampak depan menunjukkan ukuran 3 × 3, jadi ada 9 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 3, kedalaman 3, dan tinggi 3; tampak depan diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 3, kedalaman 3, dan tinggi 3; tampak depan diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e9fd47874807ef60ac419fb06172fab3260a6089d51b2bdb494f469259c79378",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-05",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 3,
+            "kedalaman": 3,
+            "tinggi": 3,
+            "tampak": "depan",
+            "_deskripsi": "Susunan kubus berukuran lebar 3, kedalaman 3, dan tinggi 3; tampak depan diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 3, kedalaman 3, dan tinggi 3; tampak depan diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8cc385175a4b3cc1ab3b67d5586cc1f8d5353fa7f562e9adb9ac5459cfede16c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 4, kedalaman 3, dan tinggi 3. Berapa petak pada tampak samping?",
+      "visual_data": {
+        "lebar": 4,
+        "kedalaman": 3,
+        "tinggi": 3,
+        "tampak": "samping",
+        "_deskripsi": "Susunan kubus berukuran lebar 4, kedalaman 3, dan tinggi 3; tampak samping diminta."
+      },
+      "pilihan": {
+        "a": 6,
+        "b": 9,
+        "c": 12
+      },
+      "jawaban": "b",
+      "penjelasan": "Tampak samping menunjukkan ukuran 3 × 3, jadi ada 9 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 4, kedalaman 3, dan tinggi 3; tampak samping diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 4, kedalaman 3, dan tinggi 3; tampak samping diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "50e7d3aae7a1d5ea306af6730afe2e46f3525c37cd6e527965b1508e3992bc1e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-06",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 4,
+            "kedalaman": 3,
+            "tinggi": 3,
+            "tampak": "samping",
+            "_deskripsi": "Susunan kubus berukuran lebar 4, kedalaman 3, dan tinggi 3; tampak samping diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 4, kedalaman 3, dan tinggi 3; tampak samping diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "dc0a4b6e6681edb74e18c4fd909de1d80ece036cd779db53cd0358f4f08c8b5b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 2, kedalaman 3, dan tinggi 3. Berapa petak pada tampak atas?",
+      "visual_data": {
+        "lebar": 2,
+        "kedalaman": 3,
+        "tinggi": 3,
+        "tampak": "atas",
+        "_deskripsi": "Susunan kubus berukuran lebar 2, kedalaman 3, dan tinggi 3; tampak atas diminta."
+      },
+      "pilihan": {
+        "a": 6,
+        "b": 8,
+        "c": 3
+      },
+      "jawaban": "a",
+      "penjelasan": "Tampak atas menunjukkan ukuran 2 × 3, jadi ada 6 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 2, kedalaman 3, dan tinggi 3; tampak atas diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 2, kedalaman 3, dan tinggi 3; tampak atas diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "066a6e325c3f543736d8dbe8944b4c2a4b8d1f1eb109c84400eadcd4aaabf852",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-07",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 2,
+            "kedalaman": 3,
+            "tinggi": 3,
+            "tampak": "atas",
+            "_deskripsi": "Susunan kubus berukuran lebar 2, kedalaman 3, dan tinggi 3; tampak atas diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 2, kedalaman 3, dan tinggi 3; tampak atas diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "89381b2c22fd8d707181bda4e2f9c3e521b59e976853bfe1938df9081a173dee"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 5, kedalaman 3, dan tinggi 4. Berapa petak pada tampak atas?",
+      "visual_data": {
+        "lebar": 5,
+        "kedalaman": 3,
+        "tinggi": 4,
+        "tampak": "atas",
+        "_deskripsi": "Susunan kubus berukuran lebar 5, kedalaman 3, dan tinggi 4; tampak atas diminta."
+      },
+      "pilihan": {
+        "a": 15,
+        "b": 20,
+        "c": 12
+      },
+      "jawaban": "a",
+      "penjelasan": "Tampak atas menunjukkan ukuran 5 × 3, jadi ada 15 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 5, kedalaman 3, dan tinggi 4; tampak atas diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 5, kedalaman 3, dan tinggi 4; tampak atas diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3d49a77eae4aacd02df57976d94ddacf8ce206397c6eddfa81a16d964adb4e24",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-08",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 5,
+            "kedalaman": 3,
+            "tinggi": 4,
+            "tampak": "atas",
+            "_deskripsi": "Susunan kubus berukuran lebar 5, kedalaman 3, dan tinggi 4; tampak atas diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 5, kedalaman 3, dan tinggi 4; tampak atas diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "062c1a1a44be5523491926424f465663a27f20f160d73f866f9171f7ff5ee916"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 9, kedalaman 3, dan tinggi 5. Berapa petak pada tampak depan?",
+      "visual_data": {
+        "lebar": 9,
+        "kedalaman": 3,
+        "tinggi": 5,
+        "tampak": "depan",
+        "_deskripsi": "Susunan kubus berukuran lebar 9, kedalaman 3, dan tinggi 5; tampak depan diminta."
+      },
+      "pilihan": {
+        "a": 54,
+        "b": 40,
+        "c": 45
+      },
+      "jawaban": "c",
+      "penjelasan": "Tampak depan menunjukkan ukuran 9 × 5, jadi ada 45 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 9, kedalaman 3, dan tinggi 5; tampak depan diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 9, kedalaman 3, dan tinggi 5; tampak depan diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b70d9a0b27227d0daa30e0d89de5b42e023f2baa934ae2f5195b7edf38cc2c27",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-09",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 9,
+            "kedalaman": 3,
+            "tinggi": 5,
+            "tampak": "depan",
+            "_deskripsi": "Susunan kubus berukuran lebar 9, kedalaman 3, dan tinggi 5; tampak depan diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 9, kedalaman 3, dan tinggi 5; tampak depan diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a0b281e86322f3d3bae9c625cd3264659c5cc7becf7dffd034309d55746eccf8"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 10, kedalaman 3, dan tinggi 5. Berapa petak pada tampak samping?",
+      "visual_data": {
+        "lebar": 10,
+        "kedalaman": 3,
+        "tinggi": 5,
+        "tampak": "samping",
+        "_deskripsi": "Susunan kubus berukuran lebar 10, kedalaman 3, dan tinggi 5; tampak samping diminta."
+      },
+      "pilihan": {
+        "a": 10,
+        "b": 15,
+        "c": 18
+      },
+      "jawaban": "b",
+      "penjelasan": "Tampak samping menunjukkan ukuran 3 × 5, jadi ada 15 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 10, kedalaman 3, dan tinggi 5; tampak samping diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 10, kedalaman 3, dan tinggi 5; tampak samping diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "91dc7dadcd34bb145261a12a2dfc1d179d8c79571f0ac75e6259e15de16c0c63",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-DIA-10",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 10,
+            "kedalaman": 3,
+            "tinggi": 5,
+            "tampak": "samping",
+            "_deskripsi": "Susunan kubus berukuran lebar 10, kedalaman 3, dan tinggi 5; tampak samping diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 10, kedalaman 3, dan tinggi 5; tampak samping diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "504b34351f8dc39032bd1892032ad13a06569fccb39c998799d930e484098e89"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 9, kedalaman 4, dan tinggi 8. Berapa petak pada tampak samping?",
+      "visual_data": {
+        "lebar": 9,
+        "kedalaman": 4,
+        "tinggi": 8,
+        "tampak": "samping",
+        "_deskripsi": "Susunan kubus berukuran lebar 9, kedalaman 4, dan tinggi 8; tampak samping diminta."
+      },
+      "pilihan": {
+        "a": 24,
+        "b": 32,
+        "c": 36
+      },
+      "jawaban": "b",
+      "penjelasan": "Tampak samping menunjukkan ukuran 4 × 8, jadi ada 32 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 9, kedalaman 4, dan tinggi 8; tampak samping diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 9, kedalaman 4, dan tinggi 8; tampak samping diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7bba16b0a0ad5b51a4303ea99b3d34cbbd01e21f271269f1ba8bb7e08ac71b9c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-01",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 9,
+            "kedalaman": 4,
+            "tinggi": 8,
+            "tampak": "samping",
+            "_deskripsi": "Susunan kubus berukuran lebar 9, kedalaman 4, dan tinggi 8; tampak samping diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 9, kedalaman 4, dan tinggi 8; tampak samping diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "94e941644d6a8d3d683a0458835db0a1f1271d8f5c355720d376b60b644aeba8"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 10, kedalaman 4, dan tinggi 1. Berapa petak pada tampak atas?",
+      "visual_data": {
+        "lebar": 10,
+        "kedalaman": 4,
+        "tinggi": 1,
+        "tampak": "atas",
+        "_deskripsi": "Susunan kubus berukuran lebar 10, kedalaman 4, dan tinggi 1; tampak atas diminta."
+      },
+      "pilihan": {
+        "a": 40,
+        "b": 50,
+        "c": 36
+      },
+      "jawaban": "a",
+      "penjelasan": "Tampak atas menunjukkan ukuran 10 × 4, jadi ada 40 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 10, kedalaman 4, dan tinggi 1; tampak atas diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 10, kedalaman 4, dan tinggi 1; tampak atas diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "72b28e3ef0d9f708d8699e4ed9f8e5fd749df46d20f7dc378d270f9a10a23edc",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-02",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 10,
+            "kedalaman": 4,
+            "tinggi": 1,
+            "tampak": "atas",
+            "_deskripsi": "Susunan kubus berukuran lebar 10, kedalaman 4, dan tinggi 1; tampak atas diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 10, kedalaman 4, dan tinggi 1; tampak atas diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6b30161ab4e020c50a2c7d64b1c9de3b62e9f1e21562e114872d8693a2e4e684"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 3, kedalaman 4, dan tinggi 6. Berapa petak pada tampak samping?",
+      "visual_data": {
+        "lebar": 3,
+        "kedalaman": 4,
+        "tinggi": 6,
+        "tampak": "samping",
+        "_deskripsi": "Susunan kubus berukuran lebar 3, kedalaman 4, dan tinggi 6; tampak samping diminta."
+      },
+      "pilihan": {
+        "a": 18,
+        "b": 24,
+        "c": 28
+      },
+      "jawaban": "b",
+      "penjelasan": "Tampak samping menunjukkan ukuran 4 × 6, jadi ada 24 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 3, kedalaman 4, dan tinggi 6; tampak samping diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 3, kedalaman 4, dan tinggi 6; tampak samping diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2ddd0575a9c8f35b3c9421c1651b840253da2118bce07c5a9694b88cc7b8c401",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-03",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 3,
+            "kedalaman": 4,
+            "tinggi": 6,
+            "tampak": "samping",
+            "_deskripsi": "Susunan kubus berukuran lebar 3, kedalaman 4, dan tinggi 6; tampak samping diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 3, kedalaman 4, dan tinggi 6; tampak samping diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2f5f859d450e256cd77fc80e95c0c040b0465b0a25555b844e93e975c5165825"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 5, kedalaman 4, dan tinggi 7. Berapa petak pada tampak depan?",
+      "visual_data": {
+        "lebar": 5,
+        "kedalaman": 4,
+        "tinggi": 7,
+        "tampak": "depan",
+        "_deskripsi": "Susunan kubus berukuran lebar 5, kedalaman 4, dan tinggi 7; tampak depan diminta."
+      },
+      "pilihan": {
+        "a": 40,
+        "b": 28,
+        "c": 35
+      },
+      "jawaban": "c",
+      "penjelasan": "Tampak depan menunjukkan ukuran 5 × 7, jadi ada 35 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 5, kedalaman 4, dan tinggi 7; tampak depan diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 5, kedalaman 4, dan tinggi 7; tampak depan diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8db5f3a7a1bda98860cc5d9ab66914274db83b6d82a2aa4ae39e4be6e5229827",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-04",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 5,
+            "kedalaman": 4,
+            "tinggi": 7,
+            "tampak": "depan",
+            "_deskripsi": "Susunan kubus berukuran lebar 5, kedalaman 4, dan tinggi 7; tampak depan diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 5, kedalaman 4, dan tinggi 7; tampak depan diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "aefbfc8b62b20f8ebd7a2be233cb88df67b79b35da67fb0a390229ebf61db0ce"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 11, kedalaman 4, dan tinggi 1. Berapa petak pada tampak depan?",
+      "visual_data": {
+        "lebar": 11,
+        "kedalaman": 4,
+        "tinggi": 1,
+        "tampak": "depan",
+        "_deskripsi": "Susunan kubus berukuran lebar 11, kedalaman 4, dan tinggi 1; tampak depan diminta."
+      },
+      "pilihan": {
+        "a": 22,
+        "b": 10,
+        "c": 11
+      },
+      "jawaban": "c",
+      "penjelasan": "Tampak depan menunjukkan ukuran 11 × 1, jadi ada 11 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 11, kedalaman 4, dan tinggi 1; tampak depan diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 11, kedalaman 4, dan tinggi 1; tampak depan diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a056a7cc39eb4e5881079b3c87a0d9e3834f07cfb5c24adbb67c751e85f8d371",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-05",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 11,
+            "kedalaman": 4,
+            "tinggi": 1,
+            "tampak": "depan",
+            "_deskripsi": "Susunan kubus berukuran lebar 11, kedalaman 4, dan tinggi 1; tampak depan diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 11, kedalaman 4, dan tinggi 1; tampak depan diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "84f4753354bb5bedbfb589e0fdc25a701099060e200b3ae776c2a75c9c2a6b0c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 2, kedalaman 4, dan tinggi 6. Berapa petak pada tampak depan?",
+      "visual_data": {
+        "lebar": 2,
+        "kedalaman": 4,
+        "tinggi": 6,
+        "tampak": "depan",
+        "_deskripsi": "Susunan kubus berukuran lebar 2, kedalaman 4, dan tinggi 6; tampak depan diminta."
+      },
+      "pilihan": {
+        "a": 14,
+        "b": 6,
+        "c": 12
+      },
+      "jawaban": "c",
+      "penjelasan": "Tampak depan menunjukkan ukuran 2 × 6, jadi ada 12 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 2, kedalaman 4, dan tinggi 6; tampak depan diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 2, kedalaman 4, dan tinggi 6; tampak depan diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "dfbe78be2c9a39dff4a6ec73c253edbfbcef2096a148756fe80e091483445411",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-06",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 2,
+            "kedalaman": 4,
+            "tinggi": 6,
+            "tampak": "depan",
+            "_deskripsi": "Susunan kubus berukuran lebar 2, kedalaman 4, dan tinggi 6; tampak depan diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 2, kedalaman 4, dan tinggi 6; tampak depan diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "771a818b6957e80502b2f5452c086c30b18173e094735ced2036a005552bf716"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 6, kedalaman 4, dan tinggi 7. Berapa petak pada tampak samping?",
+      "visual_data": {
+        "lebar": 6,
+        "kedalaman": 4,
+        "tinggi": 7,
+        "tampak": "samping",
+        "_deskripsi": "Susunan kubus berukuran lebar 6, kedalaman 4, dan tinggi 7; tampak samping diminta."
+      },
+      "pilihan": {
+        "a": 21,
+        "b": 28,
+        "c": 32
+      },
+      "jawaban": "b",
+      "penjelasan": "Tampak samping menunjukkan ukuran 4 × 7, jadi ada 28 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 6, kedalaman 4, dan tinggi 7; tampak samping diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 6, kedalaman 4, dan tinggi 7; tampak samping diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "45010e3e93bad19c9765423125493cb8a4d8050a6f9b27ffa5d9b49f72f986de",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-07",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 6,
+            "kedalaman": 4,
+            "tinggi": 7,
+            "tampak": "samping",
+            "_deskripsi": "Susunan kubus berukuran lebar 6, kedalaman 4, dan tinggi 7; tampak samping diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 6, kedalaman 4, dan tinggi 7; tampak samping diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "78247113b74128891a627ffa185795435d8447e4083d53dfc8a8e96d12b67846"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 7, kedalaman 4, dan tinggi 8. Berapa petak pada tampak atas?",
+      "visual_data": {
+        "lebar": 7,
+        "kedalaman": 4,
+        "tinggi": 8,
+        "tampak": "atas",
+        "_deskripsi": "Susunan kubus berukuran lebar 7, kedalaman 4, dan tinggi 8; tampak atas diminta."
+      },
+      "pilihan": {
+        "a": 28,
+        "b": 35,
+        "c": 24
+      },
+      "jawaban": "a",
+      "penjelasan": "Tampak atas menunjukkan ukuran 7 × 4, jadi ada 28 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 7, kedalaman 4, dan tinggi 8; tampak atas diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 7, kedalaman 4, dan tinggi 8; tampak atas diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "66eba27e28d1dba0a3d7cd79140bc67b3acae58147b3b766b530d990975b36ab",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-08",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 7,
+            "kedalaman": 4,
+            "tinggi": 8,
+            "tampak": "atas",
+            "_deskripsi": "Susunan kubus berukuran lebar 7, kedalaman 4, dan tinggi 8; tampak atas diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 7, kedalaman 4, dan tinggi 8; tampak atas diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cc8e9cec6bcc745ca19c78455d6274f7763ce380b8e20c95489bd53a42130609"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 8, kedalaman 4, dan tinggi 8. Berapa petak pada tampak depan?",
+      "visual_data": {
+        "lebar": 8,
+        "kedalaman": 4,
+        "tinggi": 8,
+        "tampak": "depan",
+        "_deskripsi": "Susunan kubus berukuran lebar 8, kedalaman 4, dan tinggi 8; tampak depan diminta."
+      },
+      "pilihan": {
+        "a": 72,
+        "b": 56,
+        "c": 64
+      },
+      "jawaban": "c",
+      "penjelasan": "Tampak depan menunjukkan ukuran 8 × 8, jadi ada 64 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 8, kedalaman 4, dan tinggi 8; tampak depan diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 8, kedalaman 4, dan tinggi 8; tampak depan diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8c042fa68b58c6c0ab9a0b60ef4f56c81b6b9f784c684063aeae16b8c6d3a1ee",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-09",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 8,
+            "kedalaman": 4,
+            "tinggi": 8,
+            "tampak": "depan",
+            "_deskripsi": "Susunan kubus berukuran lebar 8, kedalaman 4, dan tinggi 8; tampak depan diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 8, kedalaman 4, dan tinggi 8; tampak depan diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c86941aaae364550e6bf3ad4e7dfadee9b97e6421bb808d23db2e87b76291bc3"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 4, kedalaman 4, dan tinggi 7. Berapa petak pada tampak atas?",
+      "visual_data": {
+        "lebar": 4,
+        "kedalaman": 4,
+        "tinggi": 7,
+        "tampak": "atas",
+        "_deskripsi": "Susunan kubus berukuran lebar 4, kedalaman 4, dan tinggi 7; tampak atas diminta."
+      },
+      "pilihan": {
+        "a": 16,
+        "b": 20,
+        "c": 12
+      },
+      "jawaban": "a",
+      "penjelasan": "Tampak atas menunjukkan ukuran 4 × 4, jadi ada 16 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 4, kedalaman 4, dan tinggi 7; tampak atas diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 4, kedalaman 4, dan tinggi 7; tampak atas diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f7e37ebae133e63e7bd44962c30b0683043db8ccba0dfdb368094e2b8d9b0b6d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PGT-10",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 4,
+            "kedalaman": 4,
+            "tinggi": 7,
+            "tampak": "atas",
+            "_deskripsi": "Susunan kubus berukuran lebar 4, kedalaman 4, dan tinggi 7; tampak atas diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 4, kedalaman 4, dan tinggi 7; tampak atas diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2faf7e2887fd0a71b64869213c29b2134351fa72ecf0525bdc2cfe01407d4b5f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 9, kedalaman 5, dan tinggi 4. Berapa petak pada tampak atas?",
+      "visual_data": {
+        "lebar": 9,
+        "kedalaman": 5,
+        "tinggi": 4,
+        "tampak": "atas",
+        "_deskripsi": "Susunan kubus berukuran lebar 9, kedalaman 5, dan tinggi 4; tampak atas diminta."
+      },
+      "pilihan": {
+        "a": 45,
+        "b": 54,
+        "c": 40
+      },
+      "jawaban": "a",
+      "penjelasan": "Tampak atas menunjukkan ukuran 9 × 5, jadi ada 45 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 9, kedalaman 5, dan tinggi 4; tampak atas diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 9, kedalaman 5, dan tinggi 4; tampak atas diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "acf0e217a0844040ae8806e653a062d409cfd7913072697014f689c1af14233e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-01",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 9,
+            "kedalaman": 5,
+            "tinggi": 4,
+            "tampak": "atas",
+            "_deskripsi": "Susunan kubus berukuran lebar 9, kedalaman 5, dan tinggi 4; tampak atas diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 9, kedalaman 5, dan tinggi 4; tampak atas diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f4fd12848ca270e214f778ac0ce8be5673ab1e8ae18d76c86f6f73dc23720a79"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 3, kedalaman 5, dan tinggi 2. Berapa petak pada tampak atas?",
+      "visual_data": {
+        "lebar": 3,
+        "kedalaman": 5,
+        "tinggi": 2,
+        "tampak": "atas",
+        "_deskripsi": "Susunan kubus berukuran lebar 3, kedalaman 5, dan tinggi 2; tampak atas diminta."
+      },
+      "pilihan": {
+        "a": 15,
+        "b": 18,
+        "c": 10
+      },
+      "jawaban": "a",
+      "penjelasan": "Tampak atas menunjukkan ukuran 3 × 5, jadi ada 15 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 3, kedalaman 5, dan tinggi 2; tampak atas diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 3, kedalaman 5, dan tinggi 2; tampak atas diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9d303242e270c8d15db2aa3f45544636d7e6eba4f99daf10f909ccdf0f7bc1c5",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-02",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 3,
+            "kedalaman": 5,
+            "tinggi": 2,
+            "tampak": "atas",
+            "_deskripsi": "Susunan kubus berukuran lebar 3, kedalaman 5, dan tinggi 2; tampak atas diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 3, kedalaman 5, dan tinggi 2; tampak atas diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7b0f7ab6605fdbe1994ff569e9bc687afcbc318f2164485c5fddda812866f8f7"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 8, kedalaman 5, dan tinggi 3. Berapa petak pada tampak samping?",
+      "visual_data": {
+        "lebar": 8,
+        "kedalaman": 5,
+        "tinggi": 3,
+        "tampak": "samping",
+        "_deskripsi": "Susunan kubus berukuran lebar 8, kedalaman 5, dan tinggi 3; tampak samping diminta."
+      },
+      "pilihan": {
+        "a": 12,
+        "b": 15,
+        "c": 20
+      },
+      "jawaban": "b",
+      "penjelasan": "Tampak samping menunjukkan ukuran 5 × 3, jadi ada 15 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 8, kedalaman 5, dan tinggi 3; tampak samping diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 8, kedalaman 5, dan tinggi 3; tampak samping diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "69380819abfcfd6a158251803b82723869c0e593d1c66a904f5c6461e0ddb450",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-03",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 8,
+            "kedalaman": 5,
+            "tinggi": 3,
+            "tampak": "samping",
+            "_deskripsi": "Susunan kubus berukuran lebar 8, kedalaman 5, dan tinggi 3; tampak samping diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 8, kedalaman 5, dan tinggi 3; tampak samping diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c2b87437338da3080b2eaf5a9846ae0a29852bf5d5f3f983d9acda76700c0551"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 10, kedalaman 5, dan tinggi 4. Berapa petak pada tampak depan?",
+      "visual_data": {
+        "lebar": 10,
+        "kedalaman": 5,
+        "tinggi": 4,
+        "tampak": "depan",
+        "_deskripsi": "Susunan kubus berukuran lebar 10, kedalaman 5, dan tinggi 4; tampak depan diminta."
+      },
+      "pilihan": {
+        "a": 50,
+        "b": 36,
+        "c": 40
+      },
+      "jawaban": "c",
+      "penjelasan": "Tampak depan menunjukkan ukuran 10 × 4, jadi ada 40 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 10, kedalaman 5, dan tinggi 4; tampak depan diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 10, kedalaman 5, dan tinggi 4; tampak depan diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0ff8119ab7162dc23a30b1ac2cd32a4fe32106600c342ce48db13b020d356443",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-04",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 10,
+            "kedalaman": 5,
+            "tinggi": 4,
+            "tampak": "depan",
+            "_deskripsi": "Susunan kubus berukuran lebar 10, kedalaman 5, dan tinggi 4; tampak depan diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 10, kedalaman 5, dan tinggi 4; tampak depan diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "10e447f70bc3e5371da14749953f20bbb825ba8a3e016def99229c916cc36994"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 4, kedalaman 5, dan tinggi 2. Berapa petak pada tampak depan?",
+      "visual_data": {
+        "lebar": 4,
+        "kedalaman": 5,
+        "tinggi": 2,
+        "tampak": "depan",
+        "_deskripsi": "Susunan kubus berukuran lebar 4, kedalaman 5, dan tinggi 2; tampak depan diminta."
+      },
+      "pilihan": {
+        "a": 12,
+        "b": 6,
+        "c": 8
+      },
+      "jawaban": "c",
+      "penjelasan": "Tampak depan menunjukkan ukuran 4 × 2, jadi ada 8 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 4, kedalaman 5, dan tinggi 2; tampak depan diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 4, kedalaman 5, dan tinggi 2; tampak depan diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "26a2fcf955a422c65fceb0a75c4279a66a141f309aa910afe546f144b5acfd67",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-05",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 4,
+            "kedalaman": 5,
+            "tinggi": 2,
+            "tampak": "depan",
+            "_deskripsi": "Susunan kubus berukuran lebar 4, kedalaman 5, dan tinggi 2; tampak depan diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 4, kedalaman 5, dan tinggi 2; tampak depan diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f691c2e06dfd0dbc8cd71042ef526cfcd7c1be587ec86a587cc5107429fe9579"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 7, kedalaman 5, dan tinggi 3. Berapa petak pada tampak depan?",
+      "visual_data": {
+        "lebar": 7,
+        "kedalaman": 5,
+        "tinggi": 3,
+        "tampak": "depan",
+        "_deskripsi": "Susunan kubus berukuran lebar 7, kedalaman 5, dan tinggi 3; tampak depan diminta."
+      },
+      "pilihan": {
+        "a": 28,
+        "b": 18,
+        "c": 21
+      },
+      "jawaban": "c",
+      "penjelasan": "Tampak depan menunjukkan ukuran 7 × 3, jadi ada 21 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 7, kedalaman 5, dan tinggi 3; tampak depan diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 7, kedalaman 5, dan tinggi 3; tampak depan diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bce7bc9cf6ff6c8c3b781ea287ee4c3da0e2adae9ac836c9ccda9ac1ae7f73e7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-06",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 7,
+            "kedalaman": 5,
+            "tinggi": 3,
+            "tampak": "depan",
+            "_deskripsi": "Susunan kubus berukuran lebar 7, kedalaman 5, dan tinggi 3; tampak depan diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 7, kedalaman 5, dan tinggi 3; tampak depan diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "69872629822747b3cd3f69bf67b14872750586b1c6aee8a8e35e5d5aef6d8806"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 2, kedalaman 5, dan tinggi 1. Berapa petak pada tampak samping?",
+      "visual_data": {
+        "lebar": 2,
+        "kedalaman": 5,
+        "tinggi": 1,
+        "tampak": "samping",
+        "_deskripsi": "Susunan kubus berukuran lebar 2, kedalaman 5, dan tinggi 1; tampak samping diminta."
+      },
+      "pilihan": {
+        "a": 4,
+        "b": 5,
+        "c": 10
+      },
+      "jawaban": "b",
+      "penjelasan": "Tampak samping menunjukkan ukuran 5 × 1, jadi ada 5 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 2, kedalaman 5, dan tinggi 1; tampak samping diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 2, kedalaman 5, dan tinggi 1; tampak samping diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "68a1a571dacca520c216ad31b80fe9189eb9d88a0a2eabbc96a934e021293678",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-07",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 2,
+            "kedalaman": 5,
+            "tinggi": 1,
+            "tampak": "samping",
+            "_deskripsi": "Susunan kubus berukuran lebar 2, kedalaman 5, dan tinggi 1; tampak samping diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 2, kedalaman 5, dan tinggi 1; tampak samping diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f32e8dccc8be2e209feef297c0479adbe2c76718d17c597cf4dc36394924f18e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 6, kedalaman 5, dan tinggi 3. Berapa petak pada tampak atas?",
+      "visual_data": {
+        "lebar": 6,
+        "kedalaman": 5,
+        "tinggi": 3,
+        "tampak": "atas",
+        "_deskripsi": "Susunan kubus berukuran lebar 6, kedalaman 5, dan tinggi 3; tampak atas diminta."
+      },
+      "pilihan": {
+        "a": 30,
+        "b": 36,
+        "c": 25
+      },
+      "jawaban": "a",
+      "penjelasan": "Tampak atas menunjukkan ukuran 6 × 5, jadi ada 30 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 6, kedalaman 5, dan tinggi 3; tampak atas diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 6, kedalaman 5, dan tinggi 3; tampak atas diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0a4c6e54677489ca56380fcd3fd091b454a1ea309fdf099ad8c04282c13a9268",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-08",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 6,
+            "kedalaman": 5,
+            "tinggi": 3,
+            "tampak": "atas",
+            "_deskripsi": "Susunan kubus berukuran lebar 6, kedalaman 5, dan tinggi 3; tampak atas diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 6, kedalaman 5, dan tinggi 3; tampak atas diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8ae3cae73c974e5259c91430307d66063f77507e86f7aedfa90ab5ffad263b6b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 5, kedalaman 5, dan tinggi 2. Berapa petak pada tampak samping?",
+      "visual_data": {
+        "lebar": 5,
+        "kedalaman": 5,
+        "tinggi": 2,
+        "tampak": "samping",
+        "_deskripsi": "Susunan kubus berukuran lebar 5, kedalaman 5, dan tinggi 2; tampak samping diminta."
+      },
+      "pilihan": {
+        "a": 8,
+        "b": 10,
+        "c": 15
+      },
+      "jawaban": "b",
+      "penjelasan": "Tampak samping menunjukkan ukuran 5 × 2, jadi ada 10 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 5, kedalaman 5, dan tinggi 2; tampak samping diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 5, kedalaman 5, dan tinggi 2; tampak samping diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8f785466ed38b9c1294d3a153fab0744bbf4fa1687431485500f5cb0e26db7e0",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-09",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 5,
+            "kedalaman": 5,
+            "tinggi": 2,
+            "tampak": "samping",
+            "_deskripsi": "Susunan kubus berukuran lebar 5, kedalaman 5, dan tinggi 2; tampak samping diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 5, kedalaman 5, dan tinggi 2; tampak samping diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d757f5d05edaabcf6c82b54dcf10ceb5d87f7ad2f8a10ac4ad6c9f10a833997e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 11, kedalaman 5, dan tinggi 4. Berapa petak pada tampak samping?",
+      "visual_data": {
+        "lebar": 11,
+        "kedalaman": 5,
+        "tinggi": 4,
+        "tampak": "samping",
+        "_deskripsi": "Susunan kubus berukuran lebar 11, kedalaman 5, dan tinggi 4; tampak samping diminta."
+      },
+      "pilihan": {
+        "a": 16,
+        "b": 20,
+        "c": 25
+      },
+      "jawaban": "b",
+      "penjelasan": "Tampak samping menunjukkan ukuran 5 × 4, jadi ada 20 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 11, kedalaman 5, dan tinggi 4; tampak samping diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 11, kedalaman 5, dan tinggi 4; tampak samping diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6c158b64e3f007ede0fba7e08c066ea18f070c1b86e86a9c9c63a15bd24f7c38",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-PYN-10",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 11,
+            "kedalaman": 5,
+            "tinggi": 4,
+            "tampak": "samping",
+            "_deskripsi": "Susunan kubus berukuran lebar 11, kedalaman 5, dan tinggi 4; tampak samping diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 11, kedalaman 5, dan tinggi 4; tampak samping diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "32621d2f915f3af1b98fe78d0ab3e433fb2269087d04494e4f875b907ef052f2"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 2, kedalaman 6, dan tinggi 5. Berapa petak pada tampak atas?",
+      "visual_data": {
+        "lebar": 2,
+        "kedalaman": 6,
+        "tinggi": 5,
+        "tampak": "atas",
+        "_deskripsi": "Susunan kubus berukuran lebar 2, kedalaman 6, dan tinggi 5; tampak atas diminta."
+      },
+      "pilihan": {
+        "a": 12,
+        "b": 14,
+        "c": 6
+      },
+      "jawaban": "a",
+      "penjelasan": "Tampak atas menunjukkan ukuran 2 × 6, jadi ada 12 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 2, kedalaman 6, dan tinggi 5; tampak atas diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 2, kedalaman 6, dan tinggi 5; tampak atas diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e89bfe1c95c08616b6c957f328c9fb27fab9fdfd9c61e89004945ebd899985db",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-01",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 2,
+            "kedalaman": 6,
+            "tinggi": 5,
+            "tampak": "atas",
+            "_deskripsi": "Susunan kubus berukuran lebar 2, kedalaman 6, dan tinggi 5; tampak atas diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 2, kedalaman 6, dan tinggi 5; tampak atas diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f8ddc1a005c6e11d4ffce0cdb157e95cc01a47514f27481cbf9ad02af46b9b6e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 11, kedalaman 6, dan tinggi 8. Berapa petak pada tampak atas?",
+      "visual_data": {
+        "lebar": 11,
+        "kedalaman": 6,
+        "tinggi": 8,
+        "tampak": "atas",
+        "_deskripsi": "Susunan kubus berukuran lebar 11, kedalaman 6, dan tinggi 8; tampak atas diminta."
+      },
+      "pilihan": {
+        "a": 66,
+        "b": 77,
+        "c": 60
+      },
+      "jawaban": "a",
+      "penjelasan": "Tampak atas menunjukkan ukuran 11 × 6, jadi ada 66 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 11, kedalaman 6, dan tinggi 8; tampak atas diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 11, kedalaman 6, dan tinggi 8; tampak atas diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "872627464cb08dcbf842cba5af3a52829e088e34f028293549a4686488d35fee",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-02",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 11,
+            "kedalaman": 6,
+            "tinggi": 8,
+            "tampak": "atas",
+            "_deskripsi": "Susunan kubus berukuran lebar 11, kedalaman 6, dan tinggi 8; tampak atas diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 11, kedalaman 6, dan tinggi 8; tampak atas diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "279cbcd09064d3fa2180380a12eff07183fa7c53c9530acae9c3707325a78c1e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 7, kedalaman 6, dan tinggi 6. Berapa petak pada tampak samping?",
+      "visual_data": {
+        "lebar": 7,
+        "kedalaman": 6,
+        "tinggi": 6,
+        "tampak": "samping",
+        "_deskripsi": "Susunan kubus berukuran lebar 7, kedalaman 6, dan tinggi 6; tampak samping diminta."
+      },
+      "pilihan": {
+        "a": 30,
+        "b": 36,
+        "c": 42
+      },
+      "jawaban": "b",
+      "penjelasan": "Tampak samping menunjukkan ukuran 6 × 6, jadi ada 36 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 7, kedalaman 6, dan tinggi 6; tampak samping diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 7, kedalaman 6, dan tinggi 6; tampak samping diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ce67c5ca285489285c99403bd9422b295bcb1808871c14a80c961b210cac322a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-03",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 7,
+            "kedalaman": 6,
+            "tinggi": 6,
+            "tampak": "samping",
+            "_deskripsi": "Susunan kubus berukuran lebar 7, kedalaman 6, dan tinggi 6; tampak samping diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 7, kedalaman 6, dan tinggi 6; tampak samping diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c0af916a24a5f5b78293d83c9e1834cb3ba0c7537a464181e083cc4c10ef6303"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 8, kedalaman 6, dan tinggi 7. Berapa petak pada tampak atas?",
+      "visual_data": {
+        "lebar": 8,
+        "kedalaman": 6,
+        "tinggi": 7,
+        "tampak": "atas",
+        "_deskripsi": "Susunan kubus berukuran lebar 8, kedalaman 6, dan tinggi 7; tampak atas diminta."
+      },
+      "pilihan": {
+        "a": 48,
+        "b": 56,
+        "c": 42
+      },
+      "jawaban": "a",
+      "penjelasan": "Tampak atas menunjukkan ukuran 8 × 6, jadi ada 48 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 8, kedalaman 6, dan tinggi 7; tampak atas diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 8, kedalaman 6, dan tinggi 7; tampak atas diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1b48a5c435babee60aa48422b0c43def7c2b6ebda130ec62cacd3a5356c3f5bd",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-04",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 8,
+            "kedalaman": 6,
+            "tinggi": 7,
+            "tampak": "atas",
+            "_deskripsi": "Susunan kubus berukuran lebar 8, kedalaman 6, dan tinggi 7; tampak atas diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 8, kedalaman 6, dan tinggi 7; tampak atas diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5b42dc292c265aee81680760d7cada275fd238819e30d0354be8a18a1872cde7"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 5, kedalaman 6, dan tinggi 6. Berapa petak pada tampak atas?",
+      "visual_data": {
+        "lebar": 5,
+        "kedalaman": 6,
+        "tinggi": 6,
+        "tampak": "atas",
+        "_deskripsi": "Susunan kubus berukuran lebar 5, kedalaman 6, dan tinggi 6; tampak atas diminta."
+      },
+      "pilihan": {
+        "a": 30,
+        "b": 35,
+        "c": 24
+      },
+      "jawaban": "a",
+      "penjelasan": "Tampak atas menunjukkan ukuran 5 × 6, jadi ada 30 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 5, kedalaman 6, dan tinggi 6; tampak atas diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 5, kedalaman 6, dan tinggi 6; tampak atas diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "32a1757f60191137dd89f44c1e15c6db9f0fefde4663a9b5b653c73a254bfecf",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-05",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 5,
+            "kedalaman": 6,
+            "tinggi": 6,
+            "tampak": "atas",
+            "_deskripsi": "Susunan kubus berukuran lebar 5, kedalaman 6, dan tinggi 6; tampak atas diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 5, kedalaman 6, dan tinggi 6; tampak atas diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ecea89987ab6a035ca53d9201b288eac3f50d8f76b915f1a03e75126b2f61033"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 4, kedalaman 6, dan tinggi 5. Berapa petak pada tampak samping?",
+      "visual_data": {
+        "lebar": 4,
+        "kedalaman": 6,
+        "tinggi": 5,
+        "tampak": "samping",
+        "_deskripsi": "Susunan kubus berukuran lebar 4, kedalaman 6, dan tinggi 5; tampak samping diminta."
+      },
+      "pilihan": {
+        "a": 25,
+        "b": 30,
+        "c": 36
+      },
+      "jawaban": "b",
+      "penjelasan": "Tampak samping menunjukkan ukuran 6 × 5, jadi ada 30 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 4, kedalaman 6, dan tinggi 5; tampak samping diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 4, kedalaman 6, dan tinggi 5; tampak samping diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "308b59845a525f485fc752d862280592101f99e62cd98f8fd36cee168444c2aa",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-06",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 4,
+            "kedalaman": 6,
+            "tinggi": 5,
+            "tampak": "samping",
+            "_deskripsi": "Susunan kubus berukuran lebar 4, kedalaman 6, dan tinggi 5; tampak samping diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 4, kedalaman 6, dan tinggi 5; tampak samping diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1ff855356ba19ff7789204f9d5841a4beab84c77e9be654e30c210f261b5a04e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 6, kedalaman 6, dan tinggi 6. Berapa petak pada tampak depan?",
+      "visual_data": {
+        "lebar": 6,
+        "kedalaman": 6,
+        "tinggi": 6,
+        "tampak": "depan",
+        "_deskripsi": "Susunan kubus berukuran lebar 6, kedalaman 6, dan tinggi 6; tampak depan diminta."
+      },
+      "pilihan": {
+        "a": 42,
+        "b": 30,
+        "c": 36
+      },
+      "jawaban": "c",
+      "penjelasan": "Tampak depan menunjukkan ukuran 6 × 6, jadi ada 36 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 6, kedalaman 6, dan tinggi 6; tampak depan diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 6, kedalaman 6, dan tinggi 6; tampak depan diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "09f908b1392557f20a33f6922ddc1968daf85b0afa05552725d63d1b19a682be",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-07",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 6,
+            "kedalaman": 6,
+            "tinggi": 6,
+            "tampak": "depan",
+            "_deskripsi": "Susunan kubus berukuran lebar 6, kedalaman 6, dan tinggi 6; tampak depan diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 6, kedalaman 6, dan tinggi 6; tampak depan diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b92bee10207eed21cf4e285089336946a30e89994b50a584a80327e3f6fc3ed4"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 10, kedalaman 6, dan tinggi 7. Berapa petak pada tampak samping?",
+      "visual_data": {
+        "lebar": 10,
+        "kedalaman": 6,
+        "tinggi": 7,
+        "tampak": "samping",
+        "_deskripsi": "Susunan kubus berukuran lebar 10, kedalaman 6, dan tinggi 7; tampak samping diminta."
+      },
+      "pilihan": {
+        "a": 35,
+        "b": 42,
+        "c": 48
+      },
+      "jawaban": "b",
+      "penjelasan": "Tampak samping menunjukkan ukuran 6 × 7, jadi ada 42 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 10, kedalaman 6, dan tinggi 7; tampak samping diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 10, kedalaman 6, dan tinggi 7; tampak samping diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e40c4382b5aa4eefdfa51f93bf3fd4f94b0a32410726e39e29571f73f3f2746f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-08",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 10,
+            "kedalaman": 6,
+            "tinggi": 7,
+            "tampak": "samping",
+            "_deskripsi": "Susunan kubus berukuran lebar 10, kedalaman 6, dan tinggi 7; tampak samping diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 10, kedalaman 6, dan tinggi 7; tampak samping diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "aafa42c450bddb16db5e79f097febd49c85349499d5556d783ef486994c26ec2"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 9, kedalaman 6, dan tinggi 7. Berapa petak pada tampak depan?",
+      "visual_data": {
+        "lebar": 9,
+        "kedalaman": 6,
+        "tinggi": 7,
+        "tampak": "depan",
+        "_deskripsi": "Susunan kubus berukuran lebar 9, kedalaman 6, dan tinggi 7; tampak depan diminta."
+      },
+      "pilihan": {
+        "a": 72,
+        "b": 56,
+        "c": 63
+      },
+      "jawaban": "c",
+      "penjelasan": "Tampak depan menunjukkan ukuran 9 × 7, jadi ada 63 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 9, kedalaman 6, dan tinggi 7; tampak depan diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 9, kedalaman 6, dan tinggi 7; tampak depan diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7e5c05c9928ed4ce543f735a1d3a45a9a650c206b07c67ec64d02691bfbd1dd4",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-09",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 9,
+            "kedalaman": 6,
+            "tinggi": 7,
+            "tampak": "depan",
+            "_deskripsi": "Susunan kubus berukuran lebar 9, kedalaman 6, dan tinggi 7; tampak depan diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 9, kedalaman 6, dan tinggi 7; tampak depan diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0fb26bc17e41de199e6eb1a43cae721ed8608b1368b8909834b9fc8ac1fa7714"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "soal_type": "c_spatial_views",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-G.2",
+      "km_id": "KM-MTK-C-K6-G.2-03",
+      "cp_id": "CP-MTK-C-1.4",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat mengenali dan menggambarkan tampak depan, atas, dan samping suatu bangun atau susunan benda.",
+      "km_rumusan": "Murid mampu menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat objek sesuai batas TP, murid menggambar tampak depan, atas, atau samping sesuai representasi bangun dengan tepat.",
+      "pertanyaan": "Balok kubus satuan memiliki lebar 3, kedalaman 6, dan tinggi 5. Berapa petak pada tampak depan?",
+      "visual_data": {
+        "lebar": 3,
+        "kedalaman": 6,
+        "tinggi": 5,
+        "tampak": "depan",
+        "_deskripsi": "Susunan kubus berukuran lebar 3, kedalaman 6, dan tinggi 5; tampak depan diminta."
+      },
+      "pilihan": {
+        "a": 18,
+        "b": 10,
+        "c": 15
+      },
+      "jawaban": "c",
+      "penjelasan": "Tampak depan menunjukkan ukuran 3 × 5, jadi ada 15 petak.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Susunan kubus berukuran lebar 3, kedalaman 6, dan tinggi 5; tampak depan diminta.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Susunan kubus berukuran lebar 3, kedalaman 6, dan tinggi 5; tampak depan diminta. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "039b531f3139b56a60d17cc0c010857c29dca1d3d58d5a0641634b596d137dd2",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-G.2-KM03-I01-CU-10",
+        "indikator_id": "IDR-MTK-C-K6-G.2-KM03-I01",
+        "template": "c_spatial_views",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "lebar": 3,
+            "kedalaman": 6,
+            "tinggi": 5,
+            "tampak": "depan",
+            "_deskripsi": "Susunan kubus berukuran lebar 3, kedalaman 6, dan tinggi 5; tampak depan diminta."
+          }
+        },
+        "deskripsi_gambar": "Susunan kubus berukuran lebar 3, kedalaman 6, dan tinggi 5; tampak depan diminta.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "49911e77160974582b5a5a3cf1072aced69e800f9e5a39b7a432fc73c7bca07b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    }
+  ]
+}

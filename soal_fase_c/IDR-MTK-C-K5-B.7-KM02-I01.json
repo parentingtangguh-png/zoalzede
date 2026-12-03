@@ -1,0 +1,2653 @@
+{
+  "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+  "metode_penilaian": "Otomatis",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 3 dan 6 dan 2 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          3,
+          6,
+          2
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 3 dan 6 dan 2 menit."
+      },
+      "pilihan": {
+        "a": 6,
+        "b": 9,
+        "c": 1
+      },
+      "jawaban": "a",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 3 dan 6 dan 2, yaitu 6 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 3 dan 6 dan 2 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 3 dan 6 dan 2 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "00f7ad393ca9cebde3054d12c08122ee1ff064041e6a6dcf546dc106fc7dbe05",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-01",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              3,
+              6,
+              2
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 3 dan 6 dan 2 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 3 dan 6 dan 2 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d419d7a24ae682d2dd3e194984306dfa1746a0fe38e9921b0e92ca97277770ae"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 14 dan 15 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          14,
+          15
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 14 dan 15 menit."
+      },
+      "pilihan": {
+        "a": 2,
+        "b": 1,
+        "c": 15
+      },
+      "jawaban": "b",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 14 dan 15, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 14 dan 15 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 14 dan 15 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "49ae7d79407c3ee5cf8574262d3822bc315e805b712afb669702c996fbd19c3b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-02",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              14,
+              15
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 14 dan 15 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 14 dan 15 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3154c8866a7c3683d730734ad8c9511d645208db78161a86eefb2efed0f661f8"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 6 dan 7 dan 11 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          6,
+          7,
+          11
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 6 dan 7 dan 11 menit."
+      },
+      "pilihan": {
+        "a": 1,
+        "b": 7,
+        "c": 2
+      },
+      "jawaban": "a",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 6 dan 7 dan 11, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 6 dan 7 dan 11 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 6 dan 7 dan 11 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2b66c72c76f5db22c956e8cb65afdcbc011d0f95723f87d841f737a47812b2c7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-03",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              6,
+              7,
+              11
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 6 dan 7 dan 11 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 6 dan 7 dan 11 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b17f595385f76132d023de6197c579c250e5631b5ea643d48ee0373aaae48efc"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 7 dan 12 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          7,
+          12
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 7 dan 12 menit."
+      },
+      "pilihan": {
+        "a": 91,
+        "b": 72,
+        "c": 84
+      },
+      "jawaban": "c",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 7 dan 12, yaitu 84 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 7 dan 12 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 7 dan 12 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7713c74fec3a8206fb6046d145d0fab990ab02d9ffa79d1c491a71c4e3c7b0e7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-04",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              7,
+              12
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 7 dan 12 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 7 dan 12 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "80bf1a2ee141de5fd33efb44fb3bc14f23b284d7a75727d2dfad01bc65421f76"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 5 dan 16 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          5,
+          16
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 5 dan 16 menit."
+      },
+      "pilihan": {
+        "a": 64,
+        "b": 80,
+        "c": 85
+      },
+      "jawaban": "b",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 5 dan 16, yaitu 80 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 5 dan 16 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 5 dan 16 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e15523686b3c4460c24d5d2b354905a73e9690157f6cb8cb8cb98e35d1c85016",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-05",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              5,
+              16
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 5 dan 16 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 5 dan 16 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d7d01b3773fae991cf7b028c8e9a5090371fcff84999745e50fb823775feb8dc"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 8 dan 17 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          8,
+          17
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 8 dan 17 menit."
+      },
+      "pilihan": {
+        "a": 2,
+        "b": 1,
+        "c": 9
+      },
+      "jawaban": "b",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 8 dan 17, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 8 dan 17 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 8 dan 17 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e8704f6a82a3ebf8099c03891e8c1233bdc7bf7b3ca0452c7f36d2738f71cd52",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-06",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              8,
+              17
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 8 dan 17 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 8 dan 17 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "21abd6cdf6481db8fa61f4d44dc4d8f1716696a8950a88c02f31f0e30b0969b4"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 12 dan 5 dan 5 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          12,
+          5,
+          5
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 12 dan 5 dan 5 menit."
+      },
+      "pilihan": {
+        "a": 1,
+        "b": 13,
+        "c": 2
+      },
+      "jawaban": "a",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 12 dan 5 dan 5, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 12 dan 5 dan 5 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 12 dan 5 dan 5 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c5c35ef739322b65497de7267bdf0a9dbfb99a785a9c28df44b223dab60f6b20",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-07",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              12,
+              5,
+              5
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 12 dan 5 dan 5 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 12 dan 5 dan 5 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "192c19c26d9ad7f31352f4001e7d8f15234c14c0860fbb8af7404444e71cfc69"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 13 dan 10 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          13,
+          10
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 13 dan 10 menit."
+      },
+      "pilihan": {
+        "a": 143,
+        "b": 120,
+        "c": 130
+      },
+      "jawaban": "c",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 13 dan 10, yaitu 130 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 13 dan 10 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 13 dan 10 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "77baa720772e5af6971b8e7ae982f1b52378487c2b26e22731eaaf542fc1f5dd",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-08",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              13,
+              10
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 13 dan 10 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 13 dan 10 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "083d1bb60e70686e83eab558c12a1f748258405f63a1dcded154fd614bc626ef"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 11 dan 14 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          11,
+          14
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 11 dan 14 menit."
+      },
+      "pilihan": {
+        "a": 140,
+        "b": 154,
+        "c": 165
+      },
+      "jawaban": "b",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 11 dan 14, yaitu 154 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 11 dan 14 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 11 dan 14 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b88022ead682b32f195a21ddfd1037c759f53bf94b3be57f6235bb2b38d5191d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-09",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              11,
+              14
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 11 dan 14 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 11 dan 14 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "13037e4209ebdeea76720c49b600c4a0fac9da0d65f1cc6b8dbcfeaab05e8b15"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 4 dan 11 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          4,
+          11
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 4 dan 11 menit."
+      },
+      "pilihan": {
+        "a": 5,
+        "b": 2,
+        "c": 1
+      },
+      "jawaban": "c",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 4 dan 11, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 4 dan 11 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 4 dan 11 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d8289d4f925a6e929e2e34b9347791e7adc555f8ab9b9348f12dd5a95a40bba3",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-DIA-10",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              4,
+              11
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 4 dan 11 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 4 dan 11 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "275af3d6ad51d57d5c8a715d71c27e0d999a74ec531771f01a96cce153001735"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 3 dan 10 dan 2 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          3,
+          10,
+          2
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 3 dan 10 dan 2 menit."
+      },
+      "pilihan": {
+        "a": 30,
+        "b": 33,
+        "c": 20
+      },
+      "jawaban": "a",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 3 dan 10 dan 2, yaitu 30 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 3 dan 10 dan 2 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 3 dan 10 dan 2 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "dee4a15b130eb49a9f2e2a77bc375746befd9cbc57f9eff4c4c1e5b6527a6463",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-01",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              3,
+              10,
+              2
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 3 dan 10 dan 2 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 3 dan 10 dan 2 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "92f5d5882503d6f9ae36fb0d859a05ea438008e7d78d22adfd58a1b54dac49f8"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 13 dan 14 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          13,
+          14
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 13 dan 14 menit."
+      },
+      "pilihan": {
+        "a": 195,
+        "b": 168,
+        "c": 182
+      },
+      "jawaban": "c",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 13 dan 14, yaitu 182 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 13 dan 14 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 13 dan 14 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "53e63a1f3d4ab4bb1bb26b593fb7e7747cb764551a631d1c29c9479789e6f46a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-02",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              13,
+              14
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 13 dan 14 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 13 dan 14 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ce91a752bc1f3b8818c58861550654bd5546899dff78711b27131c66906d6bec"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 5 dan 6 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          5,
+          6
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 5 dan 6 menit."
+      },
+      "pilihan": {
+        "a": 24,
+        "b": 30,
+        "c": 35
+      },
+      "jawaban": "b",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 5 dan 6, yaitu 30 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 5 dan 6 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 5 dan 6 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d81e8504e800f2aedb6c3a430e6edf4407f457681ca3a3c8e1b08d3181ec496a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-03",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              5,
+              6
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 5 dan 6 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 5 dan 6 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9206c153889a1984056ead14bb2269cee4b9c730adcc701b1c9738664959203f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 12 dan 9 dan 5 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          12,
+          9,
+          5
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 12 dan 9 dan 5 menit."
+      },
+      "pilihan": {
+        "a": 1,
+        "b": 13,
+        "c": 2
+      },
+      "jawaban": "a",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 12 dan 9 dan 5, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 12 dan 9 dan 5 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 12 dan 9 dan 5 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2e56590c932d8a5daa79bf3ca795f57de1e71f2ff2bba80594675076838ee35d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-04",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              12,
+              9,
+              5
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 12 dan 9 dan 5 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 12 dan 9 dan 5 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e36ddc400a48e5b371d85bb7e4572ca72390c2f0bafe17d6235105ba851480b7"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 10 dan 13 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          10,
+          13
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 10 dan 13 menit."
+      },
+      "pilihan": {
+        "a": 11,
+        "b": 2,
+        "c": 1
+      },
+      "jawaban": "c",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 10 dan 13, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 10 dan 13 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 10 dan 13 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7fcac9a616339869131aca2e92b61467fde81e0c8e19556ea3c54db45bbccc29",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-05",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              10,
+              13
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 10 dan 13 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 10 dan 13 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1e21ff5ef0a3107c9e1ac2fa5fc288c412946bddeade5d757a36d13b583efb5e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 6 dan 11 dan 11 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          6,
+          11,
+          11
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 6 dan 11 dan 11 menit."
+      },
+      "pilihan": {
+        "a": 1,
+        "b": 7,
+        "c": 2
+      },
+      "jawaban": "a",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 6 dan 11 dan 11, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 6 dan 11 dan 11 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 6 dan 11 dan 11 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c34da4472fa120a43a7b62a40ec15191de0ee6bdba7f48e7729069dabcb86df2",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-06",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              6,
+              11,
+              11
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 6 dan 11 dan 11 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 6 dan 11 dan 11 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7e1ffbdaaf1f2251811f94d30272f609cf418a4fff376c8c85cd72d79d5223e7"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 11 dan 4 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          11,
+          4
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 11 dan 4 menit."
+      },
+      "pilihan": {
+        "a": 40,
+        "b": 44,
+        "c": 55
+      },
+      "jawaban": "b",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 11 dan 4, yaitu 44 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 11 dan 4 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 11 dan 4 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bb60838aae53a6b1b72fd401fc89f99487a2fadc087f78a98323d1f55a03c47b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-07",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              11,
+              4
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 11 dan 4 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 11 dan 4 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ec44fee5ff6be267a09adc7657f2b56775a13dcb2968e296b0b524bc41a7d8ee"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 4 dan 15 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          4,
+          15
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 4 dan 15 menit."
+      },
+      "pilihan": {
+        "a": 5,
+        "b": 2,
+        "c": 1
+      },
+      "jawaban": "c",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 4 dan 15, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 4 dan 15 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 4 dan 15 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7a6c71b219dae1c11e4cb0130c8fae743fdf2b79af30d2072c57da0ee1486a82",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-08",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              4,
+              15
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 4 dan 15 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 4 dan 15 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9f3035c9ab62a48b6173529133efcdf89bbb631f2d7262901b2d561873101269"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 9 dan 8 dan 8 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          9,
+          8,
+          8
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 9 dan 8 dan 8 menit."
+      },
+      "pilihan": {
+        "a": 72,
+        "b": 81,
+        "c": 64
+      },
+      "jawaban": "a",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 9 dan 8 dan 8, yaitu 72 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 9 dan 8 dan 8 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 9 dan 8 dan 8 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fc3c5552ed5e780533abbca62acf2e206680e291aa9a8bdb70ee4073e197462d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-09",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              9,
+              8,
+              8
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 9 dan 8 dan 8 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 9 dan 8 dan 8 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0d30b64e495cd72ab51239875c2294226da6be641ef61eaec04823b585cd1e50"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 14 dan 5 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          14,
+          5
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 14 dan 5 menit."
+      },
+      "pilihan": {
+        "a": 2,
+        "b": 1,
+        "c": 15
+      },
+      "jawaban": "b",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 14 dan 5, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 14 dan 5 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 14 dan 5 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b17683c59e6f320ecb9750eac4f6aab329e5f7c5c32e4b721f9ffab11fa393aa",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PGT-10",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              14,
+              5
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 14 dan 5 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 14 dan 5 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d3e1a79ce2bfaa889515bb1eb1fec4a6716f4e0675f067261eadd85d0c053d51"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 11 dan 8 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          11,
+          8
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 11 dan 8 menit."
+      },
+      "pilihan": {
+        "a": 80,
+        "b": 88,
+        "c": 99
+      },
+      "jawaban": "b",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 11 dan 8, yaitu 88 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 11 dan 8 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 11 dan 8 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "47093c3db8edaa6868d697adcf79bd022d237a67b666690549c8bb63313b5429",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-01",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              11,
+              8
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 11 dan 8 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 11 dan 8 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f0be738d49b791007f1fbbff562171ddd0e8e51102a708d25f1cc9fc4e6b4d4a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 7 dan 16 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          7,
+          16
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 7 dan 16 menit."
+      },
+      "pilihan": {
+        "a": 119,
+        "b": 96,
+        "c": 112
+      },
+      "jawaban": "c",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 7 dan 16, yaitu 112 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 7 dan 16 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 7 dan 16 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8eff3d1ce03dfb2bc3623e43dd051b5a832f11f8e9275709c46b62b093ca0691",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-02",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              7,
+              16
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 7 dan 16 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 7 dan 16 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7e921e4892aaeca2d03b6a71092763d73cbbf2ca4a879acd7b09a01967e9b465"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 9 dan 12 dan 8 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          9,
+          12,
+          8
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 9 dan 12 dan 8 menit."
+      },
+      "pilihan": {
+        "a": 72,
+        "b": 81,
+        "c": 60
+      },
+      "jawaban": "a",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 9 dan 12 dan 8, yaitu 72 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 9 dan 12 dan 8 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 9 dan 12 dan 8 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a8f46fa23b6140a239605c9d82b9a6680680fcfa222e5cf8819c098091117fcb",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-03",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              9,
+              12,
+              8
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 9 dan 12 dan 8 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 9 dan 12 dan 8 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f07d3a8cd2989204adaf9298b83d3c505ad026638ca2ea737e7f08902248bfd0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 13 dan 4 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          13,
+          4
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 13 dan 4 menit."
+      },
+      "pilihan": {
+        "a": 65,
+        "b": 48,
+        "c": 52
+      },
+      "jawaban": "c",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 13 dan 4, yaitu 52 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 13 dan 4 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 13 dan 4 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5b9a085452cd89da6a34c54c3e39117e8395298c98ebf94c0b00889b9de94553",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-04",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              13,
+              4
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 13 dan 4 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 13 dan 4 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f3af15bce858473aafbd56dac2ba3a2365225207f1819a03c6457c3b646bc650"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 8 dan 7 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          8,
+          7
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 8 dan 7 menit."
+      },
+      "pilihan": {
+        "a": 2,
+        "b": 1,
+        "c": 9
+      },
+      "jawaban": "b",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 8 dan 7, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 8 dan 7 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 8 dan 7 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8e981d729739939c5c1d5306e9a6a6bafc6afce34b5b42b5c3eeab1dc7cf6371",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-05",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              8,
+              7
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 8 dan 7 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 8 dan 7 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7e5d2c98784b9a24e921846720f3f278082878952c67765eee7dfb0ea62d7ac4"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 3 dan 14 dan 2 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          3,
+          14,
+          2
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 3 dan 14 dan 2 menit."
+      },
+      "pilihan": {
+        "a": 42,
+        "b": 45,
+        "c": 28
+      },
+      "jawaban": "a",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 3 dan 14 dan 2, yaitu 42 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 3 dan 14 dan 2 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 3 dan 14 dan 2 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2463a2cbe8139babc2a088f78010de1f20779db2e5d19b5c524d508c92412d3d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-06",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              3,
+              14,
+              2
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 3 dan 14 dan 2 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 3 dan 14 dan 2 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b719947d04ffc174c3860a2aca597d3fbc1a514ba0bd561af308946260023571"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 10 dan 17 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          10,
+          17
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 10 dan 17 menit."
+      },
+      "pilihan": {
+        "a": 11,
+        "b": 2,
+        "c": 1
+      },
+      "jawaban": "c",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 10 dan 17, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 10 dan 17 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 10 dan 17 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9866820b4556747a2a88c3c1e3b6fdfbd905baf5d5fd5f90317e8bb63e5b4ab6",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-07",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              10,
+              17
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 10 dan 17 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 10 dan 17 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "214012ce16fe8f7eaa88c3fb1d4a1ff8626be932b0b0a2b56a25a8974d7a4f21"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 4 dan 5 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          4,
+          5
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 4 dan 5 menit."
+      },
+      "pilihan": {
+        "a": 5,
+        "b": 2,
+        "c": 1
+      },
+      "jawaban": "c",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 4 dan 5, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 4 dan 5 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 4 dan 5 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a31b447f12a64400bc91d2c195a616ef358ea8d1a0ce0728c6a972d1fe6cb2d0",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-08",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              4,
+              5
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 4 dan 5 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 4 dan 5 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "aa3883f57a9cdc3d205ecd3167fb2acb81c5b4c11e495bd87ee5b8282778c581"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 12 dan 13 dan 5 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          12,
+          13,
+          5
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 12 dan 13 dan 5 menit."
+      },
+      "pilihan": {
+        "a": 1,
+        "b": 13,
+        "c": 2
+      },
+      "jawaban": "a",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 12 dan 13 dan 5, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 12 dan 13 dan 5 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 12 dan 13 dan 5 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "39f0bb1b2ed14b76a671298b35268f0c7a0fe257e858ec0464d71bd591cd1956",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-09",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              12,
+              13,
+              5
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 12 dan 13 dan 5 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 12 dan 13 dan 5 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "882a10a371d36a3005577f6b7c97e34d329be2444bbb9f63ce02f2988eda6960"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 14 dan 9 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          14,
+          9
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 14 dan 9 menit."
+      },
+      "pilihan": {
+        "a": 2,
+        "b": 1,
+        "c": 15
+      },
+      "jawaban": "b",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 14 dan 9, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 14 dan 9 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 14 dan 9 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1307f0ab3ac4449f7eefcf1d995bf9793ada6aeffd65564929fcdf10f0f35d48",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-PYN-10",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              14,
+              9
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 14 dan 9 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 14 dan 9 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "df6a4d85b617543818ff8104a45c792b58ae600bae7d1387b83c3e88c0353046"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 12 dan 17 dan 5 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          12,
+          17,
+          5
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 12 dan 17 dan 5 menit."
+      },
+      "pilihan": {
+        "a": 1,
+        "b": 13,
+        "c": 2
+      },
+      "jawaban": "a",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 12 dan 17 dan 5, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 12 dan 17 dan 5 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 12 dan 17 dan 5 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "685390d7820d1f311b0922d0a97955b0c5ba81eee46c2aaef483a37989e7b221",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-01",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              12,
+              17,
+              5
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 12 dan 17 dan 5 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 12 dan 17 dan 5 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1c79b62e94a9f4965aac4ac61ce42a5273f5110dc11815bf36e5f5bb41640c46"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 5 dan 10 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          5,
+          10
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 5 dan 10 menit."
+      },
+      "pilihan": {
+        "a": 1,
+        "b": 10,
+        "c": 15
+      },
+      "jawaban": "b",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 5 dan 10, yaitu 10 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 5 dan 10 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 5 dan 10 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "12a8c646a8feb31784be7102efd2a9b0140ddf22853cda6e2388820bfce680a9",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-02",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              5,
+              10
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 5 dan 10 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 5 dan 10 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d9508b613ed578bb0500fdbc1872260842414808db84e09e74f204debc61059d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 6 dan 15 dan 11 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          6,
+          15,
+          11
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 6 dan 15 dan 11 menit."
+      },
+      "pilihan": {
+        "a": 1,
+        "b": 7,
+        "c": 2
+      },
+      "jawaban": "a",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 6 dan 15 dan 11, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 6 dan 15 dan 11 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 6 dan 15 dan 11 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4f124219df96c0c3d1fb1c214e7c0b831299ffdd3c7716254f02b6ccba6f6192",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-03",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              6,
+              15,
+              11
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 6 dan 15 dan 11 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 6 dan 15 dan 11 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4bcd6f310e459533a4fcd0691ed4875b2423851ac01d24128b085789532f0af0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 13 dan 8 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          13,
+          8
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 13 dan 8 menit."
+      },
+      "pilihan": {
+        "a": 117,
+        "b": 96,
+        "c": 104
+      },
+      "jawaban": "c",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 13 dan 8, yaitu 104 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 13 dan 8 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 13 dan 8 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e9eff2e2d115c721923c020c65ae02512725007ea24c404620959d6e2010f36a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-04",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              13,
+              8
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 13 dan 8 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 13 dan 8 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8096d5584af278dcedd3eb4454aaf3f1489ae37c8a00a7d270d06672b69e9a3b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 9 dan 16 dan 8 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          9,
+          16,
+          8
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 9 dan 16 dan 8 menit."
+      },
+      "pilihan": {
+        "a": 144,
+        "b": 153,
+        "c": 128
+      },
+      "jawaban": "a",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 9 dan 16 dan 8, yaitu 144 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 9 dan 16 dan 8 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 9 dan 16 dan 8 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "dc0a228ae2092c487390754bd3324f0a62936e252d659f081304158d5c17422b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-05",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              9,
+              16,
+              8
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 9 dan 16 dan 8 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 9 dan 16 dan 8 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "67c647b73a1636daaa26e1eee8af92afa05b7a59789926dec57fda53eb8d72a0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 14 dan 13 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          14,
+          13
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 14 dan 13 menit."
+      },
+      "pilihan": {
+        "a": 2,
+        "b": 1,
+        "c": 15
+      },
+      "jawaban": "b",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 14 dan 13, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 14 dan 13 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 14 dan 13 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6af33b8560a32cf417ab755e8e40af7c59d13201d8af9949cda354cfc7ae0556",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-06",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              14,
+              13
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 14 dan 13 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 14 dan 13 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "251641dd4076b6d437b1bb42b54321082a26d2d14d5327c0d2109cacb1b29eb6"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 11 dan 12 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          11,
+          12
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 11 dan 12 menit."
+      },
+      "pilihan": {
+        "a": 120,
+        "b": 132,
+        "c": 143
+      },
+      "jawaban": "b",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 11 dan 12, yaitu 132 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 11 dan 12 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 11 dan 12 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "94507f1a7a4502326ce6917265b0ad3f1cb8695aa9c0826420aece433d7688b1",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-07",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              11,
+              12
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 11 dan 12 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 11 dan 12 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "971d8b614fbe6199f411207c92aea6077a330d7bd8ef2b91b66693b6beba8cd4"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 7 dan 6 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          7,
+          6
+        ],
+        "dicari": "KPK",
+        "_deskripsi": "Garis waktu menandai selang 7 dan 6 menit."
+      },
+      "pilihan": {
+        "a": 49,
+        "b": 36,
+        "c": 42
+      },
+      "jawaban": "c",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 7 dan 6, yaitu 42 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 7 dan 6 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 7 dan 6 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5501262ff7b5350eaa4e377256b726165eea387ec8164186c81d51a1db61207b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-08",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              7,
+              6
+            ],
+            "dicari": "KPK",
+            "_deskripsi": "Garis waktu menandai selang 7 dan 6 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 7 dan 6 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ed427c89c3874c41e09b66312c5b3b5347f9bde1192f958884b52550fdf193fc"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 10 dan 7 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          10,
+          7
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 10 dan 7 menit."
+      },
+      "pilihan": {
+        "a": 11,
+        "b": 2,
+        "c": 1
+      },
+      "jawaban": "c",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 10 dan 7, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 10 dan 7 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 10 dan 7 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "64ef69bd95de29a2dcf42c318fc216c127679367cb89dd092f751a5cf5936a96",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-09",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              10,
+              7
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 10 dan 7 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 10 dan 7 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5c9e43a1b849dab4fd4fd5d6a257278830a1edc19193d7d73d5f2cdeaf8fcd12"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "soal_type": "c_lcm_gcf_problems",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.7",
+      "km_id": "KM-MTK-C-K5-B.7-02",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sehari-hari yang melibatkan KPK atau FPB.",
+      "km_rumusan": "Murid mampu menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus teks cerita yang memuat objek sesuai batas TP, murid menyelesaikan masalah yang sesuai dengan penggunaan KPK dengan tepat.",
+      "pertanyaan": "Lampu berkedip setiap 8 dan 11 menit. Jika berkedip bersama sekarang, berapa menit lagi semuanya berkedip bersama?",
+      "visual_data": {
+        "interval_menit": [
+          8,
+          11
+        ],
+        "dicari": "FPB",
+        "_deskripsi": "Garis waktu menandai selang 8 dan 11 menit."
+      },
+      "pilihan": {
+        "a": 2,
+        "b": 1,
+        "c": 9
+      },
+      "jawaban": "b",
+      "penjelasan": "Pertemuan berikutnya terjadi pada KPK dari 8 dan 11, yaitu 1 menit.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Teks cerita",
+      "deskripsi_gambar": "Garis waktu menandai selang 8 dan 11 menit.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Garis waktu menandai selang 8 dan 11 menit. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fe3c466ffa9092b8f3fa8693d0e11fa967568fb7e72d767cd578c95a6716bd5a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.7-KM02-I01-CU-10",
+        "indikator_id": "IDR-MTK-C-K5-B.7-KM02-I01",
+        "template": "c_lcm_gcf_problems",
+        "stimulus": "Teks cerita",
+        "data": {
+          "visual_data": {
+            "interval_menit": [
+              8,
+              11
+            ],
+            "dicari": "FPB",
+            "_deskripsi": "Garis waktu menandai selang 8 dan 11 menit."
+          }
+        },
+        "deskripsi_gambar": "Garis waktu menandai selang 8 dan 11 menit.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d8e6d6d5986f8800afd75ab94ffcd90170a6059379290a898bc041422fcab11b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    }
+  ]
+}

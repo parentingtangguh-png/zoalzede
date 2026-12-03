@@ -1,0 +1,3107 @@
+{
+  "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+  "metode_penilaian": "Otomatis",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 27/28 − 5/7.",
+      "visual_data": {
+        "pecahan": [
+          [
+            27,
+            28
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 27/28 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "0/4",
+        "b": "1/4",
+        "c": "2/4"
+      },
+      "jawaban": "b",
+      "penjelasan": "Hasil operasi adalah 1/4 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 27/28 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 27/28 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "827880e2821b38b002f853151c31ee24cac12abe7be536c4029c00b0e78ac977",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-01",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                27,
+                28
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 27/28 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 27/28 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6a84a861d9b6fd6048c64ae9b2162639a5db6adaf9823c894ddb75e44ca1eddd"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 20/27 − 8/27.",
+      "visual_data": {
+        "pecahan": [
+          [
+            20,
+            27
+          ],
+          [
+            8,
+            27
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 20/27 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "5/9",
+        "b": "3/9",
+        "c": "4/9"
+      },
+      "jawaban": "c",
+      "penjelasan": "Hasil operasi adalah 4/9 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 20/27 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 20/27 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "eb9d648a59e52f116ee4076b0d0f073c84111d7acf67a76e0cac531bd4a5256e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-02",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                20,
+                27
+              ],
+              [
+                8,
+                27
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 20/27 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 20/27 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0cff30079dea29770c9cd268644b25ac390879a7595ba81e8a9d2944dc3d3e4b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 2/3 − 1/24.",
+      "visual_data": {
+        "pecahan": [
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            24
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 2/3 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "6/8",
+        "b": "4/8",
+        "c": "5/8"
+      },
+      "jawaban": "c",
+      "penjelasan": "Hasil operasi adalah 5/8 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 2/3 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 2/3 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2221fc299dc5d56d0844471f696a94815a54ed260b9595aa9249c1a56970c4fc",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-03",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                24
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 2/3 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 2/3 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5ef4dd1277379719381c02245b16945061402b5b3fec62cda799e2faabf8bf82"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 12/13 − 9/26.",
+      "visual_data": {
+        "pecahan": [
+          [
+            12,
+            13
+          ],
+          [
+            9,
+            26
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 12/13 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "15/26",
+        "b": "16/26",
+        "c": "14/26"
+      },
+      "jawaban": "a",
+      "penjelasan": "Hasil operasi adalah 15/26 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 12/13 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 12/13 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d79c9c2807062fb54d1f355ee550672357fd0dcd78a15f9d05047f9c6b65718d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-04",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                12,
+                13
+              ],
+              [
+                9,
+                26
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 12/13 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 12/13 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9038794cee730c350dcd8412ee3f89225ec5ac76bae25aff61a1a6647d25f820"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 15/22 − 4/11.",
+      "visual_data": {
+        "pecahan": [
+          [
+            15,
+            22
+          ],
+          [
+            4,
+            11
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 15/22 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "6/22",
+        "b": "7/22",
+        "c": "8/22"
+      },
+      "jawaban": "b",
+      "penjelasan": "Hasil operasi adalah 7/22 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 15/22 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 15/22 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "605993bebec50cd9a6dced879ff7160b0bcd7a32f0ac8ec16781c779e59d91fb",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-05",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                15,
+                22
+              ],
+              [
+                4,
+                11
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 15/22 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 15/22 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6890194c30a8aedbd23b82f6b678447d29fca293ff82acea67c5053248d14ba4"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 24/31 − 14/31.",
+      "visual_data": {
+        "pecahan": [
+          [
+            24,
+            31
+          ],
+          [
+            14,
+            31
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 24/31 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "9/31",
+        "b": "10/31",
+        "c": "11/31"
+      },
+      "jawaban": "b",
+      "penjelasan": "Hasil operasi adalah 10/31 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 24/31 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 24/31 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ff736bc735da6dc6526ed5e2739f727cce6663666fa8a4a67bea528fa128dcbd",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-06",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                24,
+                31
+              ],
+              [
+                14,
+                31
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 24/31 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 24/31 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5bae3bbc1c6b27a0fef80f08baa2a5a68e3f93f5be6f4ab42b26a05147f42afe"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 18/25 − 2/25.",
+      "visual_data": {
+        "pecahan": [
+          [
+            18,
+            25
+          ],
+          [
+            2,
+            25
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 18/25 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "15/25",
+        "b": "16/25",
+        "c": "17/25"
+      },
+      "jawaban": "b",
+      "penjelasan": "Hasil operasi adalah 16/25 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 18/25 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 18/25 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4d746a184fe533318352c35e2119ed432eb18bf50447847a67eb9386d7a3a129",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-07",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                18,
+                25
+              ],
+              [
+                2,
+                25
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 18/25 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 18/25 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "541b9d6e943b1ec0f0e89713b7d6e435f33dbbd2f43e6da5f8be8106febc9a07"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 18/23 − 6/23.",
+      "visual_data": {
+        "pecahan": [
+          [
+            18,
+            23
+          ],
+          [
+            6,
+            23
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 18/23 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "12/23",
+        "b": "13/23",
+        "c": "11/23"
+      },
+      "jawaban": "a",
+      "penjelasan": "Hasil operasi adalah 12/23 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 18/23 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 18/23 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "42758bcc8dc3d17d002d0729c1cb732ce24b0cabcc72e824238ac04cbe53a8a4",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-08",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                18,
+                23
+              ],
+              [
+                6,
+                23
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 18/23 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 18/23 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "abefa01f063a6e2a494c6b3546b344d701649d7df98002947317028727a20083"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 22/29 − 22/29.",
+      "visual_data": {
+        "pecahan": [
+          [
+            22,
+            29
+          ],
+          [
+            22,
+            29
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 22/29 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "0/1",
+        "b": "1/1",
+        "c": "2/1"
+      },
+      "jawaban": "a",
+      "penjelasan": "Hasil operasi adalah 0/1 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 22/29 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 22/29 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f19c33b42ef689aa886c1cfad570533378dd4de3ef1d6bc61f8d9cd5d1318e94",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-09",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                22,
+                29
+              ],
+              [
+                22,
+                29
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 22/29 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 22/29 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "630e835434422ce375a65fd292570934cdcaf546e1cdc6b9c265a257b5806be6"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 24/30 − 15/30.",
+      "visual_data": {
+        "pecahan": [
+          [
+            24,
+            30
+          ],
+          [
+            15,
+            30
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 24/30 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "4/10",
+        "b": "2/10",
+        "c": "3/10"
+      },
+      "jawaban": "c",
+      "penjelasan": "Hasil operasi adalah 3/10 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 24/30 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 24/30 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "af5b07b0cdb146299693f241a6fbe3a6f5d55dc7be4692ca4e657856d7a40956",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-DIA-10",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                24,
+                30
+              ],
+              [
+                15,
+                30
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 24/30 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 24/30 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "06d93306437d79638b22b010b2b08954083f1b946385264800425eb30482a1a8"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 9/17 − 1/2.",
+      "visual_data": {
+        "pecahan": [
+          [
+            9,
+            17
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 9/17 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "0/34",
+        "b": "1/34",
+        "c": "2/34"
+      },
+      "jawaban": "b",
+      "penjelasan": "Hasil operasi adalah 1/34 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 9/17 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 9/17 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c908fb7b3c8f1204a942cc936fcdb60b4675432ef11570c4aa4e16ce9e489f06",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-01",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                9,
+                17
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 9/17 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 9/17 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d9243abbc52fad252daa31899a491ecfa376231303698d36e053052045359b7b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 38/39 − 28/39.",
+      "visual_data": {
+        "pecahan": [
+          [
+            38,
+            39
+          ],
+          [
+            28,
+            39
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 38/39 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "11/39",
+        "b": "9/39",
+        "c": "10/39"
+      },
+      "jawaban": "c",
+      "penjelasan": "Hasil operasi adalah 10/39 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 38/39 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 38/39 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1362e7249ce31a629cea6cdb59ebed4c48ca848c030cfaf66f2d2cf7ea0a9439",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-02",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                38,
+                39
+              ],
+              [
+                28,
+                39
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 38/39 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 38/39 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5da2282981532765c1fdd0dd4190bb3aa072798214f5a0ea2511834e67442b33"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 1/2 − 1/2.",
+      "visual_data": {
+        "pecahan": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 1/2 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "0/1",
+        "b": "1/1",
+        "c": "2/1"
+      },
+      "jawaban": "a",
+      "penjelasan": "Hasil operasi adalah 0/1 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 1/2 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 1/2 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0825c1e9779332e3f15f42eab8378265a2ef8e4f72288457690a3e18c483bd58",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-03",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 1/2 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 1/2 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "73db24ccd80c16cd0837d17e4e493fc1fb40391670fb23c1d2ed6d84dd7e0a2b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 32/38 − 27/38.",
+      "visual_data": {
+        "pecahan": [
+          [
+            32,
+            38
+          ],
+          [
+            27,
+            38
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 32/38 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "5/38",
+        "b": "6/38",
+        "c": "4/38"
+      },
+      "jawaban": "a",
+      "penjelasan": "Hasil operasi adalah 5/38 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 32/38 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 32/38 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "00a1e44913790047403e56972be863b3f0144232a4197a34a2e5064a2ed991d0",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-04",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                32,
+                38
+              ],
+              [
+                27,
+                38
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 32/38 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 32/38 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "533b076cf77ad510bf4ec4abb4ccc8040c02593b505be12decc977020eb5b454"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 26/33 − 10/33.",
+      "visual_data": {
+        "pecahan": [
+          [
+            26,
+            33
+          ],
+          [
+            10,
+            33
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 26/33 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "17/33",
+        "b": "15/33",
+        "c": "16/33"
+      },
+      "jawaban": "c",
+      "penjelasan": "Hasil operasi adalah 16/33 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 26/33 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 26/33 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e0414620d574db2d7f64e545ac7b6ed140d71c1e7b75492e850dc278069d94c7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-05",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                26,
+                33
+              ],
+              [
+                10,
+                33
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 26/33 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 26/33 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f676df8bc01aca26741fce94f970697fd716dbcbacd8ea1ab085bec9d00e1071"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 18/37 − 2/37.",
+      "visual_data": {
+        "pecahan": [
+          [
+            18,
+            37
+          ],
+          [
+            2,
+            37
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 18/37 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "15/37",
+        "b": "16/37",
+        "c": "17/37"
+      },
+      "jawaban": "b",
+      "penjelasan": "Hasil operasi adalah 16/37 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 18/37 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 18/37 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0a077955a595818d30199601180bfb0236ef87ffa5aabda5f68e457292303ed0",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-06",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                18,
+                37
+              ],
+              [
+                2,
+                37
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 18/37 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 18/37 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b8517b05bc7ff5fb5f7c479aec9e06fc03321f11eaee975f5642952622504779"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 15/32 − 13/32.",
+      "visual_data": {
+        "pecahan": [
+          [
+            15,
+            32
+          ],
+          [
+            13,
+            32
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 15/32 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "1/16",
+        "b": "2/16",
+        "c": "0/16"
+      },
+      "jawaban": "a",
+      "penjelasan": "Hasil operasi adalah 1/16 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 15/32 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 15/32 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "406880ae82036952995917f83d58ec44356243b6b90467f5b2831334633fb65e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-07",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                15,
+                32
+              ],
+              [
+                13,
+                32
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 15/32 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 15/32 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "73cba504914cd3cc1e53bc14ff4a6d14b6f2f38d6697fdbace6768bbcdbccbd9"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 29/36 − 29/36.",
+      "visual_data": {
+        "pecahan": [
+          [
+            29,
+            36
+          ],
+          [
+            29,
+            36
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 29/36 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "1/1",
+        "b": "2/1",
+        "c": "0/1"
+      },
+      "jawaban": "c",
+      "penjelasan": "Hasil operasi adalah 0/1 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 29/36 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 29/36 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c056c28ad8132a2cc35a984b5db430c42b995755143a71feabd4e46e73713bdf",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-08",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                29,
+                36
+              ],
+              [
+                29,
+                36
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 29/36 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 29/36 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "551fcd5ce5e82d53d29ce4c08ecc2b6716bc7846373cce63e2d95b6fe5848877"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 26/35 − 10/35.",
+      "visual_data": {
+        "pecahan": [
+          [
+            26,
+            35
+          ],
+          [
+            10,
+            35
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 26/35 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "16/35",
+        "b": "17/35",
+        "c": "15/35"
+      },
+      "jawaban": "a",
+      "penjelasan": "Hasil operasi adalah 16/35 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 26/35 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 26/35 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a2696a1659bc23ee885f60def8b1c55a96f91c3e31a1f8f279a18f4e0ffd621f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-09",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                26,
+                35
+              ],
+              [
+                10,
+                35
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 26/35 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 26/35 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "589bbb89fb670451920f46f4aabd0dc864ace7ad1b93a9ea2e43ca33cdead66d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 33/40 − 1/5.",
+      "visual_data": {
+        "pecahan": [
+          [
+            33,
+            40
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 33/40 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "4/8",
+        "b": "5/8",
+        "c": "6/8"
+      },
+      "jawaban": "b",
+      "penjelasan": "Hasil operasi adalah 5/8 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 33/40 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 33/40 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5336866d676408f4aa2794f08d3556bf15583badb3f33b114f0d05c08dbf864c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PGT-10",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                33,
+                40
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 33/40 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 33/40 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e0268e7ede5ac4b8ad7276004d5b782a74aa18217bc5b19156d06f04fea73e58"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 4/5 − 3/5.",
+      "visual_data": {
+        "pecahan": [
+          [
+            4,
+            5
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 4/5 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "1/5",
+        "b": "2/5",
+        "c": "0/5"
+      },
+      "jawaban": "a",
+      "penjelasan": "Hasil operasi adalah 1/5 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 4/5 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 4/5 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3182c8d48c3fd8e9832702f8e898c1b2e1c54547ef2e8f3d4e6ce097afd6b2c9",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-01",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 4/5 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 4/5 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "77a5eab9f20543af1686e6be5c1d1ae42f84940985e7d61a67b7bdf80a2cb685"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 4/9 − 3/9.",
+      "visual_data": {
+        "pecahan": [
+          [
+            4,
+            9
+          ],
+          [
+            3,
+            9
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 4/9 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "2/9",
+        "b": "0/9",
+        "c": "1/9"
+      },
+      "jawaban": "c",
+      "penjelasan": "Hasil operasi adalah 1/9 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 4/9 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 4/9 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f727ac7dc63ea497bb3df1f5579d843e427f48cb9dd36e73eb88ab90362bbabc",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-02",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                4,
+                9
+              ],
+              [
+                3,
+                9
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 4/9 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 4/9 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "75ce68f4ea3af268a0f32142aea9e745f3eeaf2b2866b33e13220dee305b0933"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 8/11 − 7/11.",
+      "visual_data": {
+        "pecahan": [
+          [
+            8,
+            11
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 8/11 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "1/11",
+        "b": "2/11",
+        "c": "0/11"
+      },
+      "jawaban": "a",
+      "penjelasan": "Hasil operasi adalah 1/11 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 8/11 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 8/11 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cbffdb6d01c47c5d27b4bc61bdeb99502e88f75d404ad4eb856bcbb8b0053bd1",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-03",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                8,
+                11
+              ],
+              [
+                7,
+                11
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 8/11 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 8/11 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "960adeb0c4f6216f9375ad1fb9d8e3febba71ae4b7387e2b77f6416bd182a3e9"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 3/4 − 3/4.",
+      "visual_data": {
+        "pecahan": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 3/4 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "2/1",
+        "b": "0/1",
+        "c": "1/1"
+      },
+      "jawaban": "b",
+      "penjelasan": "Hasil operasi adalah 0/1 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 3/4 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 3/4 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a89f7fa285f768ed06b3ce840a1a2297f813d07fd1d876e7f1b07d5a0ce402f6",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-04",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 3/4 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 3/4 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "84a4974a3ac28da3f76f38f0ce4b5c9f87955dc224af934943c7c28e89bf3226"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 5/12 − 5/12.",
+      "visual_data": {
+        "pecahan": [
+          [
+            5,
+            12
+          ],
+          [
+            5,
+            12
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 5/12 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "1/1",
+        "b": "2/1",
+        "c": "0/1"
+      },
+      "jawaban": "c",
+      "penjelasan": "Hasil operasi adalah 0/1 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 5/12 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 5/12 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2be0d3679192fb9cc18727ea05912b0e1924b6e666872a93310da48937fa50b8",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-05",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                5,
+                12
+              ],
+              [
+                5,
+                12
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 5/12 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 5/12 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "22846dc71029610c816e2803af0271ecd6c2d3ddd7f2d17fe0c6f45272517f7b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 6/7 − 3/7.",
+      "visual_data": {
+        "pecahan": [
+          [
+            6,
+            7
+          ],
+          [
+            3,
+            7
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 6/7 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "2/7",
+        "b": "3/7",
+        "c": "4/7"
+      },
+      "jawaban": "b",
+      "penjelasan": "Hasil operasi adalah 3/7 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 6/7 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 6/7 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "df22afe602ffc71cd9691f32bf0dd4aff4c88bcdaf89774189dd57f5b2269e6e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-06",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                6,
+                7
+              ],
+              [
+                3,
+                7
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 6/7 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 6/7 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3df65f66d4078f7f290b7458c1514fe590a0b322b7cc4ff1ccdee39167bb5613"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 3/6 − 2/6.",
+      "visual_data": {
+        "pecahan": [
+          [
+            3,
+            6
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 3/6 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "2/6",
+        "b": "0/6",
+        "c": "1/6"
+      },
+      "jawaban": "c",
+      "penjelasan": "Hasil operasi adalah 1/6 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 3/6 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 3/6 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4b26507b23dc27da0f9df169f32cf9c692bc14034929702322cbb7f2541f9b7d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-07",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                3,
+                6
+              ],
+              [
+                2,
+                6
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 3/6 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 3/6 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "289008bb12f9e58a0f55714190fb684a20c2a3ca4ccfd9218e87707dbbcc3065"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 6/10 − 3/10.",
+      "visual_data": {
+        "pecahan": [
+          [
+            6,
+            10
+          ],
+          [
+            3,
+            10
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 6/10 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "2/10",
+        "b": "3/10",
+        "c": "4/10"
+      },
+      "jawaban": "b",
+      "penjelasan": "Hasil operasi adalah 3/10 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 6/10 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 6/10 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d6ec6cafa807e4daf7a7909a8980b02e2fcfd338afd6bb8426172098b9fb5e1e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-08",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                6,
+                10
+              ],
+              [
+                3,
+                10
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 6/10 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 6/10 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1020f0675c760e7b1927360d8d73f75647434cacc15426d048d7090b0b55108c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 2/3 − 1/3.",
+      "visual_data": {
+        "pecahan": [
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 2/3 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "2/3",
+        "b": "0/3",
+        "c": "1/3"
+      },
+      "jawaban": "c",
+      "penjelasan": "Hasil operasi adalah 1/3 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 2/3 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 2/3 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2221fc299dc5d56d0844471f696a94815a54ed260b9595aa9249c1a56970c4fc",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-09",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 2/3 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 2/3 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "abdadd08d411d53317990679f9ce0319ae405c12e515aabd7fe755e578d95b14"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 2/8 − 1/8.",
+      "visual_data": {
+        "pecahan": [
+          [
+            2,
+            8
+          ],
+          [
+            1,
+            8
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 2/8 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "1/8",
+        "b": "2/8",
+        "c": "0/8"
+      },
+      "jawaban": "a",
+      "penjelasan": "Hasil operasi adalah 1/8 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 2/8 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 2/8 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "71d54c29e1f86a3b6e98582dde56954e7165c564021aabb51abc0894eb56f79b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-PYN-10",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                2,
+                8
+              ],
+              [
+                1,
+                8
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 2/8 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 2/8 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3851b4afe62b2fb149b52fdf391de5df86a98e446ccf84891bc9c5bed2140895"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 11/18 − 11/18.",
+      "visual_data": {
+        "pecahan": [
+          [
+            11,
+            18
+          ],
+          [
+            11,
+            18
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 11/18 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "1/1",
+        "b": "2/1",
+        "c": "0/1"
+      },
+      "jawaban": "c",
+      "penjelasan": "Hasil operasi adalah 0/1 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 11/18 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 11/18 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a9536f243585cdd9eb978354cba370aef49a6480a0c3cb0f2fb4545ec34f4f70",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-01",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                11,
+                18
+              ],
+              [
+                11,
+                18
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 11/18 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 11/18 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "baf8976c5e31cfe36e43cd1b15d7cc914aa5b760e40b378709d961770d3723f2"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 17/20 − 7/20.",
+      "visual_data": {
+        "pecahan": [
+          [
+            17,
+            20
+          ],
+          [
+            7,
+            20
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 17/20 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "1/2",
+        "b": "2/2",
+        "c": "0/2"
+      },
+      "jawaban": "a",
+      "penjelasan": "Hasil operasi adalah 1/2 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 17/20 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 17/20 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "96145975a83cb6bc2609f29d753b524b369e0d8f39a46d28aea3652978b67590",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-02",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                17,
+                20
+              ],
+              [
+                7,
+                20
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 17/20 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 17/20 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "592433fc88976a09cf35ef96086d456afe8b257e7e7c8aba5b8d7d2f50b0bc8c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 9/14 − 7/14.",
+      "visual_data": {
+        "pecahan": [
+          [
+            9,
+            14
+          ],
+          [
+            7,
+            14
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 9/14 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "1/7",
+        "b": "2/7",
+        "c": "0/7"
+      },
+      "jawaban": "a",
+      "penjelasan": "Hasil operasi adalah 1/7 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 9/14 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 9/14 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d4d87fdbee7be38494fbe9b78c08341243b6abe6f1b947a02b7b1612c6a365bb",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-03",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                9,
+                14
+              ],
+              [
+                7,
+                14
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 9/14 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 9/14 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3e25991028a10522b7a7490bed6eb4b5c2432f82cbf6d2737aaddc657226663a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 15/22 − 9/22.",
+      "visual_data": {
+        "pecahan": [
+          [
+            15,
+            22
+          ],
+          [
+            9,
+            22
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 15/22 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "2/11",
+        "b": "3/11",
+        "c": "4/11"
+      },
+      "jawaban": "b",
+      "penjelasan": "Hasil operasi adalah 3/11 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 15/22 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 15/22 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "605993bebec50cd9a6dced879ff7160b0bcd7a32f0ac8ec16781c779e59d91fb",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-04",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                15,
+                22
+              ],
+              [
+                9,
+                22
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 15/22 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 15/22 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "02427a2da0051e0dde9fed9f6dda8f65232b84313f04aeb54a549eda3f11813d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 2/15 − 1/15.",
+      "visual_data": {
+        "pecahan": [
+          [
+            2,
+            15
+          ],
+          [
+            1,
+            15
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 2/15 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "2/15",
+        "b": "0/15",
+        "c": "1/15"
+      },
+      "jawaban": "c",
+      "penjelasan": "Hasil operasi adalah 1/15 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 2/15 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 2/15 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "743ec1a5c3f48cb50643766918ea2528bd0bae97dba37ed945fceb7b1f2be850",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-05",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                2,
+                15
+              ],
+              [
+                1,
+                15
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 2/15 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 2/15 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1ba75926015c5ce61f6076ff9b90fd8ecb9e45034e3941f80c13cdcbb5712b95"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 12/17 − 11/17.",
+      "visual_data": {
+        "pecahan": [
+          [
+            12,
+            17
+          ],
+          [
+            11,
+            17
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 12/17 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "1/17",
+        "b": "2/17",
+        "c": "0/17"
+      },
+      "jawaban": "a",
+      "penjelasan": "Hasil operasi adalah 1/17 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 12/17 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 12/17 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f50feca86d9a66b8c1ba4238a11790eda4772aa94894bc923640ca2d9ca99d3d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-06",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                12,
+                17
+              ],
+              [
+                11,
+                17
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 12/17 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 12/17 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6e42c14300e79c0452ed7959f3acb7c36a6b32ebd8fde2cc41ce37fdef49ebb9"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 8/21 − 7/21.",
+      "visual_data": {
+        "pecahan": [
+          [
+            8,
+            21
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 8/21 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "2/21",
+        "b": "0/21",
+        "c": "1/21"
+      },
+      "jawaban": "c",
+      "penjelasan": "Hasil operasi adalah 1/21 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 8/21 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 8/21 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9feecbdda78b3db5010b03f05f4356cdc6a6e1588398f06a4dbd6b90f42141da",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-07",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                8,
+                21
+              ],
+              [
+                7,
+                21
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 8/21 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 8/21 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "47f05ab5f42e88097d987a624afedd7723e496f9b0abb59b72eee12dcc6ba408"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 6/19 − 3/19.",
+      "visual_data": {
+        "pecahan": [
+          [
+            6,
+            19
+          ],
+          [
+            3,
+            19
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 6/19 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "2/19",
+        "b": "3/19",
+        "c": "4/19"
+      },
+      "jawaban": "b",
+      "penjelasan": "Hasil operasi adalah 3/19 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 6/19 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 6/19 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2a89833aec4439a4ea4157051eefb0aa4257a7271a8aafaaeb19a212383074e4",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-08",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                6,
+                19
+              ],
+              [
+                3,
+                19
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 6/19 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 6/19 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "dfffb41178d3b201497ab5962638f24d131abd92356277334f1b238064373469"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 3/4 − 3/16.",
+      "visual_data": {
+        "pecahan": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            16
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 3/4 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "8/16",
+        "b": "9/16",
+        "c": "10/16"
+      },
+      "jawaban": "b",
+      "penjelasan": "Hasil operasi adalah 9/16 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 3/4 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 3/4 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a89f7fa285f768ed06b3ce840a1a2297f813d07fd1d876e7f1b07d5a0ce402f6",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-09",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                16
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 3/4 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 3/4 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "922c2b0ad9cbdedebd5c6ddc7d32014db66f11484045b0d46ef7b99eb8108080"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "soal_type": "c_fraction_add_sub",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-B.9",
+      "km_id": "KM-MTK-C-K5-B.9-03",
+      "cp_id": "CP-MTK-C-1.1",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menjumlahkan dan mengurangkan pecahan, termasuk pecahan dengan penyebut berbeda.",
+      "km_rumusan": "Murid mampu mengurangkan pecahan dengan penyebut sama atau berbeda dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus gambar yang memuat informasi sesuai batas TP, murid mengurangkan pecahan berpenyebut sama dengan tepat.",
+      "pertanyaan": "Hitung 12/13 − 3/13.",
+      "visual_data": {
+        "pecahan": [
+          [
+            12,
+            13
+          ],
+          [
+            3,
+            13
+          ]
+        ],
+        "operator": "−",
+        "_deskripsi": "Model pecahan menampilkan 12/13 dan bilangan yang digunakan dalam operasi."
+      },
+      "pilihan": {
+        "a": "8/13",
+        "b": "9/13",
+        "c": "10/13"
+      },
+      "jawaban": "b",
+      "penjelasan": "Hasil operasi adalah 9/13 setelah disederhanakan.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Model pecahan menampilkan 12/13 dan bilangan yang digunakan dalam operasi.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Model pecahan menampilkan 12/13 dan bilangan yang digunakan dalam operasi. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d79c9c2807062fb54d1f355ee550672357fd0dcd78a15f9d05047f9c6b65718d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-B.9-KM03-I01-CU-10",
+        "indikator_id": "IDR-MTK-C-K5-B.9-KM03-I01",
+        "template": "c_fraction_add_sub",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "pecahan": [
+              [
+                12,
+                13
+              ],
+              [
+                3,
+                13
+              ]
+            ],
+            "operator": "−",
+            "_deskripsi": "Model pecahan menampilkan 12/13 dan bilangan yang digunakan dalam operasi."
+          }
+        },
+        "deskripsi_gambar": "Model pecahan menampilkan 12/13 dan bilangan yang digunakan dalam operasi.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "619dbedd9b42e1027e36ddf439eab82c560da65ef5fec8b881573910c283be3e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    }
+  ]
+}

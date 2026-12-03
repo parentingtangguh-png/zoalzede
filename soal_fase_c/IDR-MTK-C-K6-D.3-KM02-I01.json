@@ -1,0 +1,3027 @@
+{
+  "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+  "metode_penilaian": "Otomatis",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 9 kelereng merah, 35 biru, dan 52 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          9,
+          35,
+          52
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 9, biru 35, dan hijau 52."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah seluruh benda 96; warna/jumlah terbesar adalah mangga sebanyak 52.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 9, biru 35, dan hijau 52.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 9, biru 35, dan hijau 52. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9c5154e381c6dbb9a255f3f12551a2a085d14b2f57ba260e4d13b295cb2b4c23",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-01",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              9,
+              35,
+              52
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 9, biru 35, dan hijau 52."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 9, biru 35, dan hijau 52.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7145eaeae03d44f799c7943ab996228f9797471df55f62a5b06cf4d812a92762"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 11 kelereng merah, 41 biru, dan 66 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          11,
+          41,
+          66
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 11, biru 41, dan hijau 66."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah seluruh benda 118; warna/jumlah terbesar adalah mangga sebanyak 66.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 11, biru 41, dan hijau 66.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 11, biru 41, dan hijau 66. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "702bdaeac53bd3c79102583a6508006ae2b5767f63f722a421fb3cdfdc0c98c8",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-02",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              11,
+              41,
+              66
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 11, biru 41, dan hijau 66."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 11, biru 41, dan hijau 66.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "53ac75767ddf0546f5badf92f44bcbb2f19f690859d4755f383b7681032ec52b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 16 kelereng merah, 33 biru, dan 72 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          16,
+          33,
+          72
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 16, biru 33, dan hijau 72."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah seluruh benda 121; warna/jumlah terbesar adalah mangga sebanyak 72.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 16, biru 33, dan hijau 72.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 16, biru 33, dan hijau 72. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f0f9d4ae27cec28c49b5567394219bb5cc9b940c669e3896d8c0d86289420a59",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-03",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              16,
+              33,
+              72
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 16, biru 33, dan hijau 72."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 16, biru 33, dan hijau 72.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "33e5e4db7f281e3d415d952ffaf3642a79aca5fec3d755a9e8ff7be59a6930b1"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 12 kelereng merah, 21 biru, dan 73 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          12,
+          21,
+          73
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 12, biru 21, dan hijau 73."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah seluruh benda 106; warna/jumlah terbesar adalah mangga sebanyak 73.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 12, biru 21, dan hijau 73.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 12, biru 21, dan hijau 73. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1d21b006ea374a8e4c8f4a6fd22a4788d0d727815e45d5e717833d0f7069214e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-04",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              12,
+              21,
+              73
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 12, biru 21, dan hijau 73."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 12, biru 21, dan hijau 73.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ffa39ccd6c4bb2664b35c2a11661d0d208d07d94024137b112c0288d62c36a37"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 17 kelereng merah, 36 biru, dan 50 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          17,
+          36,
+          50
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 17, biru 36, dan hijau 50."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah seluruh benda 103; warna/jumlah terbesar adalah mangga sebanyak 50.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 17, biru 36, dan hijau 50.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 17, biru 36, dan hijau 50. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "001d44bfde93a7aae4a3041c4a4a30b665295efa2e19911dfb682b4158ed949a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-05",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              17,
+              36,
+              50
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 17, biru 36, dan hijau 50."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 17, biru 36, dan hijau 50.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0bfcf804e43cb180eafdbb85bbecce4cad9b3487a01ecee10d305328d2d0e8d5"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 15 kelereng merah, 30 biru, dan 65 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          15,
+          30,
+          65
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 15, biru 30, dan hijau 65."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah seluruh benda 110; warna/jumlah terbesar adalah mangga sebanyak 65.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 15, biru 30, dan hijau 65.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 15, biru 30, dan hijau 65. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e62602ea81fcc12c82fe18de4388a48a22fafbc7bcd8825c0c20ec60be53dbc8",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-06",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              15,
+              30,
+              65
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 15, biru 30, dan hijau 65."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 15, biru 30, dan hijau 65.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "58c3b7f6d3d5f355540d2427f6584a7ac337f000e37c0f86542da41392d1370f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 14 kelereng merah, 27 biru, dan 58 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          14,
+          27,
+          58
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 14, biru 27, dan hijau 58."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah seluruh benda 99; warna/jumlah terbesar adalah mangga sebanyak 58.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 14, biru 27, dan hijau 58.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 14, biru 27, dan hijau 58. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "94146de55ccc1cdb2689fc1876f1a8539da8c87cf1e10b75f48d7e9859c9fc76",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-07",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              14,
+              27,
+              58
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 14, biru 27, dan hijau 58."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 14, biru 27, dan hijau 58.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "eb6c281ef50460d4676088482c91bd9fd4eaf330787cfa56041d76ec6466a096"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 10 kelereng merah, 38 biru, dan 59 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          10,
+          38,
+          59
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 10, biru 38, dan hijau 59."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah seluruh benda 107; warna/jumlah terbesar adalah mangga sebanyak 59.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 10, biru 38, dan hijau 59.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 10, biru 38, dan hijau 59. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f088126f458b2570135990f4174e1304b16241a21f722a8c6a491e322250bdce",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-08",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              10,
+              38,
+              59
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 10, biru 38, dan hijau 59."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 10, biru 38, dan hijau 59.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "55e3e29966c02b88c897677b956c70cf0cbc230faa3cb88c3498ab362c146ee5"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 18 kelereng merah, 39 biru, dan 57 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          18,
+          39,
+          57
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 18, biru 39, dan hijau 57."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah seluruh benda 114; warna/jumlah terbesar adalah mangga sebanyak 57.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 18, biru 39, dan hijau 57.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 18, biru 39, dan hijau 57. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "800ef4a42517467f7c1e8404e35a1765d98a466bc0610c3eaba96b57cb172f4b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-09",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              18,
+              39,
+              57
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 18, biru 39, dan hijau 57."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 18, biru 39, dan hijau 57.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "10a9c5f8738fd90293d9b4935c2f6916b58bd476de76bdd5366fa384d14e7f53"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 13 kelereng merah, 24 biru, dan 51 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          13,
+          24,
+          51
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 13, biru 24, dan hijau 51."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah seluruh benda 88; warna/jumlah terbesar adalah mangga sebanyak 51.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 13, biru 24, dan hijau 51.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 13, biru 24, dan hijau 51. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4f48aaaf6f82a51c616fdd29958bb08b4a0b0418817101e9ca7ab639155f23d1",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-DIA-10",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              13,
+              24,
+              51
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 13, biru 24, dan hijau 51."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 13, biru 24, dan hijau 51.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2ccf38cdbaf05da04735129e2902e37673b7e25a344fddc6594fdf45dd419c5f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 6 kelereng merah, 31 biru, dan 63 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          6,
+          31,
+          63
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 6, biru 31, dan hijau 63."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah seluruh benda 100; warna/jumlah terbesar adalah mangga sebanyak 63.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 6, biru 31, dan hijau 63.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 6, biru 31, dan hijau 63. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c271442697aa1c706de52d6949a613b511e53b72b2d98a4cc030fe124545a3ac",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-01",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              6,
+              31,
+              63
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 6, biru 31, dan hijau 63."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 6, biru 31, dan hijau 63.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c6f694e20939cedf0e9737a9790cab57e11a0a8ccff9d24530b46e344c8ccf1a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 11 kelereng merah, 23 biru, dan 69 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          11,
+          23,
+          69
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 11, biru 23, dan hijau 69."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah seluruh benda 103; warna/jumlah terbesar adalah mangga sebanyak 69.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 11, biru 23, dan hijau 69.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 11, biru 23, dan hijau 69. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2c23cef7b84195fde1d40aa812c10a7e2c506fb54c844c49d6ed65b8f1d98dba",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-02",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              11,
+              23,
+              69
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 11, biru 23, dan hijau 69."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 11, biru 23, dan hijau 69.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c0fc243080977fd46442b648d19e487e4b574d575dfa81aba4c5c3c82b21fa98"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 4 kelereng merah, 25 biru, dan 49 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          4,
+          25,
+          49
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 4, biru 25, dan hijau 49."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah seluruh benda 78; warna/jumlah terbesar adalah mangga sebanyak 49.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 4, biru 25, dan hijau 49.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 4, biru 25, dan hijau 49. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b1e82aa24df9571f95505911cfa87bf1fff6a35a38f31793db60590f430ffde4",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-03",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              4,
+              25,
+              49
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 4, biru 25, dan hijau 49."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 4, biru 25, dan hijau 49.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "342012e6662288cb85844a80c6dd8c4f670320cb44b72efd88c8a06691dfd649"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 7 kelereng merah, 34 biru, dan 70 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          7,
+          34,
+          70
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 7, biru 34, dan hijau 70."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah seluruh benda 111; warna/jumlah terbesar adalah mangga sebanyak 70.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 7, biru 34, dan hijau 70.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 7, biru 34, dan hijau 70. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a5cc2b568a8d0a8b13c96d81ec4907319a594e3932485d0ec1d0389f6111e623",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-04",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              7,
+              34,
+              70
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 7, biru 34, dan hijau 70."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 7, biru 34, dan hijau 70.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "941c7104922b54bd79179847aa494fee6523443c5757210e5ae56a915abfbdc6"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 8 kelereng merah, 37 biru, dan 48 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          8,
+          37,
+          48
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 8, biru 37, dan hijau 48."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah seluruh benda 93; warna/jumlah terbesar adalah mangga sebanyak 48.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 8, biru 37, dan hijau 48.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 8, biru 37, dan hijau 48. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a03e6054cfab6b207b33055d928e4d8d75a457642a5e0767274ca72900806698",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-05",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              8,
+              37,
+              48
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 8, biru 37, dan hijau 48."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 8, biru 37, dan hijau 48.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7768ef744dd68499d2bafc4bf926ac5c12eeb8c5f7e9d85390932f01ca41024f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 2 kelereng merah, 42 biru, dan 64 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          2,
+          42,
+          64
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 2, biru 42, dan hijau 64."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah seluruh benda 108; warna/jumlah terbesar adalah mangga sebanyak 64.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 2, biru 42, dan hijau 64.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 2, biru 42, dan hijau 64. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d41207d6e4ff4167971e143619e11302146e706d660854e3b19870353236ae0c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-06",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              2,
+              42,
+              64
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 2, biru 42, dan hijau 64."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 2, biru 42, dan hijau 64.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d4ac31891448e0b90d1db028833c3e828f610f3071b8ee6b38306beaf5f973d7"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 9 kelereng merah, 40 biru, dan 55 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          9,
+          40,
+          55
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 9, biru 40, dan hijau 55."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah seluruh benda 104; warna/jumlah terbesar adalah mangga sebanyak 55.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 9, biru 40, dan hijau 55.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 9, biru 40, dan hijau 55. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4b09ccf13f4bf8f104bfa018704901524cff0da0f6fab4acb73c4df2abfc24ef",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-07",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              9,
+              40,
+              55
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 9, biru 40, dan hijau 55."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 9, biru 40, dan hijau 55.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ef67b95472a4c4c7342a8d329e92b613b2cd903c6b1ef8519ff0a1aa2a19bbcb"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 5 kelereng merah, 28 biru, dan 56 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          5,
+          28,
+          56
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 5, biru 28, dan hijau 56."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah seluruh benda 89; warna/jumlah terbesar adalah mangga sebanyak 56.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 5, biru 28, dan hijau 56.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 5, biru 28, dan hijau 56. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5436161a434798c89e7e611108e74bfcf7df3795c5993236a41fe7ea08c29852",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-08",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              5,
+              28,
+              56
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 5, biru 28, dan hijau 56."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 5, biru 28, dan hijau 56.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e46a063987fdfd3fd14d716c5fe072b165ee776120545cff69f5f7bd0503a902"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 3 kelereng merah, 22 biru, dan 71 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          3,
+          22,
+          71
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 3, biru 22, dan hijau 71."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah seluruh benda 96; warna/jumlah terbesar adalah mangga sebanyak 71.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 3, biru 22, dan hijau 71.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 3, biru 22, dan hijau 71. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0ba0c9931acf10073e9612b2fec301b62ac18ea66bfb2d246cfd1b1f39f785f1",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-09",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              3,
+              22,
+              71
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 3, biru 22, dan hijau 71."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 3, biru 22, dan hijau 71.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "86a85e88e0a707dc58de4ef5b8da46cb0d99dd2da438148689aa5922781cd411"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 10 kelereng merah, 20 biru, dan 62 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          10,
+          20,
+          62
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 10, biru 20, dan hijau 62."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah seluruh benda 92; warna/jumlah terbesar adalah mangga sebanyak 62.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 10, biru 20, dan hijau 62.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 10, biru 20, dan hijau 62. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cbb18b6aefc62233b042cf3436df9c39ae0b02a613e5bc9afef8cb4fd1a6d76f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PGT-10",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              10,
+              20,
+              62
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 10, biru 20, dan hijau 62."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 10, biru 20, dan hijau 62.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6ada386f0bf39d7c61267bb8e9e6d90f8cf313bfcbb48d6fb64a491401ac6c6e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 3 kelereng merah, 27 biru, dan 45 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          3,
+          27,
+          45
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 3, biru 27, dan hijau 45."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah seluruh benda 75; warna/jumlah terbesar adalah mangga sebanyak 45.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 3, biru 27, dan hijau 45.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 3, biru 27, dan hijau 45. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "42f99d5c920452f4c218ccb9d1127252b96614e4620b62d3734bd1e3a2de7e0f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-01",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              3,
+              27,
+              45
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 3, biru 27, dan hijau 45."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 3, biru 27, dan hijau 45.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b98f066e7430025463b953f7976bc31c767279eada2af5c15b329aed9e4cce2e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 13 kelereng merah, 29 biru, dan 54 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          13,
+          29,
+          54
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 13, biru 29, dan hijau 54."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah seluruh benda 96; warna/jumlah terbesar adalah mangga sebanyak 54.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 13, biru 29, dan hijau 54.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 13, biru 29, dan hijau 54. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2e52e5fa532c495c48c9f5cb28c03a22e22468e7aff964e13fb337842a0f6b0f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-02",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              13,
+              29,
+              54
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 13, biru 29, dan hijau 54."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 13, biru 29, dan hijau 54.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e4167a232b9c5cc65ada29bdaef5201873d66fb50f26c840c394b8a6e4df63f5"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 15 kelereng merah, 35 biru, dan 68 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          15,
+          35,
+          68
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 15, biru 35, dan hijau 68."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah seluruh benda 118; warna/jumlah terbesar adalah mangga sebanyak 68.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 15, biru 35, dan hijau 68.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 15, biru 35, dan hijau 68. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5c256704532e37d34ed1e498d4c76adb597cecb970b5b6c07d1747afa0d1f3a7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-03",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              15,
+              35,
+              68
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 15, biru 35, dan hijau 68."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 15, biru 35, dan hijau 68.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3789ab5af8b68a1b64003b14f4d483443411fb942fc6bf53cdefb45c42016cc0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 12 kelereng merah, 26 biru, dan 47 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          12,
+          26,
+          47
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 12, biru 26, dan hijau 47."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah seluruh benda 85; warna/jumlah terbesar adalah mangga sebanyak 47.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 12, biru 26, dan hijau 47.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 12, biru 26, dan hijau 47. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f134c2fb66759ac6c49eb155e8852ee4692895c70478732f6d16c868bb83662d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-04",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              12,
+              26,
+              47
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 12, biru 26, dan hijau 47."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 12, biru 26, dan hijau 47.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c34a343b54169b87167a804b7e48aa3c4dff673294eb50ad41f3d1db69dff8b6"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 18 kelereng merah, 21 biru, dan 60 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          18,
+          21,
+          60
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 18, biru 21, dan hijau 60."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah seluruh benda 99; warna/jumlah terbesar adalah mangga sebanyak 60.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 18, biru 21, dan hijau 60.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 18, biru 21, dan hijau 60. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d4b9425b73bc036a76071344b31ca05531626a4a450f9463daf16100c3724341",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-05",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              18,
+              21,
+              60
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 18, biru 21, dan hijau 60."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 18, biru 21, dan hijau 60.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6387904d804f03516ae41c068b8207a1998ee717ff29c319b82ba5faa2027734"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 16 kelereng merah, 38 biru, dan 46 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          16,
+          38,
+          46
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 16, biru 38, dan hijau 46."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah seluruh benda 100; warna/jumlah terbesar adalah mangga sebanyak 46.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 16, biru 38, dan hijau 46.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 16, biru 38, dan hijau 46. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5b78056c53bdf12ede29e42dead8461abb27f1f7a171363a5acfc18ab28cf7d2",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-06",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              16,
+              38,
+              46
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 16, biru 38, dan hijau 46."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 16, biru 38, dan hijau 46.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6b975547e02aa3a1415e5e3385695cb695da98f84e6fee4291a2f26e1eac60ce"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 14 kelereng merah, 32 biru, dan 61 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          14,
+          32,
+          61
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 14, biru 32, dan hijau 61."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah seluruh benda 107; warna/jumlah terbesar adalah mangga sebanyak 61.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 14, biru 32, dan hijau 61.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 14, biru 32, dan hijau 61. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f4c0b3c166adfc1a824b50ad14253b09205d2f40ab3eeedd2bea114bdb843822",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-07",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              14,
+              32,
+              61
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 14, biru 32, dan hijau 61."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 14, biru 32, dan hijau 61.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "58c09d7d4f1811adf0086f586f96b8c3df467890d736fa9be8137d8f130d13bb"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 17 kelereng merah, 41 biru, dan 53 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          17,
+          41,
+          53
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 17, biru 41, dan hijau 53."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah seluruh benda 111; warna/jumlah terbesar adalah mangga sebanyak 53.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 17, biru 41, dan hijau 53.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 17, biru 41, dan hijau 53. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3402cb29d5a5661cc93cce72972fd8e7a7a25386ca0952c363818bf566f4ea84",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-08",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              17,
+              41,
+              53
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 17, biru 41, dan hijau 53."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 17, biru 41, dan hijau 53.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bfb22b0310cf8f8c5920a66da2542cdd3bd2b50a339e2e229ed110196167f226"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 2 kelereng merah, 24 biru, dan 67 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          2,
+          24,
+          67
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 2, biru 24, dan hijau 67."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah seluruh benda 93; warna/jumlah terbesar adalah mangga sebanyak 67.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 2, biru 24, dan hijau 67.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 2, biru 24, dan hijau 67. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c6c044d4aa1d6ceb6f9f980c3e2161728aea2bae917cd76047564aaca1c91056",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-09",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              2,
+              24,
+              67
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 2, biru 24, dan hijau 67."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 2, biru 24, dan hijau 67.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b3fd5c6351f27ff9886ce3c562f26f6e8fae6491af56a1184f76109d5cb91abb"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 4 kelereng merah, 30 biru, dan 52 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          4,
+          30,
+          52
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 4, biru 30, dan hijau 52."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah seluruh benda 86; warna/jumlah terbesar adalah mangga sebanyak 52.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 4, biru 30, dan hijau 52.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 4, biru 30, dan hijau 52. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "59223ead196bea5fe909ec355960a1b374f27838635ac83bafdc565573731e44",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-PYN-10",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              4,
+              30,
+              52
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 4, biru 30, dan hijau 52."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 4, biru 30, dan hijau 52.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1d426eb15350c0bc9e9815bcaa191d6c432ce525c3a4970cfbb30158fb4ade9c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 11 kelereng merah, 28 biru, dan 72 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          11,
+          28,
+          72
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 11, biru 28, dan hijau 72."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah seluruh benda 111; warna/jumlah terbesar adalah mangga sebanyak 72.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 11, biru 28, dan hijau 72.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 11, biru 28, dan hijau 72. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e8984853258743c17d343f66aeeecb3b266bc549c01f85f513dd806b78aedd5e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-01",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              11,
+              28,
+              72
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 11, biru 28, dan hijau 72."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 11, biru 28, dan hijau 72.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e60b9ed5bec490200ad6856afecb798efd78bae3a61c46fd8895a7855df1cd18"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 12 kelereng merah, 31 biru, dan 50 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          12,
+          31,
+          50
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 12, biru 31, dan hijau 50."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah seluruh benda 93; warna/jumlah terbesar adalah mangga sebanyak 50.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 12, biru 31, dan hijau 50.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 12, biru 31, dan hijau 50. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "816d5a45ac8416fc070bda6e64b49885168115c3edbd085f327884cca7484714",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-02",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              12,
+              31,
+              50
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 12, biru 31, dan hijau 50."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 12, biru 31, dan hijau 50.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0b844cfdca6aed6ce73dcddac8d2125a56e87ec5d72bd335c88e65f807a34802"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 7 kelereng merah, 39 biru, dan 73 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          7,
+          39,
+          73
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 7, biru 39, dan hijau 73."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah seluruh benda 119; warna/jumlah terbesar adalah mangga sebanyak 73.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 7, biru 39, dan hijau 73.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 7, biru 39, dan hijau 73. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "401f40366716d8e2439252e4e1e3b0c02cd54830884b290af906c955f94422fb",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-03",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              7,
+              39,
+              73
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 7, biru 39, dan hijau 73."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 7, biru 39, dan hijau 73.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "99311826e9f8d818729fc4290c754d8dae88457962580fe91325abbf3e955a4d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 5 kelereng merah, 33 biru, dan 59 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          5,
+          33,
+          59
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 5, biru 33, dan hijau 59."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah seluruh benda 97; warna/jumlah terbesar adalah mangga sebanyak 59.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 5, biru 33, dan hijau 59.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 5, biru 33, dan hijau 59. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "239f52384257670511bfcc35d3533bceafcb885f569d2b4aa8b69486aef41191",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-04",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              5,
+              33,
+              59
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 5, biru 33, dan hijau 59."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 5, biru 33, dan hijau 59.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "923524746ceeb6817529eaf3057ece8b0688d1e73f46edf0aac301679235b7b2"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 13 kelereng merah, 34 biru, dan 57 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          13,
+          34,
+          57
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 13, biru 34, dan hijau 57."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah seluruh benda 104; warna/jumlah terbesar adalah mangga sebanyak 57.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 13, biru 34, dan hijau 57.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 13, biru 34, dan hijau 57. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e73447370c760c361cc3173d2abf3d0e162ee3ac22253145f7927bb29034f436",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-05",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              13,
+              34,
+              57
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 13, biru 34, dan hijau 57."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 13, biru 34, dan hijau 57.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "165ad8f18cc3a0bba1d0ebf3886b1d9e8b71b755e4cbec36179328c1db3a82ae"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 8 kelereng merah, 42 biru, dan 51 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          8,
+          42,
+          51
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 8, biru 42, dan hijau 51."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah seluruh benda 101; warna/jumlah terbesar adalah mangga sebanyak 51.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 8, biru 42, dan hijau 51.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 8, biru 42, dan hijau 51. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f46f46b92c36bdd78559f79e2cfc6273069745a3ba344899e33fa2946c34cb7b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-06",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              8,
+              42,
+              51
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 8, biru 42, dan hijau 51."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 8, biru 42, dan hijau 51.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "67e5812771c0620daaeea3fdb6fda9b9cd2e28d5bab6beffa033d4a960885032"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 14 kelereng merah, 37 biru, dan 64 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          14,
+          37,
+          64
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 14, biru 37, dan hijau 64."
+      },
+      "pilihan": {
+        "a": "apel",
+        "b": "jeruk",
+        "c": "mangga"
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah seluruh benda 115; warna/jumlah terbesar adalah mangga sebanyak 64.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 14, biru 37, dan hijau 64.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 14, biru 37, dan hijau 64. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7f8619d30afe8f2fc538638227d111a743175e0326e9aac780bbcea2b8208015",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-07",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              14,
+              37,
+              64
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 14, biru 37, dan hijau 64."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 14, biru 37, dan hijau 64.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d4b26bc4ee2def7f23bcc42b82d00f92807a2e3504316b26062463b968f45e48"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 9 kelereng merah, 22 biru, dan 58 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          9,
+          22,
+          58
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 9, biru 22, dan hijau 58."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah seluruh benda 89; warna/jumlah terbesar adalah mangga sebanyak 58.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 9, biru 22, dan hijau 58.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 9, biru 22, dan hijau 58. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f56e36b23191076269537177e0727172abbc92810134f8b19593f1e16b67a96e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-08",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              9,
+              22,
+              58
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 9, biru 22, dan hijau 58."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 9, biru 22, dan hijau 58.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d31b4bf498bb0953c251b3088c0edf3e90e5745721d440ec856f9ea1f337151c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 10 kelereng merah, 25 biru, dan 65 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          10,
+          25,
+          65
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 10, biru 25, dan hijau 65."
+      },
+      "pilihan": {
+        "a": "mangga",
+        "b": "apel",
+        "c": "jeruk"
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah seluruh benda 100; warna/jumlah terbesar adalah mangga sebanyak 65.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 10, biru 25, dan hijau 65.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 10, biru 25, dan hijau 65. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e68cfa96c8b48e0feb58ef375e7cd8166f2601a13f5c007f6b2ad37c90dc2e8e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-09",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              10,
+              25,
+              65
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 10, biru 25, dan hijau 65."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 10, biru 25, dan hijau 65.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b2f6265d4b338f9d17cd9902b7769216d6e9af3276683dc527a4c9606854b36f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "soal_type": "c_probability_compare",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.3",
+      "km_id": "KM-MTK-C-K6-D.3-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat membandingkan peluang beberapa kejadian dalam percobaan acak berdasarkan hasil atau ruang kemungkinan yang disajikan.",
+      "km_rumusan": "Murid mampu menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan peluang suatu kejadian berdasarkan hasil atau ruang kemungkinan dengan tepat.",
+      "pertanyaan": "Dalam kantong ada 6 kelereng merah, 36 biru, dan 66 hijau. Warna mana paling mungkin terambil?",
+      "visual_data": {
+        "warna": [
+          "apel",
+          "jeruk",
+          "mangga"
+        ],
+        "jumlah": [
+          6,
+          36,
+          66
+        ],
+        "_deskripsi": "Kantong berisi kelereng merah 6, biru 36, dan hijau 66."
+      },
+      "pilihan": {
+        "a": "jeruk",
+        "b": "mangga",
+        "c": "apel"
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah seluruh benda 108; warna/jumlah terbesar adalah mangga sebanyak 66.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Kantong berisi kelereng merah 6, biru 36, dan hijau 66.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kantong berisi kelereng merah 6, biru 36, dan hijau 66. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "964e2a9d174aea461b2d00e5fb249eaf210bcc25ba309512a2a864594c753c53",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.3-KM02-I01-CU-10",
+        "indikator_id": "IDR-MTK-C-K6-D.3-KM02-I01",
+        "template": "c_probability_compare",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "warna": [
+              "apel",
+              "jeruk",
+              "mangga"
+            ],
+            "jumlah": [
+              6,
+              36,
+              66
+            ],
+            "_deskripsi": "Kantong berisi kelereng merah 6, biru 36, dan hijau 66."
+          }
+        },
+        "deskripsi_gambar": "Kantong berisi kelereng merah 6, biru 36, dan hijau 66.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fff4b161db42334c39138e3c0dd2b0d75d8ef344a0b37057397ad427f7aaf9e5"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    }
+  ]
+}

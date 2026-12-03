@@ -1,0 +1,2387 @@
+{
+  "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+  "metode_penilaian": "Otomatis",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 5 = 19 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 5 = 19",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 19."
+      },
+      "pilihan": {
+        "a": 95,
+        "b": 96,
+        "c": 94
+      },
+      "jawaban": "a",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 95.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 19.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 5 = 19. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a0146f222194942260281e9ffb9c77702d84c7e096e0e56f39fb5a8aaa1284a5",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-01",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 5 = 19",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 19."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 19.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f2d2279c03e39306ef9b63a0837a02ca77a84526aec59394d9fb353098e4bbf0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 8 = 20 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 8 = 20",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 20."
+      },
+      "pilihan": {
+        "a": 161,
+        "b": 159,
+        "c": 160
+      },
+      "jawaban": "c",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 160.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 20.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 8 = 20. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "34737d18b65492bafbc01b8398f71a5c8b6e95e2ab0b8e3ee496524500d14b7e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-02",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 8 = 20",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 20."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 20.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3cea0631075a382c20c5f942b751bc7a5f0fa92a0219d7602168f0fd70908383"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 8 = 24 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 8 = 24",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 24."
+      },
+      "pilihan": {
+        "a": 191,
+        "b": 192,
+        "c": 193
+      },
+      "jawaban": "b",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 192.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 24.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 8 = 24. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0a5063c9202e542021619b3a454373de014881d30c3dfc471ce203cf7d1d03de",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-03",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 8 = 24",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 24."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 24.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "17aeb6dac5e8de080e7c025ff84192ae83a5e75deeca40cf90122521d5c27cef"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 5 = 23 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 5 = 23",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 23."
+      },
+      "pilihan": {
+        "a": 116,
+        "b": 114,
+        "c": 115
+      },
+      "jawaban": "c",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 115.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 23.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 5 = 23. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7a77c821126ece049816cce8c178d08fd092714c2675f04f46352f2f0585d9bf",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-04",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 5 = 23",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 23."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 23.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0198b7c854bd51231cb06f7569db30c3dcca2d4efb5470dea2411bf9657e6ab5"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 5 = 27 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 5 = 27",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 27."
+      },
+      "pilihan": {
+        "a": 134,
+        "b": 135,
+        "c": 136
+      },
+      "jawaban": "b",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 135.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 27.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 5 = 27. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "08554a9542d0d4f9f4cc7dbe0f23811e04d60354f2120d8abd5d9d56c922d2f4",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-05",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 5 = 27",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 27."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 27.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b48e3cf120f7f1b5c95690c3d65fdb4ba33f17b09b4ea2da41e218c2efa1515e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 2 = 22 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 2 = 22",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 22."
+      },
+      "pilihan": {
+        "a": 44,
+        "b": 45,
+        "c": 43
+      },
+      "jawaban": "a",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 44.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 22.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 2 = 22. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "68d8c229faac1a93e08df05f3b4e35325b2066a001f51c19509dc957fb9a3ee5",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-06",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 2 = 22",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 22."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 22.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2138ad5e059a5b12748eb2c9037d75f6752e6aaf701de219dd1545148b4c981c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 8 = 28 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 8 = 28",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 28."
+      },
+      "pilihan": {
+        "a": 224,
+        "b": 225,
+        "c": 223
+      },
+      "jawaban": "a",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 224.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 28.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 8 = 28. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3beaeb111312f97630f661056ea79b356652a18ca02aa5dcd1be0e7f3db2dd7d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-07",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 8 = 28",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 28."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 28.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a3b4db62830f6ded197abcee6d17fca0a7dcd45a238d59457d93410611105e96"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 11 = 25 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 11 = 25",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 25."
+      },
+      "pilihan": {
+        "a": 275,
+        "b": 276,
+        "c": 274
+      },
+      "jawaban": "a",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 275.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 25.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 11 = 25. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8b3745ca1eef6d7e527afc55de662f6e87ee52f384a0417150192a78b2d192ae",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-08",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 11 = 25",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 25."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 25.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5cde315be1b6f740aa2d1f3fc0d23b1f2f7feadb3ce7b22af171d2e2a42f3353"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 11 = 21 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 11 = 21",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 21."
+      },
+      "pilihan": {
+        "a": 230,
+        "b": 231,
+        "c": 232
+      },
+      "jawaban": "b",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 231.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 21.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 11 = 21. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c0d36810302540106a62e9d335e675f4969b0efb6bb3a3a2d24918e2a7a96106",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-09",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 11 = 21",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 21."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 21.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "34e31b6fa84b35cbeb17413f10b7809fd884bccc85643fae28b2ba446297702a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 2 = 26 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 2 = 26",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 26."
+      },
+      "pilihan": {
+        "a": 53,
+        "b": 51,
+        "c": 52
+      },
+      "jawaban": "c",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 52.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 26.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 2 = 26. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5f9a476571c8406835c7de5dd4ef75cc7e6432be3fff7f8a2f099cc5123f636b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-DIA-10",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 2 = 26",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 26."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 26.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "20efa0cb80d51f7ac8757a6f9d77130e9e79f48d3d90fe4820263526a7fad0b1"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 8 = 32 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 8 = 32",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 32."
+      },
+      "pilihan": {
+        "a": 257,
+        "b": 255,
+        "c": 256
+      },
+      "jawaban": "c",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 256.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 32.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 8 = 32. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8fc778cd2312a85729b6e446bb3f1bf49402e02a1a76362bc28c187ba1cf6388",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-01",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 8 = 32",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 32."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 32.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4316bd6e3d014b6f7ee3478ff867780dff16f9dff38017e8a65bdf9e145f0a8e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 2 = 38 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 2 = 38",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 38."
+      },
+      "pilihan": {
+        "a": 77,
+        "b": 75,
+        "c": 76
+      },
+      "jawaban": "c",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 76.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 38.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 2 = 38. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9db511bb66ac71e86f28e737a0ad889532e739cf3683ae5721c3caf10ef08414",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-02",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 2 = 38",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 38."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 38.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8c30ba5aee83d094da21dd3d60e11f96bec6595b8940ea3f8a19e0ac841edf9d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 8 = 36 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 8 = 36",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 36."
+      },
+      "pilihan": {
+        "a": 287,
+        "b": 288,
+        "c": 289
+      },
+      "jawaban": "b",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 288.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 36.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 8 = 36. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d3c1faa13ef5a4a88dfbe36461931c6f1e832b7e48c783424e9cedc64815180f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-03",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 8 = 36",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 36."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 36.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "83ad2d82e5ea72947d520b8b22ac055fffb5d0e42e196fe5d8873dfa6c6d9ec9"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 5 = 35 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 5 = 35",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 35."
+      },
+      "pilihan": {
+        "a": 176,
+        "b": 174,
+        "c": 175
+      },
+      "jawaban": "c",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 175.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 35.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 5 = 35. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fa655f902abb117057c00e3a55b8e384280b65cac8a4377f576c0192fe7b2503",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-04",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 5 = 35",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 35."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 35.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c3d4c48252a6299adf3ba32d56d4c93a5ad1c28541f935b370d4551de857fad0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 5 = 31 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 5 = 31",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 31."
+      },
+      "pilihan": {
+        "a": 155,
+        "b": 156,
+        "c": 154
+      },
+      "jawaban": "a",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 155.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 31.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 5 = 31. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "abaa981fb2085aa13ede1a2589fe7cebd241d7d4e9ec37bfe838135e75f104a9",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-05",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 5 = 31",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 31."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 31.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b6ca94060c9ac307076309754c118c30d387c8cfa17ae846eb027b759b637b69"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 2 = 34 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 2 = 34",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 34."
+      },
+      "pilihan": {
+        "a": 68,
+        "b": 69,
+        "c": 67
+      },
+      "jawaban": "a",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 68.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 34.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 2 = 34. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e5a4cb0428d735c28310a2dc84226435d411328132e8ad90c4cd610a8d00210e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-06",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 2 = 34",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 34."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 34.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7d27e81252fa0864f3ee1a92d4a3425750aca8d6e85f52b329fd670f572db9ad"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 11 = 29 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 11 = 29",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 29."
+      },
+      "pilihan": {
+        "a": 320,
+        "b": 318,
+        "c": 319
+      },
+      "jawaban": "c",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 319.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 29.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 11 = 29. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "44355aa5e45fbe6e646eb28156e9397b321fa22a1be71ccf66b73be578b6f8f1",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-07",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 11 = 29",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 29."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 29.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5985e44120c1005444528097d689b51babdf2b114cbad633ebf91a022a7964aa"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 11 = 37 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 11 = 37",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 37."
+      },
+      "pilihan": {
+        "a": 407,
+        "b": 408,
+        "c": 406
+      },
+      "jawaban": "a",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 407.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 37.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 11 = 37. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "562610cfaa461ac7c2e50bd4d71281c278b5aa71b7515823198b0d48564d01d9",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-08",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 11 = 37",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 37."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 37.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c67b4b35001f9b6b29feb9e728d743aced1ce56731e0094fd7f50151360c33dd"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 11 = 33 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 11 = 33",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 33."
+      },
+      "pilihan": {
+        "a": 362,
+        "b": 363,
+        "c": 364
+      },
+      "jawaban": "b",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 363.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 33.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 11 = 33. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "699db494b8b59b981ddae20134c9ee00fb6505d22aa5571ac88f6615ab9ff84e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-09",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 11 = 33",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 33."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 33.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "606fa140ef9339510dd802542611507a8f9e1ca7a6de4c9cbc3337ebf289ddec"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 2 = 30 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 2 = 30",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 30."
+      },
+      "pilihan": {
+        "a": 59,
+        "b": 60,
+        "c": 61
+      },
+      "jawaban": "b",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 60.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 30.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 2 = 30. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "288e7f4d88d3859217a9645d0947267583b3016af6fddfe2fc99ad9932f7faf0",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PGT-10",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 2 = 30",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 30."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 30.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ec281f479678c2d8585b61d710adb70ae8a6a516fe51b036f44b2de60ab0f48b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 2 = 46 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 2 = 46",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 46."
+      },
+      "pilihan": {
+        "a": 92,
+        "b": 93,
+        "c": 91
+      },
+      "jawaban": "a",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 92.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 46.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 2 = 46. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cc3f93ce9db1d379e6b7b25dedbf1a9b2457c26b59de2227851bdfa1cf65e2d1",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-01",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 2 = 46",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 46."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 46.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "24dd5798f4803ba9268d7cd019e13ea975e5ff866c6a008aa09842f2e1501936"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 5 = 43 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 5 = 43",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 43."
+      },
+      "pilihan": {
+        "a": 215,
+        "b": 216,
+        "c": 214
+      },
+      "jawaban": "a",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 215.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 43.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 5 = 43. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cd703ac04abe5c12fa4ca258a6da4ddd45d560ac10ba5be852221a2e7d901ca5",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-02",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 5 = 43",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 43."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 43.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2717ff5253ca22cb20b4492de1dfa5977effaed9fb4793e18f4c7582fc670613"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 8 = 40 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 8 = 40",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 40."
+      },
+      "pilihan": {
+        "a": 320,
+        "b": 321,
+        "c": 319
+      },
+      "jawaban": "a",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 320.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 40.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 8 = 40. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "be9806429ce74cf261990ee622b92cddc858c3a87019ce5d00350dc4143a3ed7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-03",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 8 = 40",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 40."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 40.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "52ffb65dca54e7a86038cad0305e91ddb19339ffcd649d6149a8463fc3fcf6a1"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 8 = 44 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 8 = 44",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 44."
+      },
+      "pilihan": {
+        "a": 353,
+        "b": 351,
+        "c": 352
+      },
+      "jawaban": "c",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 352.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 44.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 8 = 44. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a4b4461db741cb27499c5d7c274ac9d7de8f16fd26ec7fb2f7070ec10c3223e0",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-04",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 8 = 44",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 44."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 44.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "31dab0e9fcb19e0ec8c473cc012739a5b18829c038282f231fd9c93450a53e05"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 2 = 42 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 2 = 42",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 42."
+      },
+      "pilihan": {
+        "a": 83,
+        "b": 84,
+        "c": 85
+      },
+      "jawaban": "b",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 84.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 42.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 2 = 42. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d71417a0f23cf6ccb6372be4c1d15f75310f3c92287d9d268e1c9e94d5fbdcf5",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-05",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 2 = 42",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 42."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 42.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ef9f6026b05db81b89754fc05a0c9a4c0301766d5a18a56467430eb1d59aa501"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 5 = 39 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 5 = 39",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 39."
+      },
+      "pilihan": {
+        "a": 194,
+        "b": 195,
+        "c": 196
+      },
+      "jawaban": "b",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 195.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 39.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 5 = 39. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2d551862681c2d5a7ba5dea9ef158d60b2c1ad2afee3a0d1053920183f173288",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-06",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 5 = 39",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 39."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 39.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0c2b289eb1ab511e47308517d240698757f61186744902d2248bedd043b7792f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 5 = 47 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 5 = 47",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 47."
+      },
+      "pilihan": {
+        "a": 236,
+        "b": 234,
+        "c": 235
+      },
+      "jawaban": "c",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 235.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 47.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 5 = 47. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a2e9da8597388ffb244ca487f376cec89bd8830ba467c32f57a9aed0c40b1d81",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-07",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 5 = 47",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 47."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 47.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7b115568969b819d6580379ce61383ed5a9f9fa615c5ecfe2688bdf8af9abf59"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 8 = 48 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 8 = 48",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 48."
+      },
+      "pilihan": {
+        "a": 383,
+        "b": 384,
+        "c": 385
+      },
+      "jawaban": "b",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 384.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 48.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 8 = 48. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "da6c9d53bf72312f2b73824b5b1bff3c3ba150b2f140a4a0f00b88ae0a55e66c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-08",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 8 = 48",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 48."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 48.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6f06bc7c36ac006fc8f7c7aacd7e54726f5bd19cf19658e760d94c34ee05a770"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 11 = 45 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 11 = 45",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 45."
+      },
+      "pilihan": {
+        "a": 494,
+        "b": 495,
+        "c": 496
+      },
+      "jawaban": "b",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 495.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 45.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 11 = 45. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "05e8cdf7d76c89a70ddeed471154cd8812601c8d7c7142c73bbe3d09fb176b55",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-09",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 11 = 45",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 45."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 45.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d9df5031409215395836717e1fd8e8ef506a9b030435f3ae7360419942a8f05b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 11 = 41 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 11 = 41",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 41."
+      },
+      "pilihan": {
+        "a": 452,
+        "b": 450,
+        "c": 451
+      },
+      "jawaban": "c",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 451.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 41.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 11 = 41. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bc494819728630323bf468fff4faf74ac641e54b37cb021323212904040f94f5",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-PYN-10",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 11 = 41",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 41."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 41.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "dd066bfacaead3dca02480ec7dbbfcde588c1e8fc1d22b888ed67a18c5100199"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 11 = 57 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 11 = 57",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 57."
+      },
+      "pilihan": {
+        "a": 626,
+        "b": 627,
+        "c": 628
+      },
+      "jawaban": "b",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 627.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 57.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 11 = 57. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6d0d7204f3c5526716f55a6d5d181ea5b12c46bfbcddddfdfc25617090ee7225",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-01",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 11 = 57",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 57."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 57.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "59e6faee1d470097b4e34567eb6d908b9928737f605e54d5a3f67a706b49a56b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 11 = 53 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 11 = 53",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 53."
+      },
+      "pilihan": {
+        "a": 584,
+        "b": 582,
+        "c": 583
+      },
+      "jawaban": "c",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 583.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 53.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 11 = 53. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e3dc3df09ca9430238a65c087dbf870a1aee287fcca64699a5cc96a9aa7858d2",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-02",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 11 = 53",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 53."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 53.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "62a673216ec301f1769a73135f76d2ef8770106d5c0b6834b3980f91d069c219"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 8 = 52 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 8 = 52",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 52."
+      },
+      "pilihan": {
+        "a": 416,
+        "b": 417,
+        "c": 415
+      },
+      "jawaban": "a",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 416.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 52.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 8 = 52. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cdc068679fb610c3477d79b4e217789d42eb15344ef3ddf6934f57fe266ef03b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-03",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 8 = 52",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 52."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 52.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "33642703691b0fc5c2dd97f3a115f086fe948672dad6936156741200da88a21f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 8 = 56 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 8 = 56",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 56."
+      },
+      "pilihan": {
+        "a": 449,
+        "b": 447,
+        "c": 448
+      },
+      "jawaban": "c",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 448.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 56.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 8 = 56. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c57e1241691cccb2415dcac4a304d3167f35d6445da2bf5246eaac4d5c625d34",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-04",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 8 = 56",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 8 = 56."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 8 = 56.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "540a02121d1473465a4f687a6f29e212478aae6256aef97e1f24f6b9306721e1"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 11 = 49 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 11 = 49",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 49."
+      },
+      "pilihan": {
+        "a": 539,
+        "b": 540,
+        "c": 538
+      },
+      "jawaban": "a",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 539.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 49.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 11 = 49. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "28835ef5ee4a5a157b8640073dddf80e43d45aade671d85767bb19ec58afe674",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-05",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 11 = 49",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 11 = 49."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 11 = 49.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3c91f87bbc79b5d8a893bbb1140663dc9321e01877313ebd63c48e2d47f301ab"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 2 = 54 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 2 = 54",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 54."
+      },
+      "pilihan": {
+        "a": 107,
+        "b": 108,
+        "c": 109
+      },
+      "jawaban": "b",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 108.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 54.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 2 = 54. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "90454ab6caa6e27a1a50c52f61c5007418e57f41eded19fb7a57b6c8e6b767e5",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-06",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 2 = 54",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 54."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 54.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "49ba6805ee3a5ff75a3828beb202f5ecf5b0bdde41550bc54064e50ae032a683"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 2 = 50 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 2 = 50",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 50."
+      },
+      "pilihan": {
+        "a": 101,
+        "b": 99,
+        "c": 100
+      },
+      "jawaban": "c",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 100.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 50.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 2 = 50. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "404d0453c310e98f36456a20e792644cb4a8fe6d8d58ad1afbf8a4ab7957ae74",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-07",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 2 = 50",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 50."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 50.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9f3494e03d0fbc13d1eca2e5b6722d2f2a9b74da77a0dbd30c1563af6b982677"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 5 = 55 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 5 = 55",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 55."
+      },
+      "pilihan": {
+        "a": 275,
+        "b": 276,
+        "c": 274
+      },
+      "jawaban": "a",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 275.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 55.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 5 = 55. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "735f71d9ff1addd4d5c6b7c4c202b50cc588796b957b246866ea535c9a103527",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-08",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 5 = 55",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 55."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 55.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d30995652eaa92074111d4872169836687a819a9865d5bec134ffed38e5f67ca"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 5 = 51 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 5 = 51",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 51."
+      },
+      "pilihan": {
+        "a": 254,
+        "b": 255,
+        "c": 256
+      },
+      "jawaban": "b",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 255.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 51.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 5 = 51. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5dd4f03ac5a0a60bf1607838ee1d89f336cf4e9cee750634ec3728bd2a5bec9d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-09",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 5 = 51",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 5 = 51."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 5 = 51.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1de8c90fc8a91ca573e23b7ea8c055f3f25d12cf1bec16c3e74b7bf6493023f3"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "soal_type": "c_unknown_operations",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.2",
+      "km_id": "KM-MTK-C-K5-A.2-05",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan, pengurangan, perkalian, atau pembagian bilangan cacah sampai 1.000.",
+      "km_rumusan": "Murid mampu menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat objek sesuai batas TP, murid menentukan bilangan yang belum diketahui pada kalimat pembagian sampai 1.000 dengan tepat.",
+      "pertanyaan": "Nilai kotak pada □ ÷ 2 = 58 adalah berapa?",
+      "visual_data": {
+        "kalimat": "□ ÷ 2 = 58",
+        "operasi": "÷",
+        "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 58."
+      },
+      "pilihan": {
+        "a": 116,
+        "b": 117,
+        "c": 115
+      },
+      "jawaban": "a",
+      "penjelasan": "Dengan menggunakan operasi kebalikan, nilai kotak adalah 116.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 58.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Kartu kalimat matematika □ ÷ 2 = 58. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "85061026eb101990827187bd906baacc369e7f7a7312566da9b29ced5fc41bb8",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.2-KM05-I01-CU-10",
+        "indikator_id": "IDR-MTK-C-K5-A.2-KM05-I01",
+        "template": "c_unknown_operations",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "kalimat": "□ ÷ 2 = 58",
+            "operasi": "÷",
+            "_deskripsi": "Kartu kalimat matematika □ ÷ 2 = 58."
+          }
+        },
+        "deskripsi_gambar": "Kartu kalimat matematika □ ÷ 2 = 58.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "53dece6beedf7e6a158ede103718e009f6c8b19a4b11dd77b2b6936853c2e28c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    }
+  ]
+}

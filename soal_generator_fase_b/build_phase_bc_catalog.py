@@ -133,7 +133,17 @@ def spec_for(template, seed, mode=None):
                 "visual_data":{**data,"_deskripsi":desc}}
     # Bilangan dan nilai tempat.
     if "number_sense" in template or template in {"b_place_value","b_decimal_sense","c_read_write_1000000","c_place_value_1000000","c_decimal_compare"}:
-        if mode == "compare_order" or template in {"b_decimal_sense","c_decimal_compare"}:
+        if template == "c_place_value_1000000" and mode == "compare_order":
+            a=100_000+(s*7919)%899_000; b=100_000+((s*7919+137)%899_000)
+            if a==b: b=100_000+((b-100_000+1)%899_000)
+            nums=[a,b]; ans=max(nums) if s%2 else min(nums)
+            wrong=[value for value in nums if value!=ans]
+            for candidate in (ans+1,ans-1,ans+2,ans-2):
+                if 0<=candidate<=1_000_000 and candidate!=ans and candidate not in wrong:
+                    wrong.append(candidate)
+                if len(wrong)==2: break
+            return pack(f"Manakah yang lebih {'besar' if s%2 else 'kecil'}: {a:,} atau {b:,}?".replace(",","."),ans,wrong,{"bilangan":nums,"tugas":"membandingkan"},f"Dua kartu bilangan: {a:,} dan {b:,}.".replace(",","."),f"Dengan membandingkan nilai tempat, bilangan yang lebih {'besar' if s%2 else 'kecil'} adalah {ans:,}.".replace(",","."))
+        if mode in {"compare_order","number_line","estimate"} or template in {"b_decimal_sense","c_decimal_compare"}:
             if template in {"c_decimal_compare","b_decimal_sense"}:
                 hundredths={1+(s*3)%98,1+(s*7+13)%98,1+(s*11+29)%98}
                 candidate=1
@@ -148,6 +158,16 @@ def spec_for(template, seed, mode=None):
             while len(nums)<3: nums.append(nums[-1]+101)
             ans = nums[-1] if s%2 else nums[0]
             return pack(f"Manakah bilangan {'terbesar' if s%2 else 'terkecil'} pada kartu?", ans, [nums[1], nums[0] if s%2 else nums[-1]], {"bilangan":nums}, f"Tiga kartu bilangan: {nums[0]}, {nums[1]}, dan {nums[2]}.", f"Urutan bilangan adalah {', '.join(map(str,nums))}; jawabannya {ans}.")
+        if mode == "number_line" and template == "b_number_sense":
+            low = 1000 * (1 + s % 8); high = low + 1000; target = low + 1 + (s * 137) % 999
+            ans = f"{low:,}–{high:,}".replace(",", ".")
+            candidates = [f"{max(0,low-1000):,}–{low:,}".replace(",", "."), ans, f"{high:,}–{min(10000,high+1000):,}".replace(",", ".")]
+            return pack(f"Bilangan {target:,} berada di antara dua ribuan yang mana?".replace(",", "."), ans, [x for x in candidates if x != ans], {"bilangan":target,"batas_awal":low,"batas_akhir":high,"jumlah_bagian":10,"posisi_titik":(target-low)//100}, f"Garis bilangan bertanda tiap 100 dari {low:,} sampai {high:,}; titik target berada pada {target:,}.".replace(",", "."), f"{target:,} berada di antara {low:,} dan {high:,}.".replace(",", "."))
+        if mode == "estimate" and template == "b_number_sense":
+            target=1000+(s*173)%9000; rounded=round(target/1000)*1000; candidates=sorted({max(0,rounded-1000),rounded,min(10000,rounded+1000)})
+            answer=f"sekitar {rounded:,}".replace(",", ".")
+            wrong=[f"sekitar {x:,}".replace(",", ".") for x in candidates if x!=rounded]
+            return pack(f"Perkiraan ke ribuan terdekat dari {target:,} adalah?".replace(",", "."),answer,wrong,{"bilangan":target,"acuan":1000,"hasil_perkiraan":rounded},f"Garis bilangan menunjukkan {target:,} di antara ribuan terdekat.".replace(",", "."),f"{target:,} dibulatkan ke ribuan terdekat menjadi {rounded:,}.".replace(",", "."))
         if mode == "read_write" and template == "b_place_value":
             # Fase B B.2-KM02 dibatasi TP sampai 10.000. Jangan memakai ruang
             # parameter sejuta yang hanya sesuai untuk template Fase C.
@@ -157,6 +177,14 @@ def spec_for(template, seed, mode=None):
             if s%2:
                 return pack(f"Bagaimana menulis bilangan {n:,} dengan kata-kata?".replace(",","."),words,[number_words(x) for x in distractor_values],{"bilangan":n,"nama":words},f"Kartu angka {n:,} untuk ditulis dengan kata-kata.".replace(",","."),f"Bilangan {n:,} dibaca '{words}'.".replace(",","."))
             return pack(f"Bagaimana lambang bilangan dari '{words}'?", n, distractor_values, {"bilangan":n,"nama":words}, f"Kartu nama bilangan '{words}'.", f"Nama bilangan '{words}' menyatakan {n:,}.")
+        if mode == "digit_place_value" and template == "b_place_value":
+            pos=("ribuan","ratusan","puluhan")[s%3]
+            power={"ribuan":1000,"ratusan":100,"puluhan":10}[pos]
+            digit=1+(s%9); n=digit*power + (s*137)%(power if power>1 else 1)
+            if pos=="ratusan": n+=1000
+            if pos=="puluhan": n+=1000+100*(1+(s*3)%9)
+            answer=digit*power
+            return pack(f"Berapa nilai angka {digit} pada posisi {pos} dalam bilangan {n:,}?".replace(",","."),answer,[answer+power,max(0,answer-power)],{"bilangan":n,"posisi":pos,"digit":digit},f"Kartu bilangan {n:,} pada tabel nilai tempat, tanpa penyorotan atau label jawaban.".replace(",","."),f"Angka {digit} pada posisi {pos} bernilai {digit} × {power} = {answer}.")
         if template == "c_read_write_1000000":
             n=12000+(s*7919)%987000; words=number_words(n)
             if s%2:
@@ -168,7 +196,8 @@ def spec_for(template, seed, mode=None):
             ans=n; return pack(f"Berapakah bilangan dari {thousands} + {hundreds} + {tens} + {ones}?",ans,[ans+10,ans-10],{"nilai_tempat":[thousands,hundreds,tens,ones]},f"Kartu uraian nilai tempat: {thousands} + {hundreds} + {tens} + {ones}.",f"Jumlah nilai tempat tersebut adalah {ans}.")
         n=(100_000+(s*7919)%899_999) if template=="c_place_value_1000000" else (1000+(s*47)%8999)
         if template=="c_place_value_1000000":
-            n=100_000+(s*7919)%899_000; task=s%5
+            n=100_000+(s*7919)%800_000
+            task={"compare_order":1,"sort":2,"compose":3,"decompose":4,"digit_place_value":0}.get(mode,s%5)
             if task==1:
                 nums=sorted({n,n+113,n+257}); ans=nums[-1] if s%2 else nums[0]
                 return pack(f"Manakah bilangan {'terbesar' if s%2 else 'terkecil'}: {nums[0]:,}, {nums[1]:,}, atau {nums[2]:,}?".replace(",","."),ans,[nums[1],nums[0] if s%2 else nums[-1]],{"bilangan":nums,"tugas":"membandingkan"},f"Tiga kartu bilangan: {', '.join(f'{x:,}'.replace(',', '.') for x in nums)}.",f"Urutannya dari kecil ke besar adalah {', '.join(f'{x:,}'.replace(',', '.') for x in nums)}.")
@@ -196,23 +225,28 @@ def spec_for(template, seed, mode=None):
     if template in {"b_add_sub_1000","b_mult_div_100","c_four_operations_100000","c_unknown_operations","c_operation_properties"}:
         if template == "c_operation_properties":
             a=8+s%17; b=3+(s*3)%11; c=2+s%7
-            if s%3==0: prop="komutatif"; lhs=f"{a} + {b}"; rhs=f"{b} + {a}"
-            elif s%3==1: prop="asosiatif"; lhs=f"({a} + {b}) + {c}"; rhs=f"{a} + ({b} + {c})"
+            prop = mode if mode in {"komutatif", "asosiatif", "distributif"} else ("komutatif", "asosiatif", "distributif")[s%3]
+            if prop=="komutatif": lhs=f"{a} + {b}"; rhs=f"{b} + {a}"
+            elif prop=="asosiatif": lhs=f"({a} + {b}) + {c}"; rhs=f"{a} + ({b} + {c})"
             else: prop="distributif"; lhs=f"{a} × ({b} + {c})"; rhs=f"{a} × {b} + {a} × {c}"
             return pack(f"Sifat operasi apa yang ditunjukkan oleh {lhs} = {rhs}?", prop, [x for x in ("komutatif","asosiatif","distributif") if x!=prop][:2], {"sisi_kiri":lhs,"sisi_kanan":rhs,"sifat":prop}, f"Dua bentuk perhitungan yang setara: {lhs} dan {rhs}.", f"Kesetaraan tersebut menunjukkan sifat {prop}.")
         if template == "c_unknown_operations":
-            op=("+","−","×","÷")[s%4]; a=8+s%72; b=2+s%12
-            if op=="+": ans=a; expr=f"□ + {b} = {a+b}"
-            elif op=="−": ans=a; expr=f"□ − {b} = {a-b}"
-            elif op=="×": ans=a; expr=f"□ × {b} = {a*b}"
-            else: ans=a*b; expr=f"□ ÷ {b} = {a}"
+            op={"add":"+","subtract":"−","multiply":"×","divide":"÷"}.get(mode, ("+","−","×","÷")[s%4])
+            if op=="+":
+                ans=30+s%400; b=5+(s*7)%200; expr=f"□ + {b} = {ans+b}"
+            elif op=="−":
+                ans=100+s%500; b=5+(s*7)%min(200,ans); expr=f"□ − {b} = {ans-b}"
+            elif op=="×":
+                ans=2+s%30; b=2+(s*7)%19; expr=f"□ × {b} = {ans*b}"
+            else:
+                result=2+s%70; b=2+(s*3)%12; ans=result*b; expr=f"□ ÷ {b} = {result}"
             return pack(f"Nilai kotak pada {expr} adalah berapa?",ans,[ans+1,max(0,ans-1)],{"kalimat":expr,"operasi":op},f"Kartu kalimat matematika {expr}.",f"Dengan menggunakan operasi kebalikan, nilai kotak adalah {ans}.")
         if template=="b_mult_div_100":
-            op=("×","÷")[s%2]; idx=(s%40)//2; a=2+idx%8; b=2+idx//8
+            op={"multiply":"×","divide":"÷"}.get(mode, ("×","÷")[s%2]); idx=(s%40) if mode in {"multiply","divide"} else (s%40)//2; a=2+idx%8; b=2+(idx//8)%5
             if op=="×": left,right,ans=a,b,a*b
             else: left,right,ans=a*b,b,a
             return pack(f"Hitung {left} {op} {right}.",ans,[ans+1,max(0,ans-1)],{"a":left,"operator":op,"b":right},f"Kartu operasi {left} {op} {right}.",f"{left} {op} {right} = {ans}.")
-        op=("+","−","×","÷")[s%4] if template=="c_four_operations_100000" else ("+","−")[s%2]
+        op=({"add":"+","subtract":"−","multiply":"×","divide":"÷"}.get(mode, ("+","−","×","÷")[s%4]) if template=="c_four_operations_100000" else {"add":"+","subtract":"−"}.get(mode, ("+","−")[s%2]))
         if op=="+": a=1000+s%39000; b=1500+(s*19)%30000; ans=a+b
         elif op=="−": a=10000+s%50000; b=1000+(s*7)%min(20000,a-1000); ans=a-b
         elif op=="×": a=12+s%240; b=2+(s*7)%20; ans=a*b
@@ -239,16 +273,16 @@ def spec_for(template, seed, mode=None):
         if template in {"c_fraction_add_sub","c_fraction_mult_div"}:
             n2=1+(s*7)%d; natural=2+s%8
             if "add_sub" in template:
-                d2=(d+1 if d<10 else 12) if s%2 else d
-                n2=1+(s*7)%(d2-1); f2=Fraction(n2,d2); op=("+","−")[s%2]; result=f+f2 if op=="+" else f-f2
+                d2=(d+1 if d<10 else 12) if (mode == "different_denominator" or (mode is None and s%2)) else d
+                n2=1+(s*7)%(d2-1); f2=Fraction(n2,d2); op={"add":"+","subtract":"−"}.get(mode, ("+","−")[s%2]); result=f+f2 if op=="+" else f-f2
                 if op=="−" and result < 0:
                     f, f2 = f2, f
                     n, d, n2, d2 = f.numerator, f.denominator, f2.numerator, f2.denominator
                     result=f-f2
                 q=f"Hitung {n}/{d} {op} {n2}/{d2}."; shown=[[n,d],[n2,d2]]
             else:
-                op=("×","÷")[s%2]
-                if s%2==0: result=f*natural; q=f"Hitung {n}/{d} × {natural}."; shown=[[n,d],natural]
+                op={"multiply":"×","divide":"÷"}.get(mode, ("×","÷")[s%2])
+                if op=="×": result=f*natural; q=f"Hitung {n}/{d} × {natural}."; shown=[[n,d],natural]
                 else: result=Fraction(natural,1)/f; q=f"Hitung {natural} ÷ {n}/{d}."; shown=[natural,[n,d]]
             ans=f"{result.numerator}/{result.denominator}"
             wrong_num=result.numerator+2 if result.numerator==0 else max(0,result.numerator-1)
@@ -423,11 +457,20 @@ def spec_for(template, seed, mode=None):
         ans=n*k
         return pack(f"Manakah kelipatan {n} yang ke-{k}?",ans,[ans+n,ans-n],{"bilangan":n,"urutan_kelipatan":k},f"Garis bilangan menandai kelipatan {n} sampai urutan ke-{k}.",f"Kelipatan ke-{k} adalah {n} × {k} = {ans}.")
     if "multiplicative_patterns" in template or "pattern_neighbors" in template:
-        factor=2+s%4; start=2+s%40; seq=[start*(factor**i) for i in range(4)]
-        if template=="c_multiplicative_patterns" and s%2:
+        factor=2+s%4; start=(2+s%40)*factor; seq=[start*(factor**i) for i in range(4)]
+        if template=="c_multiplicative_patterns" and (mode=="divide" or (mode is None and s%2)):
             seq=list(reversed(seq)); ans=seq[-1]//factor
             return pack(f"Pola mengecil {', '.join(map(str,seq))}, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?",ans,[ans+1,max(1,ans-1)],{"suku":seq,"faktor":factor,"arah":"mengecil"},f"Deret bilangan {', '.join(map(str,seq))} dengan aturan pembagian berulang {factor}.",f"Setiap suku dibagi {factor}; suku berikutnya adalah {ans}.")
-        if "pattern_neighbors" in template and s%2:
+        if template=="c_pattern_neighbors" and mode in {"pattern_before_multiply","pattern_after_multiply","pattern_before_divide","pattern_after_divide"}:
+            decreasing = mode.endswith("divide")
+            if decreasing:
+                seq=list(reversed(seq)); ans=seq[0]*factor if mode.startswith("pattern_before") else seq[-1]//factor
+            else:
+                ans=seq[0]//factor if mode.startswith("pattern_before") else seq[-1]*factor
+            direction="menurun" if decreasing else "menaik"
+            q=f"Pola {direction} {', '.join(map(str,seq))}. Bilangan {'sebelum suku pertama' if mode.startswith('pattern_before') else 'berikutnya'} adalah?"
+            return pack(q,ans,[ans+factor,max(1,ans-factor)],{"suku":seq,"faktor":factor,"arah":"mengecil" if decreasing else "membesar"},f"Pola {direction} dengan faktor {factor}: {', '.join(map(str,seq))}.",f"Aturan pola memakai faktor {factor}; nilai yang diminta adalah {ans}.")
+        if "pattern_neighbors" in template and mode is None and s%2:
             ans=seq[0]//factor; q=f"Pola {', '.join(map(str,seq))}. Bilangan sebelum suku pertama adalah?"
         else:
             ans=seq[-1]*factor; q=f"Pola {', '.join(map(str,seq))}, ... berlanjut dengan aturan yang sama. Bilangan berikutnya?"

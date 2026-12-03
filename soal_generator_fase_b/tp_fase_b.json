@@ -1,10 +1,12 @@
 {
   "fase": "B",
   "source_document": "hierarki_CP_ATP_TP_KM_Indikator.md",
-  "status": "KM dan indikator tersedia untuk 5 dari 19 TP; 14 TP belum diturunkan.",
+  "status": "CANONICAL_HIERARCHY_AUDITED_BY_CLAUDE",
   "items": [
     {
       "tp_id": "TP-MTK-B-K3-A.1",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan atau pengurangan bilangan cacah sampai 100.",
       "kelas": 3,
       "cp_id": "CP-MTK-B-1.2",
       "soal_type": "b_unknown_add_sub_100",
@@ -12,14 +14,24 @@
         {
           "km_id": "KM-MTK-B-K3-A.1-01",
           "indicator_id": "IDR-MTK-B-K3-A.1-KM01-I01",
-          "status": "DRAFT_GENERATED"
+          "status": "AUDITED_BASELINE"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-A.1-02",
+          "indicator_id": "IDR-MTK-B-K3-A.1-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-A.1-03",
+          "indicator_id": "IDR-MTK-B-K3-A.1-KM03-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K3",
-      "tp_rumusan": "Murid dapat menentukan nilai yang belum diketahui pada kalimat matematika penjumlahan atau pengurangan bilangan cacah sampai 100."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K3-A.2",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_rumusan": "Murid dapat mengidentifikasi, meniru, dan mengembangkan pola gambar/objek serta pola bilangan membesar atau mengecil yang melibatkan penjumlahan atau pengurangan bilangan cacah sampai 100.",
       "kelas": 3,
       "cp_id": "CP-MTK-B-1.2",
       "soal_type": "b_patterns_add_sub_100",
@@ -27,19 +39,24 @@
         {
           "km_id": "KM-MTK-B-K3-A.2-01",
           "indicator_id": "IDR-MTK-B-K3-A.2-KM01-I01",
-          "status": "DRAFT_GENERATED"
+          "status": "AUDITED_BASELINE"
         },
         {
-          "km_id": "KM-MTK-B-K3-A.2-02",
-          "indicator_id": "IDR-MTK-B-K3-A.2-KM02-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K3-A.2-03",
+          "indicator_id": "IDR-MTK-B-K3-A.2-KM03-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-A.2-04",
+          "indicator_id": "IDR-MTK-B-K3-A.2-KM04-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K3",
-      "tp_rumusan": "Murid dapat mengidentifikasi, meniru, dan mengembangkan pola gambar/objek serta pola bilangan membesar atau mengecil yang melibatkan penjumlahan atau pengurangan bilangan cacah sampai 100."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K3-B.1",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_rumusan": "Murid dapat menunjukkan pemahaman dan intuisi bilangan cacah sampai 10.000 melalui representasi dan penalaran tentang banyaknya bilangan.",
       "kelas": 3,
       "cp_id": "CP-MTK-B-1.1",
       "soal_type": "b_number_sense",
@@ -47,19 +64,29 @@
         {
           "km_id": "KM-MTK-B-K3-B.1-01",
           "indicator_id": "IDR-MTK-B-K3-B.1-KM01-I01",
-          "status": "DRAFT_GENERATED"
+          "status": "AUDITED_BASELINE"
         },
         {
-          "km_id": "KM-MTK-B-K3-B.1-02",
-          "indicator_id": "IDR-MTK-B-K3-B.1-KM02-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K3-B.1-03",
+          "indicator_id": "IDR-MTK-B-K3-B.1-KM03-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-B.1-04",
+          "indicator_id": "IDR-MTK-B-K3-B.1-KM04-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-B.1-05",
+          "indicator_id": "IDR-MTK-B-K3-B.1-KM05-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K3",
-      "tp_rumusan": "Murid dapat menunjukkan pemahaman dan intuisi bilangan cacah sampai 10.000 melalui representasi dan penalaran tentang banyaknya bilangan."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K3-B.2",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_rumusan": "Murid dapat membaca dan menulis bilangan cacah sampai 10.000, menentukan nilai tempat, membandingkan dan mengurutkan bilangan, serta menyusun dan menguraikannya berdasarkan nilai tempat.",
       "kelas": 3,
       "cp_id": "CP-MTK-B-1.1",
       "soal_type": "b_place_value",
@@ -67,29 +94,49 @@
         {
           "km_id": "KM-MTK-B-K3-B.2-01",
           "indicator_id": "IDR-MTK-B-K3-B.2-KM01-I01",
-          "status": "DRAFT_GENERATED"
+          "status": "AUDITED_BASELINE"
         },
         {
-          "km_id": "KM-MTK-B-K3-B.2-02",
-          "indicator_id": "IDR-MTK-B-K3-B.2-KM02-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K3-B.2-05",
+          "indicator_id": "IDR-MTK-B-K3-B.2-KM05-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         },
         {
-          "km_id": "KM-MTK-B-K3-B.2-03",
-          "indicator_id": "IDR-MTK-B-K3-B.2-KM03-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K3-B.2-06",
+          "indicator_id": "IDR-MTK-B-K3-B.2-KM06-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         },
         {
-          "km_id": "KM-MTK-B-K3-B.2-04",
-          "indicator_id": "IDR-MTK-B-K3-B.2-KM04-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K3-B.2-07",
+          "indicator_id": "IDR-MTK-B-K3-B.2-KM07-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-B.2-08",
+          "indicator_id": "IDR-MTK-B-K3-B.2-KM08-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-B.2-09",
+          "indicator_id": "IDR-MTK-B-K3-B.2-KM09-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-B.2-10",
+          "indicator_id": "IDR-MTK-B-K3-B.2-KM10-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-B.2-11",
+          "indicator_id": "IDR-MTK-B-K3-B.2-KM11-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K3",
-      "tp_rumusan": "Murid dapat membaca dan menulis bilangan cacah sampai 10.000, menentukan nilai tempat, membandingkan dan mengurutkan bilangan, serta menyusun dan menguraikannya berdasarkan nilai tempat."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K3-B.3",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_rumusan": "Murid dapat menyelesaikan penjumlahan dan pengurangan bilangan cacah dengan bilangan dan hasil dalam batas sampai 1.000.",
       "kelas": 3,
       "cp_id": "CP-MTK-B-1.1",
       "soal_type": "b_add_sub_1000",
@@ -97,247 +144,377 @@
         {
           "km_id": "KM-MTK-B-K3-B.3-01",
           "indicator_id": "IDR-MTK-B-K3-B.3-KM01-I01",
-          "status": "DRAFT_GENERATED"
+          "status": "AUDITED_BASELINE"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-B.3-02",
+          "indicator_id": "IDR-MTK-B-K3-B.3-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-B.3-03",
+          "indicator_id": "IDR-MTK-B-K3-B.3-KM03-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K3",
-      "tp_rumusan": "Murid dapat menyelesaikan penjumlahan dan pengurangan bilangan cacah dengan bilangan dan hasil dalam batas sampai 1.000."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K3-B.4",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_rumusan": "Murid dapat menyelesaikan perkalian dan pembagian bilangan cacah sampai 100 serta mengenali representasinya melalui gambar dan simbol matematika.",
       "kelas": 3,
       "cp_id": "CP-MTK-B-1.1",
       "soal_type": "b_mult_div_100",
       "derivations": [
         {
-          "km_id": "KM-MTK-B-K3-B.4-01",
-          "indicator_id": "IDR-MTK-B-K3-B.4-KM01-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K3-B.4-02",
+          "indicator_id": "IDR-MTK-B-K3-B.4-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-B.4-03",
+          "indicator_id": "IDR-MTK-B-K3-B.4-KM03-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-B.4-04",
+          "indicator_id": "IDR-MTK-B-K3-B.4-KM04-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-B.4-04",
+          "indicator_id": "IDR-MTK-B-K3-B.4-KM04-I02",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K3",
-      "tp_rumusan": "Murid dapat menyelesaikan perkalian dan pembagian bilangan cacah sampai 100 serta mengenali representasinya melalui gambar dan simbol matematika."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K3-B.5",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_rumusan": "Murid dapat menyelesaikan masalah sederhana yang melibatkan kelipatan atau faktor bilangan.",
       "kelas": 3,
       "cp_id": "CP-MTK-B-1.1",
       "soal_type": "b_multiples_factors",
       "derivations": [
         {
-          "km_id": "KM-MTK-B-K3-B.5-01",
-          "indicator_id": "IDR-MTK-B-K3-B.5-KM01-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K3-B.5-02",
+          "indicator_id": "IDR-MTK-B-K3-B.5-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-B.5-03",
+          "indicator_id": "IDR-MTK-B-K3-B.5-KM03-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K3-B.5-04",
+          "indicator_id": "IDR-MTK-B-K3-B.5-KM04-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K3",
-      "tp_rumusan": "Murid dapat menyelesaikan masalah sederhana yang melibatkan kelipatan atau faktor bilangan."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K3-B.6",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
       "kelas": 3,
       "cp_id": "CP-MTK-B-1.1",
       "soal_type": "b_money_thousands",
       "derivations": [
         {
-          "km_id": "KM-MTK-B-K3-B.6-01",
-          "indicator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K3-B.6-02",
+          "indicator_id": "IDR-MTK-B-K3-B.6-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K3",
-      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K4-B.10",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_rumusan": "Murid dapat menyatakan pecahan desimal persepuluhan dan perseratusan serta menghubungkan perseratusan dengan persen.",
       "kelas": 4,
       "cp_id": "CP-MTK-B-1.1",
       "soal_type": "b_tenths_hundredths_percent",
       "derivations": [
         {
-          "km_id": "KM-MTK-B-K4-B.10-01",
-          "indicator_id": "IDR-MTK-B-K4-B.10-KM01-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K4-B.10-02",
+          "indicator_id": "IDR-MTK-B-K4-B.10-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-B.10-03",
+          "indicator_id": "IDR-MTK-B-K4-B.10-KM03-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K4",
-      "tp_rumusan": "Murid dapat menyatakan pecahan desimal persepuluhan dan perseratusan serta menghubungkan perseratusan dengan persen."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K4-B.7",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_rumusan": "Murid dapat mengenali dan menunjukkan pecahan senilai melalui gambar dan simbol matematika.",
       "kelas": 4,
       "cp_id": "CP-MTK-B-1.1",
       "soal_type": "b_equivalent_fractions",
       "derivations": [
         {
-          "km_id": "KM-MTK-B-K4-B.7-01",
-          "indicator_id": "IDR-MTK-B-K4-B.7-KM01-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K4-B.7-02",
+          "indicator_id": "IDR-MTK-B-K4-B.7-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-B.7-02",
+          "indicator_id": "IDR-MTK-B-K4-B.7-KM02-I02",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K4",
-      "tp_rumusan": "Murid dapat mengenali dan menunjukkan pecahan senilai melalui gambar dan simbol matematika."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K4-B.8",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_rumusan": "Murid dapat membandingkan dan mengurutkan pecahan berpembilang satu serta pecahan berpenyebut sama.",
       "kelas": 4,
       "cp_id": "CP-MTK-B-1.1",
       "soal_type": "b_fraction_compare",
       "derivations": [
         {
-          "km_id": "KM-MTK-B-K4-B.8-01",
-          "indicator_id": "IDR-MTK-B-K4-B.8-KM01-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K4-B.8-02",
+          "indicator_id": "IDR-MTK-B-K4-B.8-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-B.8-03",
+          "indicator_id": "IDR-MTK-B-K4-B.8-KM03-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-B.8-04",
+          "indicator_id": "IDR-MTK-B-K4-B.8-KM04-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-B.8-05",
+          "indicator_id": "IDR-MTK-B-K4-B.8-KM05-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K4",
-      "tp_rumusan": "Murid dapat membandingkan dan mengurutkan pecahan berpembilang satu serta pecahan berpenyebut sama."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K4-B.9",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_rumusan": "Murid dapat menunjukkan intuisi terhadap bilangan desimal melalui representasi dan penalaran nilai bilangan.",
       "kelas": 4,
       "cp_id": "CP-MTK-B-1.1",
       "soal_type": "b_decimal_sense",
       "derivations": [
         {
-          "km_id": "KM-MTK-B-K4-B.9-01",
-          "indicator_id": "IDR-MTK-B-K4-B.9-KM01-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K4-B.9-02",
+          "indicator_id": "IDR-MTK-B-K4-B.9-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-B.9-03",
+          "indicator_id": "IDR-MTK-B-K4-B.9-KM03-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-B.9-04",
+          "indicator_id": "IDR-MTK-B-K4-B.9-KM04-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-B.9-05",
+          "indicator_id": "IDR-MTK-B-K4-B.9-KM05-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K4",
-      "tp_rumusan": "Murid dapat menunjukkan intuisi terhadap bilangan desimal melalui representasi dan penalaran nilai bilangan."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K4-D.1",
-      "kelas": 4,
-      "cp_id": "CP-MTK-B-1.5",
-      "soal_type": "b_data_present",
-      "derivations": [
-        {
-          "km_id": "KM-MTK-B-K4-D.1-01",
-          "indicator_id": "IDR-MTK-B-K4-D.1-KM01-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
-        }
-      ],
       "atp_id": "ATP-MTK-B-K4",
-      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan."
-    },
-    {
-      "tp_id": "TP-MTK-B-K4-D.2",
+      "tp_rumusan": "Murid dapat membaca, mengurutkan, membandingkan, dan menyajikan data pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
       "kelas": 4,
       "cp_id": "CP-MTK-B-1.5",
       "soal_type": "b_data_analyze",
       "derivations": [
         {
-          "km_id": "KM-MTK-B-K4-D.2-01",
-          "indicator_id": "IDR-MTK-B-K4-D.2-KM01-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K4-D.1-02",
+          "indicator_id": "IDR-MTK-B-K4-D.1-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-D.1-03",
+          "indicator_id": "IDR-MTK-B-K4-D.1-KM03-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-D.1-04",
+          "indicator_id": "IDR-MTK-B-K4-D.1-KM04-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-D.1-05",
+          "indicator_id": "IDR-MTK-B-K4-D.1-KM05-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
       ],
+      "additional_soal_types": [
+        "b_data_construct"
+      ]
+    },
+    {
+      "tp_id": "TP-MTK-B-K4-D.2",
       "atp_id": "ATP-MTK-B-K4",
-      "tp_rumusan": "Murid dapat menganalisis dan menginterpretasi data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan."
+      "tp_rumusan": "Murid dapat menganalisis dan menginterpretasi data yang disajikan pada tabel, diagram gambar, piktogram, atau diagram batang berskala satu satuan.",
+      "kelas": 4,
+      "cp_id": "CP-MTK-B-1.5",
+      "soal_type": "b_data_analyze",
+      "derivations": [
+        {
+          "km_id": "KM-MTK-B-K4-D.2-02",
+          "indicator_id": "IDR-MTK-B-K4-D.2-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-D.2-03",
+          "indicator_id": "IDR-MTK-B-K4-D.2-KM03-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        }
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K4-G.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_rumusan": "Murid dapat mendeskripsikan ciri segitiga, segiempat, dan segi banyak berdasarkan representasi bentuk datar.",
       "kelas": 4,
       "cp_id": "CP-MTK-B-1.4",
       "soal_type": "b_shape_properties",
       "derivations": [
         {
-          "km_id": "KM-MTK-B-K4-G.1-01",
-          "indicator_id": "IDR-MTK-B-K4-G.1-KM01-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K4-G.1-02",
+          "indicator_id": "IDR-MTK-B-K4-G.1-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-G.1-02",
+          "indicator_id": "IDR-MTK-B-K4-G.1-KM02-I02",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-G.1-02",
+          "indicator_id": "IDR-MTK-B-K4-G.1-KM02-I03",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K4",
-      "tp_rumusan": "Murid dapat mendeskripsikan ciri segitiga, segiempat, dan segi banyak berdasarkan representasi bentuk datar."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K4-G.2",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_rumusan": "Murid dapat menyusun dan menguraikan segitiga, segiempat, serta segi banyak menjadi bentuk datar lain melalui representasi visual.",
       "kelas": 4,
       "cp_id": "CP-MTK-B-1.4",
       "soal_type": "b_compose_decompose_shapes",
       "derivations": [
         {
-          "km_id": "KM-MTK-B-K4-G.2-01",
-          "indicator_id": "IDR-MTK-B-K4-G.2-KM01-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K4-G.2-02",
+          "indicator_id": "IDR-MTK-B-K4-G.2-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-G.2-03",
+          "indicator_id": "IDR-MTK-B-K4-G.2-KM03-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K4",
-      "tp_rumusan": "Murid dapat menyusun dan menguraikan segitiga, segiempat, serta segi banyak menjadi bentuk datar lain melalui representasi visual."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K4-P.1",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_rumusan": "Murid dapat membaca dan menentukan hasil pengukuran panjang atau berat benda menggunakan satuan baku yang sesuai.",
       "kelas": 4,
       "cp_id": "CP-MTK-B-1.3",
       "soal_type": "b_measure_standard",
       "derivations": [
         {
-          "km_id": "KM-MTK-B-K4-P.1-01",
-          "indicator_id": "IDR-MTK-B-K4-P.1-KM01-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K4-P.1-02",
+          "indicator_id": "IDR-MTK-B-K4-P.1-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-P.1-03",
+          "indicator_id": "IDR-MTK-B-K4-P.1-KM03-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-P.1-04",
+          "indicator_id": "IDR-MTK-B-K4-P.1-KM04-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-P.1-05",
+          "indicator_id": "IDR-MTK-B-K4-P.1-KM05-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K4",
-      "tp_rumusan": "Murid dapat membaca dan menentukan hasil pengukuran panjang atau berat benda menggunakan satuan baku yang sesuai."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K4-P.2",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_rumusan": "Murid dapat menentukan hubungan dan melakukan konversi sederhana antara satuan panjang cm dan m serta satuan berat g dan kg.",
       "kelas": 4,
       "cp_id": "CP-MTK-B-1.3",
       "soal_type": "b_unit_conversion",
       "derivations": [
         {
-          "km_id": "KM-MTK-B-K4-P.2-01",
-          "indicator_id": "IDR-MTK-B-K4-P.2-KM01-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K4-P.2-02",
+          "indicator_id": "IDR-MTK-B-K4-P.2-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-P.2-02",
+          "indicator_id": "IDR-MTK-B-K4-P.2-KM02-I02",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K4",
-      "tp_rumusan": "Murid dapat menentukan hubungan dan melakukan konversi sederhana antara satuan panjang cm dan m serta satuan berat g dan kg."
+      ]
     },
     {
       "tp_id": "TP-MTK-B-K4-P.3",
+      "atp_id": "ATP-MTK-B-K4",
+      "tp_rumusan": "Murid dapat mengukur dan mengestimasi luas serta volume menggunakan satuan tidak baku dan satuan baku berupa bilangan cacah.",
       "kelas": 4,
       "cp_id": "CP-MTK-B-1.3",
       "soal_type": "b_area_volume",
       "derivations": [
         {
-          "km_id": "KM-MTK-B-K4-P.3-01",
-          "indicator_id": "IDR-MTK-B-K4-P.3-KM01-I01",
-          "status": "NEEDS_CLAUDE_AUDIT"
+          "km_id": "KM-MTK-B-K4-P.3-02",
+          "indicator_id": "IDR-MTK-B-K4-P.3-KM02-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-P.3-02",
+          "indicator_id": "IDR-MTK-B-K4-P.3-KM02-I02",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-P.3-03",
+          "indicator_id": "IDR-MTK-B-K4-P.3-KM03-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-P.3-04",
+          "indicator_id": "IDR-MTK-B-K4-P.3-KM04-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-P.3-04",
+          "indicator_id": "IDR-MTK-B-K4-P.3-KM04-I02",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
+        },
+        {
+          "km_id": "KM-MTK-B-K4-P.3-05",
+          "indicator_id": "IDR-MTK-B-K4-P.3-KM05-I01",
+          "status": "NEEDS_CLAUDE_QUESTION_AUDIT"
         }
-      ],
-      "atp_id": "ATP-MTK-B-K4",
-      "tp_rumusan": "Murid dapat mengukur dan mengestimasi luas serta volume menggunakan satuan tidak baku dan satuan baku berupa bilangan cacah."
+      ]
     }
-  ],
-  "active_batch": {
-    "source_main_sha": "9ac31ede8861aef8e6696ca8d3ec27372e6abf9f",
-    "indicator_ids": [
-      "IDR-MTK-B-K3-B.1-KM02-I01",
-      "IDR-MTK-B-K3-B.2-KM02-I01",
-      "IDR-MTK-B-K3-B.2-KM03-I01",
-      "IDR-MTK-B-K3-B.2-KM04-I01",
-      "IDR-MTK-B-K3-A.2-KM02-I01",
-      "IDR-MTK-B-K3-B.4-KM01-I01",
-      "IDR-MTK-B-K3-B.5-KM01-I01",
-      "IDR-MTK-B-K3-B.6-KM01-I01",
-      "IDR-MTK-B-K4-B.10-KM01-I01",
-      "IDR-MTK-B-K4-B.7-KM01-I01",
-      "IDR-MTK-B-K4-B.8-KM01-I01",
-      "IDR-MTK-B-K4-B.9-KM01-I01",
-      "IDR-MTK-B-K4-D.1-KM01-I01",
-      "IDR-MTK-B-K4-D.2-KM01-I01",
-      "IDR-MTK-B-K4-G.1-KM01-I01",
-      "IDR-MTK-B-K4-G.2-KM01-I01",
-      "IDR-MTK-B-K4-P.1-KM01-I01",
-      "IDR-MTK-B-K4-P.2-KM01-I01",
-      "IDR-MTK-B-K4-P.3-KM01-I01"
-    ],
-    "question_count": 760,
-    "status": "GENERATED_PENDING_INTERNAL_AND_CLAUDE_AUDIT"
-  }
+  ]
 }

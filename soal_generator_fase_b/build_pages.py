@@ -26,9 +26,14 @@ def clean_output() -> None:
 
 
 def build() -> tuple[int, int]:
-    sources = sorted((ROOT / "soal_fase_b").glob("*.json"))
+    config = json.loads((ROOT / "soal_generator_fase_b" / "config.json").read_text(encoding="utf-8"))
+    indicator_ids = sorted(config.get("indicators", {}))
+    sources = [ROOT / "soal_fase_b" / f"{indicator_id}.json" for indicator_id in indicator_ids]
     if not sources:
         raise RuntimeError("Belum ada data indikator Fase B di soal_fase_b; keluaran tidak diubah.")
+    missing = [source.name for source in sources if not source.is_file()]
+    if missing:
+        raise RuntimeError("Berkas indikator kanonis belum lengkap: " + ", ".join(missing[:25]))
     clean_output()
     build_version = os.environ.get("GITHUB_SHA", "").strip()
     if not build_version:

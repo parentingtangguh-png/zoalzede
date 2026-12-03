@@ -40,11 +40,14 @@ TEMPLATES = {
     "c_shape_characteristics": ("Karakteristik bangun", "membandingkan karakteristik bangun datar dan ruang"),
     "c_grid_map": ("Peta berpetak", "menentukan lokasi dari informasi posisi pada petak"),
     "c_data_analysis": ("Analisis data", "menyajikan dan menganalisis data untuk memperoleh informasi"),
+    "c_data_construct": ("Produksi representasi data", "membuat atau melengkapi tabel atau diagram dari data"),
+    "c_angle_draw": ("Menggambar sudut", "menggambar sudut sesuai jenis yang diminta"),
     "c_probability_scale": ("Skala kemungkinan", "menempatkan kejadian dari tidak mungkin sampai pasti"),
     "c_probability_compare": ("Peluang kejadian", "membandingkan peluang kejadian dari ruang kemungkinan"),
 }
 
 IMPLEMENTED_TEMPLATES = set(TEMPLATES)
+PRODUCTION_TEMPLATES = {"c_data_construct", "c_angle_draw"}
 
 
 def _choices(answer, distractors, rotation):
@@ -70,7 +73,15 @@ def get_param_space(indicator_id: str, soal_type: str, jenis_params: dict,
         raise ValueError(f"{indicator_id}/{soal_type}: template_variants harus berisi tepat 10 variasi")
     result = []
     for n, variant in enumerate(variants):
-        if not isinstance(variant, dict) or variant.get("_prebuilt") is not True:
+        if not isinstance(variant, dict):
+            raise ValueError(f"{indicator_id}/{soal_type}: varian {n + 1} harus berupa objek")
+        if soal_type in PRODUCTION_TEMPLATES:
+            required = ("question", "model_answer", "rubrik", "visual_data")
+            if variant.get("_production") is not True or any(k not in variant for k in required):
+                raise ValueError(f"{indicator_id}/{soal_type}: varian produksi {n + 1} tidak lengkap")
+            if not isinstance(variant.get("rubrik"), list) or len(variant["rubrik"]) < 2:
+                raise ValueError(f"{indicator_id}/{soal_type}: rubrik produksi {n + 1} harus memuat sedikitnya dua kriteria")
+        elif variant.get("_prebuilt") is not True:
             raise ValueError(f"{indicator_id}/{soal_type}: varian {n + 1} harus memuat soal tersusun eksplisit")
         if soal_type == "c_unknown_operations" and identity:
             limit_match = re.search(r"\bsampai\s+([\d.]+)", identity.get("tp_rumusan", ""), re.I)
@@ -104,6 +115,20 @@ def build_question(indicator_id: str, jenis: str, no: int, combo: dict) -> dict:
     template_id = combo.get("template_id")
     if template_id not in IMPLEMENTED_TEMPLATES:
         raise ValueError(f"Belum ada pembangun soal khusus untuk template Fase C {template_id!r}")
+    if template_id in PRODUCTION_TEMPLATES:
+        return {
+            "id": f"{indicator_id.replace('IDR-', 'SOA-', 1)}-{jenis}-{no:02d}",
+            "jenis": jenis, "no": no, "soal_type": template_id,
+            "atp_id": combo.get("atp_id"), "tp_id": combo["tp_id"], "km_id": combo["km_id"], "cp_id": combo["cp_id"], "kelas": combo["kelas"],
+            "tp_rumusan": combo.get("tp_rumusan"), "km_rumusan": combo.get("km_rumusan"), "indikator_rumusan": combo.get("indikator_rumusan"),
+            "pertanyaan": combo["question"], "visual_data": dict(combo["visual_data"]),
+            "jawaban": combo["model_answer"], "rubrik": list(combo["rubrik"]),
+            "penjelasan": combo.get("explanation", "Tugas dinilai dari kesesuaian representasi dengan stimulus dan kriteria rubrik."),
+            "penjelasan_konsep": combo.get("concept") if jenis == "PGT" else None,
+            "penerapan_nyata": combo.get("transfer") if jenis == "PYN" else None,
+            "panduan": "Minta murid menghasilkan representasi yang diminta dari stimulus. Amati hasilnya dan nilai dengan seluruh kriteria rubrik.",
+            "varian_tugas": "produksi_representasi",
+        }
     if combo.get("_prebuilt") is not True:
         raise ValueError(f"{indicator_id}/{jenis}-{no:02d}: varian Fase C tidak tersusun eksplisit")
     answer = combo["answer"]

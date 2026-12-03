@@ -1,0 +1,2867 @@
+{
+  "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+  "metode_penilaian": "Otomatis",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 18125, 3625, 725, 145. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          18125,
+          3625,
+          725,
+          145
+        ],
+        "faktor": 5,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 5: 18125, 3625, 725, 145."
+      },
+      "pilihan": {
+        "a": 34,
+        "b": 24,
+        "c": 29
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola memakai faktor 5; nilai yang diminta adalah 29.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 5: 18125, 3625, 725, 145.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 5: 18125, 3625, 725, 145. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "dcd3b7410bae8ed0ecdd3feb1d2e8b5e6c9b231d79990db1a8b93ce5afd10d31",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-01",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              18125,
+              3625,
+              725,
+              145
+            ],
+            "faktor": 5,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 5: 18125, 3625, 725, 145."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 5: 18125, 3625, 725, 145.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7fcb99910f1ecd4287e1e2aadb6af2db66f331ad71a310133a3b25d03424434a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 20625, 4125, 825, 165. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          20625,
+          4125,
+          825,
+          165
+        ],
+        "faktor": 5,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 5: 20625, 4125, 825, 165."
+      },
+      "pilihan": {
+        "a": 28,
+        "b": 33,
+        "c": 38
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola memakai faktor 5; nilai yang diminta adalah 33.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 5: 20625, 4125, 825, 165.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 5: 20625, 4125, 825, 165. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fe138d5ff726bce4b23f1409781b3620d5d946df1a7fa32fd03bb25150cdf9bc",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-02",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              20625,
+              4125,
+              825,
+              165
+            ],
+            "faktor": 5,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 5: 20625, 4125, 825, 165."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 5: 20625, 4125, 825, 165.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f60f12c75cd68c681b90a66d611e065c27e49c8527666b7a3275cd2ea8f73e02"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 2511, 837, 279, 93. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          2511,
+          837,
+          279,
+          93
+        ],
+        "faktor": 3,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 3: 2511, 837, 279, 93."
+      },
+      "pilihan": {
+        "a": 31,
+        "b": 34,
+        "c": 28
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola memakai faktor 3; nilai yang diminta adalah 31.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 3: 2511, 837, 279, 93.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 3: 2511, 837, 279, 93. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c278a93ccb154a0fdc7db1387fb8f53132946a6ab2e9d1fa0c26b9309b2e1bb4",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-03",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              2511,
+              837,
+              279,
+              93
+            ],
+            "faktor": 3,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 3: 2511, 837, 279, 93."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 3: 2511, 837, 279, 93.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a5f92ceca1dc407a583269aae3a9d85e54c608908b1b0e33697b8ae27e3c43dd"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 7168, 1792, 448, 112. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          7168,
+          1792,
+          448,
+          112
+        ],
+        "faktor": 4,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 4: 7168, 1792, 448, 112."
+      },
+      "pilihan": {
+        "a": 28,
+        "b": 32,
+        "c": 24
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola memakai faktor 4; nilai yang diminta adalah 28.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 4: 7168, 1792, 448, 112.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 4: 7168, 1792, 448, 112. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d9f7e503218b331fa27be05b743444a578b2b058692f4ba3ef76843d9bfce5ac",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-04",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              7168,
+              1792,
+              448,
+              112
+            ],
+            "faktor": 4,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 4: 7168, 1792, 448, 112."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 4: 7168, 1792, 448, 112.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d705f8b0d260216279f8b7702b70b76d858b043d10675f23d8197846001d72ff"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 480, 240, 120, 60. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          480,
+          240,
+          120,
+          60
+        ],
+        "faktor": 2,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 2: 480, 240, 120, 60."
+      },
+      "pilihan": {
+        "a": 28,
+        "b": 30,
+        "c": 32
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola memakai faktor 2; nilai yang diminta adalah 30.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 2: 480, 240, 120, 60.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 2: 480, 240, 120, 60. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "841d92e69480256edc3401c3414bfdac0b5735f521bbd247b6192dfe4d50d7cf",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-05",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              480,
+              240,
+              120,
+              60
+            ],
+            "faktor": 2,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 2: 480, 240, 120, 60."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 2: 480, 240, 120, 60.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "00edbd125cbf9cf6a59e9761bf9d53c9b29416d43211e3381131fd51becb9a59"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 6144, 1536, 384, 96. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          6144,
+          1536,
+          384,
+          96
+        ],
+        "faktor": 4,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 4: 6144, 1536, 384, 96."
+      },
+      "pilihan": {
+        "a": 20,
+        "b": 24,
+        "c": 28
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola memakai faktor 4; nilai yang diminta adalah 24.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 4: 6144, 1536, 384, 96.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 4: 6144, 1536, 384, 96. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ed9eddcde4fbd4b79684a96917ddc3b5f3e6e0ba8182e0606d286a26378fd767",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-06",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              6144,
+              1536,
+              384,
+              96
+            ],
+            "faktor": 4,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 4: 6144, 1536, 384, 96."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 4: 6144, 1536, 384, 96.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fc015f262f16bdb97a5137160508b2244a0fcae68a18e5df4f913a60991929bb"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 8192, 2048, 512, 128. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          8192,
+          2048,
+          512,
+          128
+        ],
+        "faktor": 4,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 4: 8192, 2048, 512, 128."
+      },
+      "pilihan": {
+        "a": 36,
+        "b": 28,
+        "c": 32
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola memakai faktor 4; nilai yang diminta adalah 32.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 4: 8192, 2048, 512, 128.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 4: 8192, 2048, 512, 128. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fb38c1c6b1359f1fdf213c0f95f6e475ff2ad9ffe280856dcb934ba8a9384a26",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-07",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              8192,
+              2048,
+              512,
+              128
+            ],
+            "faktor": 4,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 4: 8192, 2048, 512, 128."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 4: 8192, 2048, 512, 128.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bef2d535b1ab88dd6c1c7b0a1496ff58819dc0e54602808400cdd015d4357e4f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 15625, 3125, 625, 125. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          15625,
+          3125,
+          625,
+          125
+        ],
+        "faktor": 5,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 5: 15625, 3125, 625, 125."
+      },
+      "pilihan": {
+        "a": 25,
+        "b": 30,
+        "c": 20
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola memakai faktor 5; nilai yang diminta adalah 25.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 5: 15625, 3125, 625, 125.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 5: 15625, 3125, 625, 125. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3e5cf28b0f26a9986094ca6b79850cdc36889b2eb83a275d4535c8488a5da432",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-08",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              15625,
+              3125,
+              625,
+              125
+            ],
+            "faktor": 5,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 5: 15625, 3125, 625, 125."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 5: 15625, 3125, 625, 125.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "aefa172428803a17882f76dbf869501c44a49277c5d7a709f603744060ce2134"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 416, 208, 104, 52. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          416,
+          208,
+          104,
+          52
+        ],
+        "faktor": 2,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 2: 416, 208, 104, 52."
+      },
+      "pilihan": {
+        "a": 28,
+        "b": 24,
+        "c": 26
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola memakai faktor 2; nilai yang diminta adalah 26.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 2: 416, 208, 104, 52.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 2: 416, 208, 104, 52. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4879de30f81c0884cd80552e90ce2876e2d8de13438884a9a8ccbff280d43c59",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-09",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              416,
+              208,
+              104,
+              52
+            ],
+            "faktor": 2,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 2: 416, 208, 104, 52."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 2: 416, 208, 104, 52.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "689f4dd6fb13025a04ee8b6af04782397a461f083d8c61b2d4244e0f834f7a96"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 2187, 729, 243, 81. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          2187,
+          729,
+          243,
+          81
+        ],
+        "faktor": 3,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 3: 2187, 729, 243, 81."
+      },
+      "pilihan": {
+        "a": 24,
+        "b": 27,
+        "c": 30
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola memakai faktor 3; nilai yang diminta adalah 27.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 3: 2187, 729, 243, 81.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 3: 2187, 729, 243, 81. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "50eff06c100a794ce6a338475d39f5cc260214a6a33529f6b272ae4946d2ee94",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-DIA-10",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              2187,
+              729,
+              243,
+              81
+            ],
+            "faktor": 3,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 3: 2187, 729, 243, 81."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 3: 2187, 729, 243, 81.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "20077c81267c55e2635d306e952e21e8e4f5312ecf3c07c833f33d9fb2e5a8c0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 3159, 1053, 351, 117. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          3159,
+          1053,
+          351,
+          117
+        ],
+        "faktor": 3,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 3: 3159, 1053, 351, 117."
+      },
+      "pilihan": {
+        "a": 36,
+        "b": 39,
+        "c": 42
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola memakai faktor 3; nilai yang diminta adalah 39.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 3: 3159, 1053, 351, 117.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 3: 3159, 1053, 351, 117. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "37285a04cec3173bfe21aaee0d6879f57e896d31e2cd1e5c868152f37d3e53dc",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-01",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              3159,
+              1053,
+              351,
+              117
+            ],
+            "faktor": 3,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 3: 3159, 1053, 351, 117."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 3: 3159, 1053, 351, 117.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b55acfc0359dee7c28452b7c95eb52dcdee0b50e8c2e3034fbe59055769a5f1f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 608, 304, 152, 76. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          608,
+          304,
+          152,
+          76
+        ],
+        "faktor": 2,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 2: 608, 304, 152, 76."
+      },
+      "pilihan": {
+        "a": 40,
+        "b": 36,
+        "c": 38
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola memakai faktor 2; nilai yang diminta adalah 38.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 2: 608, 304, 152, 76.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 2: 608, 304, 152, 76. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "81dd1ebaa326d46b5a39019d9eedc70537273e2eda9387e0aadab6e843e7594c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-02",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              608,
+              304,
+              152,
+              76
+            ],
+            "faktor": 2,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 2: 608, 304, 152, 76."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 2: 608, 304, 152, 76.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5318988332fed2d9c7c1833bb20cf310a14cb9dd6e0d5d51b360a1025a0b7648"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 23125, 4625, 925, 185. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          23125,
+          4625,
+          925,
+          185
+        ],
+        "faktor": 5,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 5: 23125, 4625, 925, 185."
+      },
+      "pilihan": {
+        "a": 37,
+        "b": 42,
+        "c": 32
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola memakai faktor 5; nilai yang diminta adalah 37.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 5: 23125, 4625, 925, 185.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 5: 23125, 4625, 925, 185. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "211cad5301531a5e6b1339051fad1207c50562cbb6fefd19b7adb8d0f99377f6",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-03",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              23125,
+              4625,
+              925,
+              185
+            ],
+            "faktor": 5,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 5: 23125, 4625, 925, 185."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 5: 23125, 4625, 925, 185.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7a68f588df1b503aac628030bc2ed3488b3003ccb76dc8149d2bbb444b194b51"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 10240, 2560, 640, 160. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          10240,
+          2560,
+          640,
+          160
+        ],
+        "faktor": 4,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 4: 10240, 2560, 640, 160."
+      },
+      "pilihan": {
+        "a": 40,
+        "b": 44,
+        "c": 36
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola memakai faktor 4; nilai yang diminta adalah 40.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 4: 10240, 2560, 640, 160.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 4: 10240, 2560, 640, 160. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "022598d512ab17bc433c7a1e93e844c12c376475a6a45fca726e948d19d3409a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-04",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              10240,
+              2560,
+              640,
+              160
+            ],
+            "faktor": 4,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 4: 10240, 2560, 640, 160."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 4: 10240, 2560, 640, 160.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "741971784f350047184724861eafa735462bf997623fa03063352ddc1bc63500"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 544, 272, 136, 68. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          544,
+          272,
+          136,
+          68
+        ],
+        "faktor": 2,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 2: 544, 272, 136, 68."
+      },
+      "pilihan": {
+        "a": 34,
+        "b": 36,
+        "c": 32
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola memakai faktor 2; nilai yang diminta adalah 34.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 2: 544, 272, 136, 68.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 2: 544, 272, 136, 68. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "210599ee4d6d0800def6dd608cc3d57633f9e347ec02120462ee5b396a892108",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-05",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              544,
+              272,
+              136,
+              68
+            ],
+            "faktor": 2,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 2: 544, 272, 136, 68."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 2: 544, 272, 136, 68.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6d92f9bb52fde22d38620fb7bc0713529915d06fccb493a15ebac297dcecea97"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 32, 16, 8, 4. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          32,
+          16,
+          8,
+          4
+        ],
+        "faktor": 2,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 2: 32, 16, 8, 4."
+      },
+      "pilihan": {
+        "a": 1,
+        "b": 2,
+        "c": 4
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola memakai faktor 2; nilai yang diminta adalah 2.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 2: 32, 16, 8, 4.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 2: 32, 16, 8, 4. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "775c4faa683e3e0ef942b58cc21a6680d506ccb44e1d076b11a63f3bd5e3c08f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-06",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              32,
+              16,
+              8,
+              4
+            ],
+            "faktor": 2,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 2: 32, 16, 8, 4."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 2: 32, 16, 8, 4.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0681ea79c18af25d53e94463eaf99ede814b99b34dc6597c33c065d67b72aa82"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 9216, 2304, 576, 144. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          9216,
+          2304,
+          576,
+          144
+        ],
+        "faktor": 4,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 4: 9216, 2304, 576, 144."
+      },
+      "pilihan": {
+        "a": 32,
+        "b": 36,
+        "c": 40
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola memakai faktor 4; nilai yang diminta adalah 36.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 4: 9216, 2304, 576, 144.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 4: 9216, 2304, 576, 144. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1f0d217b11d5d13e33abec25495d96faf127b80cab79d1af9d6c7995416ac87d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-07",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              9216,
+              2304,
+              576,
+              144
+            ],
+            "faktor": 4,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 4: 9216, 2304, 576, 144."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 4: 9216, 2304, 576, 144.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "375ab156eea59217cd03d21a3491fd2d020f804423f95e505fcdb5ba70ca9733"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 25625, 5125, 1025, 205. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          25625,
+          5125,
+          1025,
+          205
+        ],
+        "faktor": 5,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 5: 25625, 5125, 1025, 205."
+      },
+      "pilihan": {
+        "a": 46,
+        "b": 36,
+        "c": 41
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola memakai faktor 5; nilai yang diminta adalah 41.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 5: 25625, 5125, 1025, 205.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 5: 25625, 5125, 1025, 205. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "98a41fe9c00634f96ce8d4a9962ef2a591c93c2967e6b6922491f7b81e6d75c2",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-08",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              25625,
+              5125,
+              1025,
+              205
+            ],
+            "faktor": 5,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 5: 25625, 5125, 1025, 205."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 5: 25625, 5125, 1025, 205.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5bba1c2ff8884350b3b658aa270689a003b0c4250b06087bf55ad50adc03627a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 2835, 945, 315, 105. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          2835,
+          945,
+          315,
+          105
+        ],
+        "faktor": 3,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 3: 2835, 945, 315, 105."
+      },
+      "pilihan": {
+        "a": 38,
+        "b": 32,
+        "c": 35
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola memakai faktor 3; nilai yang diminta adalah 35.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 3: 2835, 945, 315, 105.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 3: 2835, 945, 315, 105. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d25dca3c427c8f88fd4c74b45b0cca65cb4920d7a03599166515b364cfded469",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-09",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              2835,
+              945,
+              315,
+              105
+            ],
+            "faktor": 3,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 3: 2835, 945, 315, 105."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 3: 2835, 945, 315, 105.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f1ad129a8d9efe872b7ae7e01dac138cb6c47236bd126b0a668e7f28b6da3469"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 243, 81, 27, 9. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          243,
+          81,
+          27,
+          9
+        ],
+        "faktor": 3,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 3: 243, 81, 27, 9."
+      },
+      "pilihan": {
+        "a": 3,
+        "b": 6,
+        "c": 1
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola memakai faktor 3; nilai yang diminta adalah 3.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 3: 243, 81, 27, 9.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 3: 243, 81, 27, 9. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c76f04b61ee9a4902f05c38a7674eaa7c948889560c3627f6495f70c1722c413",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PGT-10",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              243,
+              81,
+              27,
+              9
+            ],
+            "faktor": 3,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 3: 243, 81, 27, 9."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 3: 243, 81, 27, 9.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c4c20b57f68cf6a7abfdead7efa44585c506ae9b86e53e3e948f4278b9aa6fd2"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 3072, 768, 192, 48. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          3072,
+          768,
+          192,
+          48
+        ],
+        "faktor": 4,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 4: 3072, 768, 192, 48."
+      },
+      "pilihan": {
+        "a": 12,
+        "b": 16,
+        "c": 8
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola memakai faktor 4; nilai yang diminta adalah 12.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 4: 3072, 768, 192, 48.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 4: 3072, 768, 192, 48. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b0a0a6a5713b60b8e5b938801fb28b2bb3c82f204ff8d09425b597eae0adbdc4",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-01",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              3072,
+              768,
+              192,
+              48
+            ],
+            "faktor": 4,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 4: 3072, 768, 192, 48."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 4: 3072, 768, 192, 48.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "75f2b098da430c112a0d887e27d371af809eb48056d005d8e3ba98a0635c6ba6"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 3125, 625, 125, 25. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          3125,
+          625,
+          125,
+          25
+        ],
+        "faktor": 5,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 5: 3125, 625, 125, 25."
+      },
+      "pilihan": {
+        "a": 1,
+        "b": 5,
+        "c": 10
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola memakai faktor 5; nilai yang diminta adalah 5.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 5: 3125, 625, 125, 25.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 5: 3125, 625, 125, 25. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d2dd5180aa06a2aab6cb5b172fdd9453f5bfb49dea235074327993dc386c5e92",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-02",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              3125,
+              625,
+              125,
+              25
+            ],
+            "faktor": 5,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 5: 3125, 625, 125, 25."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 5: 3125, 625, 125, 25.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "89c2b198970f16a20bcd86cb9a2b13b7521b71f075e4281ed0d1998e42c227cb"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 891, 297, 99, 33. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          891,
+          297,
+          99,
+          33
+        ],
+        "faktor": 3,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 3: 891, 297, 99, 33."
+      },
+      "pilihan": {
+        "a": 8,
+        "b": 11,
+        "c": 14
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola memakai faktor 3; nilai yang diminta adalah 11.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 3: 891, 297, 99, 33.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 3: 891, 297, 99, 33. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "99d4cb62f4db5e63d7cc5238899b5baf32249c14f1da427330aa775423086c35",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-03",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              891,
+              297,
+              99,
+              33
+            ],
+            "faktor": 3,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 3: 891, 297, 99, 33."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 3: 891, 297, 99, 33.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b165fb95ecf662b6bffe7651d10bec89bb0b46af70ae1ad1bcd9c5cd55b51910"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 567, 189, 63, 21. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          567,
+          189,
+          63,
+          21
+        ],
+        "faktor": 3,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 3: 567, 189, 63, 21."
+      },
+      "pilihan": {
+        "a": 10,
+        "b": 4,
+        "c": 7
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola memakai faktor 3; nilai yang diminta adalah 7.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 3: 567, 189, 63, 21.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 3: 567, 189, 63, 21. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "bf8c6c5466eb3d88f419dbc0a6554d950a77ae47d9e7aaf72a251c1da87c5535",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-04",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              567,
+              189,
+              63,
+              21
+            ],
+            "faktor": 3,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 3: 567, 189, 63, 21."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 3: 567, 189, 63, 21.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f27275cea54cc5756ffd3f3de141e32afe5e2207ce0e49ceb39fbaca4bf44ad0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 1024, 256, 64, 16. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          1024,
+          256,
+          64,
+          16
+        ],
+        "faktor": 4,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 4: 1024, 256, 64, 16."
+      },
+      "pilihan": {
+        "a": 8,
+        "b": 1,
+        "c": 4
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola memakai faktor 4; nilai yang diminta adalah 4.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 4: 1024, 256, 64, 16.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 4: 1024, 256, 64, 16. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5ad9417fd7a2a2adae31aa48fb31c0b5a4a9ea86211e18e89c0c0649c57b269a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-05",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              1024,
+              256,
+              64,
+              16
+            ],
+            "faktor": 4,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 4: 1024, 256, 64, 16."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 4: 1024, 256, 64, 16.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b4cf1cc97a4a01508530be6e986868714a9048553f3265618aff5f6d09efd948"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 5625, 1125, 225, 45. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          5625,
+          1125,
+          225,
+          45
+        ],
+        "faktor": 5,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 5: 5625, 1125, 225, 45."
+      },
+      "pilihan": {
+        "a": 9,
+        "b": 14,
+        "c": 4
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola memakai faktor 5; nilai yang diminta adalah 9.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 5: 5625, 1125, 225, 45.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 5: 5625, 1125, 225, 45. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4dc401d999fe4b1ea18723e8e6573163eec580b5299f169c900e09c140a633a7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-06",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              5625,
+              1125,
+              225,
+              45
+            ],
+            "faktor": 5,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 5: 5625, 1125, 225, 45."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 5: 5625, 1125, 225, 45.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "dafeb3623c708f9f1badcb969c9a1222e6819278eabb87e28aae405736f315ba"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 8125, 1625, 325, 65. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          8125,
+          1625,
+          325,
+          65
+        ],
+        "faktor": 5,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 5: 8125, 1625, 325, 65."
+      },
+      "pilihan": {
+        "a": 18,
+        "b": 8,
+        "c": 13
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola memakai faktor 5; nilai yang diminta adalah 13.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 5: 8125, 1625, 325, 65.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 5: 8125, 1625, 325, 65. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f926f24877f2647036656288f1ba514617d676d93b368727ad7f5654bd6ea4eb",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-07",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              8125,
+              1625,
+              325,
+              65
+            ],
+            "faktor": 5,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 5: 8125, 1625, 325, 65."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 5: 8125, 1625, 325, 65.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e0a18e44794c693c6299c440773bde4ee9bd46d9e1aceacd5dd1b74f416fda8f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 160, 80, 40, 20. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          160,
+          80,
+          40,
+          20
+        ],
+        "faktor": 2,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 2: 160, 80, 40, 20."
+      },
+      "pilihan": {
+        "a": 12,
+        "b": 8,
+        "c": 10
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola memakai faktor 2; nilai yang diminta adalah 10.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 2: 160, 80, 40, 20.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 2: 160, 80, 40, 20. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a195adfad835f43532d6fd08a63a072515f39c86c0dc1c2de1cab38e9e93c853",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-08",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              160,
+              80,
+              40,
+              20
+            ],
+            "faktor": 2,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 2: 160, 80, 40, 20."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 2: 160, 80, 40, 20.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "9ca75b78402d3b322d48f6089b290e6509c8d8c7ee0d18e40968db6ca68ca1bb"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 96, 48, 24, 12. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          96,
+          48,
+          24,
+          12
+        ],
+        "faktor": 2,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 2: 96, 48, 24, 12."
+      },
+      "pilihan": {
+        "a": 6,
+        "b": 8,
+        "c": 4
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola memakai faktor 2; nilai yang diminta adalah 6.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 2: 96, 48, 24, 12.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 2: 96, 48, 24, 12. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "200fa1146bc4fae786dddce9d8a2066471a7f166a043c0d17e188c9d886bda7d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-09",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              96,
+              48,
+              24,
+              12
+            ],
+            "faktor": 2,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 2: 96, 48, 24, 12."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 2: 96, 48, 24, 12.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a5702e6afa45f19ac3c07bda03bccd15781cb9b2ac0fcb744a96179cc68ddf19"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 2048, 512, 128, 32. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          2048,
+          512,
+          128,
+          32
+        ],
+        "faktor": 4,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 4: 2048, 512, 128, 32."
+      },
+      "pilihan": {
+        "a": 4,
+        "b": 8,
+        "c": 12
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola memakai faktor 4; nilai yang diminta adalah 8.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 4: 2048, 512, 128, 32.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 4: 2048, 512, 128, 32. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4de1211503eaeb881afc28c79d164d268404e09a658829a0639f1c2705cfa3c5",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-PYN-10",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              2048,
+              512,
+              128,
+              32
+            ],
+            "faktor": 4,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 4: 2048, 512, 128, 32."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 4: 2048, 512, 128, 32.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2db09a7af5b6f096d5421f16e5f9cf72198ba004f28ee459816be7a6bb6fc57f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 13125, 2625, 525, 105. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          13125,
+          2625,
+          525,
+          105
+        ],
+        "faktor": 5,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 5: 13125, 2625, 525, 105."
+      },
+      "pilihan": {
+        "a": 21,
+        "b": 26,
+        "c": 16
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola memakai faktor 5; nilai yang diminta adalah 21.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 5: 13125, 2625, 525, 105.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 5: 13125, 2625, 525, 105. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b2dd8b387d0401da51eb507ba7991360e82f238b960ea55fbc313d6c28de2279",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-01",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              13125,
+              2625,
+              525,
+              105
+            ],
+            "faktor": 5,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 5: 13125, 2625, 525, 105."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 5: 13125, 2625, 525, 105.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8a672d2c6af3307317a7416d978f55fc612b934aebb7235316740a9c5d1af19c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 1539, 513, 171, 57. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          1539,
+          513,
+          171,
+          57
+        ],
+        "faktor": 3,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 3: 1539, 513, 171, 57."
+      },
+      "pilihan": {
+        "a": 22,
+        "b": 16,
+        "c": 19
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola memakai faktor 3; nilai yang diminta adalah 19.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 3: 1539, 513, 171, 57.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 3: 1539, 513, 171, 57. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "259563a0aae05cf5feed6d347cc298703608d02749dd2fdc2bbc65940eb3b374",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-02",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              1539,
+              513,
+              171,
+              57
+            ],
+            "faktor": 3,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 3: 1539, 513, 171, 57."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 3: 1539, 513, 171, 57.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3dd7f715910da0783fbc50274794ef1a5e0cc96cea8861abf448552ba2e46ebe"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 224, 112, 56, 28. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          224,
+          112,
+          56,
+          28
+        ],
+        "faktor": 2,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 2: 224, 112, 56, 28."
+      },
+      "pilihan": {
+        "a": 12,
+        "b": 14,
+        "c": 16
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola memakai faktor 2; nilai yang diminta adalah 14.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 2: 224, 112, 56, 28.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 2: 224, 112, 56, 28. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1ca4999306896968228d2fffc510964e41e0fa3284d54187c1cfd9056201ede1",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-03",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              224,
+              112,
+              56,
+              28
+            ],
+            "faktor": 2,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 2: 224, 112, 56, 28."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 2: 224, 112, 56, 28.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ef9beefa4552921a3d7729208ed6f81ea73bbc08e3b7d66f5fd050f0569adee6"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 288, 144, 72, 36. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          288,
+          144,
+          72,
+          36
+        ],
+        "faktor": 2,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 2: 288, 144, 72, 36."
+      },
+      "pilihan": {
+        "a": 18,
+        "b": 20,
+        "c": 16
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola memakai faktor 2; nilai yang diminta adalah 18.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 2: 288, 144, 72, 36.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 2: 288, 144, 72, 36. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6f2777ec76f2723a7b6a78285482711d315422740ce0dbf0dce092913adb25ba",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-04",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              288,
+              144,
+              72,
+              36
+            ],
+            "faktor": 2,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 2: 288, 144, 72, 36."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 2: 288, 144, 72, 36.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2720e405b4e373f7ef08238dbc317cd887848a1ee60be54e9e64c67af50ac117"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 5120, 1280, 320, 80. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          5120,
+          1280,
+          320,
+          80
+        ],
+        "faktor": 4,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 4: 5120, 1280, 320, 80."
+      },
+      "pilihan": {
+        "a": 16,
+        "b": 20,
+        "c": 24
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola memakai faktor 4; nilai yang diminta adalah 20.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 4: 5120, 1280, 320, 80.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 4: 5120, 1280, 320, 80. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "faa0716b33a3526c9655ee5ecc6181cc5c011895d3dd614c8cc83b8cd0971c5c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-05",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              5120,
+              1280,
+              320,
+              80
+            ],
+            "faktor": 4,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 4: 5120, 1280, 320, 80."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 4: 5120, 1280, 320, 80.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "728042538a5ee59c1d45eaf9e630ef38b2a83c06abe1ddc1f3f40400296c3934"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 352, 176, 88, 44. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          352,
+          176,
+          88,
+          44
+        ],
+        "faktor": 2,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 2: 352, 176, 88, 44."
+      },
+      "pilihan": {
+        "a": 24,
+        "b": 20,
+        "c": 22
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola memakai faktor 2; nilai yang diminta adalah 22.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 2: 352, 176, 88, 44.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 2: 352, 176, 88, 44. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3c27f221faa73b03817b2d85ec9cdc4d90aff18ea10c58f76dcca9112c8813b0",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-06",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              352,
+              176,
+              88,
+              44
+            ],
+            "faktor": 2,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 2: 352, 176, 88, 44."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 2: 352, 176, 88, 44.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "459847e25a51bfcc28ef947e673a93e850174c7ba7727c393ab8b63748068305"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 1863, 621, 207, 69. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          1863,
+          621,
+          207,
+          69
+        ],
+        "faktor": 3,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 3: 1863, 621, 207, 69."
+      },
+      "pilihan": {
+        "a": 20,
+        "b": 23,
+        "c": 26
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola memakai faktor 3; nilai yang diminta adalah 23.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 3: 1863, 621, 207, 69.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 3: 1863, 621, 207, 69. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "17e0420a24e3ce2d6b74b8484a1c13626981db0da858b740f4a26952e4a4b812",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-07",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              1863,
+              621,
+              207,
+              69
+            ],
+            "faktor": 3,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 3: 1863, 621, 207, 69."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 3: 1863, 621, 207, 69.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f7d48dccf846aae221eda1a8e13558bf0a9f083634e2a3be5ea288616462116d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 10625, 2125, 425, 85. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          10625,
+          2125,
+          425,
+          85
+        ],
+        "faktor": 5,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 5: 10625, 2125, 425, 85."
+      },
+      "pilihan": {
+        "a": 12,
+        "b": 17,
+        "c": 22
+      },
+      "jawaban": "b",
+      "penjelasan": "Aturan pola memakai faktor 5; nilai yang diminta adalah 17.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 5: 10625, 2125, 425, 85.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 5: 10625, 2125, 425, 85. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8aaa72a8404362a0c3bd62f57b3492c122b93de8d44cb91516b0a04a15806679",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-08",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              10625,
+              2125,
+              425,
+              85
+            ],
+            "faktor": 5,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 5: 10625, 2125, 425, 85."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 5: 10625, 2125, 425, 85.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "502d43a64ecfe207b6c480e1f5a8f290af521572c577c14ae95cedb951af2df5"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 1215, 405, 135, 45. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          1215,
+          405,
+          135,
+          45
+        ],
+        "faktor": 3,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 3: 1215, 405, 135, 45."
+      },
+      "pilihan": {
+        "a": 15,
+        "b": 18,
+        "c": 12
+      },
+      "jawaban": "a",
+      "penjelasan": "Aturan pola memakai faktor 3; nilai yang diminta adalah 15.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 3: 1215, 405, 135, 45.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 3: 1215, 405, 135, 45. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "df16b0e11dae4a69079a38a919b95faa41166e95ca1733cd48e2dd278ddc5ed7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-09",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              1215,
+              405,
+              135,
+              45
+            ],
+            "faktor": 3,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 3: 1215, 405, 135, 45."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 3: 1215, 405, 135, 45.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "68099cbed32652b983eea3a7b9197368ac5eb5c4bc68a4c43de6bacce831e6be"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "soal_type": "c_pattern_neighbors",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.4",
+      "km_id": "KM-MTK-C-K5-A.4-03",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menentukan bilangan sebelum atau sesudah suatu bilangan pada pola yang melibatkan perkalian atau pembagian.",
+      "km_rumusan": "Murid mampu menentukan suku sesudah pada pola perkalian atau pembagian dengan tepat sesuai batas dan konteks TP.",
+      "indikator_rumusan": "Diberi stimulus kalimat matematika yang memuat informasi sesuai batas TP, murid menentukan suku sesudah pada pola pembagian dengan tepat.",
+      "pertanyaan": "Pola menurun 4096, 1024, 256, 64. Bilangan berikutnya adalah?",
+      "visual_data": {
+        "suku": [
+          4096,
+          1024,
+          256,
+          64
+        ],
+        "faktor": 4,
+        "arah": "mengecil",
+        "_deskripsi": "Pola menurun dengan faktor 4: 4096, 1024, 256, 64."
+      },
+      "pilihan": {
+        "a": 20,
+        "b": 12,
+        "c": 16
+      },
+      "jawaban": "c",
+      "penjelasan": "Aturan pola memakai faktor 4; nilai yang diminta adalah 16.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Kalimat matematika",
+      "deskripsi_gambar": "Pola menurun dengan faktor 4: 4096, 1024, 256, 64.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Pola menurun dengan faktor 4: 4096, 1024, 256, 64. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3d9b374f89b32205cf8112b3ce42e94824bf3d9dbce43c0b778e5830e942099b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.4-KM03-I02-CU-10",
+        "indikator_id": "IDR-MTK-C-K5-A.4-KM03-I02",
+        "template": "c_pattern_neighbors",
+        "stimulus": "Kalimat matematika",
+        "data": {
+          "visual_data": {
+            "suku": [
+              4096,
+              1024,
+              256,
+              64
+            ],
+            "faktor": 4,
+            "arah": "mengecil",
+            "_deskripsi": "Pola menurun dengan faktor 4: 4096, 1024, 256, 64."
+          }
+        },
+        "deskripsi_gambar": "Pola menurun dengan faktor 4: 4096, 1024, 256, 64.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2fef93e8dc6ed56f3f3633e035a750b82b1472d8f538b7c5a98cb233ccbb4455"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    }
+  ]
+}

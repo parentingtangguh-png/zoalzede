@@ -1,0 +1,2387 @@
+{
+  "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+  "metode_penilaian": "Otomatis",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 13 tiket yang sama peluangnya, 6 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 6,
+        "total_hasil": 13,
+        "_deskripsi": "Peluang pada gambar: 6 dari 13 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "mungkin",
+        "b": "tidak mungkin",
+        "c": "kurang mungkin"
+      },
+      "jawaban": "a",
+      "penjelasan": "Dari 6 hasil menguntungkan di antara 13 tiket, kejadian dikategorikan mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 6 dari 13 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 6 dari 13 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "99c6791fc044593b7563ccbf9218a63550d33db2922d13fac7fc96455cc2187f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-01",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 6,
+            "total_hasil": 13,
+            "_deskripsi": "Peluang pada gambar: 6 dari 13 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 6 dari 13 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e3d654d359ddac4529927a815ccc3093f400775cb58911ddfb697c288e53add2"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 13 tiket yang sama peluangnya, 0 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 0,
+        "total_hasil": 13,
+        "_deskripsi": "Peluang pada gambar: 0 dari 13 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "kurang mungkin",
+        "b": "mungkin",
+        "c": "tidak mungkin"
+      },
+      "jawaban": "c",
+      "penjelasan": "Dari 0 hasil menguntungkan di antara 13 tiket, kejadian dikategorikan tidak mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 0 dari 13 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 0 dari 13 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "71d48185285430cfb29eab446e9d7bdbf2ea09b55f35aa158fb56fb1ec72db4e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-02",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 0,
+            "total_hasil": 13,
+            "_deskripsi": "Peluang pada gambar: 0 dari 13 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 0 dari 13 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "89eb6b9305c38b018716635a37a77509f9aac61df2017ecf4cd2f1a3cbc14aa6"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 13 tiket yang sama peluangnya, 13 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 13,
+        "total_hasil": 13,
+        "_deskripsi": "Peluang pada gambar: 13 dari 13 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "kurang mungkin",
+        "b": "pasti",
+        "c": "tidak mungkin"
+      },
+      "jawaban": "b",
+      "penjelasan": "Dari 13 hasil menguntungkan di antara 13 tiket, kejadian dikategorikan pasti.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 13 dari 13 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 13 dari 13 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "06f78cac6a6d7a330525d12008fe34c08027ca8fada21ff800ffd74f59707c03",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-03",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 13,
+            "total_hasil": 13,
+            "_deskripsi": "Peluang pada gambar: 13 dari 13 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 13 dari 13 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ea1e92e2d156f9b7e4e0bb326838e6c7167c7cfe6dbed04310308c0cb87136c3"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 12 tiket yang sama peluangnya, 11 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 11,
+        "total_hasil": 12,
+        "_deskripsi": "Peluang pada gambar: 11 dari 12 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "kurang mungkin",
+        "b": "sangat mungkin",
+        "c": "tidak mungkin"
+      },
+      "jawaban": "b",
+      "penjelasan": "Dari 11 hasil menguntungkan di antara 12 tiket, kejadian dikategorikan sangat mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 11 dari 12 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 11 dari 12 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "359541e256b064b851b2031ed932424756404dda8bd7eb2ca1726b9ef03d969f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-04",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 11,
+            "total_hasil": 12,
+            "_deskripsi": "Peluang pada gambar: 11 dari 12 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 11 dari 12 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "86398217974392b58c97edc4f636ab0cefcec792b3380e66243b0f2251db2df1"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 12 tiket yang sama peluangnya, 12 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 12,
+        "total_hasil": 12,
+        "_deskripsi": "Peluang pada gambar: 12 dari 12 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "pasti",
+        "b": "tidak mungkin",
+        "c": "kurang mungkin"
+      },
+      "jawaban": "a",
+      "penjelasan": "Dari 12 hasil menguntungkan di antara 12 tiket, kejadian dikategorikan pasti.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 12 dari 12 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 12 dari 12 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "519d5cfcde1697e35d720ac1f22961e1fdbbfd267e67ac9fa8158409ccafb1e3",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-05",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 12,
+            "total_hasil": 12,
+            "_deskripsi": "Peluang pada gambar: 12 dari 12 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 12 dari 12 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fdc44e829c6a5268eb3cc93b1627d1c3e26f9df7d926c7322e3146e6795c4059"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 14 tiket yang sama peluangnya, 0 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 0,
+        "total_hasil": 14,
+        "_deskripsi": "Peluang pada gambar: 0 dari 14 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "tidak mungkin",
+        "b": "kurang mungkin",
+        "c": "mungkin"
+      },
+      "jawaban": "a",
+      "penjelasan": "Dari 0 hasil menguntungkan di antara 14 tiket, kejadian dikategorikan tidak mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 0 dari 14 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 0 dari 14 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "08737368440ee088bc934540a576ace9212b29e24312f8c27565843246ae9ac2",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-06",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 0,
+            "total_hasil": 14,
+            "_deskripsi": "Peluang pada gambar: 0 dari 14 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 0 dari 14 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1a2a6dbadb5edf3b839286693d961eb5692aa72d6190f130b17ddcdab6639f3d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 13 tiket yang sama peluangnya, 12 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 12,
+        "total_hasil": 13,
+        "_deskripsi": "Peluang pada gambar: 12 dari 13 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "tidak mungkin",
+        "b": "kurang mungkin",
+        "c": "sangat mungkin"
+      },
+      "jawaban": "c",
+      "penjelasan": "Dari 12 hasil menguntungkan di antara 13 tiket, kejadian dikategorikan sangat mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 12 dari 13 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 12 dari 13 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e22d6c58f031864a4a3b34192f98054e9b341b673a69fb13b9468bd782d1b94b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-07",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 12,
+            "total_hasil": 13,
+            "_deskripsi": "Peluang pada gambar: 12 dari 13 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 12 dari 13 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "49e1214428fd09fc94a57bfb93f03334173120ed811cd41f23f0920051349ca8"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 12 tiket yang sama peluangnya, 6 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 6,
+        "total_hasil": 12,
+        "_deskripsi": "Peluang pada gambar: 6 dari 12 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "tidak mungkin",
+        "b": "kurang mungkin",
+        "c": "mungkin"
+      },
+      "jawaban": "c",
+      "penjelasan": "Dari 6 hasil menguntungkan di antara 12 tiket, kejadian dikategorikan mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 6 dari 12 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 6 dari 12 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9d943e10ec775517febe252f1e5a75450b67c4c32f0e559c424f7d41e8eb40da",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-08",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 6,
+            "total_hasil": 12,
+            "_deskripsi": "Peluang pada gambar: 6 dari 12 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 6 dari 12 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "39cb3a783d2c0e5261ba7bb6f2c38312451ef8be0f5ee8cad2ab5aa8eccb01a0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 13 tiket yang sama peluangnya, 3 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 3,
+        "total_hasil": 13,
+        "_deskripsi": "Peluang pada gambar: 3 dari 13 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "mungkin",
+        "b": "kurang mungkin",
+        "c": "tidak mungkin"
+      },
+      "jawaban": "b",
+      "penjelasan": "Dari 3 hasil menguntungkan di antara 13 tiket, kejadian dikategorikan kurang mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 3 dari 13 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 3 dari 13 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "980f7bbef66f855b4b251477f17130bd24eb3a04090d15bb97b31a1df742f275",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-09",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 3,
+            "total_hasil": 13,
+            "_deskripsi": "Peluang pada gambar: 3 dari 13 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 3 dari 13 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "95b8b9f7e8f660c229187d4a26a676255917e6c26c4e481df13473aaa5596269"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 14 tiket yang sama peluangnya, 3 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 3,
+        "total_hasil": 14,
+        "_deskripsi": "Peluang pada gambar: 3 dari 14 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "tidak mungkin",
+        "b": "mungkin",
+        "c": "kurang mungkin"
+      },
+      "jawaban": "c",
+      "penjelasan": "Dari 3 hasil menguntungkan di antara 14 tiket, kejadian dikategorikan kurang mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 3 dari 14 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 3 dari 14 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7f181c1f93c10ec284cdd7e3f0abda0f3c3e1386374d9cbd7d37eef7d219d879",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-DIA-10",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 3,
+            "total_hasil": 14,
+            "_deskripsi": "Peluang pada gambar: 3 dari 14 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 3 dari 14 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "82dc5770da8a3a0b7c4a7fd92350576c8c45bc62b2ad1d142f762e9c091c5d1e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 15 tiket yang sama peluangnya, 15 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 15,
+        "total_hasil": 15,
+        "_deskripsi": "Peluang pada gambar: 15 dari 15 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "pasti",
+        "b": "tidak mungkin",
+        "c": "kurang mungkin"
+      },
+      "jawaban": "a",
+      "penjelasan": "Dari 15 hasil menguntungkan di antara 15 tiket, kejadian dikategorikan pasti.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 15 dari 15 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 15 dari 15 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7a4106fb4833cb3cbec4546676ff8b145b0d688663ded921d85c47ef6b3b5db9",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-01",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 15,
+            "total_hasil": 15,
+            "_deskripsi": "Peluang pada gambar: 15 dari 15 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 15 dari 15 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "94012d32fccc018cc035ae294382b7f81e3ef2d83eb87598323385a2eeb211fb"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 14 tiket yang sama peluangnya, 14 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 14,
+        "total_hasil": 14,
+        "_deskripsi": "Peluang pada gambar: 14 dari 14 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "tidak mungkin",
+        "b": "kurang mungkin",
+        "c": "pasti"
+      },
+      "jawaban": "c",
+      "penjelasan": "Dari 14 hasil menguntungkan di antara 14 tiket, kejadian dikategorikan pasti.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 14 dari 14 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 14 dari 14 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "08542d2ebf06a82ead0788d3ae8d02d08fea40c2de1add8700b8945c94169dc7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-02",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 14,
+            "total_hasil": 14,
+            "_deskripsi": "Peluang pada gambar: 14 dari 14 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 14 dari 14 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2171020db76df56a24614d37eeb96fa6aac6ac5fcdcd3b6dafef52654c0588a3"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 15 tiket yang sama peluangnya, 14 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 14,
+        "total_hasil": 15,
+        "_deskripsi": "Peluang pada gambar: 14 dari 15 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "kurang mungkin",
+        "b": "sangat mungkin",
+        "c": "tidak mungkin"
+      },
+      "jawaban": "b",
+      "penjelasan": "Dari 14 hasil menguntungkan di antara 15 tiket, kejadian dikategorikan sangat mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 14 dari 15 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 14 dari 15 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "24647008a5742d9720213f288a43fd28069360ef2a591198e2ec6f0cd69c1206",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-03",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 14,
+            "total_hasil": 15,
+            "_deskripsi": "Peluang pada gambar: 14 dari 15 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 14 dari 15 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fc6ce8736b44048266ccaba2fe66d327628aed15cc4722795e45f3f54c8c83eb"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 16 tiket yang sama peluangnya, 0 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 0,
+        "total_hasil": 16,
+        "_deskripsi": "Peluang pada gambar: 0 dari 16 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "kurang mungkin",
+        "b": "mungkin",
+        "c": "tidak mungkin"
+      },
+      "jawaban": "c",
+      "penjelasan": "Dari 0 hasil menguntungkan di antara 16 tiket, kejadian dikategorikan tidak mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 0 dari 16 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 0 dari 16 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d8dc02205a2b8080a61e0fc5e1f51086b395c90e84c288131a3fdd9f8f9110b6",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-04",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 0,
+            "total_hasil": 16,
+            "_deskripsi": "Peluang pada gambar: 0 dari 16 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 0 dari 16 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b763ed5fa0d56030317c9344e1417858dfa7985b0380c4771a810b6067f477f1"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 16 tiket yang sama peluangnya, 3 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 3,
+        "total_hasil": 16,
+        "_deskripsi": "Peluang pada gambar: 3 dari 16 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "mungkin",
+        "b": "kurang mungkin",
+        "c": "tidak mungkin"
+      },
+      "jawaban": "b",
+      "penjelasan": "Dari 3 hasil menguntungkan di antara 16 tiket, kejadian dikategorikan kurang mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 3 dari 16 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 3 dari 16 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "111fb89787e26678ee8406954d40eb2ff992244e36e7965c8d5590fe993414e1",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-05",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 3,
+            "total_hasil": 16,
+            "_deskripsi": "Peluang pada gambar: 3 dari 16 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 3 dari 16 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e0b69d83435d7d5fda7707714dcbdbe6dd74a21db5f2cb736ac07dd5137a43ef"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 15 tiket yang sama peluangnya, 8 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 8,
+        "total_hasil": 15,
+        "_deskripsi": "Peluang pada gambar: 8 dari 15 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "tidak mungkin",
+        "b": "kurang mungkin",
+        "c": "mungkin"
+      },
+      "jawaban": "c",
+      "penjelasan": "Dari 8 hasil menguntungkan di antara 15 tiket, kejadian dikategorikan mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 8 dari 15 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 8 dari 15 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6a15914b0e7ce87acff160451615ec10bbcf97cc0b4d0c7ef90acdd3f8195814",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-06",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 8,
+            "total_hasil": 15,
+            "_deskripsi": "Peluang pada gambar: 8 dari 15 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 8 dari 15 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8d4c5b559aa0b905c07f766df1537dda8920d147aa18a1d3d761e6039fe50473"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 15 tiket yang sama peluangnya, 3 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 3,
+        "total_hasil": 15,
+        "_deskripsi": "Peluang pada gambar: 3 dari 15 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "kurang mungkin",
+        "b": "tidak mungkin",
+        "c": "mungkin"
+      },
+      "jawaban": "a",
+      "penjelasan": "Dari 3 hasil menguntungkan di antara 15 tiket, kejadian dikategorikan kurang mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 3 dari 15 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 3 dari 15 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f8d89c2436fb5b7c063b4a1dc15fa3ddbbaa51614e3d3feddd20417f3777daf5",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-07",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 3,
+            "total_hasil": 15,
+            "_deskripsi": "Peluang pada gambar: 3 dari 15 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 3 dari 15 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "107555db048da7b73e551e00eabef4bff8050a24c27abcf3c05d6b4c4b7ec91a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 15 tiket yang sama peluangnya, 0 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 0,
+        "total_hasil": 15,
+        "_deskripsi": "Peluang pada gambar: 0 dari 15 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "mungkin",
+        "b": "tidak mungkin",
+        "c": "kurang mungkin"
+      },
+      "jawaban": "b",
+      "penjelasan": "Dari 0 hasil menguntungkan di antara 15 tiket, kejadian dikategorikan tidak mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 0 dari 15 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 0 dari 15 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e020e24691480380143307e338756f25c8e8e4191c2cd5a9ef84f800a63887eb",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-08",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 0,
+            "total_hasil": 15,
+            "_deskripsi": "Peluang pada gambar: 0 dari 15 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 0 dari 15 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3218a796f5afee3bec2c09b5af1fe73c8b0235975f59600006bf97c6a9d18425"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 14 tiket yang sama peluangnya, 7 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 7,
+        "total_hasil": 14,
+        "_deskripsi": "Peluang pada gambar: 7 dari 14 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "kurang mungkin",
+        "b": "mungkin",
+        "c": "tidak mungkin"
+      },
+      "jawaban": "b",
+      "penjelasan": "Dari 7 hasil menguntungkan di antara 14 tiket, kejadian dikategorikan mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 7 dari 14 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 7 dari 14 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ea7b4d3ce2e02a737020a0b696423eb57faafbec4d22eff493cca6dfe51e0dec",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-09",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 7,
+            "total_hasil": 14,
+            "_deskripsi": "Peluang pada gambar: 7 dari 14 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 7 dari 14 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6b9c348955fc9a49e07ffee54e15bf903e268743eb428ae62dff87d8492e06e0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 14 tiket yang sama peluangnya, 13 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 13,
+        "total_hasil": 14,
+        "_deskripsi": "Peluang pada gambar: 13 dari 14 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "sangat mungkin",
+        "b": "tidak mungkin",
+        "c": "kurang mungkin"
+      },
+      "jawaban": "a",
+      "penjelasan": "Dari 13 hasil menguntungkan di antara 14 tiket, kejadian dikategorikan sangat mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 13 dari 14 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 13 dari 14 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a68abf55668a02bda9da88f409590d9cc7335908d81ca3916d853dcb93546eb3",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PGT-10",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 13,
+            "total_hasil": 14,
+            "_deskripsi": "Peluang pada gambar: 13 dari 14 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 13 dari 14 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "dfb7fd1497b5cd62e40cb9b00587f932dfdbfb448166b5d0e8ea9912a23b1281"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 18 tiket yang sama peluangnya, 0 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 0,
+        "total_hasil": 18,
+        "_deskripsi": "Peluang pada gambar: 0 dari 18 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "mungkin",
+        "b": "tidak mungkin",
+        "c": "kurang mungkin"
+      },
+      "jawaban": "b",
+      "penjelasan": "Dari 0 hasil menguntungkan di antara 18 tiket, kejadian dikategorikan tidak mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 0 dari 18 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 0 dari 18 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "06b8a779a7b5149eeefd6c9f0201dfaefe22009fad7e331ba5b7980bce99d0a8",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-01",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 0,
+            "total_hasil": 18,
+            "_deskripsi": "Peluang pada gambar: 0 dari 18 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 0 dari 18 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "625fb7730c30eca3801dcf616315b93d265792fc9d9d9bea88d92024ae1df543"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 17 tiket yang sama peluangnya, 8 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 8,
+        "total_hasil": 17,
+        "_deskripsi": "Peluang pada gambar: 8 dari 17 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "kurang mungkin",
+        "b": "mungkin",
+        "c": "tidak mungkin"
+      },
+      "jawaban": "b",
+      "penjelasan": "Dari 8 hasil menguntungkan di antara 17 tiket, kejadian dikategorikan mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 8 dari 17 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 8 dari 17 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3af110501a8e83420a2b8fca8ac689cc762ff05f1328dc68f0e6e274613726af",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-02",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 8,
+            "total_hasil": 17,
+            "_deskripsi": "Peluang pada gambar: 8 dari 17 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 8 dari 17 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "fccd5856c303998af6843e9c4bfb3b7284dbaf9d012c2007dc63b9b732cb4114"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 17 tiket yang sama peluangnya, 17 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 17,
+        "total_hasil": 17,
+        "_deskripsi": "Peluang pada gambar: 17 dari 17 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "tidak mungkin",
+        "b": "kurang mungkin",
+        "c": "pasti"
+      },
+      "jawaban": "c",
+      "penjelasan": "Dari 17 hasil menguntungkan di antara 17 tiket, kejadian dikategorikan pasti.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 17 dari 17 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 17 dari 17 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f77098dfbe3139fbad25f2ef23ae3dd4077c6fa802fd54effa61462fdd1c6eca",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-03",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 17,
+            "total_hasil": 17,
+            "_deskripsi": "Peluang pada gambar: 17 dari 17 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 17 dari 17 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "538658d67cd87228cef11a2f3c351df98bea6c1d0246d023144ec3939e4813dc"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 16 tiket yang sama peluangnya, 15 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 15,
+        "total_hasil": 16,
+        "_deskripsi": "Peluang pada gambar: 15 dari 16 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "tidak mungkin",
+        "b": "kurang mungkin",
+        "c": "sangat mungkin"
+      },
+      "jawaban": "c",
+      "penjelasan": "Dari 15 hasil menguntungkan di antara 16 tiket, kejadian dikategorikan sangat mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 15 dari 16 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 15 dari 16 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "430974876c671b5709f6bc066ee127666f5b752786db4fb515cd9ca2e4e2542a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-04",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 15,
+            "total_hasil": 16,
+            "_deskripsi": "Peluang pada gambar: 15 dari 16 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 15 dari 16 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c86d32f93d2f8119efd28a65514eede64c51335e1297a698d696383395c00dc9"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 16 tiket yang sama peluangnya, 16 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 16,
+        "total_hasil": 16,
+        "_deskripsi": "Peluang pada gambar: 16 dari 16 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "kurang mungkin",
+        "b": "pasti",
+        "c": "tidak mungkin"
+      },
+      "jawaban": "b",
+      "penjelasan": "Dari 16 hasil menguntungkan di antara 16 tiket, kejadian dikategorikan pasti.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 16 dari 16 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 16 dari 16 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "61b9e173d89c900e7b38def4dd028e0ab91a4f373ef12baa323cc7db1c4d8ab7",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-05",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 16,
+            "total_hasil": 16,
+            "_deskripsi": "Peluang pada gambar: 16 dari 16 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 16 dari 16 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4f37251f4612aed88b66212ef9f5e5115b65777d4bd14a1bb504a4a0922da432"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 18 tiket yang sama peluangnya, 4 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 4,
+        "total_hasil": 18,
+        "_deskripsi": "Peluang pada gambar: 4 dari 18 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "kurang mungkin",
+        "b": "tidak mungkin",
+        "c": "mungkin"
+      },
+      "jawaban": "a",
+      "penjelasan": "Dari 4 hasil menguntungkan di antara 18 tiket, kejadian dikategorikan kurang mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 4 dari 18 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 4 dari 18 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0e016ca542531e88120090c87bb898738f411c60a1dd0f3a0aeb0c18499eb788",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-06",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 4,
+            "total_hasil": 18,
+            "_deskripsi": "Peluang pada gambar: 4 dari 18 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 4 dari 18 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "383de33f8e97ae01678849fbc5c7ea37d16ae888169f96718a2c54fa2f05fc90"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 16 tiket yang sama peluangnya, 8 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 8,
+        "total_hasil": 16,
+        "_deskripsi": "Peluang pada gambar: 8 dari 16 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "mungkin",
+        "b": "tidak mungkin",
+        "c": "kurang mungkin"
+      },
+      "jawaban": "a",
+      "penjelasan": "Dari 8 hasil menguntungkan di antara 16 tiket, kejadian dikategorikan mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 8 dari 16 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 8 dari 16 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e8861df1c47128d7bc2dbc87e4f5d71f76dce2c0be40d0f56912056b40e36e56",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-07",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 8,
+            "total_hasil": 16,
+            "_deskripsi": "Peluang pada gambar: 8 dari 16 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 8 dari 16 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "04ad26eb0a6465557857b97ee27712028523fcfeb7227151e48f1b3ce47e4547"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 17 tiket yang sama peluangnya, 0 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 0,
+        "total_hasil": 17,
+        "_deskripsi": "Peluang pada gambar: 0 dari 17 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "tidak mungkin",
+        "b": "kurang mungkin",
+        "c": "mungkin"
+      },
+      "jawaban": "a",
+      "penjelasan": "Dari 0 hasil menguntungkan di antara 17 tiket, kejadian dikategorikan tidak mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 0 dari 17 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 0 dari 17 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "fc8848d71910973e548e0de91874845ccb8dd52985dbb3be4771f7fa762f1fb4",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-08",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 0,
+            "total_hasil": 17,
+            "_deskripsi": "Peluang pada gambar: 0 dari 17 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 0 dari 17 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e90049157cfb27b4bc541543902f7aba97c81e0427a8e0c459643f19e8e84ed7"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 17 tiket yang sama peluangnya, 16 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 16,
+        "total_hasil": 17,
+        "_deskripsi": "Peluang pada gambar: 16 dari 17 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "sangat mungkin",
+        "b": "tidak mungkin",
+        "c": "kurang mungkin"
+      },
+      "jawaban": "a",
+      "penjelasan": "Dari 16 hasil menguntungkan di antara 17 tiket, kejadian dikategorikan sangat mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 16 dari 17 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 16 dari 17 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c106d3f1219272def24c7e148bac675f2d492e614ccab982a9c9ff67aa782d52",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-09",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 16,
+            "total_hasil": 17,
+            "_deskripsi": "Peluang pada gambar: 16 dari 17 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 16 dari 17 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "301cc9246e47621cbd1246d87bc901113c18028428106ffbd6d9262ffcc1554d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 17 tiket yang sama peluangnya, 3 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 3,
+        "total_hasil": 17,
+        "_deskripsi": "Peluang pada gambar: 3 dari 17 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "tidak mungkin",
+        "b": "mungkin",
+        "c": "kurang mungkin"
+      },
+      "jawaban": "c",
+      "penjelasan": "Dari 3 hasil menguntungkan di antara 17 tiket, kejadian dikategorikan kurang mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 3 dari 17 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 3 dari 17 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8b634055e234b11913537fa74a7bd1fe62e80dc3b18a0e78a640384659655911",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-PYN-10",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 3,
+            "total_hasil": 17,
+            "_deskripsi": "Peluang pada gambar: 3 dari 17 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 3 dari 17 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "15a96b8e9d5ba6ba9b86f76692bf158173a206dcc41860836e0acdb1c24be20c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 19 tiket yang sama peluangnya, 18 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 18,
+        "total_hasil": 19,
+        "_deskripsi": "Peluang pada gambar: 18 dari 19 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "tidak mungkin",
+        "b": "kurang mungkin",
+        "c": "sangat mungkin"
+      },
+      "jawaban": "c",
+      "penjelasan": "Dari 18 hasil menguntungkan di antara 19 tiket, kejadian dikategorikan sangat mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 18 dari 19 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 18 dari 19 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "61975433f5c80d75d908094b540a2339b7c45ce936c184a4f16b12e35efacdd1",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-01",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 18,
+            "total_hasil": 19,
+            "_deskripsi": "Peluang pada gambar: 18 dari 19 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 18 dari 19 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "23d36683c54947be41fe76e9787adfc392ed8df44ada64017055beecf0e17682"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 18 tiket yang sama peluangnya, 17 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 17,
+        "total_hasil": 18,
+        "_deskripsi": "Peluang pada gambar: 17 dari 18 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "kurang mungkin",
+        "b": "sangat mungkin",
+        "c": "tidak mungkin"
+      },
+      "jawaban": "b",
+      "penjelasan": "Dari 17 hasil menguntungkan di antara 18 tiket, kejadian dikategorikan sangat mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 17 dari 18 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 17 dari 18 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cb4545b0949c198513f92771f4efae17a5f1452a031dba3711537b2eab0a94a5",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-02",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 17,
+            "total_hasil": 18,
+            "_deskripsi": "Peluang pada gambar: 17 dari 18 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 17 dari 18 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "30801656a3ee5aa0e3755bbfd4c81ea4dc10e16db3592b671bbaf1817ef1362f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 19 tiket yang sama peluangnya, 0 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 0,
+        "total_hasil": 19,
+        "_deskripsi": "Peluang pada gambar: 0 dari 19 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "kurang mungkin",
+        "b": "mungkin",
+        "c": "tidak mungkin"
+      },
+      "jawaban": "c",
+      "penjelasan": "Dari 0 hasil menguntungkan di antara 19 tiket, kejadian dikategorikan tidak mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 0 dari 19 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 0 dari 19 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f7c4bfa94c4c614a6523539871ef09c7470ed2d0a8aeadf05fde6f9986efa802",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-03",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 0,
+            "total_hasil": 19,
+            "_deskripsi": "Peluang pada gambar: 0 dari 19 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 0 dari 19 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "06f8725b29024e23c8ee52ba62b503963b87b4e9b8109889708e96d101fa1a8e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 19 tiket yang sama peluangnya, 4 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 4,
+        "total_hasil": 19,
+        "_deskripsi": "Peluang pada gambar: 4 dari 19 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "mungkin",
+        "b": "kurang mungkin",
+        "c": "tidak mungkin"
+      },
+      "jawaban": "b",
+      "penjelasan": "Dari 4 hasil menguntungkan di antara 19 tiket, kejadian dikategorikan kurang mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 4 dari 19 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 4 dari 19 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a9c154275093a971200ee72b51aa4edc72eec7d87e4926737bcb32c017edb941",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-04",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 4,
+            "total_hasil": 19,
+            "_deskripsi": "Peluang pada gambar: 4 dari 19 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 4 dari 19 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "35acfbe501b72a0b517296150391317c312b9de7dafb0328069f20bf783bbe99"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 19 tiket yang sama peluangnya, 19 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 19,
+        "total_hasil": 19,
+        "_deskripsi": "Peluang pada gambar: 19 dari 19 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "kurang mungkin",
+        "b": "pasti",
+        "c": "tidak mungkin"
+      },
+      "jawaban": "b",
+      "penjelasan": "Dari 19 hasil menguntungkan di antara 19 tiket, kejadian dikategorikan pasti.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 19 dari 19 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 19 dari 19 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b76405216345cccebfa63b4e18acea22c51bc1bf6f8df1e0fc1004b5f9a9b2a6",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-05",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 19,
+            "total_hasil": 19,
+            "_deskripsi": "Peluang pada gambar: 19 dari 19 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 19 dari 19 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2a7566926987d03bd46ba6bded00d9b96985f40aab97d34716251cbaced5598f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 20 tiket yang sama peluangnya, 0 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 0,
+        "total_hasil": 20,
+        "_deskripsi": "Peluang pada gambar: 0 dari 20 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "tidak mungkin",
+        "b": "kurang mungkin",
+        "c": "mungkin"
+      },
+      "jawaban": "a",
+      "penjelasan": "Dari 0 hasil menguntungkan di antara 20 tiket, kejadian dikategorikan tidak mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 0 dari 20 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 0 dari 20 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e6c1f0bcf961521d2eb246f258e6e87293adc86ad11ed801ab26789a57a8de5f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-06",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 0,
+            "total_hasil": 20,
+            "_deskripsi": "Peluang pada gambar: 0 dari 20 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 0 dari 20 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "045c3b72639f44f2aa513fec9c1c21a69745d2cefc295f98166e31fad452d89f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 19 tiket yang sama peluangnya, 10 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 10,
+        "total_hasil": 19,
+        "_deskripsi": "Peluang pada gambar: 10 dari 19 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "mungkin",
+        "b": "tidak mungkin",
+        "c": "kurang mungkin"
+      },
+      "jawaban": "a",
+      "penjelasan": "Dari 10 hasil menguntungkan di antara 19 tiket, kejadian dikategorikan mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 10 dari 19 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 10 dari 19 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "569385f526d6269d8cb31b440ab246abb2a4655e28a9dbf8bb79e474781e6732",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-07",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 10,
+            "total_hasil": 19,
+            "_deskripsi": "Peluang pada gambar: 10 dari 19 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 10 dari 19 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6f7184758aa088202d012b43ec40bb29db9ae53201252d14af966e6c5ed8a738"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 20 tiket yang sama peluangnya, 4 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 4,
+        "total_hasil": 20,
+        "_deskripsi": "Peluang pada gambar: 4 dari 20 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "tidak mungkin",
+        "b": "mungkin",
+        "c": "kurang mungkin"
+      },
+      "jawaban": "c",
+      "penjelasan": "Dari 4 hasil menguntungkan di antara 20 tiket, kejadian dikategorikan kurang mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 4 dari 20 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 4 dari 20 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "af92cb6516bd2a417de734a11a791bb72b2a5a7e8e32e574f3f69234eeb58f75",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-08",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 4,
+            "total_hasil": 20,
+            "_deskripsi": "Peluang pada gambar: 4 dari 20 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 4 dari 20 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ac7807038357da9d41f5ff62ff94e849e6c72c32a04a75447bdbf9d0b428aba0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 18 tiket yang sama peluangnya, 18 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 18,
+        "total_hasil": 18,
+        "_deskripsi": "Peluang pada gambar: 18 dari 18 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "pasti",
+        "b": "tidak mungkin",
+        "c": "kurang mungkin"
+      },
+      "jawaban": "a",
+      "penjelasan": "Dari 18 hasil menguntungkan di antara 18 tiket, kejadian dikategorikan pasti.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 18 dari 18 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 18 dari 18 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8e1075f129782d87e07150b597818d183d17bf462f3879b78af1a8e0b57890c4",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-09",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 18,
+            "total_hasil": 18,
+            "_deskripsi": "Peluang pada gambar: 18 dari 18 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 18 dari 18 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4fe76576a92620a1df94722d82a7bcb86392ed08e33f6cee054d319ee42c990d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "soal_type": "c_probability_scale",
+      "atp_id": "ATP-MTK-C-K6",
+      "tp_id": "TP-MTK-C-K6-D.2",
+      "km_id": "KM-MTK-C-K6-D.2-02",
+      "cp_id": "CP-MTK-C-1.5",
+      "kelas": 6,
+      "tp_rumusan": "Murid dapat menentukan dan menggambarkan posisi kemungkinan suatu kejadian pada skala dari tidak mungkin hingga pasti berdasarkan informasi yang diberikan.",
+      "km_rumusan": "Murid mampu menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat sesuai batas konten dan konteks yang ditetapkan TP.",
+      "indikator_rumusan": "Diberi stimulus data yang memuat objek sesuai batas TP, murid menentukan dan menggambarkan posisi kemungkinan kejadian pada skala dari tidak mungkin hingga pasti dengan tepat.",
+      "pertanyaan": "Dari 18 tiket yang sama peluangnya, 9 berhadiah. Bagaimana kemungkinan mendapat hadiah?",
+      "visual_data": {
+        "hasil_menguntungkan": 9,
+        "total_hasil": 18,
+        "_deskripsi": "Peluang pada gambar: 9 dari 18 tiket berhadiah."
+      },
+      "pilihan": {
+        "a": "tidak mungkin",
+        "b": "kurang mungkin",
+        "c": "mungkin"
+      },
+      "jawaban": "c",
+      "penjelasan": "Dari 9 hasil menguntungkan di antara 18 tiket, kejadian dikategorikan mungkin.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Data",
+      "deskripsi_gambar": "Peluang pada gambar: 9 dari 18 tiket berhadiah.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Peluang pada gambar: 9 dari 18 tiket berhadiah. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d5435c6025c181f5c32fd80914547b2609a15861d375dddeeac1fc3965a505aa",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K6-D.2-KM02-I01-CU-10",
+        "indikator_id": "IDR-MTK-C-K6-D.2-KM02-I01",
+        "template": "c_probability_scale",
+        "stimulus": "Data",
+        "data": {
+          "visual_data": {
+            "hasil_menguntungkan": 9,
+            "total_hasil": 18,
+            "_deskripsi": "Peluang pada gambar: 9 dari 18 tiket berhadiah."
+          }
+        },
+        "deskripsi_gambar": "Peluang pada gambar: 9 dari 18 tiket berhadiah.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "29aec67b1a65176e53e7a2cad3841a6328a9dc7e587a4819c14d881b6d972c32"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    }
+  ]
+}
