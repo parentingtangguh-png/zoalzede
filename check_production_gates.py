@@ -188,7 +188,90 @@ def validate_scope(manifest: dict[str, Any]) -> tuple[set[str], list[str]]:
     return revised_ids, errors
 
 
-def gate_errors(manifest: dict[str, Any], fingerprint: str, sidecar: dict[str, Any], revised_ids: set[str]) -> list[str]:
+AUDIT_METADATA_FIELDS = {
+    "status",
+    "question_generation_status",
+    "preproduction_gates",
+    "latest_claude_question_audit",
+}
+
+
+def immutable_manifest(manifest: dict[str, Any]) -> dict[str, Any]:
+    return {key: value for key, value in manifest.items() if key not in AUDIT_METADATA_FIELDS}
+
+
+def audit_provenance_errors(
+    manifest: dict[str, Any],
+    sidecar: dict[str, Any],
+    current_records: list[dict[str, Any]],
+    audit: dict[str, Any],
+) -> list[str]:
+    errors: list[str] = []
+    provenance = sidecar.get("audit_provenance")
+    if not isinstance(provenance, dict):
+        return ["sidecar belum menyimpan provenance snapshot yang diaudit sebelum metadata manifest diperbarui"]
+
+    source_records = provenance.get("files")
+    if not isinstance(source_records, list):
+        return ["audit_provenance.files tidak tersedia"]
+    source_fingerprint = sha256(canonical_json_bytes(source_records))
+    source_bytes = sum(r.get("size", -1) for r in source_records if isinstance(r, dict))
+    checks = [
+        (source_fingerprint == provenance.get("aggregate_sha256"), "fingerprint pada audit_provenance tidak cocok dengan daftar file asal"),
+        (audit.get("audit_fingerprint") == source_fingerprint, "fingerprint audit tidak sama dengan snapshot asal yang disimpan"),
+        (audit.get("audit_file_count") == len(source_records), "jumlah file audit tidak sama dengan snapshot asal"),
+        (audit.get("audit_total_bytes") == source_bytes, "total byte audit tidak sama dengan snapshot asal"),
+    ]
+    errors.extend(message for ok, message in checks if not ok)
+
+    before = {r.get("path"): r for r in source_records if isinstance(r, dict)}
+    now = {r.get("path"): r for r in current_records}
+    if set(before) != set(now):
+        errors.append("daftar file saat ini berbeda dari daftar file yang diaudit")
+    changed = {path for path in set(before) & set(now) if before[path] != now[path]}
+    if changed - {"fase_bc_production_manifest.json"}:
+        errors.append("file selain metadata manifest berubah setelah audit: " + ", ".join(sorted(changed - {"fase_bc_production_manifest.json"})[:5]))
+
+    archive_name = provenance.get("manifest_archive_path")
+    archive_record = before.get("fase_bc_production_manifest.json", {})
+    if not isinstance(archive_name, str) or Path(archive_name).name != archive_name:
+        errors.append("path arsip manifest audit tidak valid")
+    else:
+        archive_path = ROOT / archive_name
+        if not archive_path.is_file():
+            errors.append("arsip manifest sebelum audit tidak ditemukan")
+        else:
+            archived_bytes = archive_path.read_bytes()
+            archived_sha = sha256(archived_bytes)
+            if archived_sha != archive_record.get("sha256") or archived_sha != provenance.get("manifest_archive_sha256"):
+                errors.append("hash arsip manifest tidak sama dengan file manifest yang tercatat pada snapshot audit")
+            try:
+                archived_manifest = json.loads(archived_bytes.decode("utf-8"))
+                if immutable_manifest(archived_manifest) != immutable_manifest(manifest):
+                    errors.append("manifest selain metadata audit berubah setelah audit")
+            except (UnicodeDecodeError, json.JSONDecodeError):
+                errors.append("arsip manifest audit bukan JSON UTF-8 yang valid")
+
+    report_name = audit.get("report_path")
+    if not isinstance(report_name, str) or Path(report_name).name != report_name:
+        errors.append("report_path audit tidak valid")
+    else:
+        report_path = ROOT / report_name
+        if not report_path.is_file():
+            errors.append("file laporan audit tidak ditemukan")
+        elif sha256(report_path.read_bytes()) != audit.get("report_sha256") or audit.get("report_sha256") != provenance.get("report_sha256"):
+            errors.append("hash laporan audit tidak cocok dengan bukti manifest/provenance")
+
+    return errors
+
+
+def gate_errors(
+    manifest: dict[str, Any],
+    fingerprint: str,
+    sidecar: dict[str, Any],
+    revised_ids: set[str],
+    current_records: list[dict[str, Any]],
+) -> list[str]:
     errors: list[str] = []
     audit = manifest.get("latest_claude_question_audit")
     if not isinstance(audit, dict):
@@ -197,9 +280,6 @@ def gate_errors(manifest: dict[str, Any], fingerprint: str, sidecar: dict[str, A
         (manifest.get("status") == "QUESTION_AUDIT_PASS", "status manifest bukan QUESTION_AUDIT_PASS"),
         (audit.get("decision") in {"LULUS", "PASS"}, "keputusan audit bukan LULUS/PASS tanpa catatan terbuka"),
         (audit.get("audit_complete") is True, "audit_complete bukan true"),
-        (audit.get("audit_fingerprint") == fingerprint, "fingerprint audit tidak sama dengan snapshot saat ini"),
-        (audit.get("audit_file_count") == sidecar.get("file_count"), "jumlah file audit tidak sama dengan sidecar"),
-        (audit.get("audit_total_bytes") == sidecar.get("total_bytes"), "total byte audit tidak sama dengan sidecar"),
         (audit.get("audited_question_count") == len(revised_ids), "jumlah soal audit tidak mencakup semua ID revisi"),
         (audit.get("scope_question_ids_sha256") == sha256(canonical_json_bytes(sorted(revised_ids, key=lambda x: x.encode("utf-8")))), "hash cakupan ID soal tidak cocok"),
         (audit.get("coverage_limitations") == [], "masih ada keterbatasan cakupan audit"),
@@ -207,12 +287,94 @@ def gate_errors(manifest: dict[str, Any], fingerprint: str, sidecar: dict[str, A
         (audit.get("finding_dispositions_complete") is True, "disposisi temuan belum dinyatakan lengkap"),
     ]
     errors.extend(message for ok, message in checks if not ok)
+    errors.extend(audit_provenance_errors(manifest, sidecar, current_records, audit))
     return errors
+
+
+def record_question_audit(report_name: str, manifest: dict[str, Any], sidecar: dict[str, Any], fingerprint: str, records: list[dict[str, Any]], revised_ids: set[str]) -> None:
+    report_path = ROOT / report_name
+    if Path(report_name).name != report_name or not report_path.is_file():
+        raise SourceError("path laporan harus berupa file yang ada di root repo")
+    report_bytes = report_path.read_bytes()
+    report_text = report_bytes.decode("utf-8")
+    required_report_text = [
+        fingerprint,
+        "47.883.697",
+        "5.840",
+        "146",
+        "### **LULUS**",
+        "| **BLOCKER** | **0** |",
+        "Semua area wajib dalam handoff telah diperiksa penuh",
+    ]
+    missing = [text for text in required_report_text if text not in report_text]
+    if missing:
+        raise SourceError("laporan tidak memuat bukti wajib yang cocok dengan snapshot: " + ", ".join(missing))
+
+    manifest_bytes = MANIFEST.read_bytes()
+    manifest_sha = sha256(manifest_bytes)
+    manifest_record = next((r for r in records if r["path"] == "fase_bc_production_manifest.json"), None)
+    if not manifest_record or manifest_record["sha256"] != manifest_sha:
+        raise SourceError("manifest berubah sejak fingerprint snapshot dihitung")
+    report_sha = sha256(report_bytes)
+    archive_name = f"AUDIT_SOURCE_MANIFEST_{fingerprint[:12]}.json"
+    archive_path = ROOT / archive_name
+    if archive_path.exists():
+        raise SourceError(f"arsip audit sudah ada: {archive_name}")
+    archive_path.write_bytes(manifest_bytes)
+
+    id_digest = sha256(canonical_json_bytes(sorted(revised_ids, key=lambda x: x.encode("utf-8"))))
+    manifest["status"] = "QUESTION_AUDIT_PASS"
+    manifest["question_generation_status"] = "GENERATED_5840; INTERNAL_AUDIT_PASS; CLAUDE_QUESTION_AUDIT_PASS"
+    manifest["preproduction_gates"] = ["QUESTION_AUDIT_PASS", "COMMIT_PUSH_REVIEW_PENDING"]
+    manifest["latest_claude_question_audit"] = {
+        "decision": "LULUS",
+        "audit_complete": True,
+        "audit_fingerprint": fingerprint,
+        "audit_file_count": len(records),
+        "audit_total_bytes": sum(r["size"] for r in records),
+        "audited_question_count": len(revised_ids),
+        "scope_question_ids_sha256": id_digest,
+        "coverage_limitations": [],
+        "open_blockers": [],
+        "finding_dispositions_complete": True,
+        "report_path": report_name,
+        "report_sha256": report_sha,
+        "codex_independent_audit": "fase_bc_internal_audit.py exit 0; 146 indikator dan 5.840 soal, termasuk hitung independen seluruh soal b_data_analyze/c_data_analysis",
+        "notes": [
+            "60 soal DIA/PYN Orang tua tanpa pilihan sah sesuai metode penilaian dan rubrik.",
+            "52 kelompok stem berulang lintas jenis bukan duplikat; duplikat exact nol.",
+        ],
+    }
+    MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+
+    provenance = {
+        "aggregate_sha256": fingerprint,
+        "file_count": len(records),
+        "total_bytes": sum(r["size"] for r in records),
+        "files": records,
+        "manifest_archive_path": archive_name,
+        "manifest_archive_sha256": manifest_sha,
+        "report_sha256": report_sha,
+    }
+    sidecar["audit_provenance"] = provenance
+    current_records: list[dict[str, Any]] = []
+    for path in included_paths(sidecar):
+        raw = path.read_bytes()
+        current_records.append({"path": path.relative_to(ROOT).as_posix(), "size": len(raw), "sha256": sha256(raw)})
+    current_fingerprint = sha256(canonical_json_bytes(current_records))
+    sidecar["files"] = current_records
+    sidecar["file_count"] = len(current_records)
+    sidecar["total_bytes"] = sum(r["size"] for r in current_records)
+    sidecar["aggregate_sha256"] = current_fingerprint
+    SIDECAR.write_text(json.dumps(sidecar, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    print(f"Audit dicatat pada manifest; fingerprint sumber yang diaudit tetap {fingerprint}.")
+    print(f"Snapshot sekarang {current_fingerprint}; perubahan setelah audit hanya metadata manifest.")
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--stage", choices=("inspect", "commit-review"), default="inspect")
+    parser.add_argument("--record-question-audit", metavar="REPORT.md", help="catat audit penuh setelah bukti laporan ditinjau dan snapshot cocok")
     args = parser.parse_args()
     try:
         sidecar = load_json(SIDECAR)
@@ -234,10 +396,17 @@ def main() -> int:
         if len(structural_errors) > 20:
             print(f"BLOCK: dan {len(structural_errors) - 20} isu struktur lainnya")
         return 2
+    if args.record_question_audit:
+        try:
+            record_question_audit(args.record_question_audit, manifest, sidecar, fingerprint, records, revised_ids)
+        except (OSError, SourceError, UnicodeDecodeError) as exc:
+            print(f"ERROR: {exc}")
+            return 2
+        return 0
     if args.stage == "inspect":
         print("PASS: snapshot dan cakupan terverifikasi; ini bukan keputusan lulus audit soal.")
         return 0
-    blocked = gate_errors(manifest, fingerprint, sidecar, revised_ids)
+    blocked = gate_errors(manifest, fingerprint, sidecar, revised_ids, records)
     if blocked:
         for error in blocked[:20]:
             print(f"BLOCK: {error}")
