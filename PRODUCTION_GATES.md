@@ -30,24 +30,29 @@ Setelah Claude mengaudit seluruh soal revisi, Codex mencatat objek `latest_claud
 {
   "decision": "LULUS",
   "audit_complete": true,
-  "audit_fingerprint": "<fingerprint sidecar saat ini>",
+  "audit_fingerprint": "<fingerprint snapshot yang benar-benar diaudit>",
   "audit_file_count": 0,
   "audit_total_bytes": 0,
   "audited_question_count": 0,
   "scope_question_ids_sha256": "<hash himpunan ID soal revisi>",
   "coverage_limitations": [],
   "open_blockers": [],
-  "finding_dispositions_complete": true
+  "finding_dispositions_complete": true,
+  "report_path": "AUDIT_SOAL_FASE_BC_YYYY-MM-DD.md",
+  "report_sha256": "<SHA-256 laporan audit>"
 }
 ```
 
 Nilai jumlah dan hash tidak boleh disalin dari contoh atau sesi sebelumnya; hitung ulang dengan checker. Hash ID adalah SHA-256 atas JSON UTF-8 kanonis dari daftar ID unik yang diurutkan menurut byte UTF-8, `ensure_ascii=False`, `sort_keys=True`, separator koma/titik dua tanpa spasi, tanpa newline akhir. `decision` harus tepat `LULUS` atau `PASS`; keputusan dengan catatan tidak memenuhi gerbang ini. Jika catatan hanya berupa observasi non-blocker, auditor harus menjelaskan disposisinya dan menyatakan cakupan lengkap; Codex harus mencatat hasil akhir kanonis setelah semua disposisi ditutup.
+
+Karena manifest produksi sendiri termasuk dalam fingerprint, pencatatan hasil audit mengubah byte manifest setelah audit. Gunakan `python check_production_gates.py --record-question-audit AUDIT_SOAL_FASE_BC_YYYY-MM-DD.md` setelah laporan ditinjau. Checker mengarsipkan byte manifest pra-audit, menyimpan daftar file/fingerprint snapshot audit di sidecar, mencatat hash laporan, memperbarui status manifest, lalu menghitung ulang sidecar. Gerbang menerima fingerprint audit pra-pembaruan hanya jika setiap file selain metadata manifest tetap byte-identik, arsip cocok dengan hash manifest pra-audit, dan seluruh field manifest lain tetap sama. Arsip dan laporan berada di luar cakupan fingerprint. Jangan mengubah soal atau file cakupan saat merekam hasil audit.
 
 Pada tahap ini `status` tingkat atas manifest harus tepat `QUESTION_AUDIT_PASS`. Status `PENDING`, `LULUS_DENGAN_CATATAN`, atau status lama lainnya tidak pernah diinterpretasikan sebagai lulus.
 
 ## Perintah operasional
 
 - Pemeriksaan integritas snapshot dan cakupan: `python check_production_gates.py --stage inspect`
+- Pencatatan audit Claude penuh setelah laporan ditinjau: `python check_production_gates.py --record-question-audit AUDIT_SOAL_FASE_BC_YYYY-MM-DD.md`
 - Keputusan boleh commit sumber setelah audit soal: `python check_production_gates.py --stage commit-review`
 - Exit `0` berarti hanya gerbang yang diminta lulus. Exit `1` berarti gerbang tertahan oleh status/bukti yang belum lengkap. Exit `2` berarti sumber, fingerprint, identitas, atau struktur tidak cocok.
 
