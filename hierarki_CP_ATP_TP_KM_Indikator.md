@@ -3,11 +3,11 @@
 ## Status
 
 - **Cakupan Bank Soal:** Kelas 1–6, Fase A–C. Fase A mencakup MTK, BI, PAI, dan PPKn; Fase B mencakup seluruh mapel Fase A ditambah Bing dan IPAS; Fase C mencakup mapel yang sama dengan Fase B.
-- **Lingkup operasional dokumen ini:** Matematika Fase A Kelas 1–2, fondasi Matematika Fase B Kelas 3–4, dan fondasi Matematika Fase C Kelas 5–6. Fase B memiliki 5 CP, satu alur ATP, dan 19 TP internal berstatus **SIAP DITURUNKAN**; Fase C memiliki 5 CP, satu alur ATP, dan 38 TP internal berstatus **SIAP DITURUNKAN** menjadi KM, indikator, dan soal.
-- **Fokus pengerjaan saat ini:** menurunkan TP Matematika Fase B dan C menjadi KM, indikator, dan soal. Pekerjaan turunan belum dianggap selesai hanya karena CP/ATP/TP siap.
+- **Lingkup operasional dokumen ini:** Matematika Fase A Kelas 1–2, Matematika Fase B Kelas 3–4, dan Matematika Fase C Kelas 5–6. Fase B memiliki 5 CP, satu alur ATP, 19 TP internal, 24 KM, 24 indikator, dan 960 soal; Fase C memiliki 5 CP, satu alur ATP, 38 TP internal, 38 KM, 38 indikator, dan 1.520 soal. Turunan Fase B/C telah diproduksi; identitas dan cakupan setiap TP tercantum di `fase_bc_peta_cakupan.md`, sedangkan jumlah agregat tercatat di `fase_bc_production_manifest.json`.
+- **Fokus dokumen ini:** menjaga keterlacakan CP/ATP/TP serta batas rumusan sumber. Status audit dan publikasi dicatat pada manifest serta handoff masing-masing tahap.
 - **Sifat dokumen:** dokumen induk tunggal yang menggabungkan peta ketertelusuran, audit stimulus dan penilaian, spesifikasi gambar, serta keputusan arsitektur dan desain. Dokumen ini mengacu pada rumusan CP resmi; TP dirumuskan untuk kebutuhan pembelajaran, sedangkan KM dan indikator merupakan penguraian internal Bank Soal.
-- **Catatan status:** CP Fase A, B, dan C merujuk pada rumusan resmi pemerintah. TP/ATP Fase A tetap berstatus rumusan kerja menunggu ratifikasi sesuai bagian 4 aturan 8. Atas arahan pengguna tanggal 3 Desember 2026, contoh ATP Fase B dan C ditetapkan sebagai rumusan kerja TP internal beridentitas dan **SIAP DITURUNKAN**. Status ini adalah keputusan operasional Bank Soal, bukan ratifikasi pemerintah atau klaim bahwa KM, indikator, dan soal Fase B/C sudah dibuat atau diaudit. Kode CP/ATP/TP internal adalah identitas ketertelusuran Bank Soal.
-- **Jumlah kerja:** 35 TP, 85 KM, 87 indikator, dan 3.480 soal adalah jumlah operasional Fase A. Fondasi Fase B memiliki 5 CP, 1 alur ATP, dan 19 TP; fondasi Fase C memiliki 5 CP, 1 alur ATP, dan 38 TP. Keduanya siap diturunkan; jumlah KM, indikator, dan soal Fase B/C belum ditetapkan. Kategori kecakapan berpikir dicatat pada setiap soal; sebarannya fleksibel dalam setiap kelompok 10 soal dan alokasi tiap nomor tercantum di konfigurasi (lihat bagian 3.6).
+- **Catatan status:** CP Fase A, B, dan C merujuk pada rumusan resmi pemerintah. TP/ATP Fase A tetap berstatus rumusan kerja menunggu ratifikasi sesuai bagian 4 aturan 8. Atas arahan pengguna tanggal 3 Desember 2026, contoh ATP Fase B dan C ditetapkan sebagai rumusan kerja TP internal beridentitas; keputusan operasional ini bukan ratifikasi pemerintah. Kode CP/ATP/TP internal adalah identitas ketertelusuran Bank Soal. KM, indikator, dan soal Fase B/C telah diturunkan dari sumber tersebut dan jumlah aktualnya diringkas di bawah.
+- **Jumlah kerja:** Fase A memiliki 35 TP, 85 KM, 87 indikator, dan 3.480 soal. Fase B memiliki 19 TP, 24 KM, 24 indikator, dan 960 soal (5 indikator baseline dan 19 indikator baru). Fase C memiliki 38 TP, 38 KM, 38 indikator, dan 1.520 soal. Total Fase B/C adalah 57 TP, 62 KM, 62 indikator, dan 2.480 soal; 2.280 soal merupakan produksi baru dan 200 soal baseline dipertahankan. Kategori kecakapan berpikir dicatat pada setiap soal; sebarannya fleksibel dalam setiap kelompok 10 soal dan alokasi tiap nomor tercantum di konfigurasi (lihat bagian 3.6).
 - **Struktur dokumen:** materi dari tiga dokumen yang sebelumnya terpisah kini disatukan ke dalam Lampiran A–C; dokumen ini menjadi satu-satunya dokumen Markdown induk Bank Soal.
 - **Lampiran dalam dokumen ini:**
   - [Lampiran A — Audit Stimulus Soal](#lampiran-a-audit-stimulus-soal) — jenis stimulus per indikator dan metode dasar untuk soal Kategori I/II.
@@ -18,7 +18,7 @@
 
 Bank Soal adalah sistem soal terstruktur untuk siswa SD Kelas 1–6, Fase A–C, pada mata pelajaran yang ditetapkan untuk setiap fase. Fase A mencakup MTK, BI, PAI, dan PPKn; Fase B mencakup mapel Fase A ditambah Bing dan IPAS; Fase C mencakup mapel yang sama dengan Fase B. Bank Soal diorganisasi dengan ketertelusuran **CP → TP → KM → Indikator → Soal**; ATP menyusun TP secara sistematis dan logis dalam satu fase. Setiap indikator menghasilkan 40 soal yang terdiri atas empat jenis soal masing-masing 10 soal. Setiap soal dirancang untuk mengecek kemampuan siswa sesuai fase dan kelas, dengan lintasan: **Diagnostik** (cek kemampuan awal) → **Penguatan atau Pengayaan** (tergantung hasil Diagnostik) → **Cek Ulang** (mengukur hasil setelah lintasan belajar).
 
-**Status kerja:** struktur Matematika Fase A Kelas 1–2 tetap terdokumentasi dengan 35 TP, 85 KM, 87 indikator, dan 3.480 soal. Fondasi Matematika Fase B Kelas 3–4 dan Fase C Kelas 5–6 siap diturunkan menjadi KM, indikator, dan soal; pekerjaan turunan Fase B/C tidak dilakukan dalam perubahan ini.
+**Status kerja:** struktur Matematika Fase A Kelas 1–2 terdokumentasi dengan 35 TP, 85 KM, 87 indikator, dan 3.480 soal. Turunan Matematika Fase B Kelas 3–4 mencakup 19 TP, 24 KM, 24 indikator, dan 960 soal; turunan Fase C Kelas 5–6 mencakup 38 TP, 38 KM, 38 indikator, dan 1.520 soal. Rincian identitas dan cakupan setiap TP tersedia di `fase_bc_peta_cakupan.md`; jumlah keseluruhan tercatat di manifest produksi.
 
 Setiap soal menggunakan tepat satu metode penilaian:
 
@@ -161,7 +161,7 @@ Kode sumber dan identitas TP lengkap beserta rumusan internalnya tercantum pada 
 
 Pedoman Kemendikdasmen menyatakan ATP perlu menuntaskan satu fase; TP yang telah dirumuskan disusun menjadi satu alur yang sistematis dan logis dari awal hingga akhir fase. Karena itu ATP mencakup satu mata pelajaran dalam satu fase, bukan hanya satu kelas. [Sumber resmi: Perumusan Tujuan Pembelajaran (TP) dan Penyusunan Alur Tujuan Pembelajaran (ATP), Kemendikdasmen](https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52513306767897-Perumusan-Tujuan-Pembelajaran-TP-dan-Penyusunan-Alur-Tujuan-Pembelajaran-ATP)
 
-Untuk kebutuhan kerja saat ini, satu alur ATP Matematika Fase A memuat 35 TP: 14 TP yang dialokasikan ke Kelas 1, lalu 21 TP yang dialokasikan ke Kelas 2. Satu alur ATP Fase B memuat 19 TP (8 Kelas III, 11 Kelas IV), dan satu alur ATP Fase C memuat 38 TP (16 Kelas V, 22 Kelas VI). Pada ketiga fase, urutan ATP mencakup satu fase; penanda kelas menunjukkan penempatan TP, bukan ATP fase yang berdiri sendiri. ID ATP internal berpenanda kelas dipertahankan sebagai penanda pengelompokan dan penempatan. Rumusan Fase A tetap mengikuti ketentuan ratifikasi pada aturan 8; fondasi CP/ATP/TP Fase B dan C telah ditetapkan **SIAP DITURUNKAN** menjadi KM, indikator, dan soal. Kesiapan tersebut membekukan identitas dan cakupan sumber untuk pekerjaan turunan, bukan menyatakan hasil turunannya sudah dibuat atau diaudit. Urutan kode TP tidak harus naik secara numerik.
+Untuk kebutuhan kerja saat ini, satu alur ATP Matematika Fase A memuat 35 TP: 14 TP yang dialokasikan ke Kelas 1, lalu 21 TP yang dialokasikan ke Kelas 2. Satu alur ATP Fase B memuat 19 TP (8 Kelas III, 11 Kelas IV), dan satu alur ATP Fase C memuat 38 TP (16 Kelas V, 22 Kelas VI). Pada ketiga fase, urutan ATP mencakup satu fase; penanda kelas menunjukkan penempatan TP, bukan ATP fase yang berdiri sendiri. ID ATP internal berpenanda kelas dipertahankan sebagai penanda pengelompokan dan penempatan. Rumusan Fase A tetap mengikuti ketentuan ratifikasi pada aturan 8. CP/ATP/TP Fase B dan C yang sebelumnya berstatus **SIAP DITURUNKAN** kini memiliki turunan operasional: Fase B 19 TP → 24 KM → 24 indikator → 960 soal; Fase C 38 TP → 38 KM → 38 indikator → 1.520 soal. Urutan kode TP tidak harus naik secara numerik.
 
 Format identitas internal ATP:
 
@@ -245,11 +245,11 @@ Tabel berikut menyajikan **satu alur ATP Matematika Fase A** dari awal hingga ak
 | 34 | 2 | `ATP-MTK-A-K2` | `D.2` | Murid dapat menyortir dan mengelompokkan data dari kumpulan benda yang disajikan secara acak menjadi paling banyak empat kategori berdasarkan atribut atau kriteria yang relevan. |
 | 35 | 2 | `ATP-MTK-A-K2` | `D.3` | Murid dapat menyajikan data banyak benda dalam bentuk turus dan piktogram untuk paling banyak empat kategori dengan mempertahankan kesesuaian antara kategori dan jumlah benda. |
 
-#### 3.3.1 ATP/TP Matematika Fase B dan C siap diturunkan
+#### 3.3.1 ATP/TP Matematika Fase B dan C dan status turunannya
 
-Sembilan belas contoh Fase B dan 38 contoh Fase C berikut menjadi basis rumusan kerja TP internal yang memiliki identitas dan pemetaan CP Bank Soal. Nomor/kode sumber, rumusan contoh pemerintah, dan pembagian kelas dipertahankan di kolom sumber agar setiap adaptasi internal dapat dilacak. Atas arahan pengguna tanggal 3 Desember 2026, CP, satu alur ATP per fase, dan TP internal Fase B serta Fase C ditetapkan **SIAP DITURUNKAN** menjadi KM, indikator, dan soal. Ini adalah status operasional Bank Soal, bukan pengesahan pemerintah atau klaim bahwa materi turunannya telah dibuat, diverifikasi, atau dipublikasikan. Sumbernya adalah *Panduan Mata Pelajaran Matematika Fase A–F dan Fase F Tingkat Lanjut* terbitan Pusat Kurikulum dan Pembelajaran, BSKAP, 2025, halaman cetak 257–260. Contoh pemerintah dapat diadaptasi dan bukan ketentuan bahwa setiap sekolah wajib memakai redaksi atau urutan ini.
+Sembilan belas contoh Fase B dan 38 contoh Fase C berikut menjadi basis rumusan kerja TP internal yang memiliki identitas dan pemetaan CP Bank Soal. Nomor/kode sumber, rumusan contoh pemerintah, dan pembagian kelas dipertahankan di kolom sumber agar setiap adaptasi internal dapat dilacak. Atas arahan pengguna tanggal 3 Desember 2026, CP, satu alur ATP per fase, dan TP internal Fase B serta Fase C ditetapkan sebagai sumber operasional Bank Soal; status awal **SIAP DITURUNKAN** kini telah dilanjutkan dengan produksi KM, indikator, dan soal. Jumlah produksi dan keterlacakan per TP diringkas di bagian Status, `fase_bc_peta_cakupan.md`, dan manifest produksi. Ini bukan pengesahan pemerintah. Sumber TP adalah *Panduan Mata Pelajaran Matematika Fase A–F dan Fase F Tingkat Lanjut* terbitan Pusat Kurikulum dan Pembelajaran, BSKAP, 2025, halaman cetak 257–260. Contoh pemerintah dapat diadaptasi dan bukan ketentuan bahwa setiap sekolah wajib memakai redaksi atau urutan ini.
 
-**ATP Fase B — satu alur fase, siap diturunkan menjadi KM/indikator/soal**
+**ATP Fase B — satu alur fase; 19 TP telah diturunkan menjadi 24 KM, 24 indikator, dan 960 soal**
 
 Sembilan belas contoh pemerintah berikut menjadi basis 19 TP internal. Nomor sumber dan rumusan contoh dipertahankan verbatim; identitas internal dan pemetaan CP ditambahkan untuk menjamin ketertelusuran. Kode `B/A/P/G/D` pada ID TP menyatakan elemen Bilangan/Aljabar/Pengukuran/Geometri/Analisis Data dan Peluang, bukan fase.
 
@@ -275,7 +275,7 @@ Sembilan belas contoh pemerintah berikut menjadi basis 19 TP internal. Nomor sum
 | 18 | IV | `ATP-MTK-B-K4` | `TP-MTK-B-K4-D.1` | `CP-MTK-B-1.5` | Mengurutkan, membandingkan, dan menyajikan data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan). |
 | 19 | IV | `ATP-MTK-B-K4` | `TP-MTK-B-K4-D.2` | `CP-MTK-B-1.5` | Menganalisis dan menginterpretasi data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan). |
 
-**Rumusan TP internal Fase B yang siap diturunkan:**
+**Rumusan TP internal Fase B:**
 
 | ID TP internal | Rumusan TP internal |
 |---|---|
@@ -301,11 +301,11 @@ Sembilan belas contoh pemerintah berikut menjadi basis 19 TP internal. Nomor sum
 
 **Cakupan dan kesiapan turunan:** seluruh lima elemen CP Fase B memiliki sedikitnya satu TP induk. TP `TP-MTK-B-K4-P.2` diperluas dari contoh ATP sumber agar juga mencakup hubungan satuan berat baku g–kg, karena hal itu diminta eksplisit oleh CP Fase B; contoh sumber nomor 16 di tabel tetap ditampilkan tanpa perubahan. Untuk soal Bank Soal, benda konkret pada contoh sumber harus direpresentasikan melalui gambar atau teks dan tidak boleh mensyaratkan alat/benda fisik.
 
-**Status:** atas arahan pengguna 3 Desember 2026, 5 CP, 1 alur ATP fase, dan 19 TP internal di atas berstatus **SIAP DITURUNKAN** menjadi KM, indikator, dan soal. Status ini membekukan identitas serta cakupan sumber untuk tahap turunan; status tersebut tidak menyatakan KM/indikator/soal telah dibuat, diverifikasi, atau dipublikasikan. Sebelum membuat soal, pemetaan turunan harus tetap memeriksa batas kelas III/IV, ketercakupan setiap CP, serta ketentuan stimulus teks/gambar.
+**Status:** atas arahan pengguna 3 Desember 2026, 5 CP, 1 alur ATP fase, dan 19 TP internal di atas ditetapkan sebagai sumber operasional. Turunannya telah diproduksi menjadi 24 KM, 24 indikator, dan 960 soal; 5 indikator/200 soal merupakan baseline yang dipertahankan dan 19 indikator/760 soal merupakan produksi baru. Pemetaan turunan mempertahankan batas kelas III/IV, ketercakupan CP, dan ketentuan stimulus teks/gambar. Status internal ini bukan pengesahan pemerintah.
 
-### Draft turunan KM dan indikator Fase B — batch awal
+### Baseline KM dan indikator Fase B — batch awal
 
-Lima baris berikut adalah draft kerja untuk menguji clone generator Fase B. Identitas CP–ATP–TP dipertahankan persis dari hierarki. Setiap KM/indikator masih menunggu audit Claude; batch ini tidak menyatakan TP induk telah tercakup seluruhnya. Khusus `TP-MTK-B-K3-A.2`, cakupan draft ini hanya pola bilangan numerik, belum pola gambar/objek.
+Lima baris berikut adalah KM/indikator baseline yang dibentuk pada batch awal untuk menguji clone generator Fase B dan kini dipertahankan sebagai bagian dari 24 indikator Fase B. Identitas CP–ATP–TP tetap sama dengan hierarki. Kelima indikator baseline telah diaudit; tiap indikator memiliki 40 soal. Baseline ini hanya mencakup sebagian TP induk, bukan keseluruhan cakupannya. Khusus `TP-MTK-B-K3-A.2`, `KM-MTK-B-K3-A.2-01` mencakup pola bilangan numerik; cakupan pola gambar/objek diturunkan terpisah ke `KM-MTK-B-K3-A.2-02`.
 
 | ID CP | ID ATP | ID TP | ID KM | Rumusan KM | ID Indikator | Rumusan indikator | Template generator |
 |---|---|---|---|---|---|---|---|
@@ -315,9 +315,9 @@ Lima baris berikut adalah draft kerja untuk menguji clone generator Fase B. Iden
 | `CP-MTK-B-1.2` | `ATP-MTK-B-K3` | `TP-MTK-B-K3-A.1` | `KM-MTK-B-K3-A.1-01` | Menentukan bilangan yang belum diketahui dalam kalimat penjumlahan atau pengurangan bilangan cacah sampai 100. | `IDR-MTK-B-K3-A.1-KM01-I01` | Dari kalimat matematika penjumlahan atau pengurangan dengan satu kotak kosong, murid menentukan bilangan yang membuat kalimat itu benar. | `b_unknown_add_sub_100` |
 | `CP-MTK-B-1.2` | `ATP-MTK-B-K3` | `TP-MTK-B-K3-A.2` | `KM-MTK-B-K3-A.2-01` | Menentukan suku berikutnya pada pola bilangan cacah sampai 100 dengan perubahan tambah atau kurang yang tetap. | `IDR-MTK-B-K3-A.2-KM01-I01` | Dari empat suku awal pola bilangan yang bertambah atau berkurang dengan langkah tetap, murid menentukan suku berikutnya tanpa mengubah aturannya. | `b_patterns_add_sub_100` |
 
-Status seluruh lima KM/indikator: **DRAFT_GENERATED_PENDING_CLAUDE_AUDIT**. Setiap indikator dikonfigurasi dengan 10 soal DIA, 10 PGT, 10 PYN, dan 10 CU. Rumusan soal dan identitas hasil generator harus diperiksa sebelum commit lokal.
+Status kelima KM/indikator pada tabel: **BASELINE DIAUDIT DAN DIPERTAHANKAN**. Masing-masing memiliki 10 soal DIA, 10 PGT, 10 PYN, dan 10 CU. Indikator baru yang memperluas cakupan TP tercatat terpisah di `fase_bc_peta_cakupan.md`.
 
-**ATP Fase C — satu alur fase, siap diturunkan menjadi KM/indikator/soal**
+**ATP Fase C — satu alur fase; 38 TP telah diturunkan menjadi 38 KM, 38 indikator, dan 1.520 soal**
 
 | Kode/no. sumber | Kelas | ID ATP internal | ID TP internal | CP induk | Contoh ATP pemerintah (verbatim) |
 |---|---|---|---|---|---|
@@ -360,7 +360,7 @@ Status seluruh lima KM/indikator: **DRAFT_GENERATED_PENDING_CLAUDE_AUDIT**. Seti
 | D2 | VI | `ATP-MTK-C-K6` | `TP-MTK-C-K6-D.2` | `CP-MTK-C-1.5` | Menentukan, menggambar skala kemungkinan (tidak mungkin, kurang mungkin, mungkin, sangat mungkin, pasti). |
 | D3 | VI | `ATP-MTK-C-K6` | `TP-MTK-C-K6-D.3` | `CP-MTK-C-1.5` | Menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak. |
 
-**Rumusan TP internal Fase C yang siap diturunkan:**
+**Rumusan TP internal Fase C:**
 
 | ID TP internal | Rumusan TP internal |
 |---|---|
@@ -405,7 +405,7 @@ Status seluruh lima KM/indikator: **DRAFT_GENERATED_PENDING_CLAUDE_AUDIT**. Seti
 
 **Cakupan dan kesiapan turunan:** seluruh lima elemen CP Fase C memiliki TP induk. Satu alur ATP memuat 16 TP Kelas V dan 22 TP Kelas VI. Rumusan internal mempertahankan ruang lingkup contoh sumber serta memperjelas tindakan yang dapat diturunkan; kode/rumusan pemerintah tetap terlihat pada tabel sebagai jejak sumber. Soal turunan harus menyajikan sudut, busur derajat, bangun, peta berpetak, data, dan hasil percobaan melalui teks/gambar; soal tidak boleh mewajibkan murid memakai alat fisik atau melakukan percobaan di luar stimulus yang disediakan.
 
-**Status:** atas arahan pengguna, 5 CP, 1 alur ATP fase, dan 38 TP internal Fase C ditetapkan **SIAP DITURUNKAN** menjadi KM, indikator, dan soal. Ini adalah status operasional Bank Soal, bukan ratifikasi pemerintah atau klaim bahwa materi turunan sudah dibuat, diverifikasi, atau dipublikasikan. Sebelum membuat turunan, pastikan batas kelas V/VI, ketercakupan tiap CP, dan kesesuaian data/kunci untuk rasio, pecahan, pengukuran, geometri, serta peluang.
+**Status:** atas arahan pengguna, 5 CP, 1 alur ATP fase, dan 38 TP internal Fase C ditetapkan sebagai sumber operasional Bank Soal. Turunannya telah diproduksi menjadi 38 KM, 38 indikator, dan 1.520 soal. Pemetaan turunan mempertahankan batas kelas V/VI, ketercakupan tiap CP, dan kesesuaian data/kunci untuk rasio, pecahan, pengukuran, geometri, serta peluang. Status internal ini bukan ratifikasi pemerintah.
 
 **Sumber resmi:** [Panduan Mata Pelajaran Matematika Fase A–F dan Fase F Tingkat Lanjut (2025), repositori Kemendikdasmen](https://repositori.kemendikdasmen.go.id/33608/). Dalam panduan tersebut, contoh ATP Fase A Kelas I mencantumkan B.7 dan contoh ATP Fase A Kelas II mencantumkan G.7; contoh ATP Fase C mencantumkan G4 tentang lokasi pada peta bersistem petak. Contoh pemerintah tersebut mendukung penempatan fase, tetapi tidak menjadikan kode sumber sebagai kode internal Bank Soal.
 
@@ -1848,3 +1848,7 @@ Atribut turunan `spesifikasi_visual` ditambahkan ke setiap objek soal. Generator
 ### 29 November 2026 — media pada gambar angka tunggal dirender sesuai spesifikasi
 
 Renderer Pillow untuk template `angka_tunggal` diperbarui agar membedakan media buku, kartu angka, stiker, dan papan tulis. Soal B.3 yang memakai media buku sekarang menampilkan angka pada halaman buku terbuka, sesuai field `media` dan `deskripsi_gambar` pada `spesifikasi_visual`. Versi renderer dinaikkan agar hash/pratinjau lama tidak dianggap sebagai hasil versi terbaru.
+
+### 3 Desember 2026 — ringkasan jumlah produksi Fase B dan C diselaraskan
+
+Ringkasan status hierarki diperbarui setelah produksi turunan selesai. Fase B mencakup 19 TP, 24 KM, 24 indikator, dan 960 soal; Fase C mencakup 38 TP, 38 KM, 38 indikator, dan 1.520 soal. Total B/C adalah 57 TP, 62 KM, 62 indikator, dan 2.480 soal, termasuk 5 indikator baseline (200 soal) dan 57 indikator baru (2.280 soal). Catatan yang sebelumnya menyebut jumlah KM/indikator B/C belum ditetapkan menggambarkan keadaan sebelum produksi dan tidak lagi menjadi status terkini; catatan historis pada entri perubahan terdahulu dipertahankan sebagai riwayat.
