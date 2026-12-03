@@ -89,6 +89,8 @@ Selesaikan seluruh ID manifest dalam batch, gunakan checkpoint internal bila per
 
 ## Audit dan publikasi
 
+- Gunakan [`PRODUCTION_GATES.md`](PRODUCTION_GATES.md) sebagai sumber kanonis untuk syarat keputusan lulus/tertahan dan bukti minimum tiap gerbang; jalankan `python check_production_gates.py --stage commit-review` sebelum commit sumber soal. Status `LULUS_DENGAN_CATATAN` tidak membuka gerbang bila fingerprint stale, cakupan tidak penuh, atau blocker/disposisi belum selesai.
+
 Dalam alur ini, publikasi berarti perubahan soal dan SVG sudah masuk ke `main` dan hasilnya tampil live setelah workflow Pages berhasil. Push ke branch review hanya membuat sumber dapat dibaca Work/Claude; itu belum publikasi. Arahan tetap pengguna memberi wewenang kepada Codex untuk memublikasikan setelah seluruh audit dan pemeriksaan wajib lulus, tanpa menunggu perintah tambahan per batch.
 
 1. Cocokkan SHA/manifest dan pastikan diff hanya menyentuh ID batch serta tiga field SVG yang diizinkan.
