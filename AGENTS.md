@@ -94,7 +94,7 @@ Dalam alur ini, publikasi berarti perubahan soal dan SVG sudah masuk ke `main` d
 1. Cocokkan SHA/manifest dan pastikan diff hanya menyentuh ID batch serta tiga field SVG yang diizinkan.
 2. Jalankan pemeriksaan otomatis untuk semua ID: jumlah/jenis, hash, keunikan, markup/viewBox, skrip/tautan eksternal. Jalankan `python soal_generator/periksa.py` dan `python soal_generator/build_pages.py`; catat exit code dan ringkasannya.
 3. Claude mengaudit semantik/visual seluruh SVG dan menyediakan tautan preview lokal. Codex membuka tautan lokal itu di browser pane, memastikan halaman ter-render (bukan source HTML), lalu memeriksa sedikitnya satu contoh dari tiap indikator serta semua kasus yang ditandai berisiko atau bermasalah. Jika contoh gagal, perluas pemeriksaan ke pola terkait dan perbaiki sebelum lanjut. Preview HTTPS tidak diwajibkan.
-4. Jika semua gerbang lulus, ubah status sesuai kontrak repo, buat commit lokal, push ke branch publikasi, gabungkan/deploy tanpa menunggu perintah tambahan.
+4. Jika semua gerbang lulus, Codex mengubah `status_visual` dari `PERLU_DITINJAU` menjadi `DISETUJUI_CHATGPT_SITES` hanya untuk ID yang lolos audit Claude dan pemeriksaan preview Codex. ChatGPT Work harus mempertahankan `PERLU_DITINJAU`; status itu membuat ilustrasi tetap tersembunyi pada halaman live. Setelah perubahan status, jalankan validator/build lagi, lalu buat commit lokal, push ke branch publikasi, dan gabungkan/deploy tanpa menunggu perintah tambahan.
 5. Verifikasi SHA `main`, workflow Pages, URL live, dan tampilnya contoh batch. Jangan menyatakan selesai sebelum hasil terverifikasi live.
 
 ## Kapan branch perlu digabung
