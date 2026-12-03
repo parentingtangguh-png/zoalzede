@@ -276,6 +276,15 @@
 - Solusi dan batas: README Fase B diperbarui agar menggambarkan keadaan snapshot serta menegaskan bahwa keluarga template belum membuktikan cakupan kompetensi granular. Perbaikan ini hanya dokumentasi clone dan tidak mengubah generator atau keluaran Fase A.
 - Pemeriksaan ulang: setelah pemetaan KM/indikator baru, cocokkan lagi keluarga template, konfigurasi, jumlah hasil, dan README; jika ruang parameter atau pembangun belum menguji kemampuan baru, perluas clone dan validator sebelum produksi.
 
+### Temuan tambahan: kebenaran formal belum membuktikan daya ukur kompetensi
+
+- Gejala pada audit Claude 3 Desember 2026, fingerprint `bf5bdd55d7d2dc364727544cd98666453fe50020b5607e4b950951cc95262540`: 49 soal pada dua indikator pecahan senilai memakai pecahan asal yang sama persis sebagai jawaban; satu soal komutatif memakai `13 + 13 = 13 + 13`. Semua kunci itu formalnya benar, tetapi respons tidak menunjukkan transformasi pecahan atau pertukaran operand.
+- Deteksi: untuk indikator pecahan senilai, bandingkan pembilang/penyebut sumber dengan jawaban kunci dan tandai bentuk identik untuk tinjau; hitung hasil pecahan dengan perkalian silang. Untuk komutatif, pastikan kedua operand berbeda dan urutannya benar-benar bertukar. Telaah daya ukur pada semua butir, bukan hanya validitas jawaban.
+- Penyebab: konfigurasi `_prebuilt` Fase B/C mengizinkan `answer`/`visual_data` sama dengan pecahan sumber; satu varian PGT C memakai operand kembar. Validator menghitung pilihan/kunci dan identitas, tetapi tidak menguji apakah struktur soal memunculkan bukti kompetensi yang spesifik.
+- Solusi yang diterapkan pada clone: 49 varian pecahan dalam config dua indikator B diganti dengan pecahan ekuivalen berbeda hasil mengalikan pembilang dan penyebut dengan 2, pengecoh dibentuk dari perubahan satu komponen, penjelasan dan data visual diperbarui. Varian komutatif C diubah menjadi `13 + 8 = 8 + 13`. Ketiga indikator diregenerasi; seluruh ID tetap.
+- Pemeriksaan ulang: audit ulang kesetaraan pecahan dengan `n × penyebut_target = d × pembilang_target`, pastikan tidak ada jawaban identik dengan asal pada 80 soal yang ditargetkan; cek komutatif memakai operand berbeda; jalankan validator B/C, audit internal 5.840 soal, build, regenerasi hash, dan minta Claude memverifikasi seluruh soal pada fingerprint baru.
+- Batas: kesimpulan ini berlaku pada tuntutan “menentukan pecahan senilai” dan “menggunakan sifat komutatif”; soal lain yang tampak trivial tetap perlu dibandingkan dengan rumusan KM/indikatornya. Kebenaran formal dan beda visual saja tidak cukup untuk menyatakan kompetensi terukur.
+
 ### Temuan tambahan: jenis pembelajaran PGT bukan format pilihan ganda
 
 - Gejala: audit Claude pada snapshot soal 5.840 butir menandai 30 soal PGT tanpa `pilihan` sebagai blocker karena tugasnya meminta membuat tabel/diagram atau menggambar sudut.
