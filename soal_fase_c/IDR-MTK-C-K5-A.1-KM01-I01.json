@@ -1,0 +1,2467 @@
+{
+  "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+  "metode_penilaian": "Otomatis",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh (16 + 8) + 2 = 16 + (8 + 2)?",
+      "visual_data": {
+        "sisi_kiri": "(16 + 8) + 2",
+        "sisi_kanan": "16 + (8 + 2)",
+        "sifat": "asosiatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: (16 + 8) + 2 dan 16 + (8 + 2)."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "distributif",
+        "c": "asosiatif"
+      },
+      "jawaban": "c",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat asosiatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (16 + 8) + 2 dan 16 + (8 + 2).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: (16 + 8) + 2 dan 16 + (8 + 2). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "34adffbb4859a6c0f96ec7dece0629f1f56a3e5bdea7f8ce525e2ec5dcc7f5c5",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-01",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "(16 + 8) + 2",
+            "sisi_kanan": "16 + (8 + 2)",
+            "sifat": "asosiatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: (16 + 8) + 2 dan 16 + (8 + 2)."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (16 + 8) + 2 dan 16 + (8 + 2).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bd854881b6660af77b49fd5c0ab80a45169cf44982367b0d2e2a2162db015ad2"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 12 + 7 = 7 + 12?",
+      "visual_data": {
+        "sisi_kiri": "12 + 7",
+        "sisi_kanan": "7 + 12",
+        "sifat": "komutatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 12 + 7 dan 7 + 12."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "asosiatif",
+        "c": "distributif"
+      },
+      "jawaban": "a",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat komutatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 12 + 7 dan 7 + 12.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 12 + 7 dan 7 + 12. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1c93630d15b165d616b2612df66d73d5091ae836c0ff08fa08e83f2b461f21ff",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-02",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "12 + 7",
+            "sisi_kanan": "7 + 12",
+            "sifat": "komutatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 12 + 7 dan 7 + 12."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 12 + 7 dan 7 + 12.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c2e4da23e84ed048d6c0b84b7077ec6bf28a20c59b65f4841c1329aef19c9b3d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 11 × (4 + 4) = 11 × 4 + 11 × 4?",
+      "visual_data": {
+        "sisi_kiri": "11 × (4 + 4)",
+        "sisi_kanan": "11 × 4 + 11 × 4",
+        "sifat": "distributif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 11 × (4 + 4) dan 11 × 4 + 11 × 4."
+      },
+      "pilihan": {
+        "a": "asosiatif",
+        "b": "distributif",
+        "c": "komutatif"
+      },
+      "jawaban": "b",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat distributif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 11 × (4 + 4) dan 11 × 4 + 11 × 4.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 11 × (4 + 4) dan 11 × 4 + 11 × 4. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "90038baf96b6df7d4ce0fdce93f483eaeae9ad647a6b932639d72323dab5fcfc",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-03",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "11 × (4 + 4)",
+            "sisi_kanan": "11 × 4 + 11 × 4",
+            "sifat": "distributif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 11 × (4 + 4) dan 11 × 4 + 11 × 4."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 11 × (4 + 4) dan 11 × 4 + 11 × 4.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "aae3aa0ce9291f67daed7176f9e0b1a19991b12f065c8456b87f6d79b478811c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh (13 + 10) + 6 = 13 + (10 + 6)?",
+      "visual_data": {
+        "sisi_kiri": "(13 + 10) + 6",
+        "sisi_kanan": "13 + (10 + 6)",
+        "sifat": "asosiatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: (13 + 10) + 6 dan 13 + (10 + 6)."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "distributif",
+        "c": "asosiatif"
+      },
+      "jawaban": "c",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat asosiatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (13 + 10) + 6 dan 13 + (10 + 6).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: (13 + 10) + 6 dan 13 + (10 + 6). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1723213c5a9313080b9dfb0f689e4fc314afcbf0f073db6ad46099e1a10e387d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-04",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "(13 + 10) + 6",
+            "sisi_kanan": "13 + (10 + 6)",
+            "sifat": "asosiatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: (13 + 10) + 6 dan 13 + (10 + 6)."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (13 + 10) + 6 dan 13 + (10 + 6).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "aeae81fe6290c83ceea5692bf580b3abf9857f546b19bdc12ea440f26d68c0d9"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 20 × (9 + 6) = 20 × 9 + 20 × 6?",
+      "visual_data": {
+        "sisi_kiri": "20 × (9 + 6)",
+        "sisi_kanan": "20 × 9 + 20 × 6",
+        "sifat": "distributif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 20 × (9 + 6) dan 20 × 9 + 20 × 6."
+      },
+      "pilihan": {
+        "a": "asosiatif",
+        "b": "distributif",
+        "c": "komutatif"
+      },
+      "jawaban": "b",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat distributif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 20 × (9 + 6) dan 20 × 9 + 20 × 6.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 20 × (9 + 6) dan 20 × 9 + 20 × 6. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "befd09833a26114df69830fd0c4bd7b88cb68e0a3a6f629a134009232f30a8fe",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-05",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "20 × (9 + 6)",
+            "sisi_kanan": "20 × 9 + 20 × 6",
+            "sifat": "distributif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 20 × (9 + 6) dan 20 × 9 + 20 × 6."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 20 × (9 + 6) dan 20 × 9 + 20 × 6.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b07911653f802c03dec2f7a52308d91af759e73ebd53fa2a9f3b4d38564e0832"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 15 + 5 = 5 + 15?",
+      "visual_data": {
+        "sisi_kiri": "15 + 5",
+        "sisi_kanan": "5 + 15",
+        "sifat": "komutatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 15 + 5 dan 5 + 15."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "asosiatif",
+        "c": "distributif"
+      },
+      "jawaban": "a",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat komutatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 15 + 5 dan 5 + 15.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 15 + 5 dan 5 + 15. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "50e8ad8a995a97df66a00953971ba56c7b0f78a2530124a5694c778a6cbb327a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-06",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "15 + 5",
+            "sisi_kanan": "5 + 15",
+            "sifat": "komutatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 15 + 5 dan 5 + 15."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 15 + 5 dan 5 + 15.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b7e790102cad1b4b158c15ac987af4e4a29c607cefaf6dc7a2e5740f60bca37d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh (19 + 6) + 5 = 19 + (6 + 5)?",
+      "visual_data": {
+        "sisi_kiri": "(19 + 6) + 5",
+        "sisi_kanan": "19 + (6 + 5)",
+        "sifat": "asosiatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: (19 + 6) + 5 dan 19 + (6 + 5)."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "distributif",
+        "c": "asosiatif"
+      },
+      "jawaban": "c",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat asosiatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (19 + 6) + 5 dan 19 + (6 + 5).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: (19 + 6) + 5 dan 19 + (6 + 5). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "238736f4c9a63a4d9b3fd8159124e65fe310e27df488d73a9b8c897d90b3e787",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-07",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "(19 + 6) + 5",
+            "sisi_kanan": "19 + (6 + 5)",
+            "sifat": "asosiatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: (19 + 6) + 5 dan 19 + (6 + 5)."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (19 + 6) + 5 dan 19 + (6 + 5).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3ff9e82d8ed84ece67761b792ebaf9c45957f45363cb40e6f103ec78164b2ea7"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 18 + 3 = 3 + 18?",
+      "visual_data": {
+        "sisi_kiri": "18 + 3",
+        "sisi_kanan": "3 + 18",
+        "sifat": "komutatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 18 + 3 dan 3 + 18."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "asosiatif",
+        "c": "distributif"
+      },
+      "jawaban": "a",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat komutatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 18 + 3 dan 3 + 18.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 18 + 3 dan 3 + 18. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5059c0554d03ab61baac7bbefc0e158dc34a0349f5208414fd9cd397412c874a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-08",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "18 + 3",
+            "sisi_kanan": "3 + 18",
+            "sifat": "komutatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 18 + 3 dan 3 + 18."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 18 + 3 dan 3 + 18.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "edf22470fdf596927709411127e58826df49851d4a83dd146a6140f587dbd1a0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 14 × (13 + 7) = 14 × 13 + 14 × 7?",
+      "visual_data": {
+        "sisi_kiri": "14 × (13 + 7)",
+        "sisi_kanan": "14 × 13 + 14 × 7",
+        "sifat": "distributif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 14 × (13 + 7) dan 14 × 13 + 14 × 7."
+      },
+      "pilihan": {
+        "a": "asosiatif",
+        "b": "distributif",
+        "c": "komutatif"
+      },
+      "jawaban": "b",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat distributif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 14 × (13 + 7) dan 14 × 13 + 14 × 7.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 14 × (13 + 7) dan 14 × 13 + 14 × 7. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "d8e7639b34cc351418133f8c5d4239d6f689c44d1cfce27a839cd1a9bcaed133",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-09",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "14 × (13 + 7)",
+            "sisi_kanan": "14 × 13 + 14 × 7",
+            "sifat": "distributif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 14 × (13 + 7) dan 14 × 13 + 14 × 7."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 14 × (13 + 7) dan 14 × 13 + 14 × 7.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3a0736b1290f02bf599bdb4500ab09f2e15424f2d9e99ac422721f14e2e12244"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 17 × (11 + 3) = 17 × 11 + 17 × 3?",
+      "visual_data": {
+        "sisi_kiri": "17 × (11 + 3)",
+        "sisi_kanan": "17 × 11 + 17 × 3",
+        "sifat": "distributif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 17 × (11 + 3) dan 17 × 11 + 17 × 3."
+      },
+      "pilihan": {
+        "a": "asosiatif",
+        "b": "distributif",
+        "c": "komutatif"
+      },
+      "jawaban": "b",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat distributif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 17 × (11 + 3) dan 17 × 11 + 17 × 3.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 17 × (11 + 3) dan 17 × 11 + 17 × 3. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4a573d29e4cfc50818482dba22e61df79b84fe9ba9b06a770d23fdff4c6fdc8c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-DIA-10",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "17 × (11 + 3)",
+            "sisi_kanan": "17 × 11 + 17 × 3",
+            "sifat": "distributif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 17 × (11 + 3) dan 17 × 11 + 17 × 3."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 17 × (11 + 3) dan 17 × 11 + 17 × 3.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cc8657d567cddd5ab52037b02e6e80854a3a16b0e1a1e70e11294373f3908a21"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 23 × (7 + 2) = 23 × 7 + 23 × 2?",
+      "visual_data": {
+        "sisi_kiri": "23 × (7 + 2)",
+        "sisi_kanan": "23 × 7 + 23 × 2",
+        "sifat": "distributif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 23 × (7 + 2) dan 23 × 7 + 23 × 2."
+      },
+      "pilihan": {
+        "a": "asosiatif",
+        "b": "distributif",
+        "c": "komutatif"
+      },
+      "jawaban": "b",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat distributif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 23 × (7 + 2) dan 23 × 7 + 23 × 2.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 23 × (7 + 2) dan 23 × 7 + 23 × 2. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6e86c5aa3a4feb77bc303acacf42db73713a2bf94156fab2327d328b2eab3c75",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-01",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "23 × (7 + 2)",
+            "sisi_kanan": "23 × 7 + 23 × 2",
+            "sifat": "distributif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 23 × (7 + 2) dan 23 × 7 + 23 × 2."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 23 × (7 + 2) dan 23 × 7 + 23 × 2.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6952d7c57fb3ef16af8c26192ba12504833e27a9f45434aa90bf6dc7ea4b4e7d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 9 × (5 + 5) = 9 × 5 + 9 × 5?",
+      "visual_data": {
+        "sisi_kiri": "9 × (5 + 5)",
+        "sisi_kanan": "9 × 5 + 9 × 5",
+        "sifat": "distributif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 9 × (5 + 5) dan 9 × 5 + 9 × 5."
+      },
+      "pilihan": {
+        "a": "asosiatif",
+        "b": "distributif",
+        "c": "komutatif"
+      },
+      "jawaban": "b",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat distributif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 9 × (5 + 5) dan 9 × 5 + 9 × 5.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 9 × (5 + 5) dan 9 × 5 + 9 × 5. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f477a75989ec64692f1efa7bedac1e1739899ad8d962d6a398f6e946efbbc533",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-02",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "9 × (5 + 5)",
+            "sisi_kanan": "9 × 5 + 9 × 5",
+            "sifat": "distributif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 9 × (5 + 5) dan 9 × 5 + 9 × 5."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 9 × (5 + 5) dan 9 × 5 + 9 × 5.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4bf085998fbde7d53ed7310c5f14b3fbbb78260e385c0b412413793536fefa44"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh (11 + 11) + 7 = 11 + (11 + 7)?",
+      "visual_data": {
+        "sisi_kiri": "(11 + 11) + 7",
+        "sisi_kanan": "11 + (11 + 7)",
+        "sifat": "asosiatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: (11 + 11) + 7 dan 11 + (11 + 7)."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "distributif",
+        "c": "asosiatif"
+      },
+      "jawaban": "c",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat asosiatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (11 + 11) + 7 dan 11 + (11 + 7).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: (11 + 11) + 7 dan 11 + (11 + 7). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "35925c7dab38b7fc35479ceccb2ab8570df9e638eb0a4246c9a6b89595adf684",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-03",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "(11 + 11) + 7",
+            "sisi_kanan": "11 + (11 + 7)",
+            "sifat": "asosiatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: (11 + 11) + 7 dan 11 + (11 + 7)."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (11 + 11) + 7 dan 11 + (11 + 7).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5ba7b8d72d25e32df932c8065326d06eba3a39356da30a21016f4e7262394d7f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 13 + 6 = 6 + 13?",
+      "visual_data": {
+        "sisi_kiri": "13 + 6",
+        "sisi_kanan": "6 + 13",
+        "sifat": "komutatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 13 + 6 dan 6 + 13."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "asosiatif",
+        "c": "distributif"
+      },
+      "jawaban": "a",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat komutatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 13 + 6 dan 6 + 13.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 13 + 6 dan 6 + 13. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9a223ea5c55da845711a3f76a7f9999f1838f16e175d2104e0b0b3e2ba723fff",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-04",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "13 + 6",
+            "sisi_kanan": "6 + 13",
+            "sifat": "komutatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 13 + 6 dan 6 + 13."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 13 + 6 dan 6 + 13.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "17b8278e8ef34aae5d752b3e7e84c2008580c2b3e615b5819a7658b7cea5003f"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 10 + 8 = 8 + 10?",
+      "visual_data": {
+        "sisi_kiri": "10 + 8",
+        "sisi_kanan": "8 + 10",
+        "sifat": "komutatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 10 + 8 dan 8 + 10."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "asosiatif",
+        "c": "distributif"
+      },
+      "jawaban": "a",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat komutatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 10 + 8 dan 8 + 10.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 10 + 8 dan 8 + 10. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7cc35d917582fbafa1bbb7a5661ee86f24c3dac08184cf901cc654aec18c678c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-05",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "10 + 8",
+            "sisi_kanan": "8 + 10",
+            "sifat": "komutatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 10 + 8 dan 8 + 10."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 10 + 8 dan 8 + 10.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cb2ce136cf0fb1133c9400f3ce3a79b4139beb9d5b392daa89ea210c6a1ad65e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 21 + 12 = 12 + 21?",
+      "visual_data": {
+        "sisi_kiri": "21 + 12",
+        "sisi_kanan": "12 + 21",
+        "sifat": "komutatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 21 + 12 dan 12 + 21."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "asosiatif",
+        "c": "distributif"
+      },
+      "jawaban": "a",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat komutatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 21 + 12 dan 12 + 21.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 21 + 12 dan 12 + 21. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "605b323d48edbd6b3174484de529cd1ecd220b36d4e54f5bce8db053a2e62182",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-06",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "21 + 12",
+            "sisi_kanan": "12 + 21",
+            "sifat": "komutatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 21 + 12 dan 12 + 21."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 21 + 12 dan 12 + 21.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "869530f39c97e0965f90ea2d8b343a0b82e26bb81e107e73401cfc5d451a802a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh (8 + 13) + 4 = 8 + (13 + 4)?",
+      "visual_data": {
+        "sisi_kiri": "(8 + 13) + 4",
+        "sisi_kanan": "8 + (13 + 4)",
+        "sifat": "asosiatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: (8 + 13) + 4 dan 8 + (13 + 4)."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "distributif",
+        "c": "asosiatif"
+      },
+      "jawaban": "c",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat asosiatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (8 + 13) + 4 dan 8 + (13 + 4).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: (8 + 13) + 4 dan 8 + (13 + 4). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b6de6ff6078439eb5073dc7c6b23882bbe763369cc1e07ea0bd16a83ea6fd491",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-07",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "(8 + 13) + 4",
+            "sisi_kanan": "8 + (13 + 4)",
+            "sifat": "asosiatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: (8 + 13) + 4 dan 8 + (13 + 4)."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (8 + 13) + 4 dan 8 + (13 + 4).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "02b799fda08762a48bf54794426001b69cc31e70ff705454d5c6cf19a4c7a8e1"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 24 + 10 = 10 + 24?",
+      "visual_data": {
+        "sisi_kiri": "24 + 10",
+        "sisi_kanan": "10 + 24",
+        "sifat": "komutatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 24 + 10 dan 10 + 24."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "asosiatif",
+        "c": "distributif"
+      },
+      "jawaban": "a",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat komutatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 24 + 10 dan 10 + 24.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 24 + 10 dan 10 + 24. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "687dba299cc7bc03c831c79a85fbda0b8ed7f19e875cfb2be32a25219e8bcf79",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-08",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "24 + 10",
+            "sisi_kanan": "10 + 24",
+            "sifat": "komutatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 24 + 10 dan 10 + 24."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 24 + 10 dan 10 + 24.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a5b52f22953090ea5d2c17d70c4e51638683787f7d685d3db835a548bc4997db"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh (22 + 4) + 8 = 22 + (4 + 8)?",
+      "visual_data": {
+        "sisi_kiri": "(22 + 4) + 8",
+        "sisi_kanan": "22 + (4 + 8)",
+        "sifat": "asosiatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: (22 + 4) + 8 dan 22 + (4 + 8)."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "distributif",
+        "c": "asosiatif"
+      },
+      "jawaban": "c",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat asosiatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (22 + 4) + 8 dan 22 + (4 + 8).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: (22 + 4) + 8 dan 22 + (4 + 8). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2c68395ebf3c9376772ff1a5dd46183142174be9aaf36cfdde457f5667b87bbd",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-09",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "(22 + 4) + 8",
+            "sisi_kanan": "22 + (4 + 8)",
+            "sifat": "asosiatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: (22 + 4) + 8 dan 22 + (4 + 8)."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (22 + 4) + 8 dan 22 + (4 + 8).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "3efea8ff20bb7479a9be4343089c8a3d9ece50b172df7d313c68ee258bab98f8"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 12 × (3 + 8) = 12 × 3 + 12 × 8?",
+      "visual_data": {
+        "sisi_kiri": "12 × (3 + 8)",
+        "sisi_kanan": "12 × 3 + 12 × 8",
+        "sifat": "distributif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 12 × (3 + 8) dan 12 × 3 + 12 × 8."
+      },
+      "pilihan": {
+        "a": "asosiatif",
+        "b": "distributif",
+        "c": "komutatif"
+      },
+      "jawaban": "b",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat distributif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 12 × (3 + 8) dan 12 × 3 + 12 × 8.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 12 × (3 + 8) dan 12 × 3 + 12 × 8. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c87197eb3acab43e0585c87ff36ed723b076d4910e8c37340482e32d3df2cec6",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PGT-10",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "12 × (3 + 8)",
+            "sisi_kanan": "12 × 3 + 12 × 8",
+            "sifat": "distributif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 12 × (3 + 8) dan 12 × 3 + 12 × 8."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 12 × (3 + 8) dan 12 × 3 + 12 × 8.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "65cf80cad690f45841957bad2caeb1ce677721c7f068e1e11fc7373ee2ffaafb"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh (23 + 3) + 5 = 23 + (3 + 5)?",
+      "visual_data": {
+        "sisi_kiri": "(23 + 3) + 5",
+        "sisi_kanan": "23 + (3 + 5)",
+        "sifat": "asosiatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: (23 + 3) + 5 dan 23 + (3 + 5)."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "distributif",
+        "c": "asosiatif"
+      },
+      "jawaban": "c",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat asosiatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (23 + 3) + 5 dan 23 + (3 + 5).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: (23 + 3) + 5 dan 23 + (3 + 5). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b5c874ce4bcaec6408f8b94632af0650a9deec16dd9ae2094dadffa135311696",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-01",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "(23 + 3) + 5",
+            "sisi_kanan": "23 + (3 + 5)",
+            "sifat": "asosiatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: (23 + 3) + 5 dan 23 + (3 + 5)."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (23 + 3) + 5 dan 23 + (3 + 5).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c969afdbeb9ef108ec53b386b5ca21f83fa12b46cf18076bbdac1724509b7f49"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 18 × (10 + 7) = 18 × 10 + 18 × 7?",
+      "visual_data": {
+        "sisi_kiri": "18 × (10 + 7)",
+        "sisi_kanan": "18 × 10 + 18 × 7",
+        "sifat": "distributif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 18 × (10 + 7) dan 18 × 10 + 18 × 7."
+      },
+      "pilihan": {
+        "a": "asosiatif",
+        "b": "distributif",
+        "c": "komutatif"
+      },
+      "jawaban": "b",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat distributif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 18 × (10 + 7) dan 18 × 10 + 18 × 7.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 18 × (10 + 7) dan 18 × 10 + 18 × 7. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "9156d91c6d07b686d0539fe35f7f8d8d57b2fbcb6e4929a1169365d83d8e2460",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-02",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "18 × (10 + 7)",
+            "sisi_kanan": "18 × 10 + 18 × 7",
+            "sifat": "distributif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 18 × (10 + 7) dan 18 × 10 + 18 × 7."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 18 × (10 + 7) dan 18 × 10 + 18 × 7.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "f1b0322c9971a9a9d30aa5f0e4d7d6044f40a93b87426d227652b36b7f0fd091"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 16 + 4 = 4 + 16?",
+      "visual_data": {
+        "sisi_kiri": "16 + 4",
+        "sisi_kanan": "4 + 16",
+        "sifat": "komutatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 16 + 4 dan 4 + 16."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "asosiatif",
+        "c": "distributif"
+      },
+      "jawaban": "a",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat komutatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 16 + 4 dan 4 + 16.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 16 + 4 dan 4 + 16. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6fb794da7b53b15d32c24a569723cad7251b89938d2174edfce721788d08d3a2",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-03",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "16 + 4",
+            "sisi_kanan": "4 + 16",
+            "sifat": "komutatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 16 + 4 dan 4 + 16."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 16 + 4 dan 4 + 16.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c91cd922e84a6d5230062a5b23e183f8014d0820aa40c22248f8674199b71820"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh (17 + 7) + 6 = 17 + (7 + 6)?",
+      "visual_data": {
+        "sisi_kiri": "(17 + 7) + 6",
+        "sisi_kanan": "17 + (7 + 6)",
+        "sifat": "asosiatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: (17 + 7) + 6 dan 17 + (7 + 6)."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "distributif",
+        "c": "asosiatif"
+      },
+      "jawaban": "c",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat asosiatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (17 + 7) + 6 dan 17 + (7 + 6).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: (17 + 7) + 6 dan 17 + (7 + 6). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "5d5525725a4367d5f5a47f887a8aac831aaad052a10fb7840ea0afe7a0bff1d1",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-04",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "(17 + 7) + 6",
+            "sisi_kanan": "17 + (7 + 6)",
+            "sifat": "asosiatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: (17 + 7) + 6 dan 17 + (7 + 6)."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (17 + 7) + 6 dan 17 + (7 + 6).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "26dd795a26f88a2709c64a32e61d6fcf3bafeb7859d4c5afec91d7110ce043f7"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh (14 + 9) + 3 = 14 + (9 + 3)?",
+      "visual_data": {
+        "sisi_kiri": "(14 + 9) + 3",
+        "sisi_kanan": "14 + (9 + 3)",
+        "sifat": "asosiatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: (14 + 9) + 3 dan 14 + (9 + 3)."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "distributif",
+        "c": "asosiatif"
+      },
+      "jawaban": "c",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat asosiatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (14 + 9) + 3 dan 14 + (9 + 3).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: (14 + 9) + 3 dan 14 + (9 + 3). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c8433f8eec467aded42a9b7527b914645dc31312f8b3c25397a075fb3bdf16dd",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-05",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "(14 + 9) + 3",
+            "sisi_kanan": "14 + (9 + 3)",
+            "sifat": "asosiatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: (14 + 9) + 3 dan 14 + (9 + 3)."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (14 + 9) + 3 dan 14 + (9 + 3).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7cab9ddac6c011ef885682fd777391d59b5d17b09599d41a5ce2954b197d9c54"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh (20 + 5) + 2 = 20 + (5 + 2)?",
+      "visual_data": {
+        "sisi_kiri": "(20 + 5) + 2",
+        "sisi_kanan": "20 + (5 + 2)",
+        "sifat": "asosiatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: (20 + 5) + 2 dan 20 + (5 + 2)."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "distributif",
+        "c": "asosiatif"
+      },
+      "jawaban": "c",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat asosiatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (20 + 5) + 2 dan 20 + (5 + 2).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: (20 + 5) + 2 dan 20 + (5 + 2). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2146e70b7851262b50c3c3ca738ddf5fd70ad2db798b41c9069316f80f2f1e12",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-06",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "(20 + 5) + 2",
+            "sisi_kanan": "20 + (5 + 2)",
+            "sifat": "asosiatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: (20 + 5) + 2 dan 20 + (5 + 2)."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (20 + 5) + 2 dan 20 + (5 + 2).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6de110e0e63b997e9526ec50009af099e7a2024f9b8a18f7d4eb2216b610a74c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 22 + 11 = 11 + 22?",
+      "visual_data": {
+        "sisi_kiri": "22 + 11",
+        "sisi_kanan": "11 + 22",
+        "sifat": "komutatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 22 + 11 dan 11 + 22."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "asosiatif",
+        "c": "distributif"
+      },
+      "jawaban": "a",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat komutatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 22 + 11 dan 11 + 22.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 22 + 11 dan 11 + 22. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "352607297fed2118d635e52d1554464f0eb722e86383823077aa961b0169382e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-07",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "22 + 11",
+            "sisi_kanan": "11 + 22",
+            "sifat": "komutatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 22 + 11 dan 11 + 22."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 22 + 11 dan 11 + 22.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d2c5a32f164c803dff4e4e19e1a66c51c1e1ed16e6e78a248c67c4c8f4dc8a32"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 21 × (8 + 3) = 21 × 8 + 21 × 3?",
+      "visual_data": {
+        "sisi_kiri": "21 × (8 + 3)",
+        "sisi_kanan": "21 × 8 + 21 × 3",
+        "sifat": "distributif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 21 × (8 + 3) dan 21 × 8 + 21 × 3."
+      },
+      "pilihan": {
+        "a": "asosiatif",
+        "b": "distributif",
+        "c": "komutatif"
+      },
+      "jawaban": "b",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat distributif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 21 × (8 + 3) dan 21 × 8 + 21 × 3.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 21 × (8 + 3) dan 21 × 8 + 21 × 3. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "761abb809d57fe8ca39fa8ef5b3536a1523c10d891e369e157be8246c55d867d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-08",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "21 × (8 + 3)",
+            "sisi_kanan": "21 × 8 + 21 × 3",
+            "sifat": "distributif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 21 × (8 + 3) dan 21 × 8 + 21 × 3."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 21 × (8 + 3) dan 21 × 8 + 21 × 3.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b60b2ae475a1b66f4fef4a158dbe2c97751198d51928da8e7208733dcf2c6165"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 15 × (12 + 4) = 15 × 12 + 15 × 4?",
+      "visual_data": {
+        "sisi_kiri": "15 × (12 + 4)",
+        "sisi_kanan": "15 × 12 + 15 × 4",
+        "sifat": "distributif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 15 × (12 + 4) dan 15 × 12 + 15 × 4."
+      },
+      "pilihan": {
+        "a": "asosiatif",
+        "b": "distributif",
+        "c": "komutatif"
+      },
+      "jawaban": "b",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat distributif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 15 × (12 + 4) dan 15 × 12 + 15 × 4.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 15 × (12 + 4) dan 15 × 12 + 15 × 4. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "17cc06905bb315688d357b8abc26b5b158435504745c2e540591296d6d9008f3",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-09",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "15 × (12 + 4)",
+            "sisi_kanan": "15 × 12 + 15 × 4",
+            "sifat": "distributif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 15 × (12 + 4) dan 15 × 12 + 15 × 4."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 15 × (12 + 4) dan 15 × 12 + 15 × 4.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "961c67554fcccb81ee416a4a83d6e7cf78b39f156caccc127a0ad7ffa646df34"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 19 + 13 = 13 + 19?",
+      "visual_data": {
+        "sisi_kiri": "19 + 13",
+        "sisi_kanan": "13 + 19",
+        "sifat": "komutatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 19 + 13 dan 13 + 19."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "asosiatif",
+        "c": "distributif"
+      },
+      "jawaban": "a",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat komutatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 19 + 13 dan 13 + 19.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 19 + 13 dan 13 + 19. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "05ee48c0e73d85540c69bced6e30b5b1c947fac2312b116a8ceb6b6a3b9be50f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-PYN-10",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "19 + 13",
+            "sisi_kanan": "13 + 19",
+            "sifat": "komutatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 19 + 13 dan 13 + 19."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 19 + 13 dan 13 + 19.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "64e0fa0f903ea54118bcfaaad3d8cb4da3972fc1651023686aa8e8f751255f80"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 13 × (13 + 5) = 13 × 13 + 13 × 5?",
+      "visual_data": {
+        "sisi_kiri": "13 × (13 + 5)",
+        "sisi_kanan": "13 × 13 + 13 × 5",
+        "sifat": "distributif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 13 × (13 + 5) dan 13 × 13 + 13 × 5."
+      },
+      "pilihan": {
+        "a": "asosiatif",
+        "b": "distributif",
+        "c": "komutatif"
+      },
+      "jawaban": "b",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat distributif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 13 × (13 + 5) dan 13 × 13 + 13 × 5.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 13 × (13 + 5) dan 13 × 13 + 13 × 5. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ccdd0511e827146a590c6397787589e701b6366b4dee0a01998a8d20ebdb6636",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-01",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "13 × (13 + 5)",
+            "sisi_kanan": "13 × 13 + 13 × 5",
+            "sifat": "distributif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 13 × (13 + 5) dan 13 × 13 + 13 × 5."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 13 × (13 + 5) dan 13 × 13 + 13 × 5.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1269da76a4e2bcc55045dd4113352a08bc71a8cca38ad1bb67bd61ad75c7968e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh (15 + 8) + 7 = 15 + (8 + 7)?",
+      "visual_data": {
+        "sisi_kiri": "(15 + 8) + 7",
+        "sisi_kanan": "15 + (8 + 7)",
+        "sifat": "asosiatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: (15 + 8) + 7 dan 15 + (8 + 7)."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "distributif",
+        "c": "asosiatif"
+      },
+      "jawaban": "c",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat asosiatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (15 + 8) + 7 dan 15 + (8 + 7).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: (15 + 8) + 7 dan 15 + (8 + 7). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "19de93b32d60e02907cbd12cd7005965bd042dea765b769a5cf03ebb77d2b8e9",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-02",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "(15 + 8) + 7",
+            "sisi_kanan": "15 + (8 + 7)",
+            "sifat": "asosiatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: (15 + 8) + 7 dan 15 + (8 + 7)."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (15 + 8) + 7 dan 15 + (8 + 7).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "01b9de030783be7ce4b12bcee0fbab5bd889a12a9304ef3707317c2691c6a0ea"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 10 × (4 + 2) = 10 × 4 + 10 × 2?",
+      "visual_data": {
+        "sisi_kiri": "10 × (4 + 2)",
+        "sisi_kanan": "10 × 4 + 10 × 2",
+        "sifat": "distributif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 10 × (4 + 2) dan 10 × 4 + 10 × 2."
+      },
+      "pilihan": {
+        "a": "asosiatif",
+        "b": "distributif",
+        "c": "komutatif"
+      },
+      "jawaban": "b",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat distributif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 10 × (4 + 2) dan 10 × 4 + 10 × 2.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 10 × (4 + 2) dan 10 × 4 + 10 × 2. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "838e1e13d799220c4cf9cfbba99ab89f35a5866b8d01703d53ada9e155dc3772",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-03",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "10 × (4 + 2)",
+            "sisi_kanan": "10 × 4 + 10 × 2",
+            "sifat": "distributif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 10 × (4 + 2) dan 10 × 4 + 10 × 2."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 10 × (4 + 2) dan 10 × 4 + 10 × 2.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cdf15ba007ab5d90222a6def17b90b324a31bc1bef5249518be2851ad6d34453"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh (12 + 10) + 4 = 12 + (10 + 4)?",
+      "visual_data": {
+        "sisi_kiri": "(12 + 10) + 4",
+        "sisi_kanan": "12 + (10 + 4)",
+        "sifat": "asosiatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: (12 + 10) + 4 dan 12 + (10 + 4)."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "distributif",
+        "c": "asosiatif"
+      },
+      "jawaban": "c",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat asosiatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (12 + 10) + 4 dan 12 + (10 + 4).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: (12 + 10) + 4 dan 12 + (10 + 4). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e36f70d5b9b8d240deae117596a193b38005c1d3827965c3bfe9910eebfb7ad9",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-04",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "(12 + 10) + 4",
+            "sisi_kanan": "12 + (10 + 4)",
+            "sifat": "asosiatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: (12 + 10) + 4 dan 12 + (10 + 4)."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (12 + 10) + 4 dan 12 + (10 + 4).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b40484ff2b3511ffca7579ddee10f1060bf314400d3b0b7f7709d81dfa13529c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 11 + 7 = 7 + 11?",
+      "visual_data": {
+        "sisi_kiri": "11 + 7",
+        "sisi_kanan": "7 + 11",
+        "sifat": "komutatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 11 + 7 dan 7 + 11."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "asosiatif",
+        "c": "distributif"
+      },
+      "jawaban": "a",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat komutatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 11 + 7 dan 7 + 11.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 11 + 7 dan 7 + 11. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "49721e49f8328727b9456b6cc3b342735217259fd487c4667fc77c841b318662",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-05",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "11 + 7",
+            "sisi_kanan": "7 + 11",
+            "sifat": "komutatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 11 + 7 dan 7 + 11."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 11 + 7 dan 7 + 11.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "57c2052df7c2eade8e00d241f4d631a867780c413a2f9a9f0577defdd5c1728e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh (9 + 12) + 8 = 9 + (12 + 8)?",
+      "visual_data": {
+        "sisi_kiri": "(9 + 12) + 8",
+        "sisi_kanan": "9 + (12 + 8)",
+        "sifat": "asosiatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: (9 + 12) + 8 dan 9 + (12 + 8)."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "distributif",
+        "c": "asosiatif"
+      },
+      "jawaban": "c",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat asosiatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (9 + 12) + 8 dan 9 + (12 + 8).",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: (9 + 12) + 8 dan 9 + (12 + 8). Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "91ff48c0560188b3466e735a6ef00e786d93a01601a5f673ea126ab426045943",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-06",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "(9 + 12) + 8",
+            "sisi_kanan": "9 + (12 + 8)",
+            "sifat": "asosiatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: (9 + 12) + 8 dan 9 + (12 + 8)."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: (9 + 12) + 8 dan 9 + (12 + 8).",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d4917ab9038c5bdfd518a45d86efc5b953b62bd6610626543bc1394c1af64a59"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 8 + 9 = 9 + 8?",
+      "visual_data": {
+        "sisi_kiri": "8 + 9",
+        "sisi_kanan": "9 + 8",
+        "sifat": "komutatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 8 + 9 dan 9 + 8."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "asosiatif",
+        "c": "distributif"
+      },
+      "jawaban": "a",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat komutatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 8 + 9 dan 9 + 8.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 8 + 9 dan 9 + 8. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3da3002b76885b289439962814a866d48b524e9c5a908ce91d0d8a2ddf8fa008",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-07",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "8 + 9",
+            "sisi_kanan": "9 + 8",
+            "sifat": "komutatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 8 + 9 dan 9 + 8."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 8 + 9 dan 9 + 8.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8c4445f7ba4acc0347a4c4af992ade45498ea698b772c95fae7231f087b474ac"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 16 × (11 + 8) = 16 × 11 + 16 × 8?",
+      "visual_data": {
+        "sisi_kiri": "16 × (11 + 8)",
+        "sisi_kanan": "16 × 11 + 16 × 8",
+        "sifat": "distributif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 16 × (11 + 8) dan 16 × 11 + 16 × 8."
+      },
+      "pilihan": {
+        "a": "asosiatif",
+        "b": "distributif",
+        "c": "komutatif"
+      },
+      "jawaban": "b",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat distributif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 16 × (11 + 8) dan 16 × 11 + 16 × 8.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 16 × (11 + 8) dan 16 × 11 + 16 × 8. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "20a867d7096e3ca74a669590d6140ccc23deac2532d1bf75ecf1e94518a2bc09",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-08",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "16 × (11 + 8)",
+            "sisi_kanan": "16 × 11 + 16 × 8",
+            "sifat": "distributif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 16 × (11 + 8) dan 16 × 11 + 16 × 8."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 16 × (11 + 8) dan 16 × 11 + 16 × 8.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "df16a1f45fe03771747f5092d0d5c3edad01acec212cd0dde4362ddaf288dd6e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 24 × (6 + 6) = 24 × 6 + 24 × 6?",
+      "visual_data": {
+        "sisi_kiri": "24 × (6 + 6)",
+        "sisi_kanan": "24 × 6 + 24 × 6",
+        "sifat": "distributif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 24 × (6 + 6) dan 24 × 6 + 24 × 6."
+      },
+      "pilihan": {
+        "a": "asosiatif",
+        "b": "distributif",
+        "c": "komutatif"
+      },
+      "jawaban": "b",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat distributif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 24 × (6 + 6) dan 24 × 6 + 24 × 6.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 24 × (6 + 6) dan 24 × 6 + 24 × 6. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "983603e8214d221b0cdf6d9fc1c4be646c20c176a38ae147c7ee8f184828fa97",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-09",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "24 × (6 + 6)",
+            "sisi_kanan": "24 × 6 + 24 × 6",
+            "sifat": "distributif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 24 × (6 + 6) dan 24 × 6 + 24 × 6."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 24 × (6 + 6) dan 24 × 6 + 24 × 6.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b0de0f2456c614094125c0a40d821cfdb29bcba3e2c3fbcd1be0fcff9c34ea3b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "soal_type": "c_operation_properties",
+      "atp_id": "ATP-MTK-C-K5",
+      "tp_id": "TP-MTK-C-K5-A.1",
+      "km_id": "KM-MTK-C-K5-A.1-01",
+      "cp_id": "CP-MTK-C-1.2",
+      "kelas": 5,
+      "tp_rumusan": "Murid dapat menggunakan sifat komutatif, asosiatif, dan distributif pada bilangan dan operasi hitung untuk menyelesaikan masalah.",
+      "km_rumusan": "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid menggunakan sifat komutatif, asosiatif, dan distributif dengan tepat.",
+      "pertanyaan": "Sifat operasi apa yang ditunjukkan oleh 14 + 5 = 5 + 14?",
+      "visual_data": {
+        "sisi_kiri": "14 + 5",
+        "sisi_kanan": "5 + 14",
+        "sifat": "komutatif",
+        "_deskripsi": "Dua bentuk perhitungan yang setara: 14 + 5 dan 5 + 14."
+      },
+      "pilihan": {
+        "a": "komutatif",
+        "b": "asosiatif",
+        "c": "distributif"
+      },
+      "jawaban": "a",
+      "penjelasan": "Kesetaraan tersebut menunjukkan sifat komutatif.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 14 + 5 dan 5 + 14.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua bentuk perhitungan yang setara: 14 + 5 dan 5 + 14. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7f48a8e6a90819c55c7a96259e263fc3d8973b477db48e861848ce8bc119c4fe",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-C-K5-A.1-KM01-I01-CU-10",
+        "indikator_id": "IDR-MTK-C-K5-A.1-KM01-I01",
+        "template": "c_operation_properties",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "sisi_kiri": "14 + 5",
+            "sisi_kanan": "5 + 14",
+            "sifat": "komutatif",
+            "_deskripsi": "Dua bentuk perhitungan yang setara: 14 + 5 dan 5 + 14."
+          }
+        },
+        "deskripsi_gambar": "Dua bentuk perhitungan yang setara: 14 + 5 dan 5 + 14.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "7b4b632feef987da04423f5cda5d3ee1ce42639f0ddb18135a6279c4d4c72480"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    }
+  ]
+}

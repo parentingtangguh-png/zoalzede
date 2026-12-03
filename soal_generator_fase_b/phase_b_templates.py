@@ -23,10 +23,7 @@ TEMPLATES = {
     "b_data_analyze": ("Analisis data", "membaca, membandingkan, dan menafsirkan data"),
 }
 
-IMPLEMENTED_TEMPLATES = {
-    "b_number_sense", "b_place_value", "b_add_sub_1000",
-    "b_unknown_add_sub_100", "b_patterns_add_sub_100",
-}
+IMPLEMENTED_TEMPLATES = set(TEMPLATES)
 
 
 def get_param_space(indicator_id: str, soal_type: str, jenis_params: dict,
@@ -42,7 +39,16 @@ def get_param_space(indicator_id: str, soal_type: str, jenis_params: dict,
     for n, variant in enumerate(variants):
         if not isinstance(variant, dict):
             raise ValueError(f"{indicator_id}/{soal_type}: varian ke-{n + 1} harus berupa objek")
-        result.append({**variant, **{k: identity[k] for k in ("tp_id", "km_id", "cp_id", "kelas") if identity and k in identity},
+        if soal_type == "b_place_value":
+            visual = variant.get("visual_data")
+            number = visual.get("bilangan") if isinstance(visual, dict) else None
+            if number is not None:
+                values = number if isinstance(number, list) else [number]
+                if any(type(value) is not int or not 0 <= value <= 10_000 for value in values):
+                    raise ValueError(
+                        f"{indicator_id}/{soal_type}: bilangan varian ke-{n + 1} harus dalam 0–10.000"
+                    )
+        result.append({**variant, **{k: identity[k] for k in ("atp_id", "tp_id", "km_id", "cp_id", "kelas", "tp_rumusan", "km_rumusan", "indikator_rumusan") if identity and k in identity},
                        "template_id": soal_type, "seed": n, "indicator_scope": indicator_id})
     return result
 
@@ -52,6 +58,8 @@ def describe_visual(question: dict, soal_type: str) -> str:
     data = question.get("visual_data")
     if not isinstance(data, dict) or not data:
         raise ValueError(f"{question.get('id')}: visual_data Fase B harus berupa objek lengkap")
+    if isinstance(data.get("_deskripsi"), str) and data["_deskripsi"].strip():
+        return data["_deskripsi"].strip()
     if soal_type == "b_number_sense":
         return (f"Garis bilangan 0–10.000 dengan tanda setiap 1.000, serta kartu target "
                 f"{data['bilangan']}. Tunjukkan posisi target secara proporsional tanpa menandai jawaban.")
@@ -94,6 +102,18 @@ def _choices(answer, distractors, rotation, low=None, high=None):
 
 
 def _build_semantics(template_id: str, variant: dict):
+    # Sebagian kompetensi memakai varian soal terstruktur yang disusun eksplisit
+    # di config. Generator tetap membentuk objek soal, pilihan/kunci, identitas,
+    # stimulus, prompt, hash, dan spesifikasi; nilai matematika berasal dari
+    # parameter per varian dan diaudit ulang oleh skrip audit bank.
+    if variant.get("_prebuilt") is True:
+        answer = variant["answer"]
+        distractors = variant["distractors"]
+        options, key = _choices(answer, distractors, variant.get("rotation", variant["seed"]))
+        return (
+            variant["question"], answer, options, key, variant["explanation"],
+            dict(variant["visual_data"]), variant["concept"], variant["transfer"],
+        )
     if template_id == "b_number_sense":
         n = variant["bilangan"]
         lo = n // 1000 * 1000
@@ -178,7 +198,8 @@ def build_question(indicator_id: str, jenis: str, no: int, combo: dict) -> dict:
     item = {
         "id": f"{indicator_id.replace('IDR-', 'SOA-', 1)}-{jenis}-{no:02d}",
         "jenis": jenis, "no": no, "soal_type": template_id,
-        "tp_id": combo["tp_id"], "km_id": combo["km_id"], "cp_id": combo["cp_id"], "kelas": combo["kelas"],
+        "atp_id": combo.get("atp_id"), "tp_id": combo["tp_id"], "km_id": combo["km_id"], "cp_id": combo["cp_id"], "kelas": combo["kelas"],
+        "tp_rumusan": combo.get("tp_rumusan"), "km_rumusan": combo.get("km_rumusan"), "indikator_rumusan": combo.get("indikator_rumusan"),
         "pertanyaan": question, "visual_data": visual,
         "pilihan": options, "jawaban": key, "penjelasan": explanation,
         "penjelasan_konsep": concept if jenis == "PGT" else None,

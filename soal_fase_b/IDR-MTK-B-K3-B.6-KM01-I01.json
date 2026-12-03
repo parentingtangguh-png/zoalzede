@@ -1,0 +1,2707 @@
+{
+  "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+  "metode_penilaian": "Otomatis",
+  "total_soal": 40,
+  "soal": [
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-01",
+      "jenis": "DIA",
+      "no": 1,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp86.000. Harga pensil Rp51.000. Jika dibayar Rp145.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          86,
+          51
+        ],
+        "total_ribuan": 137,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp86.000 dan Rp51.000."
+      },
+      "pilihan": {
+        "a": 8000,
+        "b": 9000,
+        "c": 7000
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah harga adalah Rp137.000; kembaliannya Rp8.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp86.000 dan Rp51.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp86.000 dan Rp51.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "40e27832ded16df9fb41c999f06a37e771bfebcaa1d8d7b90ac380e7ba61fff0",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-01",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              86,
+              51
+            ],
+            "total_ribuan": 137,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp86.000 dan Rp51.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp86.000 dan Rp51.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cd6ea4fb2ba6223d20cfeab22c34976fbd5c13953429fedda4509c4fb04a2646"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-02",
+      "jenis": "DIA",
+      "no": 2,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp53.000. Harga pensil Rp76.000. Jika dibayar Rp145.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          53,
+          76
+        ],
+        "total_ribuan": 129,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp53.000 dan Rp76.000."
+      },
+      "pilihan": {
+        "a": 15000,
+        "b": 16000,
+        "c": 17000
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah harga adalah Rp129.000; kembaliannya Rp16.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp53.000 dan Rp76.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp53.000 dan Rp76.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "34f33416cd3ca6da22a2be666ef1002b45add447204bd6f33d1262917ec08882",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-02",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              53,
+              76
+            ],
+            "total_ribuan": 129,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp53.000 dan Rp76.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp53.000 dan Rp76.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a29ec27e8b5678607300a29e69af982a3b4e85794161428b66ba930b7769ee24"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-03",
+      "jenis": "DIA",
+      "no": 3,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp18.000. Harga pensil Rp11.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          18,
+          11
+        ],
+        "total_ribuan": 29,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp18.000 dan Rp11.000."
+      },
+      "pilihan": {
+        "a": 29000,
+        "b": 30000,
+        "c": 28000
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah harga adalah Rp29.000; jumlahnya Rp29.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp18.000 dan Rp11.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp18.000 dan Rp11.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "dfce2c724390d90c5b2539bc4121e9532e772a7bfd8ba0f5787347ed8edc0297",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-03",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              18,
+              11
+            ],
+            "total_ribuan": 29,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp18.000 dan Rp11.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp18.000 dan Rp11.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ca4e9d8a36acaabccf9afe78f25d696ae0f2e5e10ce4b437cf8bbd55917dc514"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-04",
+      "jenis": "DIA",
+      "no": 4,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp39.000. Harga pensil Rp50.000. Jika dibayar Rp103.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          39,
+          50
+        ],
+        "total_ribuan": 89,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp39.000 dan Rp50.000."
+      },
+      "pilihan": {
+        "a": 14000,
+        "b": 15000,
+        "c": 13000
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah harga adalah Rp89.000; kembaliannya Rp14.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp39.000 dan Rp50.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp39.000 dan Rp50.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7d11ef7f95c73ea72df0c21ed1de727d82b8d1b147a349642290497e1fa967be",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-04",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              39,
+              50
+            ],
+            "total_ribuan": 89,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp39.000 dan Rp50.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp39.000 dan Rp50.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "8348f9391a34a8a04c086899ca16a0afcd46311161115893b25a6252dee82bec"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-05",
+      "jenis": "DIA",
+      "no": 5,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp100.000. Harga pensil Rp77.000. Jika dibayar Rp187.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          100,
+          77
+        ],
+        "total_ribuan": 177,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp100.000 dan Rp77.000."
+      },
+      "pilihan": {
+        "a": 9000,
+        "b": 10000,
+        "c": 11000
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah harga adalah Rp177.000; kembaliannya Rp10.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp100.000 dan Rp77.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp100.000 dan Rp77.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b6b1cf083f7f5186cb4ca7abffd5ab4bb44479eb70f40ff1feba4bfd561a26f3",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-05",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              100,
+              77
+            ],
+            "total_ribuan": 177,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp100.000 dan Rp77.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp100.000 dan Rp77.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ae5b6f0a0f31a155834d04ff7b54890d15e3dc2dd2e1f16bacca98a7cb8ff3ff"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-06",
+      "jenis": "DIA",
+      "no": 6,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp32.000. Harga pensil Rp37.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          32,
+          37
+        ],
+        "total_ribuan": 69,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp32.000 dan Rp37.000."
+      },
+      "pilihan": {
+        "a": 68000,
+        "b": 69000,
+        "c": 70000
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah harga adalah Rp69.000; jumlahnya Rp69.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp32.000 dan Rp37.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp32.000 dan Rp37.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6760edff97c5c65571ccf5c113f05bfd811f244b8a32b88b764fafec391cef7e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-06",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              32,
+              37
+            ],
+            "total_ribuan": 69,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp32.000 dan Rp37.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp32.000 dan Rp37.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a4719a2abcfa0329796182ff42267855e8ab2dcd1be05318cd6e6f7a78682062"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-07",
+      "jenis": "DIA",
+      "no": 7,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp25.000. Harga pensil Rp24.000. Jika dibayar Rp61.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          25,
+          24
+        ],
+        "total_ribuan": 49,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp25.000 dan Rp24.000."
+      },
+      "pilihan": {
+        "a": 13000,
+        "b": 11000,
+        "c": 12000
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah harga adalah Rp49.000; kembaliannya Rp12.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp25.000 dan Rp24.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp25.000 dan Rp24.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "03cc30eb2215896b6fc351d9ba998c326cb66a9f69381924e15221a12d7918b6",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-07",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              25,
+              24
+            ],
+            "total_ribuan": 49,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp25.000 dan Rp24.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp25.000 dan Rp24.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "c79e9e5ffd91c3782675fa207f70e14f1744dabeda9261d164740e963205626e"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-08",
+      "jenis": "DIA",
+      "no": 8,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp46.000. Harga pensil Rp63.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          46,
+          63
+        ],
+        "total_ribuan": 109,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp46.000 dan Rp63.000."
+      },
+      "pilihan": {
+        "a": 110000,
+        "b": 108000,
+        "c": 109000
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah harga adalah Rp109.000; jumlahnya Rp109.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp46.000 dan Rp63.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp46.000 dan Rp63.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cc370df4432dbb63bc2170e8a67558eb79e49a0fe649abb3c7def58d184ea960",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-08",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              46,
+              63
+            ],
+            "total_ribuan": 109,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp46.000 dan Rp63.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp46.000 dan Rp63.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5746463303ef5be2d4b9e00504d30a0a22ff2baadcdec94d66ae7c69a26aab36"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-09",
+      "jenis": "DIA",
+      "no": 9,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp93.000. Harga pensil Rp64.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          93,
+          64
+        ],
+        "total_ribuan": 157,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp93.000 dan Rp64.000."
+      },
+      "pilihan": {
+        "a": 158000,
+        "b": 156000,
+        "c": 157000
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah harga adalah Rp157.000; jumlahnya Rp157.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp93.000 dan Rp64.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp93.000 dan Rp64.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "cc400eab895998990eab6263787a0106b577c9625ece21bf3278f01ea3b7f78d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-09",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              93,
+              64
+            ],
+            "total_ribuan": 157,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp93.000 dan Rp64.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp93.000 dan Rp64.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a3ac3d82c770c61f81ded86d4efadcc39845a9a94af634a3841ac076f5f55868"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-10",
+      "jenis": "DIA",
+      "no": 10,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp79.000. Harga pensil Rp38.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          79,
+          38
+        ],
+        "total_ribuan": 117,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp79.000 dan Rp38.000."
+      },
+      "pilihan": {
+        "a": 116000,
+        "b": 117000,
+        "c": 118000
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah harga adalah Rp117.000; jumlahnya Rp117.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp79.000 dan Rp38.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp79.000 dan Rp38.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e43a18e5a28c4c5c68d0c639bb71a1b417e8e95c5ffb305aa4459ab2714495aa",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-DIA-10",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              79,
+              38
+            ],
+            "total_ribuan": 117,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp79.000 dan Rp38.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp79.000 dan Rp38.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "cc2168f4e2aa9b8d25356378932328a636ce80974cfd16ef6f7afeb05ea09364"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-01",
+      "jenis": "PGT",
+      "no": 1,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp81.000. Harga pensil Rp49.000. Jika dibayar Rp138.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          81,
+          49
+        ],
+        "total_ribuan": 130,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp81.000 dan Rp49.000."
+      },
+      "pilihan": {
+        "a": 8000,
+        "b": 9000,
+        "c": 7000
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah harga adalah Rp130.000; kembaliannya Rp8.000.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp81.000 dan Rp49.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp81.000 dan Rp49.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1f64e8bdc5068c93e3bb1d31f14bb4a9f7b0e52bdb2fc96d361b61616b970bbc",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-01",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              81,
+              49
+            ],
+            "total_ribuan": 130,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp81.000 dan Rp49.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp81.000 dan Rp49.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "62e258d3522309bdc05d2f1e21ac39396b432e800096eff8f2adffc0ab38e451"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-02",
+      "jenis": "PGT",
+      "no": 2,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp13.000. Harga pensil Rp88.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          13,
+          88
+        ],
+        "total_ribuan": 101,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp13.000 dan Rp88.000."
+      },
+      "pilihan": {
+        "a": 101000,
+        "b": 102000,
+        "c": 100000
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah harga adalah Rp101.000; jumlahnya Rp101.000.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp13.000 dan Rp88.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp13.000 dan Rp88.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "064dbb7bc296af2870bf26e89308e2267ab06d3141c5cb8f225f52067e63f27a",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-02",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              13,
+              88
+            ],
+            "total_ribuan": 101,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp13.000 dan Rp88.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp13.000 dan Rp88.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6cd0f99e6109e8f8017d7a08689c18c78a467da2f9497cae355bc1a1278b710a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-03",
+      "jenis": "PGT",
+      "no": 3,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp60.000. Harga pensil Rp89.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          60,
+          89
+        ],
+        "total_ribuan": 149,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp60.000 dan Rp89.000."
+      },
+      "pilihan": {
+        "a": 149000,
+        "b": 150000,
+        "c": 148000
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah harga adalah Rp149.000; jumlahnya Rp149.000.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp60.000 dan Rp89.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp60.000 dan Rp89.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "f4a9791dcb37614c501d57eec0b0d129f746d3734090ec0203cfb07425b73b8b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-03",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              60,
+              89
+            ],
+            "total_ribuan": 149,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp60.000 dan Rp89.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp60.000 dan Rp89.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4243b3d5ee3a8a9e2b9bcb15a86689d46a5834bb77bc3dacb5da21c0c58164d7"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-04",
+      "jenis": "PGT",
+      "no": 4,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp34.000. Harga pensil Rp48.000. Jika dibayar Rp96.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          34,
+          48
+        ],
+        "total_ribuan": 82,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp34.000 dan Rp48.000."
+      },
+      "pilihan": {
+        "a": 14000,
+        "b": 15000,
+        "c": 13000
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah harga adalah Rp82.000; kembaliannya Rp14.000.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp34.000 dan Rp48.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp34.000 dan Rp48.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "8809a16fb0f87e1cee0d36eb946a8fb5f31e843b7d432271eeb4138c9cab22eb",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-04",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              34,
+              48
+            ],
+            "total_ribuan": 82,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp34.000 dan Rp48.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp34.000 dan Rp48.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "5102698a78f505e3761ad55f87f21f8a4d2ad9479b39ab7ba287c66b6c77b98d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-05",
+      "jenis": "PGT",
+      "no": 5,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp67.000. Harga pensil Rp23.000. Jika dibayar Rp96.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          67,
+          23
+        ],
+        "total_ribuan": 90,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp67.000 dan Rp23.000."
+      },
+      "pilihan": {
+        "a": 7000,
+        "b": 5000,
+        "c": 6000
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah harga adalah Rp90.000; kembaliannya Rp6.000.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp67.000 dan Rp23.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp67.000 dan Rp23.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "7c63ecabdec298fbdabef7e777683d757d17e82a1ea25b5723132be10f17cd0f",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-05",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              67,
+              23
+            ],
+            "total_ribuan": 90,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp67.000 dan Rp23.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp67.000 dan Rp23.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "52457a65d5585e1ed11a04ca37c44b5fdf08df05f2100a19d2a8d79c00eb1844"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-06",
+      "jenis": "PGT",
+      "no": 6,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp20.000. Harga pensil Rp22.000. Jika dibayar Rp54.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          20,
+          22
+        ],
+        "total_ribuan": 42,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp20.000 dan Rp22.000."
+      },
+      "pilihan": {
+        "a": 13000,
+        "b": 11000,
+        "c": 12000
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah harga adalah Rp42.000; kembaliannya Rp12.000.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp20.000 dan Rp22.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp20.000 dan Rp22.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c772b8ff7d3d496f7eed3d1706cf3396c9e8e65a2635a5bc1d244019c6ca4a20",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-06",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              20,
+              22
+            ],
+            "total_ribuan": 42,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp20.000 dan Rp22.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp20.000 dan Rp22.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b23bacb9e0b63961ed2b503a43d77b932454579650adf9327956bc10209b11a7"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-07",
+      "jenis": "PGT",
+      "no": 7,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp74.000. Harga pensil Rp36.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          74,
+          36
+        ],
+        "total_ribuan": 110,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp74.000 dan Rp36.000."
+      },
+      "pilihan": {
+        "a": 109000,
+        "b": 110000,
+        "c": 111000
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah harga adalah Rp110.000; jumlahnya Rp110.000.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp74.000 dan Rp36.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp74.000 dan Rp36.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "1a18e1844df80d6240849bce9e7e8f74fec444a0d0fc2d0723a5fb4e388d8c80",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-07",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              74,
+              36
+            ],
+            "total_ribuan": 110,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp74.000 dan Rp36.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp74.000 dan Rp36.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "080f13e42015cf846a0a5b5185a68849966cb0a8fd9b18390084abf1a47dcedd"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-08",
+      "jenis": "PGT",
+      "no": 8,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp88.000. Harga pensil Rp62.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          88,
+          62
+        ],
+        "total_ribuan": 150,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp88.000 dan Rp62.000."
+      },
+      "pilihan": {
+        "a": 151000,
+        "b": 149000,
+        "c": 150000
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah harga adalah Rp150.000; jumlahnya Rp150.000.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp88.000 dan Rp62.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp88.000 dan Rp62.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "456e683fd2c915e6a3fe709589e8971c763a3249b58611847d97b31d6dfa3d66",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-08",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              88,
+              62
+            ],
+            "total_ribuan": 150,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp88.000 dan Rp62.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp88.000 dan Rp62.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "808586d6619daebf1c1d1b5c843bcff532cdde20632498c70f0cbb90f85429ea"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-09",
+      "jenis": "PGT",
+      "no": 9,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp95.000. Harga pensil Rp75.000. Jika dibayar Rp180.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          95,
+          75
+        ],
+        "total_ribuan": 170,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp95.000 dan Rp75.000."
+      },
+      "pilihan": {
+        "a": 9000,
+        "b": 10000,
+        "c": 11000
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah harga adalah Rp170.000; kembaliannya Rp10.000.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp95.000 dan Rp75.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp95.000 dan Rp75.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "43c08324ea5e3e191788d63b6f10a90622dab9bd6c486d1f3d6370c05f8bdeaa",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-09",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              95,
+              75
+            ],
+            "total_ribuan": 170,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp95.000 dan Rp75.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp95.000 dan Rp75.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "776294648a8acabb091d8caa742e82314077b4ef2abd3554da80d97ecffe8d5d"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-10",
+      "jenis": "PGT",
+      "no": 10,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp27.000. Harga pensil Rp35.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          27,
+          35
+        ],
+        "total_ribuan": 62,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp27.000 dan Rp35.000."
+      },
+      "pilihan": {
+        "a": 61000,
+        "b": 62000,
+        "c": 63000
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah harga adalah Rp62.000; jumlahnya Rp62.000.",
+      "penjelasan_konsep": "Baca informasi pada stimulus, tentukan hubungan matematika yang digunakan, lalu periksa kembali hasilnya.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp27.000 dan Rp35.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp27.000 dan Rp35.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a829119f29ccb57618d2b639aa86ad1c3d989752c9444ec045d16a6cfc1746ed",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PGT-10",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              27,
+              35
+            ],
+            "total_ribuan": 62,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp27.000 dan Rp35.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp27.000 dan Rp35.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "494e780d0b0324abaf429061ae1fce38dea56bfcb2885cb85895bb1c18b701ba"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-01",
+      "jenis": "PYN",
+      "no": 1,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp83.000. Harga pensil Rp60.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          83,
+          60
+        ],
+        "total_ribuan": 143,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp83.000 dan Rp60.000."
+      },
+      "pilihan": {
+        "a": 144000,
+        "b": 142000,
+        "c": 143000
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah harga adalah Rp143.000; jumlahnya Rp143.000.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp83.000 dan Rp60.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp83.000 dan Rp60.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "ec4e7100db05fe505722bd00935584cbc9c08f928daa3af3c48a597ebad86b5b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-01",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              83,
+              60
+            ],
+            "total_ribuan": 143,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp83.000 dan Rp60.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp83.000 dan Rp60.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "effeb594c40464e26e69baa12a321d820ab3f434bb0c4829370c1c98cd8c5a4b"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-02",
+      "jenis": "PYN",
+      "no": 2,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp90.000. Harga pensil Rp73.000. Jika dibayar Rp173.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          90,
+          73
+        ],
+        "total_ribuan": 163,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp90.000 dan Rp73.000."
+      },
+      "pilihan": {
+        "a": 9000,
+        "b": 10000,
+        "c": 11000
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah harga adalah Rp163.000; kembaliannya Rp10.000.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp90.000 dan Rp73.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp90.000 dan Rp73.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a78c0b1b9c0d7d84c77365f99af72074ab8b02ceb00165d599cba3438a4ffd35",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-02",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              90,
+              73
+            ],
+            "total_ribuan": 163,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp90.000 dan Rp73.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp90.000 dan Rp73.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "db6ef8fafe1e8483802bcb75bc6e92678ec5aa04373bc286499db0a9b362b1b0"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-03",
+      "jenis": "PYN",
+      "no": 3,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp76.000. Harga pensil Rp47.000. Jika dibayar Rp131.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          76,
+          47
+        ],
+        "total_ribuan": 123,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp76.000 dan Rp47.000."
+      },
+      "pilihan": {
+        "a": 8000,
+        "b": 9000,
+        "c": 7000
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah harga adalah Rp123.000; kembaliannya Rp8.000.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp76.000 dan Rp47.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp76.000 dan Rp47.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a9e98a47b80ed33e866374fd14c24eb773c52cc200dd2636efbbcc5c20e02ab8",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-03",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              76,
+              47
+            ],
+            "total_ribuan": 123,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp76.000 dan Rp47.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp76.000 dan Rp47.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "e08aaaf6e1c4bfc9d74305e679092ecd960ba11a34ade157c35173558f83e6d2"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-04",
+      "jenis": "PYN",
+      "no": 4,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp97.000. Harga pensil Rp86.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          97,
+          86
+        ],
+        "total_ribuan": 183,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp97.000 dan Rp86.000."
+      },
+      "pilihan": {
+        "a": 183000,
+        "b": 184000,
+        "c": 182000
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah harga adalah Rp183.000; jumlahnya Rp183.000.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp97.000 dan Rp86.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp97.000 dan Rp86.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b2266a718adb1c0c11bc1d7cbef6064119eb91119aaeece4c77142384a5dd424",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-04",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              97,
+              86
+            ],
+            "total_ribuan": 183,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp97.000 dan Rp86.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp97.000 dan Rp86.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "0f408f55e0209f68435ffac11f0a65caaa9c2130479ff89a81ae791b34e0da89"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-05",
+      "jenis": "PYN",
+      "no": 5,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp69.000. Harga pensil Rp34.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          69,
+          34
+        ],
+        "total_ribuan": 103,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp69.000 dan Rp34.000."
+      },
+      "pilihan": {
+        "a": 102000,
+        "b": 103000,
+        "c": 104000
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah harga adalah Rp103.000; jumlahnya Rp103.000.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp69.000 dan Rp34.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp69.000 dan Rp34.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "44737d9c622c3e000d874d17a14486ffe482f6bb0b4d52c5a7af0fb6cf54f901",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-05",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              69,
+              34
+            ],
+            "total_ribuan": 103,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp69.000 dan Rp34.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp69.000 dan Rp34.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "b87662736e6044b5b34c271bf99529244ee8eb6b56419d65f4926a1d14d0c90a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-06",
+      "jenis": "PYN",
+      "no": 6,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp15.000. Harga pensil Rp20.000. Jika dibayar Rp47.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          15,
+          20
+        ],
+        "total_ribuan": 35,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp15.000 dan Rp20.000."
+      },
+      "pilihan": {
+        "a": 13000,
+        "b": 11000,
+        "c": 12000
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah harga adalah Rp35.000; kembaliannya Rp12.000.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp15.000 dan Rp20.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp15.000 dan Rp20.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c55074b7e6a3be178de88003d6a80a8a610301f10410aa1112af388ccd4e68a0",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-06",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              15,
+              20
+            ],
+            "total_ribuan": 35,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp15.000 dan Rp20.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp15.000 dan Rp20.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1bd0d2059c8ed2291560c6340bf2d48e40d88fdebd5ab393f6e546c22f439609"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-07",
+      "jenis": "PYN",
+      "no": 7,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp55.000. Harga pensil Rp87.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          55,
+          87
+        ],
+        "total_ribuan": 142,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp55.000 dan Rp87.000."
+      },
+      "pilihan": {
+        "a": 142000,
+        "b": 143000,
+        "c": 141000
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah harga adalah Rp142.000; jumlahnya Rp142.000.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp55.000 dan Rp87.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp55.000 dan Rp87.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "eff0f034db72acac37683875d5e0919af951ea69acdd380611b0296b51d1f38d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-07",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              55,
+              87
+            ],
+            "total_ribuan": 142,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp55.000 dan Rp87.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp55.000 dan Rp87.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d034c8917fa1f7264847b257d68db2dc2b74ef7641ee896d22c5276451c98007"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-08",
+      "jenis": "PYN",
+      "no": 8,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp41.000. Harga pensil Rp61.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          41,
+          61
+        ],
+        "total_ribuan": 102,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp41.000 dan Rp61.000."
+      },
+      "pilihan": {
+        "a": 103000,
+        "b": 101000,
+        "c": 102000
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah harga adalah Rp102.000; jumlahnya Rp102.000.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp41.000 dan Rp61.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp41.000 dan Rp61.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "2437f778f94f092a4a4143c86501226e6de16bd1a32ff03e451790b3cdf419a6",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-08",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              41,
+              61
+            ],
+            "total_ribuan": 102,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp41.000 dan Rp61.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp41.000 dan Rp61.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "1d92f6c9db03a23242a4052938c2527dced0cd292dbf09205e630ac7e2cf6e2c"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-09",
+      "jenis": "PYN",
+      "no": 9,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp62.000. Harga pensil Rp21.000. Jika dibayar Rp89.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          62,
+          21
+        ],
+        "total_ribuan": 83,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp62.000 dan Rp21.000."
+      },
+      "pilihan": {
+        "a": 7000,
+        "b": 5000,
+        "c": 6000
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah harga adalah Rp83.000; kembaliannya Rp6.000.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp62.000 dan Rp21.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp62.000 dan Rp21.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c149bc620b487dae254cd8c1e87fa1d05b25a3ed523685b5284e79aef46bdd02",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-09",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              62,
+              21
+            ],
+            "total_ribuan": 83,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp62.000 dan Rp21.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp62.000 dan Rp21.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bd8197d7aa60376678e62051ceb020461b57ac50b93aca1dc5e1e28d1d0ec457"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-10",
+      "jenis": "PYN",
+      "no": 10,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp48.000. Harga pensil Rp74.000. Jika dibayar Rp138.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          48,
+          74
+        ],
+        "total_ribuan": 122,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp48.000 dan Rp74.000."
+      },
+      "pilihan": {
+        "a": 15000,
+        "b": 16000,
+        "c": 17000
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah harga adalah Rp122.000; kembaliannya Rp16.000.",
+      "penerapan_nyata": "Keterampilan ini membantu murid menafsirkan bilangan, ukuran, bentuk, atau data pada situasi sehari-hari.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp48.000 dan Rp74.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp48.000 dan Rp74.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "4a137ba404516dbc298fad2999a7b9f17b309363b5ed1fed890488a43835564b",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-PYN-10",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              48,
+              74
+            ],
+            "total_ribuan": 122,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp48.000 dan Rp74.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp48.000 dan Rp74.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bbad695e6dadd5668dc7c310094a2cf8d6cbb493053a85c0cc85e68e3706266a"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-01",
+      "jenis": "CU",
+      "no": 1,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp36.000. Harga pensil Rp59.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          36,
+          59
+        ],
+        "total_ribuan": 95,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp36.000 dan Rp59.000."
+      },
+      "pilihan": {
+        "a": 96000,
+        "b": 94000,
+        "c": 95000
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah harga adalah Rp95.000; jumlahnya Rp95.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp36.000 dan Rp59.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp36.000 dan Rp59.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "091150459e758c4f4b579fdceb2a0b4e42d5adb8d38b643e7683aa4661bacd84",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-01",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              36,
+              59
+            ],
+            "total_ribuan": 95,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp36.000 dan Rp59.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp36.000 dan Rp59.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "d92ad4d920857b33fde605cb84d6c29bf0d2c36190d273ab4b83485b412c6848"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-02",
+      "jenis": "CU",
+      "no": 2,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp57.000. Harga pensil Rp19.000. Jika dibayar Rp82.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          57,
+          19
+        ],
+        "total_ribuan": 76,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp57.000 dan Rp19.000."
+      },
+      "pilihan": {
+        "a": 7000,
+        "b": 5000,
+        "c": 6000
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah harga adalah Rp76.000; kembaliannya Rp6.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp57.000 dan Rp19.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp57.000 dan Rp19.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "c70a0512664aa9f0464f402d3cae5cd56df3b2aec3a752a12cd49082ed5e7f4c",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-02",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              57,
+              19
+            ],
+            "total_ribuan": 76,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp57.000 dan Rp19.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp57.000 dan Rp19.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "ca8a07afd544ad5f33089dcd4a703860a3680353c6e4f08e0344277a79aebbfb"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-03",
+      "jenis": "CU",
+      "no": 3,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp78.000. Harga pensil Rp58.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          78,
+          58
+        ],
+        "total_ribuan": 136,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp78.000 dan Rp58.000."
+      },
+      "pilihan": {
+        "a": 137000,
+        "b": 135000,
+        "c": 136000
+      },
+      "jawaban": "c",
+      "penjelasan": "Jumlah harga adalah Rp136.000; jumlahnya Rp136.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp78.000 dan Rp58.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp78.000 dan Rp58.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "a602a7d4236c2ae341ff22c32c514f7971b4d22267819bb8fb9d4006f4b9adeb",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-03",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              78,
+              58
+            ],
+            "total_ribuan": 136,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp78.000 dan Rp58.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp78.000 dan Rp58.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "20d18abb16f83f491406a5ddf349e347cd5ebe60b547fc75473d92aec032dd50"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-04",
+      "jenis": "CU",
+      "no": 4,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp85.000. Harga pensil Rp71.000. Jika dibayar Rp166.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          85,
+          71
+        ],
+        "total_ribuan": 156,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp85.000 dan Rp71.000."
+      },
+      "pilihan": {
+        "a": 9000,
+        "b": 10000,
+        "c": 11000
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah harga adalah Rp156.000; kembaliannya Rp10.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp85.000 dan Rp71.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp85.000 dan Rp71.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "e571220ef8c1fa7cee20ad5201fbd76324ec5c95260fd121a3ad32477dec8231",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-04",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              85,
+              71
+            ],
+            "total_ribuan": 156,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp85.000 dan Rp71.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp85.000 dan Rp71.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6431b8271858a42d18623021b61f39c1f477c649ca693c434513554a908daa82"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-05",
+      "jenis": "CU",
+      "no": 5,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp50.000. Harga pensil Rp85.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          50,
+          85
+        ],
+        "total_ribuan": 135,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp50.000 dan Rp85.000."
+      },
+      "pilihan": {
+        "a": 135000,
+        "b": 136000,
+        "c": 134000
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah harga adalah Rp135.000; jumlahnya Rp135.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp50.000 dan Rp85.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp50.000 dan Rp85.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "b92fb7ad282e82580ac3b39754b265232b1823160f09eac5f682c31e0b4a6cda",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-05",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              50,
+              85
+            ],
+            "total_ribuan": 135,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp50.000 dan Rp85.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp50.000 dan Rp85.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "a5bfcbf6ed8e5dadd146b03a16c2436e67578453a309c0dd77b76ebbfa95b6ca"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-06",
+      "jenis": "CU",
+      "no": 6,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp64.000. Harga pensil Rp32.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          64,
+          32
+        ],
+        "total_ribuan": 96,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp64.000 dan Rp32.000."
+      },
+      "pilihan": {
+        "a": 95000,
+        "b": 96000,
+        "c": 97000
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah harga adalah Rp96.000; jumlahnya Rp96.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp64.000 dan Rp32.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp64.000 dan Rp32.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "6cab87b40fd04312610f1a53c3a81607ed9951809120ac5838b4b1658c61d7ed",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-06",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              64,
+              32
+            ],
+            "total_ribuan": 96,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp64.000 dan Rp32.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp64.000 dan Rp32.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "4bcd509cc871a7c899d8f890b07166fb72a0a6674efb2bf8d7eb41e6bf6b27de"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-07",
+      "jenis": "CU",
+      "no": 7,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp22.000. Harga pensil Rp33.000. Berapa jumlah harga keduanya?",
+      "visual_data": {
+        "harga_ribuan": [
+          22,
+          33
+        ],
+        "total_ribuan": 55,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp22.000 dan Rp33.000."
+      },
+      "pilihan": {
+        "a": 54000,
+        "b": 55000,
+        "c": 56000
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah harga adalah Rp55.000; jumlahnya Rp55.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp22.000 dan Rp33.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp22.000 dan Rp33.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "48be2e493d3d032ae5372fb8092e4d287c5136ada532145d1e7a385b6736e166",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-07",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              22,
+              33
+            ],
+            "total_ribuan": 55,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp22.000 dan Rp33.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp22.000 dan Rp33.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "6c7f26fb942921308acd194cb5bc0c47869ec7acb74ebae309c3a1b516a753fe"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-08",
+      "jenis": "CU",
+      "no": 8,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp43.000. Harga pensil Rp72.000. Jika dibayar Rp131.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          43,
+          72
+        ],
+        "total_ribuan": 115,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp43.000 dan Rp72.000."
+      },
+      "pilihan": {
+        "a": 15000,
+        "b": 16000,
+        "c": 17000
+      },
+      "jawaban": "b",
+      "penjelasan": "Jumlah harga adalah Rp115.000; kembaliannya Rp16.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp43.000 dan Rp72.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp43.000 dan Rp72.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "189553b0e8de4036fb86256a59e2e80e8096bdb2fc93979fba2170a513fed58d",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-08",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              43,
+              72
+            ],
+            "total_ribuan": 115,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp43.000 dan Rp72.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp43.000 dan Rp72.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "2d0bc1af76bc22ee25a9b54390dc29260a411efa8ddb4b9793a94d4d39468618"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-09",
+      "jenis": "CU",
+      "no": 9,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp29.000. Harga pensil Rp46.000. Jika dibayar Rp89.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          29,
+          46
+        ],
+        "total_ribuan": 75,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp29.000 dan Rp46.000."
+      },
+      "pilihan": {
+        "a": 14000,
+        "b": 15000,
+        "c": 13000
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah harga adalah Rp75.000; kembaliannya Rp14.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp29.000 dan Rp46.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp29.000 dan Rp46.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "0f0c8851de3308be58f43dfe7a2e45a91aa699fbcaacea0f3a311487bb279b79",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-09",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              29,
+              46
+            ],
+            "total_ribuan": 75,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp29.000 dan Rp46.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp29.000 dan Rp46.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "92f1c7e6f1d0969fdebd2cb16133453a479e061e7f05ce86d2ee4a4e2cf24644"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    },
+    {
+      "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-10",
+      "jenis": "CU",
+      "no": 10,
+      "soal_type": "b_money_thousands",
+      "atp_id": "ATP-MTK-B-K3",
+      "tp_id": "TP-MTK-B-K3-B.6",
+      "km_id": "KM-MTK-B-K3-B.6-01",
+      "cp_id": "CP-MTK-B-1.1",
+      "kelas": 3,
+      "tp_rumusan": "Murid dapat menyelesaikan masalah penggunaan uang dengan nilai dinyatakan dalam ribuan.",
+      "km_rumusan": "Murid mampu nilai dan operasi uang dalam ribuan rupiah sesuai batas dan konteks yang dinyatakan pada TP.",
+      "indikator_rumusan": "Diberi stimulus visual yang memuat informasi relevan, murid nilai dan operasi uang dalam ribuan rupiah dengan tepat.",
+      "pertanyaan": "Harga sebuah buku Rp71.000. Harga pensil Rp45.000. Jika dibayar Rp124.000. berapa kembaliannya?",
+      "visual_data": {
+        "harga_ribuan": [
+          71,
+          45
+        ],
+        "total_ribuan": 116,
+        "satuan": "ribuan rupiah",
+        "_deskripsi": "Dua label harga: Rp71.000 dan Rp45.000."
+      },
+      "pilihan": {
+        "a": 8000,
+        "b": 9000,
+        "c": 7000
+      },
+      "jawaban": "a",
+      "penjelasan": "Jumlah harga adalah Rp116.000; kembaliannya Rp8.000.",
+      "panduan": "Tampilkan stimulus pada soal kepada murid. Sampaikan pertanyaan/tugas yang tercantum pada soal.",
+      "stimulus": "Gambar",
+      "deskripsi_gambar": "Dua label harga: Rp71.000 dan Rp45.000.",
+      "kategori_kecakapan": "II",
+      "metode_penilaian": "Otomatis",
+      "varian_tugas": "kategori_II",
+      "prompt_gambar": "Buat ilustrasi stimulus matematika anak SD dalam gaya vektor editorial yang cerah, rapi, dan ramah anak. Gunakan bentuk utuh yang mudah dikenali, garis tegas membulat, palet warna konsisten, komposisi seimbang, dan latar terang sederhana. Adegan harus memuat tepat isi berikut: Dua label harga: Rp71.000 dan Rp45.000. Ikuti angka, teks, jumlah, susunan, dan hubungan visual persis seperti deskripsi. Jangan menambah objek, angka, simbol, label, dekorasi, atau petunjuk yang tidak disebutkan. Jangan tampilkan pertanyaan, instruksi, panduan orang tua, kunci jawaban, atau tanda yang membocorkan jawaban. Rasio gambar 4:3.",
+      "prompt_gambar_hash": "3a690ba4a8c4ad8c5112232bff5d6593054fd4820a36d4b08a2643aac105764e",
+      "prompt_aset": [],
+      "spesifikasi_visual": {
+        "id": "SOA-MTK-B-K3-B.6-KM01-I01-CU-10",
+        "indikator_id": "IDR-MTK-B-K3-B.6-KM01-I01",
+        "template": "b_money_thousands",
+        "stimulus": "Gambar",
+        "data": {
+          "visual_data": {
+            "harga_ribuan": [
+              71,
+              45
+            ],
+            "total_ribuan": 116,
+            "satuan": "ribuan rupiah",
+            "_deskripsi": "Dua label harga: Rp71.000 dan Rp45.000."
+          }
+        },
+        "deskripsi_gambar": "Dua label harga: Rp71.000 dan Rp45.000.",
+        "rasio": "4:3",
+        "larangan": [
+          "teks tugas",
+          "panduan orang tua",
+          "penanda kunci jawaban"
+        ],
+        "spec_version": "1.0",
+        "source_hash": "bf312f26694f549dc16a73cfe5ae2054acd9e391edc04d05ada619dc7b4223b4"
+      },
+      "status_visual": "MENUNGGU_CHATGPT_SITES"
+    }
+  ]
+}

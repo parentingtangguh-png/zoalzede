@@ -1,0 +1,536 @@
+{
+  "algorithm": "SHA-256 of canonical UTF-8 JSON list (sort_keys=true, separators=comma/colon, no trailing newline); entries sorted by UTF-8 bytes of normalized POSIX relative paths; each entry has path,size,sha256 of raw file bytes.",
+  "included_roots": [
+    "soal_generator_fase_b/",
+    "soal_generator_fase_c/",
+    "soal_fase_b/",
+    "soal_fase_c/",
+    "top-level fase_bc* files except sidecar/handoff"
+  ],
+  "excluded_parts": [
+    "__pycache__",
+    "build",
+    "dist",
+    "dist_fase_b",
+    "dist_fase_c"
+  ],
+  "excluded_files": [
+    "fase_bc_snapshot_manifest.json",
+    "top-level AUDIT_HANDOFF*.md"
+  ],
+  "file_count": 102,
+  "total_bytes": 14982335,
+  "aggregate_sha256": "0261829b5720dec4170be2554c702bf9e670a6a4bd77bc81aa186ec4d3c81980",
+  "files": [
+    {
+      "path": "fase_bc_internal_audit.py",
+      "size": 17443,
+      "sha256": "58e1782b1cd73676878784f690d35b4e179c54a228d4ef8a0ceaf44b3e9e4843"
+    },
+    {
+      "path": "fase_bc_peta_cakupan.md",
+      "size": 32533,
+      "sha256": "6b7fb8bc010b799b2506512384583583e5b0c0dff2e509003003d88ea806dce2"
+    },
+    {
+      "path": "fase_bc_production_manifest.json",
+      "size": 150163,
+      "sha256": "1f5b3b4a279bf3a181baeac6401a303e3824847a58719fac7e792d0429d5ebcd"
+    },
+    {
+      "path": "soal_fase_b/AUDIT_HANDOFF.md",
+      "size": 4682,
+      "sha256": "f08a5988d030bdb7c0dcf12783b86a88a6885984626572cc2c141b703bf7e07c"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-A.1-KM01-I01.json",
+      "size": 158803,
+      "sha256": "d786704dfc7ea84a1a8ccd9bfa5196bb74e9ffe91cbb7d918345099dd88bb025"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-A.2-KM01-I01.json",
+      "size": 185640,
+      "sha256": "0b3bd28af55db11ba4f8ad0f2b8e67785f71352a254609a9b8b6b0a447b1075b"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-A.2-KM02-I01.json",
+      "size": 178263,
+      "sha256": "efcb2f16088e953bfd99783d6a622934b90d9013e2272227fd8fb0b359c2fc7a"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.1-KM01-I01.json",
+      "size": 280517,
+      "sha256": "d4fd23fa4c9d181795001a2bd63ea81800457cdf4ff9f7e377f908ea362838cd"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.1-KM02-I01.json",
+      "size": 128699,
+      "sha256": "bb00d4f9060b27bee2d6d3ad15a9ba7add229e51aa9a1a34931e4a658e733895"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM01-I01.json",
+      "size": 209767,
+      "sha256": "a4561cd79d92d7aa0ff59b1a5ef86e49bcdd516c2b2245bc484453d9032f0442"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM02-I01.json",
+      "size": 133624,
+      "sha256": "71ee8cf6552e5fe46ef7a130b986767162560b1a5ab6768799c25e076422f2ac"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM03-I01.json",
+      "size": 129099,
+      "sha256": "5ce6ba850b8e841a6ce10c37186dede871d0ff010aa09a91ebea1f4641a38ac2"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.2-KM04-I01.json",
+      "size": 131939,
+      "sha256": "5a0eaae2623e9118e3de6cf3237e5af0fce481e6a7927a99a1e63f6994aefa17"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.3-KM01-I01.json",
+      "size": 132507,
+      "sha256": "8dbed242fc2ae2a98f47b2919b5fe15394ce5969fce8f30ae7dcdc53cd99f988"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.4-KM01-I01.json",
+      "size": 118843,
+      "sha256": "062f1c60e9d7fbdeb4ad66a71c1b7f7c72aea59dac494edbebdfa5c24833f36a"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.5-KM01-I01.json",
+      "size": 128259,
+      "sha256": "93e4d677b02decf823440fc9c565b2aeb85b26b318abcdd1568cd2fb9be58ed2"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K3-B.6-KM01-I01.json",
+      "size": 132398,
+      "sha256": "614491b5d2a1b815c0a9450dff789c3d3bbd2c112b08bc082df448d390e55973"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.10-KM01-I01.json",
+      "size": 133744,
+      "sha256": "d50839874c0859159886152599ae73a0ae838a62f61893fc7d667518addea54d"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.7-KM01-I01.json",
+      "size": 133169,
+      "sha256": "aff8f39125860042a5fe07c93a2a6ac6967658386c422680e993ccfeabd00928"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.8-KM01-I01.json",
+      "size": 135367,
+      "sha256": "24bf41ac0d0cf809b51ad8b50df6cb309c4fc8bb2cb862dda27324b4e51f436f"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-B.9-KM01-I01.json",
+      "size": 129579,
+      "sha256": "20e71a81e605d29efb9b8db1726321040529742199afead0115cd11e5d546dfc"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-D.1-KM01-I01.json",
+      "size": 145871,
+      "sha256": "5f10d5e6c1b7f31277ac04082995e199569e48b444999975441521d82e5e2e42"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-D.2-KM01-I01.json",
+      "size": 143822,
+      "sha256": "95126ce489e92e7f5aef8af1034aeab26dc1498e0b5f314335659cafb5dda17f"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-G.1-KM01-I01.json",
+      "size": 133895,
+      "sha256": "5feb804352cbd7852f431b7583cfd9c6363241529f1aaa124a73ff8916fdfcfd"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-G.2-KM01-I01.json",
+      "size": 131923,
+      "sha256": "8e0d2cb02a7bac03e9253a08860c535b0f127446922b40d142ec73074d22d113"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-P.1-KM01-I01.json",
+      "size": 119891,
+      "sha256": "2648a3892627bc340f83a4c78c034207a26d845eca65646c000578f3356f4aad"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-P.2-KM01-I01.json",
+      "size": 126929,
+      "sha256": "60b64256090088302a682aa0a44d1ebeb6e4e93316460762b7c66e954215ba54"
+    },
+    {
+      "path": "soal_fase_b/IDR-MTK-B-K4-P.3-KM01-I01.json",
+      "size": 129250,
+      "sha256": "7c03bb4a133a6cd3207e6e5a930bff85f6abf09afc03cd4fd97f80de2910630a"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.1-KM01-I01.json",
+      "size": 137935,
+      "sha256": "6c48910a4c193dae3a4ac1d366c334156f0fbfc30f04f3d719dadbdd05ba311e"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.2-KM01-I01.json",
+      "size": 128205,
+      "sha256": "6d7c294bedfb8c3a4c878ec113283e4fe08ea8206c3f6b6bb66753c235efc312"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.3-KM01-I01.json",
+      "size": 139927,
+      "sha256": "b707afa98893327d6a7b7761bbabc5ec471446b466d9e41d56eb6b752c73228c"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-A.4-KM01-I01.json",
+      "size": 138392,
+      "sha256": "4d46d478af07a928f2bcf6366af02ec109ef73f84c72fe1af848db8c30b072ce"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.1-KM01-I01.json",
+      "size": 136960,
+      "sha256": "980c3b3541ae87769f2d65e4ca3abab731af08705e6a327c6d401ad74c59a2b8"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.10-KM01-I01.json",
+      "size": 139793,
+      "sha256": "53dd397111dfc0a005733e184b6e5bd33eb2a25fa586e0987b59231204449ad9"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.11-KM01-I01.json",
+      "size": 145964,
+      "sha256": "a316c0b963814e8ff1afef119995fc8dd3550466bb39b6ee900e7d47a04e3837"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.12-KM01-I01.json",
+      "size": 130420,
+      "sha256": "21a6feba8e94b21b338c7836c8958913d0b6afd5a454b8b8c5ea5b0635905aba"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.2-KM01-I01.json",
+      "size": 141051,
+      "sha256": "07de7d28e8e54d8bfc8cf9cc9f149b748f27b02954462ea25a87c6f21a729d1f"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.3-KM01-I01.json",
+      "size": 130238,
+      "sha256": "985790c9e5acb53f42aebbdede80b2b7544e36fbbae9f5f379560ccf33f4e045"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.4-KM01-I01.json",
+      "size": 127689,
+      "sha256": "458685772d4db7d8871d23e04f30764f64a5907d95f0dff7f7cde2999bda89aa"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.5-KM01-I01.json",
+      "size": 127527,
+      "sha256": "7caec118f5835b2af88a3135371dfcae83cb4c5d5eae3be1cd8181ee2edad3f7"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.6-KM01-I01.json",
+      "size": 125709,
+      "sha256": "7de0d9bd20e14bb193d299204f5f58ff4400e0d29fd92f23e5b9e1bf7c98c469"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.7-KM01-I01.json",
+      "size": 132496,
+      "sha256": "584756119dd71ff9cef0489a66ffd75cc1b532b9e9e2f6e632390d555f8294bc"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.8-KM01-I01.json",
+      "size": 135815,
+      "sha256": "5bf12d7662e0f41c491e732a33ace37b1cf98a4fe07d15e6b795737bf5a8f561"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K5-B.9-KM01-I01.json",
+      "size": 140826,
+      "sha256": "aa52cd024e725aaae10fb72f5450762bff6a6f1ae2ea06a4deea2cdaf1bc8e45"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-A.10-KM01-I01.json",
+      "size": 136106,
+      "sha256": "32293cbbbda949070223a44634eb6c68b61b1f260f830fc134731b1b2f03331f"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-A.5-KM01-I01.json",
+      "size": 136201,
+      "sha256": "cf7192bb48212d18bff845c057ff07eb214b66a80b75f1ee2803ad9e033d1784"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-A.6-KM01-I01.json",
+      "size": 134286,
+      "sha256": "3558073cb2d37d9ff3cd15906be18e0bfaeb81ba18a8faeb4a3d87dcf470178b"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-A.7-KM01-I01.json",
+      "size": 132211,
+      "sha256": "1a232706129576f42e5f06954ce29a53fecf52c751fda6d7fe10a308a920d607"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-A.8-KM01-I01.json",
+      "size": 136298,
+      "sha256": "24ec6472c4f2ef1ed928cd1962490cb6eb3d197ef1fcd57933561f667e49b157"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-A.9-KM01-I01.json",
+      "size": 135288,
+      "sha256": "37614d89f13df89f93c7c73aba6e4a4e6530b9785ff6c1599d0b3e9a5334cb1d"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-D.1-KM01-I01.json",
+      "size": 145717,
+      "sha256": "acb42090c6e390dd15201f65d06a2ae4a8df466a48572497a1434524da117fad"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-D.2-KM01-I01.json",
+      "size": 133774,
+      "sha256": "0810f1b11087e648f3a8c571ddb4071948f0d644c2a742e49507aaf6edb08fde"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-D.3-KM01-I01.json",
+      "size": 143303,
+      "sha256": "be1262e945edb2c4ee8f7c202e40f1b9e40db49b1d75c34e745fe679b08c1246"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-G.1-KM01-I01.json",
+      "size": 133491,
+      "sha256": "c263dfbdb850ccfe658e069ebb940c24a8ce136a4bcfa94851aa52680fce2e79"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-G.2-KM01-I01.json",
+      "size": 138427,
+      "sha256": "209a8bc16d277972e052eb6e7749c48a9f7dd79b53d898400f477dcaf88758e9"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-G.3-KM01-I01.json",
+      "size": 139100,
+      "sha256": "5b72915da8c1052c219402700b764b36b20848a8697e36e526d366b208ae94b4"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-G.4-KM01-I01.json",
+      "size": 126187,
+      "sha256": "065404d04e50cf6659f6912b57faf86ad2e1b56e20da3f7fb3333e183ab21f0a"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.1-KM01-I01.json",
+      "size": 137514,
+      "sha256": "e5d093a66520e45b4554f5c0b15bd0f906c6eb9acc38739962aae78764fc6e34"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.2-KM01-I01.json",
+      "size": 125553,
+      "sha256": "2e674a4e828a7520a3a6543470b7c36a5e7781ab3566d859a1ccdabbc940f897"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.3-KM01-I01.json",
+      "size": 131555,
+      "sha256": "670caa41194e249de607016b502a13334eb13321462fecd8aa3d29d239e6a433"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.4-KM01-I01.json",
+      "size": 124898,
+      "sha256": "714d198ac3edecd2b80d53ef727aefd7fa6cb3eab3087761d4d248398df86f5a"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.5-KM01-I01.json",
+      "size": 125692,
+      "sha256": "175fcb756bb1281eca6cb32e875789ac0ef3763225d36dbbc9b59cd2ded50d24"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.6-KM01-I01.json",
+      "size": 135579,
+      "sha256": "f3aab35d1d08848182615ea4aca5a6d94fd048b1e4c1dd41b661f60f0545ff9a"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.7-KM01-I01.json",
+      "size": 120419,
+      "sha256": "6b90c7ae4c4f4fc50faf5e31c4a99a1d2d4bc090c8c13b2766ec16f97d68d20c"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.8-KM01-I01.json",
+      "size": 158827,
+      "sha256": "91b24c3f81ba2f3c2b40dc28a039e496f0c789a47c0c8fc55136272d987991e3"
+    },
+    {
+      "path": "soal_fase_c/IDR-MTK-C-K6-P.9-KM01-I01.json",
+      "size": 141254,
+      "sha256": "a1e05202c43c7df39169bd3fcec52720baff96e3d691b867e0724a7a7b09d363"
+    },
+    {
+      "path": "soal_generator_fase_b/KONTRAK_DATA.md",
+      "size": 9255,
+      "sha256": "d4a12c03fb7bf25c3cc8e398cbe46da76e9a2f0bed79f30ad3a03022a5f1a1ea"
+    },
+    {
+      "path": "soal_generator_fase_b/README.md",
+      "size": 1371,
+      "sha256": "337e9f15c781da1f625e77639fc719241cd2f870b5b0eac1aff6ca8628a12357"
+    },
+    {
+      "path": "soal_generator_fase_b/VISUAL_PIPELINE.md",
+      "size": 7317,
+      "sha256": "722857013439b20a167566e4dbbfc7b7929c36917da3822f7f3085282ff9f804"
+    },
+    {
+      "path": "soal_generator_fase_b/blender_asset.py",
+      "size": 3134,
+      "sha256": "b88ef88c83f371fdc96d3c12993382ed1bcbe55ddc6edbeb41e0dad349223b81"
+    },
+    {
+      "path": "soal_generator_fase_b/build_pages.py",
+      "size": 6181,
+      "sha256": "b66171d7cde34ea175bd122f3c11bc00a21e86fc5fd27d774d9e952177f67e41"
+    },
+    {
+      "path": "soal_generator_fase_b/build_phase_bc_catalog.py",
+      "size": 54960,
+      "sha256": "6996b0c791f10b75b194382942bd563c2df4928a9943be5d10b3cc1307d75820"
+    },
+    {
+      "path": "soal_generator_fase_b/config.json",
+      "size": 804460,
+      "sha256": "5a2263e633be366f67c028f72528dcfac64cf9d49ddf5be98f999953847b0937"
+    },
+    {
+      "path": "soal_generator_fase_b/gambar_generator.py",
+      "size": 13856,
+      "sha256": "803bb32b57b615ef6c4ff7961d144083a068977de1a8ea07650d852c7f0ed69c"
+    },
+    {
+      "path": "soal_generator_fase_b/generate_all.py",
+      "size": 6670,
+      "sha256": "616df246b74247e504b7dd7ab1b37b7a0b3aa4cbf39c2af402b1e49d6ceebbe2"
+    },
+    {
+      "path": "soal_generator_fase_b/generator.py",
+      "size": 232510,
+      "sha256": "5861af096855d3bae658b5f87113f58b4562c0def3328fae9e10b753b951c96e"
+    },
+    {
+      "path": "soal_generator_fase_b/periksa.py",
+      "size": 39391,
+      "sha256": "720de12f3b7210d800d06d999a5bdf7c258157b3a7f6c69adab09db89f02d30b"
+    },
+    {
+      "path": "soal_generator_fase_b/phase_b_templates.py",
+      "size": 13379,
+      "sha256": "16988eedb1c0ae3641e426df5d43e5bb14a1ce552b222d478230b86dbf3bba24"
+    },
+    {
+      "path": "soal_generator_fase_b/registry.json",
+      "size": 993832,
+      "sha256": "6f339b04ef861e428142342fc39cc3bfdc3f5bb37f821466ade311c1845cba1f"
+    },
+    {
+      "path": "soal_generator_fase_b/renderer_svg.py",
+      "size": 25851,
+      "sha256": "18564241d70f197f6c96831cec4bba4b9bf30e7bde5ef6f2d60e575ea99d3760"
+    },
+    {
+      "path": "soal_generator_fase_b/tests/test_visual_source_hash.py",
+      "size": 4165,
+      "sha256": "8ebcaa70350185c7b41808ba0fe987850cb6d49385710ed41c0738c73d7faa62"
+    },
+    {
+      "path": "soal_generator_fase_b/tp_fase_b.json",
+      "size": 11798,
+      "sha256": "a00b22bd4b3584550a169140b0585bf82872b3862ba1656121080ada735c1aae"
+    },
+    {
+      "path": "soal_generator_fase_b/visual_fields.json",
+      "size": 987,
+      "sha256": "a2afceb6ebcaee45eaa778a606a3ba78a3bc229ce39597ef8d0c60a02363fc2c"
+    },
+    {
+      "path": "soal_generator_fase_b/visual_pipeline.py",
+      "size": 12920,
+      "sha256": "50f82c3d9c3d6b7fc3001e13f80aebbb2b7db2e1c684e2c9457a13a1b5b1dca2"
+    },
+    {
+      "path": "soal_generator_fase_b/visual_spec.py",
+      "size": 4066,
+      "sha256": "aa0e9982db8365dc96328cbbd7adcb2c355b25d26133db5cf51fcb0e807cc222"
+    },
+    {
+      "path": "soal_generator_fase_c/KONTRAK_DATA.md",
+      "size": 9208,
+      "sha256": "d01947fcb1cdbac2c3cb6b0eb05ac41aab468738d0eae4a5d64faa4da3dd0439"
+    },
+    {
+      "path": "soal_generator_fase_c/VISUAL_PIPELINE.md",
+      "size": 7263,
+      "sha256": "0ad624e0066747f560edae992bd4b29ebe9d31bdfaba7c35f1f6725845018a87"
+    },
+    {
+      "path": "soal_generator_fase_c/blender_asset.py",
+      "size": 3134,
+      "sha256": "b88ef88c83f371fdc96d3c12993382ed1bcbe55ddc6edbeb41e0dad349223b81"
+    },
+    {
+      "path": "soal_generator_fase_c/build_pages.py",
+      "size": 6181,
+      "sha256": "edd6fcab0eb3a95e682c9c7bf91174a520184ec1b0379c4c0733062907bb3046"
+    },
+    {
+      "path": "soal_generator_fase_c/config.json",
+      "size": 1571354,
+      "sha256": "f98133a5152d28a9d01f0a4c7db11bc2f9b2e1b06a759c5b8942e48c88ce5fcc"
+    },
+    {
+      "path": "soal_generator_fase_c/gambar_generator.py",
+      "size": 13856,
+      "sha256": "803bb32b57b615ef6c4ff7961d144083a068977de1a8ea07650d852c7f0ed69c"
+    },
+    {
+      "path": "soal_generator_fase_c/generate_all.py",
+      "size": 6670,
+      "sha256": "73d218918a59962a84a75d980938da4ae93c201f9a992156d5b93b49bfedafbe"
+    },
+    {
+      "path": "soal_generator_fase_c/generator.py",
+      "size": 232510,
+      "sha256": "bd3721d1c0f7a400135dbe416fdc228e347be7ba0754095af92d8f424984a726"
+    },
+    {
+      "path": "soal_generator_fase_c/periksa.py",
+      "size": 39813,
+      "sha256": "6e821bd80d2830d6197570294322fff09d9cfe215e44bac0993df2d440d96594"
+    },
+    {
+      "path": "soal_generator_fase_c/phase_c_templates.py",
+      "size": 8300,
+      "sha256": "83c5bce554ffbe1bf30606f040675f36bd4f26bbad288832a85b30ebb5db7e17"
+    },
+    {
+      "path": "soal_generator_fase_c/registry.json",
+      "size": 1919991,
+      "sha256": "6975d222cc089a2e39e3a96f5c11692c8d19b8fecd4d68e4027f10e1dfd037ef"
+    },
+    {
+      "path": "soal_generator_fase_c/renderer_svg.py",
+      "size": 25851,
+      "sha256": "18564241d70f197f6c96831cec4bba4b9bf30e7bde5ef6f2d60e575ea99d3760"
+    },
+    {
+      "path": "soal_generator_fase_c/tests/test_visual_source_hash.py",
+      "size": 4165,
+      "sha256": "8ebcaa70350185c7b41808ba0fe987850cb6d49385710ed41c0738c73d7faa62"
+    },
+    {
+      "path": "soal_generator_fase_c/tp_fase_c.json",
+      "size": 20758,
+      "sha256": "774755b0bb089ff241b385de628f14441e05529103afc2c1d335289b6d6ec1b6"
+    },
+    {
+      "path": "soal_generator_fase_c/visual_fields.json",
+      "size": 2953,
+      "sha256": "9c51a8448462dc9682fceff8753a4cf67b6c4a410ddb6febda060144e62ddd41"
+    },
+    {
+      "path": "soal_generator_fase_c/visual_pipeline.py",
+      "size": 12913,
+      "sha256": "7eaf8a522dbf32a35ed3729f3346e97055f8d6ad07ca37003d3dfcce673dc283"
+    },
+    {
+      "path": "soal_generator_fase_c/visual_spec.py",
+      "size": 4066,
+      "sha256": "aa0e9982db8365dc96328cbbd7adcb2c355b25d26133db5cf51fcb0e807cc222"
+    }
+  ]
+}
