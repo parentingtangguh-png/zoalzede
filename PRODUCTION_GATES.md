@@ -47,12 +47,13 @@ Nilai jumlah dan hash tidak boleh disalin dari contoh atau sesi sebelumnya; hitu
 
 Karena manifest produksi sendiri termasuk dalam fingerprint, pencatatan hasil audit mengubah byte manifest setelah audit. Gunakan `python check_production_gates.py --record-question-audit AUDIT_SOAL_FASE_BC_YYYY-MM-DD.md` setelah laporan ditinjau. Checker mengarsipkan byte manifest pra-audit, menyimpan daftar file/fingerprint snapshot audit di sidecar, mencatat hash laporan, memperbarui status manifest, lalu menghitung ulang sidecar. Gerbang menerima fingerprint audit pra-pembaruan hanya jika setiap file selain metadata manifest tetap byte-identik, arsip cocok dengan hash manifest pra-audit, dan seluruh field manifest lain tetap sama. Arsip dan laporan berada di luar cakupan fingerprint. Jangan mengubah soal atau file cakupan saat merekam hasil audit.
 
-Pada tahap ini `status` tingkat atas manifest harus tepat `QUESTION_AUDIT_PASS`. Status `PENDING`, `LULUS_DENGAN_CATATAN`, atau status lama lainnya tidak pernah diinterpretasikan sebagai lulus.
+Pada tahap ini `status` tingkat atas manifest harus tepat `QUESTION_AUDIT_PASS`, dan setiap entri `indicators[]` harus menyatakan `CLAUDE_QUESTION_AUDIT_PASS`. Status `PENDING`, `LULUS_DENGAN_CATATAN`, atau status lama lainnya tidak pernah diinterpretasikan sebagai lulus.
 
 ## Perintah operasional
 
 - Pemeriksaan integritas snapshot dan cakupan: `python check_production_gates.py --stage inspect`
 - Pencatatan audit Claude penuh setelah laporan ditinjau: `python check_production_gates.py --record-question-audit AUDIT_SOAL_FASE_BC_YYYY-MM-DD.md`
+- Pemulihan sinkronisasi status indikator bila pencatatan terhenti setelah status tingkat atas: `python check_production_gates.py --sync-question-audit-status`
 - Keputusan boleh commit sumber setelah audit soal: `python check_production_gates.py --stage commit-review`
 - Exit `0` berarti hanya gerbang yang diminta lulus. Exit `1` berarti gerbang tertahan oleh status/bukti yang belum lengkap. Exit `2` berarti sumber, fingerprint, identitas, atau struktur tidak cocok.
 

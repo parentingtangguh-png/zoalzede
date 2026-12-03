@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import sys
 from pathlib import Path, PurePosixPath
 from typing import Any
@@ -197,7 +198,14 @@ AUDIT_METADATA_FIELDS = {
 
 
 def immutable_manifest(manifest: dict[str, Any]) -> dict[str, Any]:
-    return {key: value for key, value in manifest.items() if key not in AUDIT_METADATA_FIELDS}
+    result = {key: value for key, value in manifest.items() if key not in AUDIT_METADATA_FIELDS}
+    if isinstance(result.get("indicators"), list):
+        result["indicators"] = [
+            {key: value for key, value in item.items() if key != "status"}
+            if isinstance(item, dict) else item
+            for item in result["indicators"]
+        ]
+    return result
 
 
 def audit_provenance_errors(
@@ -288,7 +296,35 @@ def gate_errors(
     ]
     errors.extend(message for ok, message in checks if not ok)
     errors.extend(audit_provenance_errors(manifest, sidecar, current_records, audit))
+    pending_indicators = [
+        item.get("indicator_id", "?")
+        for item in manifest.get("indicators", [])
+        if "CLAUDE_QUESTION_AUDIT_PASS" not in str(item.get("status", ""))
+    ]
+    if pending_indicators:
+        errors.append(f"status audit belum diperbarui pada {len(pending_indicators)} indikator; contoh: {', '.join(pending_indicators[:3])}")
     return errors
+
+
+def write_current_sidecar(sidecar: dict[str, Any]) -> str:
+    current_records: list[dict[str, Any]] = []
+    for path in included_paths(sidecar):
+        raw = path.read_bytes()
+        current_records.append({"path": path.relative_to(ROOT).as_posix(), "size": len(raw), "sha256": sha256(raw)})
+    current_fingerprint = sha256(canonical_json_bytes(current_records))
+    sidecar["files"] = current_records
+    sidecar["file_count"] = len(current_records)
+    sidecar["total_bytes"] = sum(r["size"] for r in current_records)
+    sidecar["aggregate_sha256"] = current_fingerprint
+    SIDECAR.write_text(json.dumps(sidecar, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    return current_fingerprint
+
+
+def write_manifest_preserving_newlines(manifest: dict[str, Any], prior_bytes: bytes) -> None:
+    rendered = json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
+    if b"\r\n" in prior_bytes or os.name == "nt":
+        rendered = rendered.replace("\n", "\r\n")
+    MANIFEST.write_bytes(rendered.encode("utf-8"))
 
 
 def record_question_audit(report_name: str, manifest: dict[str, Any], sidecar: dict[str, Any], fingerprint: str, records: list[dict[str, Any]], revised_ids: set[str]) -> None:
@@ -345,7 +381,9 @@ def record_question_audit(report_name: str, manifest: dict[str, Any], sidecar: d
             "52 kelompok stem berulang lintas jenis bukan duplikat; duplikat exact nol.",
         ],
     }
-    MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    for item in manifest.get("indicators", []):
+        item["status"] = "GENERATED_INTERNAL_AUDIT_PASS; CLAUDE_QUESTION_AUDIT_PASS"
+    write_manifest_preserving_newlines(manifest, manifest_bytes)
 
     provenance = {
         "aggregate_sha256": fingerprint,
@@ -357,24 +395,30 @@ def record_question_audit(report_name: str, manifest: dict[str, Any], sidecar: d
         "report_sha256": report_sha,
     }
     sidecar["audit_provenance"] = provenance
-    current_records: list[dict[str, Any]] = []
-    for path in included_paths(sidecar):
-        raw = path.read_bytes()
-        current_records.append({"path": path.relative_to(ROOT).as_posix(), "size": len(raw), "sha256": sha256(raw)})
-    current_fingerprint = sha256(canonical_json_bytes(current_records))
-    sidecar["files"] = current_records
-    sidecar["file_count"] = len(current_records)
-    sidecar["total_bytes"] = sum(r["size"] for r in current_records)
-    sidecar["aggregate_sha256"] = current_fingerprint
-    SIDECAR.write_text(json.dumps(sidecar, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    current_fingerprint = write_current_sidecar(sidecar)
     print(f"Audit dicatat pada manifest; fingerprint sumber yang diaudit tetap {fingerprint}.")
     print(f"Snapshot sekarang {current_fingerprint}; perubahan setelah audit hanya metadata manifest.")
+
+
+def sync_indicator_audit_status(manifest: dict[str, Any], sidecar: dict[str, Any], records: list[dict[str, Any]]) -> None:
+    audit = manifest.get("latest_claude_question_audit")
+    provenance_errors = audit_provenance_errors(manifest, sidecar, records, audit if isinstance(audit, dict) else {})
+    if provenance_errors:
+        raise SourceError("provenance audit tidak valid: " + "; ".join(provenance_errors))
+    prior_bytes = MANIFEST.read_bytes()
+    for item in manifest.get("indicators", []):
+        item["status"] = "GENERATED_INTERNAL_AUDIT_PASS; CLAUDE_QUESTION_AUDIT_PASS"
+    write_manifest_preserving_newlines(manifest, prior_bytes)
+    current_fingerprint = write_current_sidecar(sidecar)
+    print(f"Status Claude dicatat untuk {len(manifest.get('indicators', []))} indikator.")
+    print(f"Fingerprint sumber yang diaudit tetap {audit.get('audit_fingerprint')}; snapshot kini {current_fingerprint}.")
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--stage", choices=("inspect", "commit-review"), default="inspect")
     parser.add_argument("--record-question-audit", metavar="REPORT.md", help="catat audit penuh setelah bukti laporan ditinjau dan snapshot cocok")
+    parser.add_argument("--sync-question-audit-status", action="store_true", help="sinkronkan status 146 indikator setelah provenance audit tervalidasi")
     args = parser.parse_args()
     try:
         sidecar = load_json(SIDECAR)
@@ -400,6 +444,13 @@ def main() -> int:
         try:
             record_question_audit(args.record_question_audit, manifest, sidecar, fingerprint, records, revised_ids)
         except (OSError, SourceError, UnicodeDecodeError) as exc:
+            print(f"ERROR: {exc}")
+            return 2
+        return 0
+    if args.sync_question_audit_status:
+        try:
+            sync_indicator_audit_status(manifest, sidecar, records)
+        except (OSError, SourceError) as exc:
             print(f"ERROR: {exc}")
             return 2
         return 0
